@@ -107,27 +107,30 @@ footer{background:var(--deep);color:var(--soft);font-size:15px}
     <h2>A heresy inside an old cult</h2>
     <p>The Dusk Wing is a hidden, heretical branch of the Cult of the Ancestor Moth, the Imperial order whose Moth Priests read the Elder Scrolls. The Imperial Cult denies that it exists.</p>
     <p>There are very few of them. A Moth Priest of the Dusk Wing can be of any race. They live alone, almost as hermits, and they wait for the end of the world.</p>
+    <p>Every Moth Priest of the Dusk Wing so far has been a woman. There is no rule against men; there has simply never been one.</p>
     <p>They call themselves <i>the Dusk Wing</i>. Outsiders, when they know of them at all, say <i>"the Dusk Wing Cult"</i>, and say it with contempt.</p>
   </div>
   <figure class="emb" style="margin:0">
     <svg viewBox="0 0 200 140" aria-hidden="true"><use href="#moth" x="40" y="10" width="120" height="84"/><path d="M20 118 H180" stroke="#d8ac52" stroke-width="1"/><circle cx="100" cy="118" r="4" fill="#d8ac52"/></svg>
-    <figcaption>Writing rule: in all text the figure is always "Moth Priest", never gendered. Images show the Moth Priest as a woman.</figcaption>
+    <figcaption>Writing rule: the title is always "Moth Priest", never priestess. Every Moth Priest so far has been a woman, so the text says "she", and images show her as one.</figcaption>
   </figure>
 </div></section>
 
 <section class="band alt" id="origin"><div class="wrap two">
   <div>
     <h2>Velenne the Unlit</h2>
-    <p>Late in the First Era, a Moth Priest called Velenne read a scroll the Cult had sealed away. Reading the Elder Scrolls blinds a Moth Priest in time. Velenne went blind in a single night, but woke to find they could see through the eyes of moths.</p>
+    <p>Late in the First Era, a Moth Priest called Velenne, a Nibenese Imperial, read a scroll the Cult had sealed away. Reading the Elder Scrolls blinds a Moth Priest in time. Velenne went blind in a single night, but woke to find she could see through the eyes of moths.</p>
     <p>The Imperial Cult declared the reading heresy and struck Velenne's name from every record. Velenne's few followers left the towers and scattered, so that no single purge could end them.</p>
     <p>This is why there is only ever one Moth Priest of the Dusk Wing in a province or a city, alone, keeping the watch.</p>
+    <p>Her apprentice, a young Khajiit called Sha'veni of the Third Lamp, held the lamp the night Velenne went blind. The night before the followers scattered, she dared to write the story down, and hid copies along the road where lamps still burn. The book is called <i>What the Lamp Saw</i>.</p>
   </div>
   <div class="cell known"><b>Key facts</b><ul>
-    <li>Founder: Velenne the Unlit</li>
+    <li>Founder: Velenne the Unlit, a Nibenese Imperial</li>
     <li>When: late First Era</li>
     <li>Sin: reading a sealed Elder Scroll</li>
     <li>Gift: sight through moths</li>
     <li>Fate: name struck from Imperial records</li>
+    <li>Witness: Sha'veni of the Third Lamp, a Khajiit, her apprentice</li>
   </ul></div>
 </div></section>
 
@@ -153,7 +156,7 @@ footer{background:var(--deep);color:var(--soft);font-size:15px}
   <div class="secret">
     <h3>What the Scroll does not say</h3>
     <p>Not every Moth Priest trusts the last lines of the Scroll of the Last Dusk. Some of them wonder whose hand wrote them, and where the light really leads.</p>
-    <span class="tag">More in the book</span>
+    <span class="tag">Not yet told</span>
   </div>
 </div></section>
 
@@ -195,7 +198,8 @@ footer{background:var(--deep);color:var(--soft);font-size:15px}
   <h2>Open questions</h2>
   <ul>
     <li>How much do the Moth Priests know about Hermaeus Mora's interest in the Scroll?</li>
-    <li>Who is the Moth Priest of Skyrim, and do they live at the Ancestor Glade or in a city?</li>
+    <li>Who is the Moth Priest of Skyrim, and does she live at the Ancestor Glade or in a city?</li>
+    <li>What became of Sha'veni after she hid the copies?</li>
     <li>Which other realms have a Moth Priest?</li>
     <li>How does one "become moth"? A rite, a lifetime of service, or the blindness itself?</li>
     <li>Does Velenne still live, perhaps as a swarm?</li>
@@ -254,8 +258,8 @@ footer{background:var(--deep);color:var(--soft);font-size:15px}
   document.getElementById('provinces').innerHTML = prov.map(([n, d, k]) => `<div class="cell${k ? ' known' : ''}"><b>${n}</b><span>${d}</span></div>`).join('');
 
   const mods = [
-    ['Main menu', 'Stone tablet with a softly glowing moth', 'In progress', 1],
-    ['Book', 'A Moth Priest story, the place to reveal the secret', 'Planned', 0],
+    ['Main Menu Logo', 'Stone tablet with a softly glowing moth, and optional whispering menu music', 'Published', 1],
+    ['Book', 'What the Lamp Saw: Velenne\u2019s story, told by her apprentice Sha\u2019veni', 'In progress', 1],
     ['Follower', 'A Moth Priest of the Dusk Wing', 'Planned', 0],
     ['Robe and accessories', 'The order’s dress', 'Planned', 0],
     ['Home', 'A Moth Priest’s hermitage', 'Planned', 0],
