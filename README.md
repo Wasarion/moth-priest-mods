@@ -1,6 +1,6 @@
 # Moth Priest Mods
 
-A small family of Moth Priest themed mods for **Skyrim Special Edition**, by Wasarion (Mercury71 on the Step forum).
+A small family of Moth Priest themed mods for **Skyrim Special Edition**, by SilentSilo45 on Nexus Mods (Wasarion on GitHub, Mercury71 on the Step forum).
 
 The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth-priest](https://github.com/Wasarion/moth-priest).
 
@@ -27,11 +27,11 @@ Each mod has its own version number (semantic versioning, `MAJOR.MINOR.PATCH`). 
 
 ## License
 
-- Meshes, textures and pictures: [CC BY 4.0](LICENSES/CC-BY-4.0.md). Use them in your own mods, also changed, with credit to Wasarion.
+- Meshes, textures and pictures: [CC BY 4.0](LICENSES/CC-BY-4.0.md). Use them in your own mods, also changed, with credit to SilentSilo45 (Wasarion on GitHub).
 - Scripts and code: [MIT](LICENSES/MIT.txt).
 
 The meshes are built on Bethesda's original logo meshes: only our own geometry, textures and settings are covered by this license.
 
 ## AI disclosure
 
-The pictures were made with an AI image model. The build scripts were written by an AI (Claude, by Anthropic) under Wasarion's direction, and every version was tested in the game.
+The pictures were made with an AI image model. The build scripts were written by an AI (Claude, by Anthropic) under the author's direction, and every version was tested in the game.
