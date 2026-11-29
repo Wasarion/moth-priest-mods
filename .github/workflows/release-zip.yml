@@ -25,6 +25,7 @@ jobs:
           case "$MOD" in
             main-menu) NAME="Moth-Priest-Main-Menu-Logo" ;;
             lamp-book) NAME="Moth-Priest-What-the-Lamp-Saw" ;;
+            witch-moth) NAME="Moth-Priest-Witch-Moth" ;;
             *) echo "Unknown mod folder in tag: $MOD"; exit 1 ;;
           esac
           test -d "$MOD/mod"

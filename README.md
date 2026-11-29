@@ -10,6 +10,7 @@ The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth
 |---|---|---|---|
 | [`main-menu`](main-menu) | Moth Priest - Main Menu Logo | 1.1.0 (with optional music) | [mods/201050](https://www.nexusmods.com/skyrimspecialedition/mods/201050) |
 | [`lamp-book`](lamp-book) | Moth Priest - What the Lamp Saw (a lore book) | 1.0.0 | [mods/201106](https://www.nexusmods.com/skyrimspecialedition/mods/201106) |
+| [`witch-moth`](witch-moth) | Moth Priest - Witch Moth (CACO's White Witch Moth retextured) | 1.0.0, not released yet | - |
 
 Planned later: a robe and accessories, a follower, a home, and a Moth Priest start for Alternate Start - Live Another Life.
 
@@ -47,4 +48,4 @@ The meshes are built on Bethesda's original logo meshes: only our own geometry, 
 
 ## AI disclosure
 
-The pictures were made with an AI image model, and the music with AI music and voice models (through Artlist). The book text was written by an AI (Claude) from the author's story and choices. The build scripts were written by an AI (Claude, by Anthropic) under the author's direction, and every version was tested in the game.
+The pictures (and the Witch Moth textures) were made with an AI image model, and the music with AI music and voice models (through Artlist). The book text was written by an AI (Claude) from the author's story and choices. The build scripts were written by an AI (Claude, by Anthropic) under the author's direction, and every version was tested in the game.
