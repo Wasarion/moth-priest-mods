@@ -7,8 +7,8 @@ Example:
   python templates/nexus/make_pictures.py main-menu "Main Menu Logo" "A carved stone tablet in place of the dragon" "What's in it" "Install"
 
 Writes into <mod folder>/docs/nexus/:
-  header-1300x372.jpg   the blank header, no lettering (Nexus writes the mod name over its lower left);
-                        put the mod's own picture on the right yourself
+  header-1300x372.jpg   "Moth Priest" + subtitle in the upper left (Nexus writes its own title over the
+                        lower half, so ours stays above the middle); put the mod's picture on the right
   tagline.png           the tagline in the double-bordered box
   heading-<slug>.png    one per heading, with the moth icon and a gold rule
 Needs Python 3 with Pillow.
@@ -42,10 +42,22 @@ def tagline(text):
     return im
 
 
-def header(subtitle=None):
-    """No lettering: Nexus lays its breadcrumbs and the mod name over the lower left of the header,
-    and lettering of our own there looked messy (29 Nov 2026). The subtitle is ignored."""
-    return Image.open(os.path.join(HERE, 'header-blank-1300x372.jpg')).convert('RGB')
+CREAM, SUB, HRULE = (233, 222, 196), (205, 194, 170), (190, 176, 140)
+
+
+def letter_header(im, subtitle):
+    """"Moth Priest" + subtitle in the upper left. Nexus lays its breadcrumbs and the mod name over
+    the lower half of the header, so our lettering stays above the middle (y < 180)."""
+    d = ImageDraw.Draw(im)
+    t = ImageFont.truetype(FONT % '500', 84)
+    d.text((96, 112), 'Moth Priest', font=t, fill=CREAM, anchor='ls')
+    d.line([(98, 132), (98 + max(d.textlength('Moth Priest', font=t), 430), 132)], fill=HRULE, width=2)
+    d.text((98, 172), subtitle, font=ImageFont.truetype(FONT % '400', 34), fill=SUB, anchor='ls')
+    return im
+
+
+def header(subtitle):
+    return letter_header(Image.open(os.path.join(HERE, 'header-blank-1300x372.jpg')).convert('RGB'), subtitle)
 
 
 if __name__ == '__main__':
