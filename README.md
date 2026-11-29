@@ -27,6 +27,10 @@ Each mod has its own version number (semantic versioning, `MAJOR.MINOR.PATCH`). 
 
 **Never commit Bethesda's own files** (vanilla meshes, textures or BSA extracts). The build scripts read them from a folder on your own PC.
 
+## Wording and pictures
+
+In text the figure is always the **Moth Priest** (neutral, one word for everyone). In pictures the Moth Priest is always shown as a woman.
+
 ## License
 
 - Meshes, textures and pictures: [CC BY 4.0](LICENSES/CC-BY-4.0.md). Use them in your own mods, also changed, with credit to SilentSilo45 (Wasarion on GitHub).
