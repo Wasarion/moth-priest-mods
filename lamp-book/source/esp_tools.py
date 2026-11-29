@@ -8,12 +8,14 @@ reference's position and rotation (for example one read in game).
     python esp_tools.py dump   plugin.esp
     python esp_tools.py clean  plugin.esp out.esp [--drop 001067F5 020048DD]
     python esp_tools.py setpos plugin.esp out.esp 03000802 x y z rx ry rz
+    python esp_tools.py settext plugin.esp out.esp 03000800 DESC book.txt
 
 clean: removes the listed records (full FormIDs as they appear in the
 file), removes cells whose reference group is empty, renumbers this
 plugin's own records above 0xFFF into the free light-plugin range, and
 fixes the record count and next object ID in the header.
 setpos: rotation in radians, as the game and xEdit store it.
+settext: replaces a text subrecord (for example a book's DESC) with a file's text.
 
 MIT license. Written by Claude (Anthropic) for SilentSilo45.
 """
@@ -174,6 +176,18 @@ def main(argv):
                 for sig, o, n in subrecords(r['rec']):
                     if sig == b'DATA':
                         r['rec'][o:o + 24] = struct.pack('<6f', *values)
+        save(argv[3], header, items)
+    elif cmd == 'settext':
+        target, sig = int(argv[4], 16), argv[5].encode()
+        text = open(argv[6], 'rb').read().replace(b'\r\n', b'\n') + b'\0'
+        for r in records(items):
+            if fid(r) == target:
+                rec = r['rec']
+                for s, o, n in subrecords(rec):
+                    if s == sig:
+                        rec[o - 2:o + n] = struct.pack('<H', len(text)) + text
+                        break
+                rec[4:8] = struct.pack('<I', len(rec) - 24)
         save(argv[3], header, items)
     else:
         sys.exit(__doc__)
