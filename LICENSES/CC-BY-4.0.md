@@ -2,7 +2,7 @@
 
 Copyright (c) 2026 SilentSilo45 (Wasarion on GitHub)
 
-The meshes, textures and pictures in this repository are licensed under the Creative Commons Attribution 4.0 International License.
+The meshes, textures, pictures and music in this repository are licensed under the Creative Commons Attribution 4.0 International License.
 
 You are free to:
 - **Share**: copy and redistribute the material in any medium or format.

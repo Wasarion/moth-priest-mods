@@ -33,3 +33,14 @@ jobs:
           unzip -l "$ZIP"
           sha256sum "$ZIP"
           gh release upload "$TAG" "$ZIP" --clobber
+          # optional files: every folder in <mod>/optional/ becomes its own zip, e.g. ...-Music-1.1.0.zip
+          if [ -d "$MOD/optional" ]; then
+            for OPT in "$MOD"/optional/*/; do
+              PART="$(basename "$OPT")"
+              OZIP="$NAME-${PART^}-$VER.zip"
+              (cd "$OPT" && zip -r -X "$GITHUB_WORKSPACE/$OZIP" .)
+              unzip -l "$OZIP"
+              sha256sum "$OZIP"
+              gh release upload "$TAG" "$OZIP" --clobber
+            done
+          fi

@@ -6,3 +6,6 @@
 *.esp binary
 *.esl binary
 *.pex binary
+*.xwm binary
+*.mp3 binary
+*.wav binary

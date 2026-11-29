@@ -15,6 +15,14 @@ Meshes and textures only: no plugin, no scripts.
 | `textures/MothPriest/MainMenu/tablet_n.dds` | normal map, specular in alpha, BC7, 2048 |
 | `textures/MothPriest/MainMenu/tablet_g.dds` | glow map, BC1, 1024 |
 
+## Optional: Main Menu Music (`optional/music/`)
+
+`music/special/mus_maintheme.xwm`: replaces the main menu theme. A slow, low cello with women's voices whispering "The Last Dusk", "I am Velenne", "The Moth does not fear the flame" and "The eye in the dark". About 3 minutes, xWMA at 192 kbps, loops seamlessly.
+
+Built from `source/music/`:
+- `takes/`: the generated cello (Lyria 3 Pro, through Artlist) and the whispered lines (ElevenLabs Eleven v3, four voices, through Artlist).
+- `mix.py`: lowers the cello one octave, makes it loop, turns the spoken lines into whispers, and chains them so each voice starts just before the last one ends. `python mix.py` then `xwmaencode -b 192000 work/mus_maintheme.wav mus_maintheme.xwm` (the encoder ships with the Creation Kit, `Tools\Audio`). The same seed gives the same file, byte for byte.
+
 ## Building it (`source/`)
 
 Needs Python 3 with `numpy`, `scipy` and `Pillow`, and Microsoft's `texconv`.
