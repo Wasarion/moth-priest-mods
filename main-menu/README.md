@@ -39,4 +39,4 @@ Source pictures:
 
 ## Testing
 
-Built and tested in the Mod Dev profile first, then checked in the real main menu (Skyrim SE 1.7.104, Step SkyrimSE 3.0 build).
+Version 1.0.0. Built and tested in the Mod Dev profile first, then checked in the real main menu (Skyrim SE 1.7.104, Step SkyrimSE 3.0 build).
