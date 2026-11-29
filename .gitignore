@@ -1,0 +1,21 @@
+# Bethesda's vanilla files: never commit
+vanilla/
+**/source/vanilla/
+*.bsa
+*.ba2
+
+# Build output
+**/source/out/
+out/
+
+# Python
+__pycache__/
+*.pyc
+
+# Release zips (they go on GitHub releases and Nexus, not in the repo)
+*.zip
+*.7z
+
+# Windows
+Thumbs.db
+desktop.ini

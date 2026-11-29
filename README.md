@@ -1,0 +1,37 @@
+# Moth Priest Mods
+
+A small family of Moth Priest themed mods for **Skyrim Special Edition**, by Wasarion (Mercury71 on the Step forum).
+
+The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth-priest](https://github.com/Wasarion/moth-priest).
+
+## Mods
+
+| Folder | Mod | Status | Nexus |
+|---|---|---|---|
+| [`main-menu`](main-menu) | Moth Priest - Main Menu Logo | 0.1.0, work in progress | not yet |
+
+Planned later: a book with a Moth Priest story, a robe and accessories, a follower, a home, and a Moth Priest start for Alternate Start - Live Another Life.
+
+## How the repo is laid out
+
+Each mod has its own folder:
+
+- `mod/` is exactly what goes into the release zip (meshes, textures, plugins).
+- `source/` holds the scripts and source pictures the mod files are built from.
+- `docs/nexus/` holds the Nexus page text (BBCode) and its pictures.
+- `CHANGELOG.md` has one section per version.
+
+Each mod has its own version number (semantic versioning, `MAJOR.MINOR.PATCH`). Release tags are `<mod>-v<version>`, for example `main-menu-v1.0.0`.
+
+**Never commit Bethesda's own files** (vanilla meshes, textures or BSA extracts). The build scripts read them from a folder on your own PC.
+
+## License
+
+- Meshes, textures and pictures: [CC BY 4.0](LICENSES/CC-BY-4.0.md). Use them in your own mods, also changed, with credit to Wasarion.
+- Scripts and code: [MIT](LICENSES/MIT.txt).
+
+The meshes are built on Bethesda's original logo meshes: only our own geometry, textures and settings are covered by this license.
+
+## AI disclosure
+
+The pictures were made with an AI image model. The build scripts were written by an AI (Claude, by Anthropic) under Wasarion's direction, and every version was tested in the game.

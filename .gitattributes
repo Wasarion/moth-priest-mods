@@ -1,0 +1,8 @@
+* text=auto
+*.nif binary
+*.dds binary
+*.png binary
+*.jpg binary
+*.esp binary
+*.esl binary
+*.pex binary
