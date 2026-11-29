@@ -1,0 +1,35 @@
+name: Release zip
+
+# When a release is published with a tag like main-menu-v1.0.0,
+# zip the contents of that mod's mod/ folder and attach it to the release.
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and attach the zip
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          set -euo pipefail
+          MOD="${TAG%-v*}"            # main-menu
+          VER="${TAG##*-v}"           # 1.0.0
+          case "$MOD" in
+            main-menu) NAME="Moth-Priest-Main-Menu-Logo" ;;
+            *) echo "Unknown mod folder in tag: $MOD"; exit 1 ;;
+          esac
+          test -d "$MOD/mod"
+          grep -q "^## $VER" "$MOD/CHANGELOG.md" || { echo "CHANGELOG has no section $VER"; exit 1; }
+          ZIP="$NAME-$VER.zip"
+          (cd "$MOD/mod" && zip -r -X "$GITHUB_WORKSPACE/$ZIP" .)
+          unzip -l "$ZIP"
+          sha256sum "$ZIP"
+          gh release upload "$TAG" "$ZIP" --clobber

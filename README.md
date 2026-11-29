@@ -8,7 +8,7 @@ The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth
 
 | Folder | Mod | Status | Nexus |
 |---|---|---|---|
-| [`main-menu`](main-menu) | Moth Priest - Main Menu Logo | 0.1.0, work in progress | not yet |
+| [`main-menu`](main-menu) | Moth Priest - Main Menu Logo | 1.0.0 | coming soon |
 
 Planned later: a book with a Moth Priest story, a robe and accessories, a follower, a home, and a Moth Priest start for Alternate Start - Live Another Life.
 
