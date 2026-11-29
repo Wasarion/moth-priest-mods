@@ -1,0 +1,37 @@
+# Moth Priest - What the Lamp Saw
+
+One new book, "What the Lamp Saw" by Sha'veni of the Third Lamp: the story of Velenne, the Moth Priest who opened the sealed scroll, as told by her apprentice. About 1,150 words in five parts.
+
+Three copies are hidden in Skyrim, as if Sha'veni left them along the road:
+
+- **The Arcanaeum** in Winterhold, on a shelf among the other books (free to take).
+- **A Talos shrine** in the pine forest, among the offerings.
+- **The Ancestor Glade** (Dawnguard), on the stones by the great tree.
+
+No scripts, no changes to anything vanilla. A light plugin (ESL flagged ESP).
+
+Requirements: Skyrim SE or AE with Dawnguard (every copy of the game has it today).
+
+## Files in the mod (`mod/`)
+
+| File | What |
+|---|---|
+| `Moth Priest - What the Lamp Saw.esp` | the book (BOOK `MPM_BookWhatTheLampSaw`, 0x800) and its three placed copies (0x801 Glade, 0x802 shrine, 0x803 Arcanaeum) |
+
+Masters: Skyrim.esm, Update.esm, Dawnguard.esm. The book uses the vanilla journal model, so there are no new meshes or textures.
+
+## How it was made (`source/`)
+
+1. `book.txt` is the book text in Skyrim's book markup (handwritten font, centred part headings).
+2. `make_plugin.py` writes the first plugin with only the BOOK record: `python make_plugin.py <out folder>`.
+3. The three copies were placed in the Creation Kit.
+4. `esp_tools.py` cleaned each Creation Kit save: it removes vanilla references the Kit touched by accident and cells with nothing in them, renumbers new references into the light plugin range (the Kit does not), and fixes the header:
+   `python esp_tools.py clean after-ck.esp out.esp --drop <FormIDs touched by accident>`
+5. Two copies were then moved in game (hold E to grab, set down, read the spot with the console or devbench) and written back with
+   `python esp_tools.py setpos in.esp out.esp <FormID> x y z rx ry rz`.
+
+`python esp_tools.py dump plugin.esp` lists what a plugin contains.
+
+## Lore
+
+The book agrees with the Dusk Wing page: <https://wasarion.github.io/moth-priest-mods/>.
