@@ -9,7 +9,7 @@ The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth
 | Folder | Mod | Status | Nexus |
 |---|---|---|---|
 | [`main-menu`](main-menu) | Moth Priest - Main Menu Logo | 1.1.0 (with optional music) | [mods/201050](https://www.nexusmods.com/skyrimspecialedition/mods/201050) |
-| [`lamp-book`](lamp-book) | Moth Priest - What the Lamp Saw (a lore book) | 1.0.0, not yet released | |
+| [`lamp-book`](lamp-book) | Moth Priest - What the Lamp Saw (a lore book) | 1.0.0 | [mods/201106](https://www.nexusmods.com/skyrimspecialedition/mods/201106) |
 
 Planned later: a robe and accessories, a follower, a home, and a Moth Priest start for Alternate Start - Live Another Life.
 
