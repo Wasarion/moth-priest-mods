@@ -21,6 +21,8 @@ Each mod has its own folder:
 - `docs/nexus/` holds the Nexus page text (BBCode) and its pictures.
 - `CHANGELOG.md` has one section per version.
 
+New Nexus pages start from [`templates/nexus`](templates/nexus): the family look (burgundy, EB Garamond, picture headings), a script that makes the header, tagline and headings, and a description skeleton.
+
 Each mod has its own version number (semantic versioning, `MAJOR.MINOR.PATCH`). Release tags are `<mod>-v<version>`, for example `main-menu-v1.0.0`.
 
 **Never commit Bethesda's own files** (vanilla meshes, textures or BSA extracts). The build scripts read them from a folder on your own PC.
