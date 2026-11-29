@@ -156,7 +156,8 @@ def set_shader(nif, k, glow):
     f1, f2 = struct.unpack_from('<II', sb, p)
     f2 = (f2 | (1 << 6)) if glow else (f2 & ~(1 << 6))
     struct.pack_into('<II', sb, p, f1, f2); p += 8
-    p += 16 + 4
+    struct.pack_into('<4f', sb, p, 0.0, 0.0, 1.0, 1.0); p += 16   # UV offset 0,0 and scale 1,1 (vanilla logo.nif has 2,1)
+    p += 4
     struct.pack_into('<3ff', sb, p, 1.0, 0.93, 0.78, 0.9); p += 16
     p += 12
     struct.pack_into('<f', sb, p, 8.0); p += 4
