@@ -12,6 +12,10 @@ The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth
 
 Planned later: a book with a Moth Priest story, a robe and accessories, a follower, a home, and a Moth Priest start for Alternate Start - Live Another Life.
 
+## Lore
+
+The lore of the Moth Priests, the order called the Dusk Wing, is on the family website: <https://wasarion.github.io/moth-priest-mods/> (source in [`docs`](docs)).
+
 ## How the repo is laid out
 
 Each mod has its own folder:
@@ -20,6 +24,8 @@ Each mod has its own folder:
 - `source/` holds the scripts and source pictures the mod files are built from.
 - `docs/nexus/` holds the Nexus page text (BBCode) and its pictures.
 - `CHANGELOG.md` has one section per version.
+
+The root [`docs`](docs) folder is the family website, published with GitHub Pages. Its fonts are served from the site itself, not from Google Fonts.
 
 New Nexus pages start from [`templates/nexus`](templates/nexus): the family look (burgundy, EB Garamond, picture headings), a script that makes the header, tagline and headings, and a description skeleton.
 
