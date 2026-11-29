@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Dusk Wing</title>
+<meta name="description" content="Lore of the Dusk Wing, the hidden order of Moth Priests in the Moth Priest Mods for Skyrim Special Edition.">
+<style>
+/* Fonts are served from this site (no Google Fonts), both under the SIL Open Font License: see fonts/ */
+@font-face{font-family:Cinzel;src:url(fonts/Cinzel.ttf) format("truetype");font-weight:400 900;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(fonts/EBGaramond-400.ttf) format("truetype");font-weight:400;font-display:swap}
+@font-face{font-family:"EB Garamond";src:url(fonts/EBGaramond-500.ttf) format("truetype");font-weight:500 700;font-display:swap}
+/* VOICE occasion, hushed: a secret order's codex
+   IDEA a page from the Dusk Wing's own hidden codex, burgundy vellum with gold ink
+   PICTURE night sky, moths spiralling up into one torn star (the way to Aetherius)
+   COLOUR Moth Priest Mods classic burgundy ground, cream ink, gold for headings and the light
+   TYPE Cinzel (carved, Skyrim-like) + EB Garamond
+   LAYOUT full-bleed sky with title in its quiet lower-left corner; codex sections below, text beside its emblem; stacks under 600px */
+:root{color-scheme:dark;--bg:#3a0f17;--band:#2c0b12;--deep:#1e070c;--ink:#f1e6cf;--soft:#cdb99a;--gold:#d8ac52;--line:rgba(216,172,82,.35)}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "EB Garamond",Georgia,serif;overflow-x:clip}
+a{color:var(--gold)}
+h1,h2,h3{font-family:Cinzel,"Trajan Pro",Georgia,serif;font-weight:700;color:var(--gold);line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:.5em}
+h3{font-size:20px;font-weight:500;margin-bottom:.3em}
+p{margin:0 0 .9em;max-width:66ch}
+.band{padding-block:clamp(32px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.alt{background:var(--band)}
+.hero{position:relative;min-height:clamp(420px,72vh,680px);background:var(--deep);overflow:hidden}
+.hero svg{position:absolute;inset:0;width:100%;height:100%}
+.hero .t{position:absolute;left:max(5vw,16px);bottom:clamp(28px,6vh,64px);right:max(5vw,16px);max-width:620px}
+.hero h1{font-size:clamp(46px,8vw,92px);color:var(--ink)}
+.hero .sub{font-size:clamp(18px,2vw,22px);color:var(--soft);margin-top:.6em}
+.hero .creed{font-style:italic;color:var(--gold);font-size:clamp(19px,2.2vw,24px);margin-top:.8em}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--deep) 92%,transparent);border-bottom:1px solid var(--line)}
+nav .row{display:flex;gap:4px 22px;overflow-x:auto;padding:10px max(5vw,16px);max-width:1280px;margin:0 auto}
+nav a{flex:none;text-decoration:none;font-family:Cinzel,Georgia,serif;font-size:14px;padding:10px 0;color:var(--soft)}
+nav a:hover,nav a:focus-visible{color:var(--gold)}
+@media(max-width:899px){nav{position:static}}
+.two{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.emb{border:1px solid var(--line);border-radius:6px;padding:20px;background:rgba(0,0,0,.18)}
+.emb svg{width:100%;height:auto;display:block}
+.emb figcaption{font-size:15px;color:var(--soft);margin-top:10px}
+blockquote{margin:1.2em 0;padding:0 0 0 20px;border-left:2px solid var(--gold);font-style:italic;font-size:22px;color:var(--ink)}
+.secret{border:1px dashed var(--gold);border-radius:6px;padding:18px 20px;background:rgba(216,172,82,.06)}
+.secret h3{color:var(--ink)}
+.tag{display:inline-block;font-size:14px;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--soft);white-space:nowrap}
+.tag.on{background:var(--gold);color:var(--deep);border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:14px}
+.cell{border:1px solid var(--line);border-radius:6px;padding:14px 16px;background:rgba(0,0,0,.15)}
+.cell.known{border-color:var(--gold);background:rgba(216,172,82,.08)}
+.cell b{font-family:Cinzel,Georgia,serif;font-weight:500;color:var(--gold);display:block;font-size:17px}
+.cell span{font-size:16px;color:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:17px}
+th{font-family:Cinzel,Georgia,serif;font-weight:500;color:var(--gold);text-align:left;font-size:15px;border-bottom:1px solid var(--gold);padding:8px 10px}
+td{padding:10px;border-bottom:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600;white-space:nowrap}
+ul{padding-left:1.2em;margin:0}
+li{margin-bottom:.45em;max-width:66ch}
+footer{background:var(--deep);color:var(--soft);font-size:15px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:15px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:3px 0;white-space:normal}.stack td::before{content:attr(data-l);display:block;font-family:Cinzel,Georgia,serif;font-size:13px;color:var(--gold)}}
+@media(prefers-reduced-motion:reduce){.m{animation:none!important}}
+@keyframes flut{0%,100%{transform:scaleX(1)}50%{transform:scaleX(.55)}}
+.m{transform-box:fill-box;transform-origin:center;animation:flut 1.6s ease-in-out infinite}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg id="sky" viewBox="0 0 1200 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="g-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14040a"/><stop offset="1" stop-color="#4a1420"/></linearGradient>
+      <radialGradient id="g-hole" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6dc"/><stop offset=".25" stop-color="#f3d38a"/><stop offset=".6" stop-color="#d8ac52" stop-opacity=".35"/><stop offset="1" stop-color="#d8ac52" stop-opacity="0"/></radialGradient>
+      <symbol id="moth" viewBox="-20 -14 40 28">
+        <path d="M0 -2 C-6 -14 -19 -12 -18 -3 C-17 3 -8 2 0 0Z" fill="#e9dcc0"/>
+        <path d="M0 -2 C6 -14 19 -12 18 -3 C17 3 8 2 0 0Z" fill="#e9dcc0"/>
+        <path d="M0 0 C-5 3 -12 10 -8 12 C-4 13 -1 6 0 2Z" fill="#cdb99a"/>
+        <path d="M0 0 C5 3 12 10 8 12 C4 13 1 6 0 2Z" fill="#cdb99a"/>
+        <ellipse cx="0" cy="1" rx="1.6" ry="6" fill="#6b4a3a"/>
+      </symbol>
+    </defs>
+    <rect width="1200" height="640" fill="url(#g-sky)"/>
+    <g id="stars"></g>
+    <circle cx="880" cy="140" r="170" fill="url(#g-hole)"/>
+    <circle cx="880" cy="140" r="16" fill="#fffaf0"/>
+    <path d="M0 600 C200 560 360 590 560 570 C760 550 960 585 1200 560 L1200 640 L0 640Z" fill="#1e070c"/>
+    <g id="moths"></g>
+  </svg>
+  <div class="t">
+    <h1>The Dusk Wing</h1>
+    <p class="sub">Lore of the Moth Priests: a hidden order that waits for the end of the world.</p>
+    <p class="creed">"The moth does not fear the flame. It was made for it."</p>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="row scroll">
+  <a href="#order">The order</a><a href="#origin">Origin</a><a href="#scroll">The Scroll</a><a href="#mora">Hermaeus Mora</a><a href="#life">How they live</a><a href="#watch">The watch</a><a href="#spells">Spells</a><a href="#mods">In the mods</a><a href="#open">Open questions</a>
+</div></nav>
+
+<section class="band" id="order"><div class="wrap two">
+  <div>
+    <h2>A heresy inside an old cult</h2>
+    <p>The Dusk Wing is a hidden, heretical branch of the Cult of the Ancestor Moth, the Imperial order whose Moth Priests read the Elder Scrolls. The Imperial Cult denies that it exists.</p>
+    <p>There are very few of them. A Moth Priest of the Dusk Wing can be of any race. They live alone, almost as hermits, and they wait for the end of the world.</p>
+    <p>They call themselves <i>the Dusk Wing</i>. Outsiders, when they know of them at all, say <i>"the Dusk Wing Cult"</i>, and say it with contempt.</p>
+  </div>
+  <figure class="emb" style="margin:0">
+    <svg viewBox="0 0 200 140" aria-hidden="true"><use href="#moth" x="40" y="10" width="120" height="84"/><path d="M20 118 H180" stroke="#d8ac52" stroke-width="1"/><circle cx="100" cy="118" r="4" fill="#d8ac52"/></svg>
+    <figcaption>Writing rule: in all text the figure is always "Moth Priest", never gendered. Images show the Moth Priest as a woman.</figcaption>
+  </figure>
+</div></section>
+
+<section class="band alt" id="origin"><div class="wrap two">
+  <div>
+    <h2>Velenne the Unlit</h2>
+    <p>Late in the First Era, a Moth Priest called Velenne read a scroll the Cult had sealed away. Reading the Elder Scrolls blinds a Moth Priest in time. Velenne went blind in a single night, but woke to find they could see through the eyes of moths.</p>
+    <p>The Imperial Cult declared the reading heresy and struck Velenne's name from every record. Velenne's few followers left the towers and scattered, so that no single purge could end them.</p>
+    <p>This is why there is only ever one Moth Priest of the Dusk Wing in a province or a city, alone, keeping the watch.</p>
+  </div>
+  <div class="cell known"><b>Key facts</b><ul>
+    <li>Founder: Velenne the Unlit</li>
+    <li>When: late First Era</li>
+    <li>Sin: reading a sealed Elder Scroll</li>
+    <li>Gift: sight through moths</li>
+    <li>Fate: name struck from Imperial records</li>
+  </ul></div>
+</div></section>
+
+<section class="band" id="scroll"><div class="wrap two">
+  <div>
+    <h2>The Scroll of the Last Dusk</h2>
+    <p>The stars are holes that Magnus tore in the sky when he fled creation, and through them shines the light of Aetherius.</p>
+    <p>The Scroll says that when Mundus ends, those holes will open wide. Everyone who has "become moth" will rise into the light, out of the dying world and into Aetherius. Everyone else stays behind in the dark.</p>
+    <blockquote>"The moth does not fear the flame. It was made for it."</blockquote>
+  </div>
+  <figure class="emb" style="margin:0">
+    <svg id="flight" viewBox="0 0 200 200" aria-hidden="true"></svg>
+    <figcaption>The Last Flight: moths rising through a torn star.</figcaption>
+  </figure>
+</div></section>
+
+<section class="band alt" id="mora"><div class="wrap two">
+  <div>
+    <h2>Hermaeus Mora, the eye in the dark</h2>
+    <p>Hermaeus Mora hoards all knowledge, and the Scroll of the Last Dusk is knowledge he wants. Every Moth Priest who reads it feels his attention.</p>
+    <p>The Dusk Wing's solitude is partly a hiding place. A lone hermit by a lamp is harder for the Prince of Fate to find than a tower full of priests.</p>
+  </div>
+  <div class="secret">
+    <h3>What the Scroll does not say</h3>
+    <p>Not every Moth Priest trusts the last lines of the Scroll of the Last Dusk. Some of them wonder whose hand wrote them, and where the light really leads.</p>
+    <span class="tag">More in the book</span>
+  </div>
+</div></section>
+
+<section class="band" id="life"><div class="wrap">
+  <h2>How they live</h2>
+  <div class="grid">
+    <div class="cell"><b>Blind seers</b><span>Every Moth Priest of the Dusk Wing is blind and sees through moths.</span></div>
+    <div class="cell"><b>Wilderness</b><span>Those outside the cities live near places of light. In Skyrim that is the Ancestor Glade.</span></div>
+    <div class="cell"><b>Lamplighters</b><span>City priests work as lamplighters. Keeping the lamps lit draws the moths they use as messengers.</span></div>
+    <div class="cell"><b>Moth Whisper</b><span>They talk across Tamriel by moth: the message passes from moth to moth until it reaches another priest.</span></div>
+  </div>
+</div></section>
+
+<section class="band alt" id="watch"><div class="wrap">
+  <h2>The watch</h2>
+  <p>There is at least one Moth Priest in each province, in most major cities, and in some other realms.</p>
+  <div class="grid" id="provinces"></div>
+</div></section>
+
+<section class="band" id="spells"><div class="wrap">
+  <h2>Spells of the Dusk Wing</h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>Spell</th><th>Kind</th><th>Effect</th></tr></thead>
+    <tbody>
+      <tr><td>Moth Whisper</td><td>Illusion</td><td>A message passes from moth to moth. It is slow (days across Tamriel), and if a moth dies the message can be cut short or changed. That's why priests write in short riddles.</td></tr>
+      <tr><td>Moth Sight</td><td>Illusion</td><td>See through a moth's eyes to scout ahead.</td></tr>
+      <tr><td>Wing Dust</td><td>Illusion</td><td>A cloud of moth dust that blinds enemies.</td></tr>
+      <tr><td>Last Flight</td><td>Power, once a day</td><td>Turn into a swarm of moths to escape.</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section class="band alt" id="mods"><div class="wrap">
+  <h2>In the Moth Priest Mods</h2>
+  <div class="grid" id="modlist"></div>
+</div></section>
+
+<section class="band" id="open"><div class="wrap">
+  <h2>Open questions</h2>
+  <ul>
+    <li>How much do the Moth Priests know about Hermaeus Mora's interest in the Scroll?</li>
+    <li>Who is the Moth Priest of Skyrim, and do they live at the Ancestor Glade or in a city?</li>
+    <li>Which other realms have a Moth Priest?</li>
+    <li>How does one "become moth"? A rite, a lifetime of service, or the blindness itself?</li>
+    <li>Does Velenne still live, perhaps as a swarm?</li>
+  </ul>
+</div></section>
+
+<footer class="band"><div class="wrap">Moth Priest Mods · lore draft, 29 November 2026 · SilentSilo45 (Wasarion on GitHub) · <a href="https://github.com/Wasarion/moth-priest-mods">Source on GitHub</a></div></footer>
+
+<script>
+{
+  let s = 7;
+  const r = () => (s = s * 16807 % 2147483647) / 2147483647;
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+
+  const stars = document.getElementById('stars');
+  for (let i = 0; i < 90; i++) stars.appendChild(el('circle', { cx: (r() * 1200).toFixed(1), cy: (r() * 520).toFixed(1), r: (0.5 + r() * 1.4).toFixed(2), fill: '#f1e6cf', opacity: (0.25 + r() * 0.6).toFixed(2) }));
+
+  const moths = document.getElementById('moths');
+  const N = 34;
+  for (let i = 0; i < N; i++) {
+    const t = i / (N - 1);
+    const a = t * Math.PI * 2.4;
+    const rad = 420 * (1 - t) + 20;
+    const x = 880 + Math.cos(a + 1.6) * rad * 0.9 + (r() - 0.5) * 50;
+    const y = 140 + Math.sin(a + 1.6) * rad * 0.6 + 260 * (1 - t) + (r() - 0.5) * 40;
+    const w = 46 * (1 - t) + 12;
+    const g = el('g', { transform: `translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${((r() - 0.5) * 50).toFixed(0)})`, opacity: (0.55 + 0.45 * (1 - t)).toFixed(2) });
+    const u = el('use', { href: '#moth', x: -w / 2, y: -w * 0.35, width: w, height: w * 0.7, class: 'm' });
+    u.style.animationDelay = (r() * 1.6).toFixed(2) + 's';
+    u.style.animationDuration = (1.2 + r() * 1).toFixed(2) + 's';
+    g.appendChild(u);
+    moths.appendChild(g);
+  }
+
+  const f = document.getElementById('flight');
+  f.appendChild(el('circle', { cx: 100, cy: 50, r: 46, fill: 'url(#g-hole)' }));
+  f.appendChild(el('circle', { cx: 100, cy: 50, r: 6, fill: '#fffaf0' }));
+  for (let i = 0; i < 9; i++) {
+    const t = i / 8, w = 30 - t * 20;
+    f.appendChild(el('use', { href: '#moth', x: 100 + Math.sin(t * 6) * 40 * (1 - t) - w / 2, y: 180 - t * 125, width: w, height: w * 0.7, opacity: 1 - t * 0.4 }));
+  }
+
+  const prov = [
+    ['Skyrim', 'Ancestor Glade, and lamplighters in the cities', 1],
+    ['Cyrodiil', 'Near the Imperial City, under the Cult’s own nose', 1],
+    ['Morrowind', 'Not yet written', 0],
+    ['High Rock', 'Not yet written', 0],
+    ['Hammerfell', 'Not yet written', 0],
+    ['Black Marsh', 'Not yet written', 0],
+    ['Elsweyr', 'Not yet written', 0],
+    ['Valenwood', 'Not yet written', 0],
+    ['Summerset', 'Not yet written', 0],
+    ['Other realms', 'Not yet written', 0]
+  ];
+  document.getElementById('provinces').innerHTML = prov.map(([n, d, k]) => `<div class="cell${k ? ' known' : ''}"><b>${n}</b><span>${d}</span></div>`).join('');
+
+  const mods = [
+    ['Main menu', 'Stone tablet with a softly glowing moth', 'In progress', 1],
+    ['Book', 'A Moth Priest story, the place to reveal the secret', 'Planned', 0],
+    ['Follower', 'A Moth Priest of the Dusk Wing', 'Planned', 0],
+    ['Robe and accessories', 'The order’s dress', 'Planned', 0],
+    ['Home', 'A Moth Priest’s hermitage', 'Planned', 0],
+    ['Alternate Start option', 'Wake as a newly blinded apprentice', 'Planned', 0],
+    ['Spells', 'Moth Whisper, Moth Sight, Wing Dust, Last Flight', 'Idea', 0]
+  ];
+  document.getElementById('modlist').innerHTML = mods.map(([n, d, st, on]) => `<div class="cell${on ? ' known' : ''}"><b>${n}</b><span>${d}</span><p style="margin:.6em 0 0"><span class="tag${on ? ' on' : ''}">${st}</span></p></div>`).join('');
+}
+</script>
+</body>
+</html>
