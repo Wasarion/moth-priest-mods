@@ -1,6 +1,6 @@
 # Moth Priest - Main Menu Logo
 
-Replaces the dragon emblem on the main menu with a 3D carved stone tablet of a Moth Priestess. When the menu opens, the moth on the tablet wakes up and glows, using the crossfade where the vanilla emblem turns from silver to gold.
+Replaces the dragon emblem on the main menu with a 3D carved stone tablet of a Moth Priest. When the menu opens, the moth on the tablet wakes up and glows, using the crossfade where the vanilla emblem turns from silver to gold.
 
 Meshes and textures only: no plugin, no scripts.
 
@@ -32,7 +32,7 @@ Needs Python 3 with `numpy`, `scipy` and `Pillow`, and Microsoft's `texconv`.
 
 Source pictures:
 
-- `priestess-stone-rounded.png`: the carved stone priestess the tablet is built from.
+- `priestess-stone-rounded.png`: the carved stone Moth Priest the tablet is built from.
 - `moth-mask.png`: the moth shape that glows. It was recovered from the 0.1.0 glow map, so a rebuild matches the meshes byte for byte and the glow map within a fraction of a percent.
 
 `nifio.py` reads and writes the NIFs, keeping every block we don't change byte for byte. `bsapkg/` is a small BSA reader used by `extract_vanilla.py`.
