@@ -29,6 +29,8 @@ Each mod has its own folder:
 
 The root [`docs`](docs) folder is the family website, published with GitHub Pages. Its fonts are served from the site itself, not from Google Fonts.
 
+[`tools`](tools) holds the MPM dev kit: small command-line tools that check and pack the mods (`python tools/mpm.py`).
+
 New Nexus pages start from [`templates/nexus`](templates/nexus): the family look (burgundy, EB Garamond, picture headings), a script that makes the header, tagline and headings, and a description skeleton.
 
 Each mod has its own version number (semantic versioning, `MAJOR.MINOR.PATCH`). Release tags are `<mod>-v<version>`, for example `main-menu-v1.0.0`.
