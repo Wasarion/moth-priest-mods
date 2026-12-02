@@ -1,4 +1,6 @@
-# Moth Priest - Witch Moth
+# Moth Priest - Witch Moth (retired)
+
+**Retired on 2 Dec 2026, never released.** Replaced by [`duskwing-moth`](../duskwing-moth): the Dusk Wing got its own moth instead of a CACO retexture (no CACO permissions needed, works for everyone). Kept here as a record.
 
 A new look for the **White Witch Moth** from Complete Alchemy & Cooking Overhaul (CACO): pale, dusty wings with dark veins that end in dots, like the moth in the Moth Priest emblem. Soft, slightly furry body and dark eyes.
 
