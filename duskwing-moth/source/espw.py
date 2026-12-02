@@ -189,9 +189,12 @@ def vmad_write(scripts, rest=b''):
             out += _ws(pn) + bytes([t, ps]) + val(t, x)
     return out + rest
 
-def vmad_set(scripts, name, value):
+def vmad_set(scripts, name, value, add_type=None):
+    """Set a script property; with add_type (1 object, 2 string, 3 int, 4 float, 5 bool) add it when missing."""
     for s in scripts:
         for p in s[2]:
             if p[0].lower() == name.lower():
                 p[3] = value; return
-    raise KeyError(name)
+    if add_type is None:
+        raise KeyError(name)
+    scripts[0][2].append([name, add_type, 1, value])
