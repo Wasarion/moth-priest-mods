@@ -1,4 +1,4 @@
-# Changelog: Moth Priest - Duskwing Moth
+# Changelog: Moth Priest - Duskwing Moths
 
 ## 1.0.0
 - The Duskwing Moth: a pale moth with a dark dusk shade on its wing edges and dark veins ending in dots, the moth of the Dusk Wing.

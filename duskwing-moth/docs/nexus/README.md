@@ -1,4 +1,4 @@
-# The Nexus Mods page (Moth Priest - Duskwing Moth)
+# The Nexus Mods page (Moth Priest - Duskwing Moths)
 
 - `description.bbcode`: the full description, in BBCode. Paste it into the Nexus editor's BBCode view `[ ]`.
 - `tagline.png` and `heading-*.png`: tagline and headings in the family burgundy (`templates/nexus/make_pictures.py`). They load from this folder on GitHub, so keep the names.

@@ -1,6 +1,8 @@
-# Moth Priest - Duskwing Moth
+# Moth Priest - Duskwing Moths
 
 The Duskwing Moth, the moth of the Dusk Wing: pale wings with a dark "dusk" shade along the edges and dark veins ending in dots, like the moth on the Moth Priest emblem.
+
+The mod is called *Duskwing Moths* (it adds many); the moth itself is the *Duskwing Moth*. The plugin keeps its 1.0.0 name, `Moth Priest - Duskwing Moth.esp`, so saves keep working.
 
 - **Where:** at night (20:00 to 05:00), in any weather (Morthal's fog counts as snow in some weather mods), by the Talos shrine in the pine forest, in the Ancestor Glade (where copies of *What the Lamp Saw* lie), and in and around Morthal.
 - **Catch one** for a **Duskwing Moth Wing**: Dusk Dreams, Invisibility, Fortify Illusion, Fear.
