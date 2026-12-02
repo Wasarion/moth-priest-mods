@@ -7,7 +7,7 @@ Records (all new ones in the light range 0x800-0xFFF):
   0x801 INGR  MPM_DuskwingMothWing        Duskwing Moth Wing: Dusk Dreams, Invisibility, Fortify Illusion, Fear
   0x802 ACTI  MPM_CritterMothDuskwing     the moth (vanilla critterMoth script, Luna Moth as template)
   0x803 FLST  MPM_critterDuskwingTypes    what the spawner spawns
-  0x804 ACTI  MPM_critterSpawnDuskwing    night spawner (vanilla critterspawn script), 20:00-05:00
+  0x804 ACTI  MPM_critterSpawnDuskwing    night spawner (vanilla critterspawn script), 20:00-05:00, 4 moths, in any weather
   0x810+ REFR spawners and their landing markers, placed in the cells listed in spawns.json
 Cells are overridden only to hold our spawners (the CELL record is copied unchanged from its master)."""
 import sys, os, json, struct
@@ -79,7 +79,8 @@ def main(data_dir, strings_dir, spawns_path, out_path):
     espw.vmad_set(scripts, 'CritterTypes', FLST)
     espw.vmad_set(scripts, 'fStartSpawnTime', 20.0)
     espw.vmad_set(scripts, 'fEndSpawnTime', 5.0)
-    espw.vmad_set(scripts, 'iMaxCritterCount', 3)
+    espw.vmad_set(scripts, 'iMaxCritterCount', 4)
+    espw.vmad_set(scripts, 'bSpawnInPrecipitation', True, add_type=5)   # fly in rain, snow and fog too (Morthal's fog counts as snow)
     spawner = espw.record('ACTI', SPWN, [
         ('EDID', 'MPM_critterSpawnDuskwing'), ('VMAD', espw.vmad_write(scripts, rest)),
         ('OBND', first(SPAWN_TPL, 'OBND')), ('MODL', first(SPAWN_TPL, 'MODL')),

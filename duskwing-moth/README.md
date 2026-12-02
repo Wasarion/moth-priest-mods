@@ -2,7 +2,7 @@
 
 The Duskwing Moth, the moth of the Dusk Wing: pale wings with a dark "dusk" shade along the edges and dark veins ending in dots, like the moth on the Moth Priest emblem.
 
-- **Where:** at night (20:00 to 05:00) by the Talos shrine in the pine forest, in the Ancestor Glade (where copies of *What the Lamp Saw* lie), and in and around Morthal.
+- **Where:** at night (20:00 to 05:00), in any weather (Morthal's fog counts as snow in some weather mods), by the Talos shrine in the pine forest, in the Ancestor Glade (where copies of *What the Lamp Saw* lie), and in and around Morthal.
 - **Catch one** for a **Duskwing Moth Wing**: Dusk Dreams, Invisibility, Fortify Illusion, Fear.
 - **Dusk Dreams** (eat a wing): a short dream vision (the Sleeping Tree's), faint whispers and one whispered line.
 
@@ -12,7 +12,7 @@ A light plugin (ESL flagged ESP). Needs Dawnguard (the Ancestor Glade). Vanilla 
 
 | File | What |
 |---|---|
-| `Moth Priest - Duskwing Moth.esp` | MGEF `MPM_DuskDreams` 0x800, INGR `MPM_DuskwingMothWing` 0x801, ACTI `MPM_CritterMothDuskwing` 0x802 (vanilla `critterMoth` script), FLST 0x803, ACTI `MPM_critterSpawnDuskwing` 0x804 (vanilla `critterspawn`, 20:00-05:00, 3 moths), and from 0x810 the placed spawners with their landing markers |
+| `Moth Priest - Duskwing Moth.esp` | MGEF `MPM_DuskDreams` 0x800, INGR `MPM_DuskwingMothWing` 0x801, ACTI `MPM_CritterMothDuskwing` 0x802 (vanilla `critterMoth` script), FLST 0x803, ACTI `MPM_critterSpawnDuskwing` 0x804 (vanilla `critterspawn`, 20:00-05:00, 4 moths, any weather), and from 0x810 the placed spawners with their landing markers |
 | `Scripts/MPM_DuskDreamsEffect.pex` (+ `Source/Scripts/…psc`) | the whispers and the whispered line of Dusk Dreams |
 | `meshes/MothPriest/Duskwing/CritterMothDuskwing.nif`, `MothWingDuskwing.nif` | the vanilla Luna Moth and moth wing, with our texture paths and the hind wings on their own half of the texture |
 | `textures/MothPriest/Duskwing/duskwing.dds`, `duskwing_n.dds` | 1024 x 2048 colour, 512 x 1024 normal map (BC7) |
