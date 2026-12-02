@@ -1,0 +1,124 @@
+{
+  "note": "Night spawners for the Duskwing Moth. pos = where the spawner stands (game units). landing = invisible vanilla landing markers (CritterLandingMarker_Small) the moths fly between; vanilla moths need them (or flowers) within 1000 units of the spawner. Cells: interior by FormID, exterior by world FormID (the cell is found from each position). auto_landing = extra markers on the terrain in a ring around an exterior spawner (count, min/max distance, seed). water_check=false: keep markers even below the world's default water height (the Ancestor Glade's default water is above its ground).",
+  "spawns": [
+    {
+      "name": "Talos shrine in the pine forest",
+      "master": "Skyrim.esm",
+      "world": "0x0000003C",
+      "pos": [
+        -2900.0,
+        -68380.0,
+        3520.0
+      ],
+      "landing": [
+        [
+          -2779,
+          -68438,
+          3490
+        ],
+        [
+          -2835,
+          -68115,
+          3388
+        ],
+        [
+          -3324,
+          -68535,
+          3427
+        ],
+        [
+          -2570,
+          -67945,
+          3391
+        ]
+      ],
+      "auto_landing": {
+        "count": 10,
+        "min": 250,
+        "max": 850,
+        "seed": 31
+      }
+    },
+    {
+      "name": "Ancestor Glade, by the book",
+      "master": "Dawnguard.esm",
+      "world": "0x020048C7",
+      "pos": [
+        2060.0,
+        2020.0,
+        -60.0
+      ],
+      "auto_landing": {
+        "count": 10,
+        "min": 250,
+        "max": 850,
+        "seed": 27,
+        "water_check": false
+      }
+    },
+    {
+      "name": "Morthal, town (spot 1)",
+      "master": "Skyrim.esm",
+      "world": "0x0000003C",
+      "pos": [
+        -34072.2,
+        65542.1,
+        -13846.4
+      ],
+      "auto_landing": {
+        "count": 10,
+        "min": 250,
+        "max": 850,
+        "seed": 31
+      }
+    },
+    {
+      "name": "Morthal, town (spot 2)",
+      "master": "Skyrim.esm",
+      "world": "0x0000003C",
+      "pos": [
+        -39822.6,
+        71851.3,
+        -13733.5
+      ],
+      "auto_landing": {
+        "count": 10,
+        "min": 250,
+        "max": 850,
+        "seed": 32
+      }
+    },
+    {
+      "name": "Morthal, marsh by the town (spot 3)",
+      "master": "Skyrim.esm",
+      "world": "0x0000003C",
+      "pos": [
+        -38150.4,
+        76434.1,
+        -13767.5
+      ],
+      "auto_landing": {
+        "count": 10,
+        "min": 250,
+        "max": 850,
+        "seed": 33
+      }
+    },
+    {
+      "name": "Morthal, near Movarth's Lair (where Luna was found)",
+      "master": "Skyrim.esm",
+      "world": "0x0000003C",
+      "pos": [
+        -33196.8,
+        79960.4,
+        -13896.6
+      ],
+      "auto_landing": {
+        "count": 10,
+        "min": 250,
+        "max": 850,
+        "seed": 34
+      }
+    }
+  ]
+}
