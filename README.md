@@ -27,6 +27,8 @@ Each mod has its own folder:
 - `docs/nexus/` holds the Nexus page text (BBCode) and its pictures.
 - `CHANGELOG.md` has one section per version.
 
+[`archive`](archive) keeps retired work that was never released (the Witch Moth, a CACO retexture replaced by the Duskwing Moth).
+
 The root [`docs`](docs) folder is the family website, published with GitHub Pages. Its fonts are served from the site itself, not from Google Fonts.
 
 [`tools`](tools) holds the MPM dev kit: small command-line tools that check and pack the mods (`python tools/mpm.py`).
