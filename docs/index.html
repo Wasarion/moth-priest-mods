@@ -170,7 +170,7 @@ footer{background:var(--deep);color:var(--soft);font-size:15px}
   <div class="legend"><span><i></i>Tamriel history</span><span><i class="mp"></i>Moth Priest lore</span></div>
   <div class="tlh" id="tlh" aria-hidden="true"></div>
   <ol class="tlv" id="tlv"></ol>
-  <p class="tlnote">No one knows how long the Dawn lasted, or the Merethic Era. The first three eras are drawn to scale; the Fourth Era is drawn wider so its events fit.</p>
+  <p class="tlnote">No one knows how long the Dawn lasted. The Merethic Era lasted about 2,500 years. The Merethic Era and the next three eras are drawn to scale; the Fourth Era is drawn wider so its events fit.</p>
 </div></section>
 
 <section class="band alt" id="dexion"><div class="wrap two">
@@ -331,16 +331,16 @@ footer{background:var(--deep);color:var(--soft);font-size:15px}
 </script>
 <script>
 {
-  // Eras: share of the bar width (Dawn, Merethic and 4E are not to scale)
+  // Eras: share of the bar width (Dawn and 4E are not to scale)
   const eras = [
     { k: 'dawn', name: 'Dawn', short: 'Dawn', len: 0, w: 6, note: 'length unknown' },
-    { k: 'me', name: 'Merethic Era', short: 'ME', len: 0, w: 9, note: 'length unknown', bg: '#5a1a26' },
+    { k: 'me', name: 'Merethic Era', short: 'ME', len: 2500, note: 'about 2,500 years', bg: '#5a1a26' },
     { k: '1E', name: 'First Era', short: '1E', len: 2920, bg: '#6b1f2f' },
     { k: '2E', name: 'Second Era', short: '2E', len: 896, bg: '#7d2537' },
     { k: '3E', name: 'Third Era', short: '3E', len: 433, bg: '#6b1f2f' },
     { k: '4E', name: 'Fourth Era', short: '4E', len: 210, w: 14, note: 'still going', bg: '#7d2537' }
   ];
-  const scaled = 100 - 6 - 9 - 14, scaledYears = 2920 + 896 + 433;
+  const scaled = 100 - 6 - 14, scaledYears = 2500 + 2920 + 896 + 433;
   let at = 0;
   for (const e of eras) {
     if (!e.w) e.w = scaled * e.len / scaledYears;
