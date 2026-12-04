@@ -33,7 +33,7 @@ Each mod has its own folder:
 
 The root [`docs`](docs) folder is the family website, published with GitHub Pages. Its fonts are served from the site itself, not from Google Fonts.
 
-[`tools`](tools) holds the MPM dev kit: small command-line tools that check and pack the mods (`python tools/mpm.py`).
+The MPM dev kit, the command-line tools that check and pack the mods, has its own repo: [mpm-devkit](https://github.com/Wasarion/mpm-devkit). Run it on a mod folder here, e.g. `python mpm.py release <this repo>/duskwing-moth --check`.
 
 New Nexus pages start from [`templates/nexus`](templates/nexus): the family look (burgundy, EB Garamond, picture headings), a script that makes the header, tagline and headings, and a description skeleton.
 
