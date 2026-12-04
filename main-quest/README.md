@@ -1,0 +1,42 @@
+# Moth Priest - Main Quest (working name)
+
+The Dusk Wing's main quest: the player reads *What the Lamp Saw*, is called to Morthal by Luna, a young blind Moth Priest, and helps her find the Scroll of the Last Dusk before Hermaeus Mora does. Shelur gra-Bagrakh, an old Orc Moth Priest, is part of the story too, and can travel with the player when Luna is not.
+
+**Status:** foundation only (4 Dec 2026). Nothing is playable yet. The story is written first, in the writing workspace (the private repo `dusk-wing-writer`); this folder turns it into a mod.
+
+The name is a working name. Choose the real one before the first release (plugin names should not change after that, because saves remember them).
+
+## What is in this folder
+
+| Path | What |
+|---|---|
+| `docs/design/architecture.md` | How the mod is built: every kind of record, the quests, the scripts, the masters, the names. Read this first. |
+| `docs/design/stages.md` | The quest stages, journal lines and objectives (draft, from the quest notes). |
+| `source/make_plugin.py` | Writes the empty starting plugin. After the first Creation Kit save, the plugin in `mod/` is the Creation Kit's file. |
+| `source/scripts/` | Papyrus sources (`.psc`). The compiled `.pex` files go in `mod/Scripts/`. |
+| `mod/` | Exactly what goes into the release zip. |
+| `CHANGELOG.md` | One section per version. |
+
+## How a big quest mod works (the short version)
+
+A small mod like the lamp book is one record (a BOOK) and three placed copies. A quest mod is many records that work together:
+
+1. **The plugin** (`.esp`) holds the records. It does not hold pictures, sounds or scripts; it points at them by path or name.
+2. **Quests** (QUST) are the heart. A quest has **stages** (10, 20, 30...), each with a journal line and code that runs when the stage is set. It has **objectives** (the markers on your map) and **aliases**: named slots that are filled with a real thing when the quest runs ("Luna", "the book", "the moth near the player"). Dialogue, packages and scenes hang on aliases, so they only exist while the quest needs them.
+3. **People**: an NPC record (NPC_) describes Luna once; a placed reference (ACHR) puts her in Morthal. Her **AI packages** (PACK) tell her what to do and when: sleep, sandbox in her parents' house, follow the player.
+4. **Dialogue**: topics (DIAL) with lines (INFO). Each line has **conditions** (who says it, at which stage) and can run a small script (a "fragment") that, for example, sets the next stage. **Scenes** (SCEN) play several lines in order, with actions in between.
+5. **Places and things**: new rooms (CELL), markers where the quest points (REFR), books and notes (BOOK), the Scroll, the rewards.
+6. **Scripts** (Papyrus): the glue for what records cannot do on their own, like "when this book is read, start the quest". The Creation Kit writes the stage and dialogue fragments; we write the rest by hand.
+7. **Voice and sound**: every spoken line is a sound file (`.fuz`: audio + lip movement) under `Sound/Voice/<plugin>/<voice type>/`. Whispers and the moth echoes are short sounds.
+8. **The SEQ file** (`Seq/<plugin>.seq`) lists the quests that start with the game and have dialogue, so their lines work from the first second. `make_seq` and `check_seq` in Moth Priest handle it.
+
+Most of it is built in the **Creation Kit** (quests, dialogue, scenes, AI, placing things), some in **xEdit** (bulk changes and checks), and the scripts with **Papyrus** (compiled by Moth Priest's `compile_papyrus`).
+
+## Characters
+
+- **Luna**: the heart of the story; she follows the player during the quest.
+- **Shelur gra-Bagrakh**: part of this mod, not a separate follower mod (decided 4 Dec 2026). She has her place in the story and can be recruited when Luna is not with the player: only one of them follows at a time.
+
+## Requirements (planned)
+
+Skyrim Special Edition with Dawnguard, *What the Lamp Saw* (the quest starts when you read it) and *Duskwing Moths* (her moths). The outfit and the spells are planned as part of the family; whether they are separate mods or included is decided later.
