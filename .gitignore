@@ -23,5 +23,3 @@ desktop.ini
 # Music build scratch
 **/source/music/work/
 
-# MPM dev kit: per-PC settings (paths, private words)
-tools/mpm.local.json
