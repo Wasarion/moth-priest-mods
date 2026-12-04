@@ -1,0 +1,87 @@
+# Main quest: how it is built
+
+Draft, 4 Dec 2026. The story decides; this file follows it. Open points are marked **Open**.
+
+## The plugin
+
+- **One plugin**, light (ESL-flagged `.esp`): up to 2,048 new records (0x800 to 0xFFF). A quest mod of this size fits; if it ever grows past that, it becomes a full plugin before release.
+- **Working name:** `Moth Priest - Main Quest.esp` (**Open**: the real name).
+- **Masters:** start with `Skyrim.esm`. The Creation Kit adds a master by itself when we use a record from another file:
+  - `Update.esm`, `Dawnguard.esm` (the Ancestor Glade, Dexion Evicus, the Moth Priest outfit);
+  - `Moth Priest - What the Lamp Saw.esp` (the book that starts the quest);
+  - `Moth Priest - Duskwing Moth.esp` (the moths that carry Luna's whisper).
+- **Never change vanilla records** for places many mods touch (Morthal, the Arcanaeum, Solitude, Old Hroldan): add new references, markers and notes instead.
+
+## Names
+
+Every record we make starts with **`MPM_MQ_`** (Moth Priest Mods, Main Quest), for example `MPM_MQ_Quest`, `MPM_MQ_Luna`, `MPM_MQ_LunaFollowPackage`. Scripts use the same prefix: `MPM_MQ_BookReadScript.psc`. That keeps our records together in the CK and xEdit, and no other mod uses the prefix.
+
+## Quests
+
+| EditorID | What | Starts |
+|---|---|---|
+| `MPM_MQ_Quest` | The main quest: stages, journal, objectives, the story's aliases | when the book is read |
+| `MPM_MQ_Whisper` | Luna's call: at night a Duskwing Moth comes to the player and a dream gives the clues | at stage 10, runs until the player reaches Morthal |
+| `MPM_MQ_Trail` | Asking about the Dusk Wing: lines for Urag gro-Shub, the court wizards and Lami that lead to Solvig | at stage 10 |
+| `MPM_MQ_Courier` | The fallback: Solvig's letter through the vanilla courier, some days after the start | at stage 10, if the player has not reached Morthal |
+| `MPM_MQ_Luna` | Luna herself: her home life, her follower handling, her comments on the way | game start (in the SEQ file) |
+| `MPM_MQ_Shelur` | Shelur: meeting her at Old Hroldan, her story, her follower handling | game start (in the SEQ file) |
+
+Splitting it like this keeps each quest small and lets parts start and stop on their own: the courier quest can shut itself down the moment the player finds Morthal by another way.
+
+## The way in (how the quest starts)
+
+Reading *What the Lamp Saw* starts the quest. The book lives in the lamp-book plugin, so our plugin **overrides that BOOK record** and adds one script, `MPM_MQ_BookReadScript`, whose `OnRead` event sets stage 10. Only the script line changes; the text and look stay as published. (Vanilla does the same: a script on the book.)
+
+Then three ways lead to Luna, so nobody gets stuck (decided 4 Dec 2026):
+1. **Moth Whisper:** the next night, a Duskwing Moth near the player, a whisper, a dream with the clues (marsh, mill, moons in still water). Morthal becomes the objective.
+2. **Solvig's trail:** asking scholars about the Dusk Wing.
+3. **Courier:** Solvig's letter after a few days.
+
+## Characters
+
+| Who | Record | Notes |
+|---|---|---|
+| Luna | `MPM_MQ_Luna` (NPC_) | Nord woman, 16, blind; Morthal; protected, unique; vanilla voice type at first (**Open**: which), new lines later |
+| Solvig, Mani | `MPM_MQ_Solvig`, `MPM_MQ_Mani` | Luna's parents in Morthal (**Open**: are they alive in 4E 201) |
+| Shelur gra-Bagrakh | `MPM_MQ_Shelur` | old Orc woman, two one-handed axes; Old Hroldan; old Orc female voice type, so every vanilla follower line works |
+
+**One follower at a time.** A global variable, `MPM_MQ_ActiveCompanion` (0 none, 1 Luna, 2 Shelur), is set when one of them joins and cleared when she leaves. The "come with me" line of each has the condition "the other one is not with you". Both use our own follow packages through their quest aliases, not the vanilla follower quest, so the story controls them and they work beside follower frameworks.
+
+## Places (from the story)
+
+Morthal (Luna's home, the marsh where she went blind, the Movarth's Lair spot), the Arcanaeum (Urag), Solitude (the Dusk Wing hideout, mod t19), the dungeon where the Scroll waits (**Open**: new or vanilla), Old Hroldan (Shelur). New interiors are new CELL records; in vanilla places we only add references.
+
+## Scripts we expect
+
+| Script | On | Does |
+|---|---|---|
+| `MPM_MQ_BookReadScript` | the book | `OnRead`: start the quest (stage 10), once |
+| `MPM_MQ_WhisperScript` | the whisper quest | waits for night, places a Duskwing Moth near the player, plays the whisper, shows the dream |
+| stage and dialogue fragments | quests, lines, scenes | written by the Creation Kit; we keep their sources in `source/scripts` |
+
+All tunable numbers (days before the courier, hours of the night) are global variables, so they can be changed in game without compiling.
+
+## Voice and sound
+
+- Luna and Shelur start with vanilla voice types, so generic lines work. Story lines are new: recorded or generated (marked as AI), turned into `.fuz` with `mpm voice`.
+- Whispers and moth echoes: the menu music's whisper style, short, subtitled.
+
+## From the writing workspace to the mod
+
+Each story in `dusk-wing-writer/stories/<nn>-<slug>/` gives `quest.md` (stages, journal, dialogue) and `books/` (book and note texts in Skyrim markup). Those become records here. When story and quest disagree, the quest wins for gameplay and the story for tone.
+
+## Building and checking
+
+1. Write the story and `stages.md` (done together, before any building).
+2. Build in steps, each testable on its own: the way in (book, stage 10, whisper), Morthal and Luna, the journey, the finale.
+3. After each step: Check for Errors (xEdit), `record_conflicts` on the places we touch, `check_seq`, and a test in the Mod Dev profile with DevBench (`setstage`, `getstage`, journal), on a new game and with Alternate Start.
+4. Keep the plugin in the repo as text too (Spriggit, `mpm spriggit`), so every change shows in a pull request.
+
+## Open points
+
+- The mod's real name.
+- Luna's and Shelur's voice types; Solvig and Mani alive or not.
+- The dungeon: a new one or a vanilla one with our additions.
+- Whether the outfit (t16) and the spells (t25) are separate mods (masters) or part of this one.
+- Shelur's place in the story: how the player meets her, and her role.
