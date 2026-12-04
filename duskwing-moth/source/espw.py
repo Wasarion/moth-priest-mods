@@ -140,6 +140,14 @@ def set_count(plugin_bytes, n):
     struct.pack_into('<i', b, i + 4, n)
     return bytes(b)
 
+def set_next_id(plugin_bytes, next_id):
+    """Write the next object ID into HEDR: the ID the Creation Kit gives the next new record.
+    It must come after our newest record (the CK writes the highest + 1 itself)."""
+    b = bytearray(plugin_bytes)
+    i = b.index(b'HEDR') + 6
+    struct.pack_into('<I', b, i + 8, next_id)
+    return bytes(b)
+
 # ---------- VMAD (script data) ----------
 def _ws(s): s = s.encode('cp1252'); return struct.pack('<H', len(s)) + s
 
