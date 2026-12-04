@@ -205,6 +205,7 @@ def main(data_dir, strings_dir, spawns_path, out_path):
     plugin = header + out
     n = sum(1 for _ in espw.walk(plugin, len(header), len(plugin))) + plugin.count(b'GRUP')   # records + groups
     plugin = espw.set_count(plugin, n)
+    plugin = espw.set_next_id(plugin, fid & 0xFFFFFF)   # fid: the first ID after our last reference
     os.makedirs(os.path.dirname(os.path.abspath(out_path)), exist_ok=True)
     open(out_path, 'wb').write(plugin)
     print(f'wrote {out_path}: {len(plugin)} bytes, {fid - REF0} placed references')
