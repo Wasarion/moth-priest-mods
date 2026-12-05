@@ -23,6 +23,8 @@ The plugin overrides the cells the spawners stand in, copied unchanged from the 
 
 ## How it is built (`source/`)
 
+`py mpm.py build duskwing-moth --apply` (the MPM dev kit) runs steps 1 and 4 below and then `release --check`, from the recipe in `mod.json`, and only what changed since the last build. Steps 2 and 3 are still done by hand.
+
 1. `python make_meshes.py <vanilla folder> <out>`: copies of `crittermothgreen.nif` and `mothwing01.nif` (extract them with `mpm vanilla`). Only the texture paths and the hind wings' UVs change.
 2. `python make_textures.py <vanilla fxmoth.dds> <out>/meshes/MothPriest/Duskwing/CritterMothDuskwing.nif <out>`: the texture, painted from the mesh's own wing outlines (pale base, veins with dots from the wing root, the dusk shade along the outer edges, a grey-brown body). Then `texconv -f BC7_UNORM -bc x -m 0` for both PNGs.
 3. Compile `MPM_DuskDreamsEffect.psc` (Moth Priest's `compile_papyrus`).
