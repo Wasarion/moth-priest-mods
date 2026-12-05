@@ -23,3 +23,6 @@ desktop.ini
 # Music build scratch
 **/source/music/work/
 
+
+# Claude Code: your own settings (the dev kit's folder on your PC)
+.claude/settings.local.json
