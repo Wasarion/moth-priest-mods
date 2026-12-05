@@ -24,6 +24,7 @@
    "forms": {"spawner": ["Moth Priest - Duskwing Moth.esp", "0x82A"]},
    "steps": [
      {"tool": "console", "args": {"command": "player.moveto {spawner}", "capture": true}},
+     {"tool": "console", "args": {"command": "set gamehour to 22", "capture": true}},
      {"tool": "wait", "args": {"hours": 1}},
      {"tool": "inspect", "args": {"kind": "scene"}, "expect": {"cell.editorId": "MorthalExterior03"}},
      {"tool": "inspect", "args": {"kind": "refs", "model": "MothPriest\\Duskwing", "radius": 3000},
