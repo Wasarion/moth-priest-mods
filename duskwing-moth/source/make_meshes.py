@@ -1,7 +1,9 @@
 """Duskwing Moth meshes: copies of the vanilla Luna Moth critter and moth wing with
 (1) our texture paths and (2) the hind wings moved to their own half of the texture,
 so each wing gets its own edge shading. Nothing else in the files changes.
-Usage: python make_meshes.py <vanilla folder> <out folder>"""
+Usage: python make_meshes.py <vanilla folder> <out folder>
+The vanilla folder holds crittermothgreen.nif and mothwing01.nif, directly or in subfolders
+(as `mpm vanilla` writes them: meshes/critters/moths/..., meshes/clutter/ingredients/...)."""
 import sys, os, struct
 import nifio
 
@@ -51,8 +53,15 @@ def build(src, dst, backlight):
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     open(dst, 'wb').write(data)
 
+def find(folder, name):
+    for top, _, files in os.walk(folder):
+        for f in files:
+            if f.lower() == name:
+                return os.path.join(top, f)
+    sys.exit(f'{name} is not in {folder} (extract it with mpm vanilla)')
+
 if __name__ == '__main__':
     van, out = sys.argv[1], sys.argv[2]
-    build(os.path.join(van, 'crittermothgreen.nif'), os.path.join(out, 'meshes', 'MothPriest', 'Duskwing', 'CritterMothDuskwing.nif'), True)
-    build(os.path.join(van, 'mothwing01.nif'), os.path.join(out, 'meshes', 'MothPriest', 'Duskwing', 'MothWingDuskwing.nif'), False)
+    build(find(van, 'crittermothgreen.nif'), os.path.join(out, 'meshes', 'MothPriest', 'Duskwing', 'CritterMothDuskwing.nif'), True)
+    build(find(van, 'mothwing01.nif'), os.path.join(out, 'meshes', 'MothPriest', 'Duskwing', 'MothWingDuskwing.nif'), False)
     print('ok')

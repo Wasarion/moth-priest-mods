@@ -1,0 +1,20 @@
+{"build": [
+  {"name": "vanilla",
+   "note": "the vanilla files the scripts read; runs again only when this file changes (the game's files don't). Bethesda's: kept in mpm's builds folder, never in the repo",
+   "mpm": ["vanilla", "meshes/critters/moths/crittermothgreen.nif", "meshes/clutter/ingredients/mothwing01.nif",
+           "strings/skyrim_english.strings", "strings/update_english.strings", "strings/dawnguard_english.strings",
+           "--out", "{work}/vanilla", "--force"],
+   "inputs": ["mod.json"]},
+  {"name": "meshes",
+   "run": ["{python}", "source/make_meshes.py", "{work}/vanilla/meshes", "{out}"],
+   "inputs": ["source/make_meshes.py", "source/nifio.py"],
+   "outputs": ["meshes/MothPriest/Duskwing/CritterMothDuskwing.nif", "meshes/MothPriest/Duskwing/MothWingDuskwing.nif"]},
+  {"name": "plugin",
+   "run": ["{python}", "source/make_plugin.py", "{data}", "{work}/vanilla/strings", "source/spawns.json",
+           "{out}/Moth Priest - Duskwing Moth.esp"],
+   "inputs": ["source/make_plugin.py", "source/espw.py", "source/spawns.json"],
+   "outputs": ["Moth Priest - Duskwing Moth.esp"]},
+  {"name": "check",
+   "mpm": ["release", "--check", "{folder}"],
+   "inputs": ["mod/**", "CHANGELOG.md"]}
+]}
