@@ -24,7 +24,7 @@ Masters: Skyrim.esm, Update.esm, Dawnguard.esm. The book uses the vanilla journa
 ## How it was made (`source/`)
 
 1. `book.txt` is the book text in Skyrim's book markup (handwritten font, centred part headings, and the moth on its own last page after a `[pagebreak]`).
-   The moth: `pictures/ink-moth-take3.jpg` (an AI ink sketch of our moth as a young Khajiit would draw it) becomes `pictures/shaveni_moth.png` with `python make_moth.py`.
+   The moth: `pictures/ink-moth-take3.jpg` (an AI ink sketch of our moth as a young Khajiit would draw it) becomes `pictures/shaveni_moth.png` with `python make_moth.py`. With the MPM dev kit, `py mpm.py build lamp-book --apply` makes it straight into `mod/` and checks the mod (the recipe is `mod.json`; the first time it needs `--force`, as a rebuild differs from the shipped picture by a few colour levels).
 2. `make_plugin.py` writes the first plugin with only the BOOK record: `python make_plugin.py <out folder>`.
 3. The three copies were placed in the Creation Kit.
 4. `esp_tools.py` cleaned each Creation Kit save: it removes vanilla references the Kit touched by accident and cells with nothing in them, renumbers new references into the light plugin range (the Kit does not), and fixes the header:

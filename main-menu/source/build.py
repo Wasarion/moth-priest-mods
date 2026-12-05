@@ -6,12 +6,14 @@ from scipy import ndimage as ndi
 sys.path.insert(0, os.path.dirname(__file__))
 import nifio
 
-# Usage: python build.py <out folder> <vanilla folder>
+# Usage: python build.py <out folder> <vanilla folder> [<png folder>]
+#   The NIFs go in <out folder>; the PNGs too, or in <png folder> when given (mod.json's recipe uses that).
 #   <vanilla folder> holds logo.nif, logo01ae.nif, logo01ae_animated.nif extracted with extract_vanilla.py.
 #   Vanilla files are Bethesda's: never commit them.
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'priestess-stone-rounded.png')
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'out')
+PNG_OUT = sys.argv[3] if len(sys.argv) > 3 else OUT
 VAN_DIR = os.path.join(sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, 'vanilla'), '')
 G = 176               # front grid
 SIDE = 48.0           # tablet width in world units (the dragon is ~39 wide, ~74 high)
@@ -21,6 +23,7 @@ YAW, PITCH = math.radians(15), math.radians(-6)
 CENTER = np.array([0.0, -1.0260615, 0.0584126])
 TEX = 'textures\\MothPriest\\MainMenu\\'
 os.makedirs(OUT, exist_ok=True)
+os.makedirs(PNG_OUT, exist_ok=True)
 
 # ---------- height map at 2048 ----------
 img = Image.open(SRC).convert('RGBA').resize((2048, 2048), Image.LANCZOS)
@@ -203,18 +206,18 @@ diff = (0.55 * diff + 0.45 * grey[..., None]) * np.array([1.0, 0.91, 0.78]) * 0.
 rim = np.clip(dist / 60.0, 0, 1)                    # 0 at the outer edge, 1 from 60 px in
 diff = diff * (0.80 + 0.20 * rim ** 0.7)[..., None]  # tone down the light painted along the rim
 fill = np.where(mask[..., None], diff, diff[mask].mean(0))
-Image.fromarray((np.clip(fill, 0, 1) * 255).astype(np.uint8)).save(os.path.join(OUT, 'tablet_d.png'))
+Image.fromarray((np.clip(fill, 0, 1) * 255).astype(np.uint8)).save(os.path.join(PNG_OUT, 'tablet_d.png'))
 # normal map from the fine part of the height only (the mesh carries the big shapes); +y = up in the picture
 hf = (fine - mid) * 1.0 + 0.35 * (mid - big)
 gy_, gx_ = np.gradient(hf * 2048 * 0.02)
 nm = np.dstack([-gx_, gy_, np.ones_like(hf)]); nm /= np.linalg.norm(nm, axis=2, keepdims=True)
 spec = np.clip(0.06 + 0.15 * (L - 0.4), 0.02, 0.15)
 nimg = np.dstack([(nm + 1) / 2, spec])
-Image.fromarray((np.clip(nimg, 0, 1) * 255).astype(np.uint8), 'RGBA').save(os.path.join(OUT, 'tablet_n.png'))
+Image.fromarray((np.clip(nimg, 0, 1) * 255).astype(np.uint8), 'RGBA').save(os.path.join(PNG_OUT, 'tablet_n.png'))
 # glow: the moth, soft
 mm = np.asarray(Image.open(os.path.join(HERE, 'moth-mask.png')).convert('L')) > 127   # hand-traced moth
 mm = np.asarray(Image.fromarray(mm.astype(np.uint8) * 255).resize((2048, 2048), Image.LANCZOS)).astype(np.float32) / 255
 gl = ndi.gaussian_filter(mm, 3) * 0.55 + ndi.gaussian_filter(mm, 18) * 0.25
 glow = np.dstack([gl, gl * 0.95, gl * 0.85])
-Image.fromarray((np.clip(glow, 0, 1) * 255).astype(np.uint8)).resize((1024, 1024), Image.LANCZOS).save(os.path.join(OUT, 'tablet_g.png'))
+Image.fromarray((np.clip(glow, 0, 1) * 255).astype(np.uint8)).resize((1024, 1024), Image.LANCZOS).save(os.path.join(PNG_OUT, 'tablet_g.png'))
 print('textures written')
