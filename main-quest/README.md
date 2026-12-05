@@ -13,7 +13,7 @@ The name is a working name. Choose the real one before the first release (plugin
 | `docs/design/architecture.md` | How the mod is built: every kind of record, the quests, the scripts, the masters, the names. Read this first. |
 | `docs/design/stages.md` | The quest stages, journal lines and objectives (draft, from the quest notes). |
 | `source/make_plugin.py` | Writes the empty starting plugin. After the first Creation Kit save, the plugin in `mod/` is the Creation Kit's file. |
-| `source/scripts/` | Papyrus sources (`.psc`). The compiled `.pex` files go in `mod/Scripts/`. |
+| `source/scripts/` | Papyrus sources (`.psc`). The compiled `.pex` files go in `mod/Scripts/`: `py mpm.py build main-quest --apply` compiles them (the MPM dev kit, with the Creation Kit's compiler; `mod.json` is the recipe). |
 | `mod/` | Exactly what goes into the release zip. |
 | `CHANGELOG.md` | One section per version. |
 

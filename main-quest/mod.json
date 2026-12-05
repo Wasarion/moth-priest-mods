@@ -1,0 +1,7 @@
+{"build": [
+  {"name": "scripts",
+   "note": "the CK's Papyrus compiler; mpm compile takes the path, user name and PC name out of each .pex",
+   "mpm": ["compile", "{folder}/source/scripts", "--out", "{out}/Scripts"],
+   "inputs": ["source/scripts/*.psc"],
+   "outputs": ["Scripts/MPM_MQ_BookReadScript.pex"]}
+]}

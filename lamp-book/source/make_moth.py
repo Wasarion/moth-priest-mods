@@ -5,11 +5,13 @@ young Khajiit would with a quill), turns the paper see-through, keeps the ink as
 makes the lines a little bolder so they survive at book size, and writes
 pictures/shaveni_moth.png (512 x 256, RGBA). The source is kept as a JPEG, so a rebuild differs from the shipped PNG by a few colour levels.
 
+Give another path to write it there instead: python make_moth.py <png> (mod.json's recipe does).
 Copy it to mod/textures/MothPriest/Book/shaveni_moth.png. Book pictures must stay real PNG files:
 the game's book page loads PNG directly (the vanilla book pictures are PNGs too) and shows a
 rainbow "img:" box for a DDS. The book text points to it as img://Textures/MothPriest/Book/shaveni_moth.png.
 """
 import os
+import sys
 import numpy as np
 from PIL import Image, ImageFilter
 
@@ -28,5 +30,7 @@ mask = Image.new('L', (W, H), 0)
 mask.paste(A, ((W - A.width) // 2, (H - A.height) // 2))
 out = Image.new('RGBA', (W, H), (38, 26, 18, 0))
 out.putalpha(mask)
-out.save(os.path.join(HERE, 'pictures', 'shaveni_moth.png'))
-print('wrote pictures/shaveni_moth.png')
+target = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, 'pictures', 'shaveni_moth.png')
+os.makedirs(os.path.dirname(os.path.abspath(target)), exist_ok=True)
+out.save(target)
+print('wrote', target)

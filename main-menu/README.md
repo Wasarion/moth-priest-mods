@@ -38,6 +38,8 @@ Needs Python 3 with `numpy`, `scipy` and `Pillow`, and Microsoft's `texconv`.
    ```
 4. Copy the NIFs to `mod/meshes/interface/logo/` and the DDS files to `mod/textures/MothPriest/MainMenu/`.
 
+With the MPM dev kit, `py mpm.py build main-menu --apply` does all four steps (the recipe is `mod.json`) and then checks the mod. The first time it stops before replacing the files in `mod/`, because a rebuild on newer numpy/scipy differs from them by rounding; `--force` replaces them.
+
 Source pictures:
 
 - `priestess-stone-rounded.png`: the carved stone Moth Priest the tablet is built from.

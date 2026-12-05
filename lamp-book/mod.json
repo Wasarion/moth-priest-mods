@@ -1,4 +1,14 @@
-{"tests": [
+{"build": [
+  {"name": "picture",
+   "note": "Sha'veni's moth for the book page; it stays a PNG (the book page shows PNGs, not DDS)",
+   "run": ["{python}", "source/make_moth.py", "{out}/textures/MothPriest/Book/shaveni_moth.png"],
+   "inputs": ["source/make_moth.py", "source/pictures/ink-moth-take3.jpg"],
+   "outputs": ["textures/MothPriest/Book/shaveni_moth.png"]},
+  {"name": "check",
+   "mpm": ["release", "--check", "{folder}"],
+   "inputs": ["mod/**", "CHANGELOG.md"]}
+],
+"tests": [
   {"name": "the book opens",
    "forms": {"book": ["Moth Priest - What the Lamp Saw.esp", "0x800"]},
    "steps": [
