@@ -35,6 +35,8 @@ The root [`docs`](docs) folder is the family website, published with GitHub Page
 
 The MPM dev kit, the command-line tools that check and pack the mods, has its own repo: [mpm-devkit](https://github.com/Wasarion/mpm-devkit). Run it on a mod folder here, e.g. `python mpm.py release <this repo>/duskwing-moth --check`.
 
+When a Claude Code session opens in this repo, a session-start hook (`.claude/settings.json`, `.claude/hooks/session_start.py`) runs `mpm ready --fetch` and opens the kit's corner window. Claude reads what `ready` found before the first message: the tools, MO2's Mod Dev profile, this repo, each mod against MO2, the kit, SKSE and DevBench. Nothing is changed. Where the kit is on your PC goes in `.claude/settings.local.json`, which isn't committed: `{"env": {"MPM_KIT": "<the folder with mpm.py>"}}`. The hook's tests: `py -m unittest discover -s .claude/hooks`.
+
 New Nexus pages start from [`templates/nexus`](templates/nexus): the family look (burgundy, EB Garamond, picture headings), a script that makes the header, tagline and headings, and a description skeleton.
 
 Each mod has its own version number (semantic versioning, `MAJOR.MINOR.PATCH`). Release tags are `<mod>-v<version>`, for example `main-menu-v1.0.0`.
