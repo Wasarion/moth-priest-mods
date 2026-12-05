@@ -17,4 +17,24 @@
   {"name": "check",
    "mpm": ["release", "--check", "{folder}"],
    "inputs": ["mod/**", "CHANGELOG.md"]}
+],
+"tests": [
+  {"name": "moths at night by the Morthal spawner",
+   "note": "0x82A is the spawner 'Morthal, town (spot 1)' from spawns.json; it changes if spawns are added before it",
+   "forms": {"spawner": ["Moth Priest - Duskwing Moth.esp", "0x82A"]},
+   "steps": [
+     {"tool": "console", "args": {"command": "player.moveto {spawner}", "capture": true}},
+     {"tool": "wait", "args": {"hours": 1}},
+     {"tool": "inspect", "args": {"kind": "scene"}, "expect": {"cell.editorId": "MorthalExterior03"}},
+     {"tool": "inspect", "args": {"kind": "refs", "model": "MothPriest\\Duskwing", "radius": 3000},
+      "expect": {"count": ">=1", "refs.0.base.name": "Duskwing Moth"}}
+   ]},
+  {"name": "the moth and its wing have their names",
+   "forms": {"moth": ["Moth Priest - Duskwing Moth.esp", "0x802"], "wing": ["Moth Priest - Duskwing Moth.esp", "0x801"]},
+   "steps": [
+     {"tool": "papyrus", "args": {"action": "call", "script": "Form", "function": "GetName", "self": {"form": "{moth}"}},
+      "expect": {"returned": "Duskwing Moth"}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Form", "function": "GetName", "self": {"form": "{wing}"}},
+      "expect": {"returned": "Duskwing Moth Wing"}}
+   ]}
 ]}

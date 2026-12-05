@@ -1,0 +1,13 @@
+{"tests": [
+  {"name": "the book opens",
+   "forms": {"book": ["Moth Priest - What the Lamp Saw.esp", "0x800"]},
+   "steps": [
+     {"tool": "papyrus", "args": {"action": "call", "script": "Form", "function": "GetName", "self": {"form": "{book}"}},
+      "expect": {"returned": "What the Lamp Saw"}},
+     {"tool": "menu", "args": {"action": "readBook", "formId": "{book}"}},
+     {"tool": "wait", "args": {"ms": 1500}},
+     {"tool": "menu", "args": {"action": "list"}, "expect": {"blockedBy.0.name": "Book Menu"}},
+     {"screenshot": "book"},
+     {"tool": "menu", "args": {"action": "close", "name": "Book Menu"}}
+   ]}
+]}
