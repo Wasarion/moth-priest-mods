@@ -2,7 +2,10 @@
   {"name": "dialogue",
    "note": "checks the quest and its dialogue as text (dialogue/); mpm dialogue build makes the plugin's records and compiles their scripts",
    "mpm": ["dialogue", "check", "{folder}"],
-   "inputs": ["dialogue/*.md"]}
+   "inputs": ["dialogue/*.md"]},
+  {"name": "check",
+   "mpm": ["release", "--check", "{folder}"],
+   "inputs": ["mod/**", "CHANGELOG.md"]}
 ],
  "dialogue": {"speakers": {"Luna": "MPM_MQ_LunaRef"}},
  "tests": [

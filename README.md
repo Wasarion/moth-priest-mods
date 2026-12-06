@@ -12,7 +12,7 @@ The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth
 | [`lamp-book`](lamp-book) | Moth Priest - What the Lamp Saw (a lore book) | 1.0.0 | [mods/201106](https://www.nexusmods.com/skyrimspecialedition/mods/201106) |
 | [`duskwing-moth`](duskwing-moth) | Moth Priest - Duskwing Moths (the Dusk Wing's own moth) | 1.0.0 | [mods/201596](https://www.nexusmods.com/skyrimspecialedition/mods/201596) |
 
-In work: [`main-quest`](main-quest), the Dusk Wing main quest (foundation only so far: the design, the empty plugin and the first script).
+In work: [`main-quest`](main-quest), the Dusk Wing main quest (early: Luna stands in Morthal with her first lines, and reading *What the Lamp Saw* starts the quest; not released yet).
 
 Planned later: a robe and accessories, a home, and a Moth Priest start for Alternate Start - Live Another Life.
 
