@@ -26,6 +26,7 @@ jobs:
             main-menu) NAME="Moth-Priest-Main-Menu-Logo" ;;
             lamp-book) NAME="Moth-Priest-What-the-Lamp-Saw" ;;
             duskwing-moth) NAME="Moth-Priest-Duskwing-Moths" ;;
+            main-quest) NAME="Moth-Priest-Main-Quest" ;;  # working name: change with the real one
             *) echo "Unknown mod folder in tag: $MOD"; exit 1 ;;
           esac
           test -d "$MOD/mod"
