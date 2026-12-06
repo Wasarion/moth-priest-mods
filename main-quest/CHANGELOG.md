@@ -3,3 +3,4 @@
 ## 0.1.0
 Not released yet.
 - Foundation: the design (how the mod is built, the draft stages), the empty starting plugin, and the first script (reading *What the Lamp Saw* starts the quest).
+- Luna placed (plan step 11): her NPC (`MPM_MQ_Luna`, Nord, FemaleYoungEager, unique, protected) by the houses in Morthal (`MPM_MQ_LunaRef`), her face, the `MPM_MQ_ActiveCompanion` global, the quest `MPM_MQ_Quest` with its stages, and her first lines as text (`dialogue/`, a draft). Her lines have placeholder voices on the PC only.
