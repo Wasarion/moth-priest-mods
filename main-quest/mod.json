@@ -4,4 +4,17 @@
    "mpm": ["compile", "{folder}/source/scripts", "--out", "{out}/Scripts"],
    "inputs": ["source/scripts/*.psc"],
    "outputs": ["Scripts/MPM_MQ_BookReadScript.pex"]}
-]}
+],
+ "dialogue": {"speakers": {"Luna": "MPM_MQ_LunaRef"}},
+ "tests": [
+  {"name": "should fail - the eyes topic at stage 30 (it needs stage 40)",
+   "note": "on purpose: mpm test must say FAIL here, so we know a failing test shows",
+   "steps": [
+    {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
+    {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
+    {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 30", "capture": true}},
+    {"talk": "MPM_MQ_LunaRef"},
+    {"topic": "What happened to your eyes?", "offered": true},
+    {"bye": true}
+   ]}
+ ]}
