@@ -1,9 +1,8 @@
 {"build": [
-  {"name": "scripts",
-   "note": "the CK's Papyrus compiler; mpm compile takes the path, user name and PC name out of each .pex",
-   "mpm": ["compile", "{folder}/source/scripts", "--out", "{out}/Scripts"],
-   "inputs": ["source/scripts/*.psc"],
-   "outputs": ["Scripts/MPM_MQ_BookReadScript.pex"]}
+  {"name": "dialogue",
+   "note": "checks the quest and its dialogue as text (dialogue/); mpm dialogue build makes the plugin's records and compiles their scripts",
+   "mpm": ["dialogue", "check", "{folder}"],
+   "inputs": ["dialogue/*.md"]}
 ],
  "dialogue": {"speakers": {"Luna": "MPM_MQ_LunaRef"}},
  "tests": [

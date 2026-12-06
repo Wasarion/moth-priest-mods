@@ -1,6 +1,9 @@
 # Quest: MPM_MQ_Quest
 Name: The Last Dusk
 Priority: 60
+Type: main
+Start: when a stage is set, once
+When read: MPM_BookWhatTheLampSaw sets stage 10
 
 DRAFT (6 Dec 2026, plan step 11). The stages from docs/design/stages.md. The journal lines are
 placeholders until the story is written; only stages 30 and 40 are used by dialogue yet.
@@ -16,3 +19,11 @@ placeholders until the story is written; only stages 30 and 40 are used by dialo
 | 40 | The player meets Luna and gives her the book | I gave the book to Luna. She says she has dreamed it every night since the marsh. | Talk to Luna | |
 | 50 | Luna explains the Scroll of the Last Dusk | | | |
 | 200 | Quest complete | | | complete |
+
+## Aliases
+
+Luna is essential while the quest runs (the story needs her); her follow package comes later.
+
+| Alias | Fill | Flags |
+|---|---|---|
+| Luna | MPM_MQ_LunaRef | essential |

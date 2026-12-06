@@ -2,7 +2,7 @@
 
 The Dusk Wing's main quest: the player reads *What the Lamp Saw*, is called to Morthal by Luna, a young blind Moth Priest, and helps her find the Scroll of the Last Dusk before Hermaeus Mora does. Shelur gra-Bagrakh, an old Orc Moth Priest, is part of the story too, and can travel with the player when Luna is not.
 
-**Status:** foundation, and Luna placed (6 Dec 2026): she stands in Morthal and has her first lines (a draft). Nothing is playable from the start of the game yet: the book doesn't start the quest in game yet (the CK still has to give the quest its start and the book its script). The story is written first, in the writing workspace (the private repo `dusk-wing-writer`); this folder turns it into a mod.
+**Status:** foundation, and Luna placed (6 Dec 2026): she stands in Morthal and has her first lines (a draft). Reading *What the Lamp Saw* starts the quest (tried in game, 6 Dec); what follows the first stage isn't playable yet. The story is written first, in the writing workspace (the private repo `dusk-wing-writer`); this folder turns it into a mod.
 
 The name is a working name. Choose the real one before the first release (plugin names should not change after that, because saves remember them).
 
@@ -13,9 +13,8 @@ The name is a working name. Choose the real one before the first release (plugin
 | `docs/design/architecture.md` | How the mod is built: every kind of record, the quests, the scripts, the masters, the names. Read this first. |
 | `docs/design/stages.md` | The quest stages, journal lines and objectives (draft, from the quest notes). |
 | `source/make_plugin.py` | Writes the empty starting plugin. After the first Creation Kit save, the plugin in `mod/` is the Creation Kit's file. |
-| `dialogue/` | The quest's dialogue and stages as text: `luna.md` (Luna's lines), `stages.md` (stages, journal, objectives), `ids.json` (the form IDs the build gave, kept between builds). `py mpm.py dialogue build main-quest --apply` builds them into the plugin. |
-| `source/scripts/` | Papyrus sources (`.psc`). The compiled `.pex` files go in `mod/Scripts/`: `py mpm.py build main-quest --apply` compiles them (the MPM dev kit, with the Creation Kit's compiler; `mod.json` is the recipe). |
-| `mod/` | Exactly what goes into the release zip: the plugin, Luna's face (`Meshes/`, `Textures/`, exported by the CK), and the compiled scripts (`Scripts/`; the dialogue fragments' sources in `Source/Scripts/`, where the CK reads them). Her voice files are placeholders for now and are not in the repo. |
+| `dialogue/` | The quest's dialogue and stages as text: `luna.md` (Luna's lines), `stages.md` (the quest's start, the book that starts it, its aliases, stages, journal and objectives), `ids.json` (the form IDs the build gave, kept between builds). `py mpm.py dialogue build main-quest --apply` builds them into the plugin and compiles their scripts; then copy the build into `mod/`. `py mpm.py build main-quest --apply` checks the text (`mod.json` is the recipe). |
+| `mod/` | Exactly what goes into the release zip: the plugin, Luna's face (`Meshes/`, `Textures/`, exported by the CK), and the compiled scripts (`Scripts/`; their sources in `Source/Scripts/`, where the CK reads them: the stage and dialogue fragments and the book's script, all written by the dev kit). Her voice files are placeholders for now and are not in the repo. |
 | `CHANGELOG.md` | One section per version. |
 
 ## How a big quest mod works (the short version)
