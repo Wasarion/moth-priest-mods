@@ -85,17 +85,29 @@ VirtualMachineAdapter:
         Name: GameHour
         Object: 000038:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
+        Name: MarriageRested
+        Object: 0CDA1D:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
         Name: MPM_CritterMothDuskwing
         Object: 000802:Moth Priest - Duskwing Moth.esp
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_DuskwingMothWing
         Object: 000801:Moth Priest - Duskwing Moth.esp
       - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_DreamNoRestMessage
+        Object: 00000B:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_DreamScene
         Object: 000006:Moth Priest - Main Quest.esp
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_WhisperScene
         Object: 000001:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Rested
+        Object: 0FB981:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WellRested
+        Object: 0FB984:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
