@@ -1,0 +1,8 @@
+FormKey: 000014:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_TownLunaBranchTopic
+Name:
+  TargetLanguage: English
+  Value: I've heard of a blind girl here.
+Branch: 000012:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST
