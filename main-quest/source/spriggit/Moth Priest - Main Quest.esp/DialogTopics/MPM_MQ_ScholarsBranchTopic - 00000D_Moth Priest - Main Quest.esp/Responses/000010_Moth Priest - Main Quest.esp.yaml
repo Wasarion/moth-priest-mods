@@ -1,0 +1,52 @@
+FormKey: 000010:Moth Priest - Main Quest.esp
+VersionControl: 13703
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__05000010
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__05000010
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__05000010
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - SayOnce
+PreviousDialog: 00000F:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Solvig asked me that, years ago. About her girl. I sent her to Urag at the College.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I've felt bad about it since. She walked all the way.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 10
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0135EF:Skyrim.esm
+  ComparisonValue: 1

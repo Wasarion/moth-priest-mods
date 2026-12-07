@@ -1,0 +1,8 @@
+FormKey: 00000C:Moth Priest - Main Quest.esp
+VersionControl: 13703
+EditorID: MPM_MQ_ScholarsBranch
+Quest: 000D65:Moth Priest - Main Quest.esp
+Category: Player
+Flags:
+- TopLevel
+StartingTopic: 00000D:Moth Priest - Main Quest.esp
