@@ -100,6 +100,9 @@ VirtualMachineAdapter:
         Name: MPM_MQ_DreamScene
         Object: 000006:Moth Priest - Main Quest.esp
       - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_TalkCheck
+        Object: 000011:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_WhisperScene
         Object: 000001:Moth Priest - Main Quest.esp
       - MutagenObjectType: ScriptObjectProperty

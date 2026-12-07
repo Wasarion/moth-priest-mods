@@ -1,7 +1,7 @@
 Scriptname MPM_MQ_PlayerAliasScript extends ReferenceAlias
 {The player in The Last Dusk (MPM_MQ_Quest).
 A2, the whisper: after the book is read (stage 10), wait on game time for the
-first night. At a quiet moment a Duskwing Moth comes close and the whisper
+first night. At a quiet moment (no fight, no conversation) a Duskwing Moth comes close and the whisper
 scene plays in the player's head. The scene's end sets stage 20, and stage 20
 sends the moth away.
 Vanilla only (no SKSE). The voice is done the way DA10 does Molag Bal's voice:
@@ -64,7 +64,10 @@ Float Property DarkBeforeDream = 3.0 Auto
 {Seconds of dark silence after waking, before the dream's first line.}
 
 Float Property RetryHours = 0.25 Auto
-{Game hours to wait when the player is busy (fighting, or controls taken).}
+{Game hours to wait when the player is busy (fighting, talking, or controls taken).}
+
+Quest Property MPM_MQ_TalkCheck Auto
+{A small quest whose one alias (Talker) finds whoever is talking with the player.}
 
 ObjectReference moth
 
@@ -95,7 +98,7 @@ Event OnUpdateGameTime()
 	EndIf
 
 	Actor player = GetActorReference()
-	If player.IsInCombat() || !Game.IsMovementControlsEnabled() || !Game.IsFightingControlsEnabled()
+	If player.IsInCombat() || !Game.IsMovementControlsEnabled() || !Game.IsFightingControlsEnabled() || PlayerIsTalking()
 		RegisterForSingleUpdateGameTime(RetryHours)
 		Return
 	EndIf
@@ -104,6 +107,18 @@ Event OnUpdateGameTime()
 	WhisperMarker.GetReference().MoveTo(player, 0.0, 0.0, 120.0)
 	MPM_MQ_WhisperScene.Start()
 EndEvent
+
+
+; Is someone talking with the player? A conversation takes no controls away, and the
+; player can't be asked who they talk to, so MPM_MQ_TalkCheck's one alias looks for the
+; person: anyone nearby with IsInDialogueWithPlayer (the game's own check, as the
+; courier's WICourierScript uses it). Starting the quest fills the alias, then it stops.
+Bool Function PlayerIsTalking()
+	MPM_MQ_TalkCheck.Start()
+	Bool talking = (MPM_MQ_TalkCheck.GetAlias(0) as ReferenceAlias).GetReference() != None
+	MPM_MQ_TalkCheck.Stop()
+	Return talking
+EndFunction
 
 
 ; A Duskwing Moth just in front of the player's face.
