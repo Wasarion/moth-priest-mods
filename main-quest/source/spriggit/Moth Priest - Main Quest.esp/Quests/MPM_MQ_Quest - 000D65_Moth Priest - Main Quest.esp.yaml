@@ -9,6 +9,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_MillMarker
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 6
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_MorthalLoc
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 1
@@ -187,9 +191,27 @@ Stages:
 - Index: 30
   LogEntries:
   - Flags: []
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - Main Quest.esp
+        Stage: 22
+      ComparisonValue: 1
     Entry:
       TargetLanguage: English
-      Value: In Morthal I heard of a blind girl who walks by the mill at night.
+      Value: 'This is Morthal, the place from the dream: reeds, cold water and a lumber mill. They say the blind girl, Luna, waits at the mill every evening, where her father used to work.'
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - Main Quest.esp
+        Stage: 22
+    Entry:
+      TargetLanguage: English
+      Value: This is Morthal, where Solvig lives. They say the blind girl, Luna, waits at the mill every evening, where her father used to work.
 - Index: 40
   LogEntries:
   - Flags: []
@@ -232,9 +254,9 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Find Luna
+    Value: Meet Luna at the lumber mill at dusk
   Targets:
-  - {}
+  - AliasID: 6
 - Index: 40
   Flags: []
   DisplayText:
@@ -242,7 +264,7 @@ Objectives:
     Value: Talk to Luna
   Targets:
   - {}
-NextAliasID: 6
+NextAliasID: 7
 Aliases:
 - Name: Luna
   Flags:
@@ -277,4 +299,9 @@ Aliases:
   Name: SolvigLetter
   Flags:
   - Optional
+  VoiceTypes: Null
+- ID: 6
+  Name: MillMarker
+  Flags: []
+  ForcedReference: 000016:Moth Priest - Main Quest.esp
   VoiceTypes: Null
