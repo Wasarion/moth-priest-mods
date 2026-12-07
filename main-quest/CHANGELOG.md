@@ -30,3 +30,9 @@ Not released yet.
   - The scene's end sets stage 22. Stage 22 brings the light and the sound back (`FadeToBlackBackImod`), gives the controls back, and leaves a Duskwing Moth Wing with the player. The dream was no rest: the game's rested bonus is taken away again (`Rested`, `WellRested`, `MarriageRested`, as the game's sleep script does for a werewolf), and a new notice says so (`MPM_MQ_DreamNoRestMessage`, 0x00B: "You slept, but you did not rest.").
   - New: Velenne the Unlit (`MPM_MQ_Velenne`, Imperial, never placed: she only speaks in the dream) and her own voice type, `MPM_VelenneVoice`.
   - The CK gave the new records 0x350B and up again; "Compact Active File Form IDs" moved them to 0x004-0x00A, and the header's next ID was set to 0xD72 again (the CK's next save put it back to 0x350B, so it was set again).
+- Part A, piece A4 (7 Dec, plan t41), made in the Creation Kit: the scholars name Solvig and set stage 25.
+  - A new topic in our quest, `MPM_MQ_ScholarsBranch` (0x00C, top-level) with `MPM_MQ_ScholarsBranchTopic` (0x00D): "Do you know anything about Velenne the Unlit and her followers?"
+  - Three people can answer, once each (Say Once): Urag gro-Shub (0x00E), Farengar Secret-Fire (0x00F) and Lami (0x010). The game's own people aren't changed: each answer is in our quest, with the condition `GetIsID` on the speaker, the way the game's own small topics pick their speaker.
+  - They ask once the book is read (stage 10). Urag and Farengar stop once the player has reached Morthal (stage 30); Lami still answers after that, but only sets stage 25 before it.
+  - Each answer's script sets stage 25 (*Speak to Solvig in Morthal*). A line may hold 150 characters, so longer lines are split over several responses.
+  - The new records got 0x00C-0x010 through "Compact Active File Form IDs"; the header's next ID was set to 0xD72 again.
