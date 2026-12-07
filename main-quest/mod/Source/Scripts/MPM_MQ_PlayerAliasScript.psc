@@ -9,7 +9,7 @@ an XMarker in an alias speaks the line, through SOMDialogue2D.
 A3, the dream: stage 20 waits for the next sleep (RegisterForSleep, as
 PlayerSleepQuestScript does). When the sleep starts the screen is held black
 (FadeToBlackHoldImod, as Miraak's vision does it in DLC2StandingStoneScript)
-and the world's voices and sounds are muted, so the player never wakes into
+and the world's voices, sounds and music are muted, so the player never wakes into
 the room: the dream scene plays in the dark, Luna's lines, then Velenne's.
 The scene's end sets stage 22, and stage 22 brings the light and the sound
 back and leaves a Duskwing Moth Wing with the player.}
@@ -25,7 +25,10 @@ SoundCategory Property AudioCategoryVOCGeneral Auto
 {Every voice (vanilla, the Voice slider in Settings): the people around the player.}
 
 SoundCategory Property AudioCategorySFXFadeDuringDialogue Auto
-{The world's sounds (vanilla): ambience, footsteps, magic. Music stays.}
+{The world's sounds (vanilla): ambience, footsteps, magic.}
+
+SoundCategory Property AudioCategoryMUS Auto
+{The music (vanilla): the inn's tunes too.}
 
 Ingredient Property MPM_DuskwingMothWing Auto
 {The wing the player wakes with (from Moth Priest - Duskwing Moth).}
@@ -164,9 +167,11 @@ Function Silence(Bool quiet)
 	If quiet
 		AudioCategoryVOCGeneral.Mute()
 		AudioCategorySFXFadeDuringDialogue.Mute()
+		AudioCategoryMUS.Mute()
 	Else
 		AudioCategoryVOCGeneral.UnMute()
 		AudioCategorySFXFadeDuringDialogue.UnMute()
+		AudioCategoryMUS.UnMute()
 	EndIf
 EndFunction
 
