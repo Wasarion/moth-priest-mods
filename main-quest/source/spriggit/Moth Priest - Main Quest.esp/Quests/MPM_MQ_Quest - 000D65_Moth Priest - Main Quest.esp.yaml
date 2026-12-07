@@ -16,6 +16,14 @@ VirtualMachineAdapter:
       Name: Alias_MorthalMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Player
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_WhisperMarker
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 4
   FileName: QF_MPM_MQ_Quest_00000D65
   Fragments:
   - Stage: 10
@@ -50,6 +58,27 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_6
+  Aliases:
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 3
+    Scripts:
+    - Name: MPM_MQ_PlayerAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: GameHour
+        Object: 000038:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_CritterMothDuskwing
+        Object: 000802:Moth Priest - Duskwing Moth.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_WhisperScene
+        Object: 000001:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WhisperMarker
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 4
 Name:
   TargetLanguage: English
   Value: The Last Dusk
@@ -120,18 +149,18 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Sleep
-- Index: 25
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Speak to Solvig in Morthal
-  Targets:
-  - AliasID: 2
 - Index: 22
   Flags: []
   DisplayText:
     TargetLanguage: English
     Value: Find the place from the dream
+  Targets:
+  - AliasID: 2
+- Index: 25
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Speak to Solvig in Morthal
   Targets:
   - AliasID: 2
 - Index: 30
@@ -148,7 +177,7 @@ Objectives:
     Value: Talk to Luna
   Targets:
   - {}
-NextAliasID: 3
+NextAliasID: 5
 Aliases:
 - Name: Luna
   Flags:
@@ -166,4 +195,16 @@ Aliases:
   Location:
     AliasID: 1
     RefType: 10F63C:Skyrim.esm
+  VoiceTypes: Null
+- ID: 3
+  Name: Player
+  Flags: []
+  ForcedReference: 000014:Skyrim.esm
+  VoiceTypes: Null
+- ID: 4
+  Name: WhisperMarker
+  Flags: []
+  CreateReferenceToObject:
+    Object: 00003B:Skyrim.esm
+    AliasID: 3
   VoiceTypes: Null

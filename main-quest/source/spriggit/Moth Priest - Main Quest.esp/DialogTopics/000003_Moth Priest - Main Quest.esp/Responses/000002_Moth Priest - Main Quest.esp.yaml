@@ -1,0 +1,22 @@
+FormKey: 000002:Moth Priest - Main Quest.esp
+VersionControl: 13703
+Flags:
+  Flags:
+  - ForceSubtitle
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Who reads the Lamp?
+  ScriptNotes: Whispered, close, in the player's head. Luna's voice.
+  Edits: ''
+Speaker: 000D63:Moth Priest - Main Quest.esp
+AudioOutputOverride: 0B5183:Skyrim.esm

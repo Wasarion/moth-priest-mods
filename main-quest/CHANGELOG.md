@@ -18,3 +18,8 @@ Not released yet.
   - Objectives: 10 *Learn more about Velenne the Unlit and her followers*, 20 *Sleep*, 22 *Find the place from the dream*, 25 *Speak to Solvig in Morthal* (shown by stage 25 or 27; objective 27 is gone).
   - Two new aliases, filled the vanilla way: `MorthalLoc` (MorthalLocation) and `MorthalMarker` (Morthal's map marker, found through the location). Objectives 22 and 25 point at the marker, and their stages put Morthal on the map.
   - Stages 20, 22, 25 and 27 can come in any order and do nothing once stage 30 is set. Stage 30 completes what is done and hides *Sleep* if the player never dreamed.
+- Part A, piece A2 (7 Dec, plan t41), made in the Creation Kit: the whisper sets stage 20.
+  - After the book is read, `MPM_MQ_PlayerAliasScript` (on the `Player` alias) waits on game time for the first night (20:00-05:00), and for a moment when the player isn't fighting and has control.
+  - Then a Duskwing Moth comes close to the player's face, and Luna's voice whispers "Who reads the Lamp?" in the player's head: the scene `MPM_MQ_WhisperScene`, spoken by an XMarker in the alias `WhisperMarker`, through `SOMDialogue2D` with a forced subtitle. This is how the game does Molag Bal's voice in *The House of Horrors* (DA10).
+  - The scene's end sets stage 20; stage 20 sends the moth up and away.
+  - New master: `Moth Priest - Duskwing Moth.esp`, for the moth.

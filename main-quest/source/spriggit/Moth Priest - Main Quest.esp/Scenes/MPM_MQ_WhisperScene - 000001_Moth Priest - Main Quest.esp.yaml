@@ -1,0 +1,39 @@
+FormKey: 000001:Moth Priest - Main Quest.esp
+VersionControl: 13703
+EditorID: MPM_MQ_WhisperScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_WhisperScene_05000001
+  ScriptFragments:
+    FileName: SF_MPM_MQ_WhisperScene_05000001
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: SF_MPM_MQ_WhisperScene_05000001
+      FragmentName: Fragment_0
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 4
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 4
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 000003:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 1
+VNAM: 0x03000000030000000300000003000000
