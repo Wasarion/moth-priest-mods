@@ -46,3 +46,6 @@ Not released yet.
   - Stage 10 makes the letter and waits 3 game days (`CourierDays`). Until then it lies beside the courier's chest in the courier's own holding cell. If stage 30 isn't set by then, it goes into the chest with the game's `WICourierScript.AddRefToContainer`, the way *Hearthfire*'s steward letters are sent, and the courier finds the player in the next town.
   - Stage 30 (reaching Morthal) calls `CancelLetter`: a letter not sent yet is deleted, and one already with the courier is taken back (`RemoveRefFromContainer`, as Hearthfire does).
   - The letter is made at stage 10, not when it is sent, because an empty alias gets no game-time events (tried in the game: nothing was ever sent).
+- Part A, piece A6 (7 Dec, plan t41): reaching Morthal sets stage 30, which ends Part A.
+  - `MPM_MQ_PlayerAliasScript` gets `OnLocationChange`: entering Morthal, or any place inside it (`IsChild`, as Hearthfire's `BYOHHouseBuildingScript` checks its lumber mill), after the book is read and before stage 30, sets stage 30. Its new property `MorthalLoc` points at the quest's existing `MorthalLoc` alias.
+  - A book read in Morthal itself sets stage 30 at once (stage 10 checks where the player is), and then no letter is made for the courier.
