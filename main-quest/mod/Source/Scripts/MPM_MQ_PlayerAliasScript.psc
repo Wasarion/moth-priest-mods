@@ -21,8 +21,8 @@ ImageSpaceModifier Property FadeToBlackHoldImod Auto
 ImageSpaceModifier Property FadeToBlackBackImod Auto
 {The game's own fades (vanilla).}
 
-SoundCategory Property AudioCategoryVOC Auto
-{Every spoken line (vanilla): the people around the player.}
+SoundCategory Property AudioCategoryVOCGeneral Auto
+{Every voice (vanilla, the Voice slider in Settings): the people around the player.}
 
 SoundCategory Property AudioCategorySFXFadeDuringDialogue Auto
 {The world's sounds (vanilla): ambience, footsteps, magic. Music stays.}
@@ -162,10 +162,10 @@ EndEvent
 
 Function Silence(Bool quiet)
 	If quiet
-		AudioCategoryVOC.Mute()
+		AudioCategoryVOCGeneral.Mute()
 		AudioCategorySFXFadeDuringDialogue.Mute()
 	Else
-		AudioCategoryVOC.UnMute()
+		AudioCategoryVOCGeneral.UnMute()
 		AudioCategorySFXFadeDuringDialogue.UnMute()
 	EndIf
 EndFunction
