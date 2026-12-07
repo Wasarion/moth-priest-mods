@@ -5,7 +5,23 @@ first night. At a quiet moment a Duskwing Moth comes close and the whisper
 scene plays in the player's head. The scene's end sets stage 20, and stage 20
 sends the moth away.
 Vanilla only (no SKSE). The voice is done the way DA10 does Molag Bal's voice:
-an XMarker in an alias speaks the line, through SOMDialogue2D.}
+an XMarker in an alias speaks the line, through SOMDialogue2D.
+A3, the dream: stage 20 waits for the next sleep (RegisterForSleep, as
+PlayerSleepQuestScript does). On waking the screen goes black, the way
+Miraak's vision does it (DLC2StandingStoneScript), and the dream scene plays:
+Luna's lines, then Velenne's. The scene's end sets stage 22, and stage 22
+brings the light back and leaves a Duskwing Moth Wing with the player.}
+
+Scene Property MPM_MQ_DreamScene Auto
+{The dream: Luna's four lines, then Velenne's one, spoken by WhisperMarker.}
+
+ImageSpaceModifier Property FadeToBlackImod Auto
+ImageSpaceModifier Property FadeToBlackHoldImod Auto
+ImageSpaceModifier Property FadeToBlackBackImod Auto
+{The game's own fades (vanilla).}
+
+Ingredient Property MPM_DuskwingMothWing Auto
+{The wing the player wakes with (from Moth Priest - Duskwing Moth).}
 
 Scene Property MPM_MQ_WhisperScene Auto
 {The whisper: one line in Luna's voice.}
@@ -94,3 +110,38 @@ Event OnUpdate()
 		moth = None
 	EndIf
 EndEvent
+
+; Stage 20 calls this: the dream comes with the next sleep.
+Function StartDreamWait()
+	RegisterForSleep()
+EndFunction
+
+
+Event OnSleepStop(Bool abInterrupted)
+	Quest q = GetOwningQuest()
+	If q.GetStageDone(22) || q.GetStageDone(30)
+		UnregisterForSleep()
+		Return
+	EndIf
+	If abInterrupted
+		; Woken early (an attack): wait for a whole sleep.
+		Return
+	EndIf
+	UnregisterForSleep()
+
+	Game.DisablePlayerControls()
+	FadeToBlackImod.Apply()
+	Utility.Wait(2.0)
+	FadeToBlackImod.PopTo(FadeToBlackHoldImod)
+	WhisperMarker.GetReference().MoveTo(GetActorReference(), 0.0, 0.0, 120.0)
+	MPM_MQ_DreamScene.Start()
+EndEvent
+
+
+; Stage 22 calls this: the light comes back, and a wing lies with the player.
+Function WakeFromDream()
+	FadeToBlackHoldImod.PopTo(FadeToBlackBackImod)
+	FadeToBlackHoldImod.Remove()
+	Game.EnablePlayerControls()
+	GetActorReference().AddItem(MPM_DuskwingMothWing, 1)
+EndFunction

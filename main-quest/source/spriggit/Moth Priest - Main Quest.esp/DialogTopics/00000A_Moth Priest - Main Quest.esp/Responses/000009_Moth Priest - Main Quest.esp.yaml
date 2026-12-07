@@ -1,0 +1,22 @@
+FormKey: 000009:Moth Priest - Main Quest.esp
+VersionControl: 13703
+Flags:
+  Flags:
+  - ForceSubtitle
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: She cannot see the road. Be her lamp.
+  ScriptNotes: ''
+  Edits: ''
+Speaker: 000005:Moth Priest - Main Quest.esp
+AudioOutputOverride: 0B5183:Skyrim.esm

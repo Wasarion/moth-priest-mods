@@ -24,3 +24,9 @@ Not released yet.
   - The scene's end sets stage 20; stage 20 sends the moth up and away.
   - New master: `Moth Priest - Duskwing Moth.esp`, for the moth.
   - The plugin's header gives the next new record ID 0xD72. It said 0x843D, outside a light plugin's range, after the CK's "Compact Active File Form IDs". Our records are at 0x001-0x003 and 0xD62-0xD71, so 0xD72 comes right after the newest.
+- Part A, piece A3 (7 Dec, plan t41), made in the Creation Kit: the dream sets stage 22.
+  - Stage 20 waits for the player's next whole sleep (`RegisterForSleep` on the `Player` alias, as the game's PlayerSleepQuestScript does). A sleep cut short doesn't count.
+  - On waking, the screen goes black with the game's own fades (`FadeToBlackImod`, then `FadeToBlackHoldImod`, as Miraak's visions at the standing stones do), and the scene `MPM_MQ_DreamScene` plays in the player's head (the `WhisperMarker`, `SOMDialogue2D`, forced subtitles): Luna's four lines, then Velenne's.
+  - The scene's end sets stage 22. Stage 22 brings the light back (`FadeToBlackBackImod`), gives the controls back, and leaves a Duskwing Moth Wing with the player.
+  - New: Velenne the Unlit (`MPM_MQ_Velenne`, Imperial, never placed: she only speaks in the dream) and her own voice type, `MPM_VelenneVoice`.
+  - The CK gave the new records 0x350B and up again; "Compact Active File Form IDs" moved them to 0x004-0x00A, and the header's next ID was set to 0xD72 again.
