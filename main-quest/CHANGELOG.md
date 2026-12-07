@@ -23,3 +23,4 @@ Not released yet.
   - Then a Duskwing Moth comes close to the player's face, and Luna's voice whispers "Who reads the Lamp?" in the player's head: the scene `MPM_MQ_WhisperScene`, spoken by an XMarker in the alias `WhisperMarker`, through `SOMDialogue2D` with a forced subtitle. This is how the game does Molag Bal's voice in *The House of Horrors* (DA10).
   - The scene's end sets stage 20; stage 20 sends the moth up and away.
   - New master: `Moth Priest - Duskwing Moth.esp`, for the moth.
+  - The plugin's header gives the next new record ID 0xD72. It said 0x843D, outside a light plugin's range, after the CK's "Compact Active File Form IDs". Our records are at 0x001-0x003 and 0xD62-0xD71, so 0xD72 comes right after the newest.
