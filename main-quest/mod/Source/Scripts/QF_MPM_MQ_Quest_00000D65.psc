@@ -2,14 +2,9 @@
 ;NEXT FRAGMENT INDEX 9
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
-;BEGIN ALIAS PROPERTY MorthalMarker
+;BEGIN ALIAS PROPERTY Luna
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MorthalMarker Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY Player
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Player Auto
+ReferenceAlias Property Alias_Luna Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY WhisperMarker
@@ -17,9 +12,14 @@ ReferenceAlias Property Alias_Player Auto
 ReferenceAlias Property Alias_WhisperMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Luna
+;BEGIN ALIAS PROPERTY Player
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Luna Auto
+ReferenceAlias Property Alias_Player Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MorthalMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MorthalMarker Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY MorthalLoc
@@ -49,6 +49,7 @@ EndFunction
 Function Fragment_1()
 ;BEGIN CODE
 (Alias_Player as MPM_MQ_PlayerAliasScript).MothFliesOff()
+(Alias_Player as MPM_MQ_PlayerAliasScript).StartDreamWait()
 If GetStageDone(30)
   Return
 EndIf
@@ -114,6 +115,8 @@ EndFunction
 ;BEGIN FRAGMENT Fragment_7
 Function Fragment_7()
 ;BEGIN CODE
+(Alias_Player as MPM_MQ_PlayerAliasScript).WakeFromDream()
+
 If GetStageDone(30)
   Return
 EndIf

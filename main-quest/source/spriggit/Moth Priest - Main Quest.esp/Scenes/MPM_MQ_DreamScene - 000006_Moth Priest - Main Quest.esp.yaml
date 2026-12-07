@@ -1,0 +1,53 @@
+FormKey: 000006:Moth Priest - Main Quest.esp
+VersionControl: 13703
+EditorID: MPM_MQ_DreamScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_DreamScene_05000006
+  ScriptFragments:
+    FileName: SF_MPM_MQ_DreamScene_05000006
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: SF_MPM_MQ_DreamScene_05000006
+      FragmentName: Fragment_0
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 4
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 4
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 000008:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 4
+  Index: 2
+  StartPhase: 1
+  EndPhase: 1
+  Topic: 00000A:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 2
+VNAM: 0x03000000030000000300000003000000
