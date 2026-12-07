@@ -2,6 +2,11 @@
 ;NEXT FRAGMENT INDEX 7
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
+;BEGIN ALIAS PROPERTY Luna
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Luna Auto
+;END ALIAS PROPERTY
+
 ;BEGIN FRAGMENT Fragment_0
 Function Fragment_0()
 ;BEGIN CODE
@@ -17,20 +22,6 @@ If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
 SetObjectiveDisplayed(20)
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_2
-Function Fragment_2()
-;BEGIN CODE
-If IsObjectiveDisplayed(10)
-  SetObjectiveCompleted(10)
-EndIf
-If IsObjectiveDisplayed(20)
-  SetObjectiveCompleted(20)
-EndIf
-SetObjectiveDisplayed(25)
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -72,6 +63,28 @@ SetObjectiveDisplayed(30)
 EndFunction
 ;END FRAGMENT
 
+;BEGIN FRAGMENT Fragment_6
+Function Fragment_6()
+;BEGIN CODE
+CompleteAllObjectives()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_2
+Function Fragment_2()
+;BEGIN CODE
+If IsObjectiveDisplayed(10)
+  SetObjectiveCompleted(10)
+EndIf
+If IsObjectiveDisplayed(20)
+  SetObjectiveCompleted(20)
+EndIf
+SetObjectiveDisplayed(25)
+;END CODE
+EndFunction
+;END FRAGMENT
+
 ;BEGIN FRAGMENT Fragment_5
 Function Fragment_5()
 ;BEGIN CODE
@@ -95,12 +108,4 @@ SetObjectiveDisplayed(40)
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_6
-Function Fragment_6()
-;BEGIN CODE
-CompleteAllObjectives()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;END FRAGMENT CODE - Do not edit anything between this and the beginning comment
+;END FRAGMENT CODE - Do not edit anything between this and the begin comment

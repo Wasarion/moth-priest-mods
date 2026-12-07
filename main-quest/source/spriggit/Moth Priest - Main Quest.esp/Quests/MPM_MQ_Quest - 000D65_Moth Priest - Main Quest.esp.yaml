@@ -1,0 +1,135 @@
+FormKey: 000D65:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_Quest
+VirtualMachineAdapter:
+  Scripts:
+  - Name: QF_MPM_MQ_Quest_00000D65
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Luna
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 0
+  FileName: QF_MPM_MQ_Quest_00000D65
+  Fragments:
+  - Stage: 10
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_0
+  - Stage: 20
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_1
+  - Stage: 25
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_2
+  - Stage: 27
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_3
+  - Stage: 30
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_4
+  - Stage: 40
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_5
+  - Stage: 200
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_6
+Name:
+  TargetLanguage: English
+  Value: The Last Dusk
+Flags:
+- RunOnce
+Priority: 60
+Type: MainQuest
+Stages:
+- LogEntries:
+  - Flags: []
+- Index: 10
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: I have read a strange book about a blind order of Moth Priests. Perhaps I should look into it further.
+- Index: 20
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "A moth came to me in the night, and a voice: 'Who reads the Lamp?' I dreamed of a marsh, a mill, and moons in still water."
+- Index: 25
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Someone in Morthal has been asking about the blind heretics for years.
+- Index: 27
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: A letter from a woman in Morthal, Solvig, asks me to come.
+- Index: 30
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: In Morthal I heard of a blind girl who walks by the mill at night.
+- Index: 40
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: I gave the book to Luna. She says she has dreamed it every night since the marsh.
+- Index: 50
+  LogEntries:
+  - Flags: []
+- Index: 200
+  LogEntries:
+  - Flags:
+    - CompleteQuest
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Learn more about the Dusk Wing
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the place from the dream
+- Index: 25
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Go to Morthal
+- Index: 27
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Go to Morthal
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find Luna
+  Targets:
+  - {}
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Talk to Luna
+  Targets:
+  - {}
+NextAliasID: 1
+Aliases:
+- Name: Luna
+  Flags:
+  - Essential
+  ForcedReference: 000D64:Moth Priest - Main Quest.esp
+  VoiceTypes: Null

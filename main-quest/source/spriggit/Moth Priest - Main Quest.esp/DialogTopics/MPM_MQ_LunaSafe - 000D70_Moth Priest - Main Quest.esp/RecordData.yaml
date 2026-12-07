@@ -1,0 +1,8 @@
+FormKey: 000D70:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_LunaSafe
+Name:
+  TargetLanguage: English
+  Value: Is it safe for you, out here alone?
+Branch: 000D6F:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

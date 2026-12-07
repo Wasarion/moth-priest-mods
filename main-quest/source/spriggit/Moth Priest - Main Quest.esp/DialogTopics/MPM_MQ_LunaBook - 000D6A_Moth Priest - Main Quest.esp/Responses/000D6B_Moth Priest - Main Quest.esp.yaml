@@ -1,0 +1,53 @@
+FormKey: 000D6B:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_Quest_TIF_000D6B
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: MPM_MQ_Quest_TIF_000D6B
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: MPM_MQ_Quest_TIF_000D6B
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: What the Lamp Saw? Grandmother had a book by that name. Mother burned it.
+  ScriptNotes: very still
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Put it in my hands. The binding is warm, like it's been near a candle all night.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I can't read it. But I know what's in it. I've dreamed it every night since the marsh.
+  ScriptNotes: whispered
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000D63:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+  ComparisonValue: 30
