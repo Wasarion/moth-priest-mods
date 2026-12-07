@@ -12,7 +12,8 @@ PlayerSleepQuestScript does). When the sleep starts the screen is held black
 and the world's voices, sounds and music are muted, so the player never wakes into
 the room: after a few seconds of dark the dream scene plays, Luna's lines, then Velenne's.
 The scene's end sets stage 22, and stage 22 brings the light and the sound
-back and leaves a Duskwing Moth Wing with the player.}
+back, takes the rested bonus away (the dream was no rest) and leaves a
+Duskwing Moth Wing with the player.}
 
 Scene Property MPM_MQ_DreamScene Auto
 {The dream: Luna's four lines, then Velenne's one, spoken by WhisperMarker.}
@@ -29,6 +30,14 @@ SoundCategory Property AudioCategorySFXFadeDuringDialogue Auto
 
 SoundCategory Property AudioCategoryMUS Auto
 {The music (vanilla): the inn's tunes too.}
+
+Spell Property Rested Auto
+Spell Property WellRested Auto
+Spell Property MarriageRested Auto
+{The game's rested bonuses (vanilla), given by PlayerSleepQuestScript on waking.}
+
+Message Property MPM_MQ_DreamNoRestMessage Auto
+{"You slept, but did not rest."}
 
 Ingredient Property MPM_DuskwingMothWing Auto
 {The wing the player wakes with (from Moth Priest - Duskwing Moth).}
@@ -196,5 +205,12 @@ Function WakeFromDream()
 	FadeToBlackHoldImod.Remove()
 	Silence(False)
 	Game.EnablePlayerControls()
-	GetActorReference().AddItem(MPM_DuskwingMothWing, 1)
+	; The dream was no rest: take the game's rested bonus away again, the way
+	; PlayerSleepQuestScript does for a werewolf (RemoveRested, BeastBloodMessage).
+	Actor player = GetActorReference()
+	player.RemoveSpell(Rested)
+	player.RemoveSpell(WellRested)
+	player.RemoveSpell(MarriageRested)
+	MPM_MQ_DreamNoRestMessage.Show()
+	player.AddItem(MPM_DuskwingMothWing, 1)
 EndFunction
