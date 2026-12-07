@@ -1,0 +1,8 @@
+FormKey: 000018:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_SolvigHouseFaction
+Flags:
+- CanBeOwner
+CrimeValues:
+  Arrest: True
+  AttackOnSight: True
+VendorValues: {}

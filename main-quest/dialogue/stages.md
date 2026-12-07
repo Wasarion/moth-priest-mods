@@ -18,6 +18,7 @@ placeholders until the story is written; only stages 30 and 40 are used by dialo
 | 25 | A scholar tells of a herb-woman from Morthal | Someone in Morthal has been asking about the blind heretics for years. | Go to Morthal | |
 | 27 | A courier brings Solvig's letter | A letter from a woman in Morthal, Solvig, asks me to come. | Go to Morthal | |
 | 30 | The player reaches Morthal | In Morthal I heard of a blind girl who walks by the mill at night. | Find Luna | |
+| 32 | Luna talks with the player at the mill at dusk (plan t42, piece B4) | | Wait with Luna until dark | |
 | 40 | The player meets Luna and gives her the book | I gave the book to Luna. She says she has dreamed it every night since the marsh. | Talk to Luna | |
 | 50 | Luna explains the Scroll of the Last Dusk | | | |
 | 200 | Quest complete | | | complete |

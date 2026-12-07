@@ -25,6 +25,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 3
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Solvig
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 7
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_SolvigLetter
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 5
@@ -264,7 +268,7 @@ Objectives:
     Value: Talk to Luna
   Targets:
   - {}
-NextAliasID: 7
+NextAliasID: 8
 Aliases:
 - Name: Luna
   Flags:
@@ -304,4 +308,10 @@ Aliases:
   Name: MillMarker
   Flags: []
   ForcedReference: 000016:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 7
+  Name: Solvig
+  Flags:
+  - Essential
+  ForcedReference: 000092:Moth Priest - Main Quest.esp
   VoiceTypes: Null
