@@ -1,0 +1,34 @@
+FormKey: 000093:Moth Priest - Main Quest.esp
+Flags: {}
+PreviousDialog: 000D68:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: You came. She said you would. She'll be at the mill when the saw stops. Every evening, since her father. Supper after, if she lets you go.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000091:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 30
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetStageConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+  ComparisonValue: 32

@@ -1,0 +1,20 @@
+FormKey: 000090:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_SolvigHouseLocation
+LocationRefTypeReferencesStatic:
+- LocationRefType: 01BDF1:Skyrim.esm
+  Ref: 00001B:Moth Priest - Main Quest.esp
+  Location: 000019:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- LocationRefType: 070E64:Skyrim.esm
+  Ref: 00001A:Moth Priest - Main Quest.esp
+  Location: 000019:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+Name:
+  TargetLanguage: English
+  Value: Solvig's House
+Keywords:
+- 0130DC:Skyrim.esm
+- 01CB85:Skyrim.esm
+ParentLocation: 018A53:Skyrim.esm
+WorldLocationMarkerRef: 00001B:Moth Priest - Main Quest.esp
+WorldLocationRadius: 0

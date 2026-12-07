@@ -21,6 +21,10 @@ Conditions:
     Object: 000D63:Moth Priest - Main Quest.esp
 - MutagenObjectType: ConditionFloat
   Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000091:Moth Priest - Main Quest.esp
+- MutagenObjectType: ConditionFloat
+  Data:
     MutagenObjectType: GetInFactionConditionData
     Faction: 02817D:Skyrim.esm
   ComparisonValue: 1

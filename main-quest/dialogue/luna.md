@@ -1,12 +1,14 @@
 # Quest: MPM_MQ_Quest
 
 DRAFT (6 Dec 2026, plan step 11): Luna's first lines, from the stages doc (stage 30 to 40: the
-player finds her in Morthal and gives her the book). The words are for Wasarion to change; the
+player finds her in Morthal and gives her the book). Solvig's greeting at stage 30 was added in plan t42
+piece B2 (7 Dec 2026); her voice is the game's FemaleCommoner until the voices are decided. The words are for Wasarion to change; the
 story's own quest.md wins when it's written.
 
 | Speaker | Editor ID | Voice type |
 |---|---|---|
 | Luna | MPM_MQ_Luna | FemaleYoungEager |
+| Solvig | MPM_MQ_Solvig | FemaleCommoner |
 
 ## MPM_MQ_LunaHellos (greeting)
 
@@ -15,6 +17,9 @@ when: stage 30
 
 Luna: You came back. I know your step now.
 when: stage >= 40
+
+Solvig: You came. She said you would. She'll be at the mill when the saw stops. Every evening, since her father. Supper after, if she lets you go.
+when: stage done 30, stage < 32
 
 ## MPM_MQ_LunaBook
 > Player: I read a book called What the Lamp Saw.
