@@ -67,6 +67,9 @@ VirtualMachineAdapter:
     - Name: MPM_MQ_PlayerAliasScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
+        Name: AudioCategoryMUS
+        Object: 071E64:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
         Name: AudioCategorySFXFadeDuringDialogue
         Object: 000E9E:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
