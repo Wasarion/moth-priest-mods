@@ -7,18 +7,25 @@ sends the moth away.
 Vanilla only (no SKSE). The voice is done the way DA10 does Molag Bal's voice:
 an XMarker in an alias speaks the line, through SOMDialogue2D.
 A3, the dream: stage 20 waits for the next sleep (RegisterForSleep, as
-PlayerSleepQuestScript does). On waking the screen goes black, the way
-Miraak's vision does it (DLC2StandingStoneScript), and the dream scene plays:
-Luna's lines, then Velenne's. The scene's end sets stage 22, and stage 22
-brings the light back and leaves a Duskwing Moth Wing with the player.}
+PlayerSleepQuestScript does). When the sleep starts the screen is held black
+(FadeToBlackHoldImod, as Miraak's vision does it in DLC2StandingStoneScript)
+and the world's voices and sounds are muted, so the player never wakes into
+the room: the dream scene plays in the dark, Luna's lines, then Velenne's.
+The scene's end sets stage 22, and stage 22 brings the light and the sound
+back and leaves a Duskwing Moth Wing with the player.}
 
 Scene Property MPM_MQ_DreamScene Auto
 {The dream: Luna's four lines, then Velenne's one, spoken by WhisperMarker.}
 
-ImageSpaceModifier Property FadeToBlackImod Auto
 ImageSpaceModifier Property FadeToBlackHoldImod Auto
 ImageSpaceModifier Property FadeToBlackBackImod Auto
 {The game's own fades (vanilla).}
+
+SoundCategory Property AudioCategoryVOC Auto
+{Every spoken line (vanilla): the people around the player.}
+
+SoundCategory Property AudioCategorySFXFadeDuringDialogue Auto
+{The world's sounds (vanilla): ambience, footsteps, magic. Music stays.}
 
 Ingredient Property MPM_DuskwingMothWing Auto
 {The wing the player wakes with (from Moth Priest - Duskwing Moth).}
@@ -117,31 +124,66 @@ Function StartDreamWait()
 EndFunction
 
 
-Event OnSleepStop(Bool abInterrupted)
+Bool Function DreamDone()
 	Quest q = GetOwningQuest()
-	If q.GetStageDone(22) || q.GetStageDone(30)
+	Return q.GetStageDone(22) || q.GetStageDone(30)
+EndFunction
+
+
+; The screen is already dark while the player sleeps: keep it dark and quiet.
+Event OnSleepStart(Float afSleepStartTime, Float afDesiredSleepEndTime)
+	If DreamDone()
+		UnregisterForSleep()
+		Return
+	EndIf
+	FadeToBlackHoldImod.Apply()
+	Silence(True)
+EndEvent
+
+
+Event OnSleepStop(Bool abInterrupted)
+	If DreamDone()
 		UnregisterForSleep()
 		Return
 	EndIf
 	If abInterrupted
-		; Woken early (an attack): wait for a whole sleep.
+		; Woken early (an attack): no dream, wait for a whole sleep.
+		FadeToBlackHoldImod.Remove()
+		Silence(False)
 		Return
 	EndIf
 	UnregisterForSleep()
 
 	Game.DisablePlayerControls()
-	FadeToBlackImod.Apply()
-	Utility.Wait(2.0)
-	FadeToBlackImod.PopTo(FadeToBlackHoldImod)
 	WhisperMarker.GetReference().MoveTo(GetActorReference(), 0.0, 0.0, 120.0)
 	MPM_MQ_DreamScene.Start()
 EndEvent
 
 
-; Stage 22 calls this: the light comes back, and a wing lies with the player.
+Function Silence(Bool quiet)
+	If quiet
+		AudioCategoryVOC.Mute()
+		AudioCategorySFXFadeDuringDialogue.Mute()
+	Else
+		AudioCategoryVOC.UnMute()
+		AudioCategorySFXFadeDuringDialogue.UnMute()
+	EndIf
+EndFunction
+
+
+; A game loaded in the middle of a dream must not stay silent.
+Event OnPlayerLoadGame()
+	If !MPM_MQ_DreamScene.IsPlaying()
+		Silence(False)
+	EndIf
+EndEvent
+
+
+; Stage 22 calls this: the light and the sound come back, and a wing lies with the player.
 Function WakeFromDream()
 	FadeToBlackHoldImod.PopTo(FadeToBlackBackImod)
 	FadeToBlackHoldImod.Remove()
+	Silence(False)
 	Game.EnablePlayerControls()
 	GetActorReference().AddItem(MPM_DuskwingMothWing, 1)
 EndFunction
