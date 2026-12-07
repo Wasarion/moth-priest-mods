@@ -1,0 +1,96 @@
+Scriptname MPM_MQ_PlayerAliasScript extends ReferenceAlias
+{The player in The Last Dusk (MPM_MQ_Quest).
+A2, the whisper: after the book is read (stage 10), wait on game time for the
+first night. At a quiet moment a Duskwing Moth comes close and the whisper
+scene plays in the player's head. The scene's end sets stage 20, and stage 20
+sends the moth away.
+Vanilla only (no SKSE). The voice is done the way DA10 does Molag Bal's voice:
+an XMarker in an alias speaks the line, through SOMDialogue2D.}
+
+Scene Property MPM_MQ_WhisperScene Auto
+{The whisper: one line in Luna's voice.}
+
+ReferenceAlias Property WhisperMarker Auto
+{The quest's XMarker that speaks the line. It is moved to the player first.}
+
+Activator Property MPM_CritterMothDuskwing Auto
+{The moth the player sees (from Moth Priest - Duskwing Moths).}
+
+GlobalVariable Property GameHour Auto
+{The game's clock (vanilla global).}
+
+Float Property NightStarts = 20.0 Auto
+{The hour the night begins.}
+
+Float Property NightEnds = 5.0 Auto
+{The hour the night ends.}
+
+Float Property RetryHours = 0.25 Auto
+{Game hours to wait when the player is busy (fighting, or controls taken).}
+
+ObjectReference moth
+
+
+; Stage 10 calls this.
+Function StartNightWait()
+	Float hour = GameHour.GetValue()
+	If hour >= NightStarts || hour < NightEnds
+		; Already night: let an hour pass first.
+		RegisterForSingleUpdateGameTime(1.0)
+	Else
+		RegisterForSingleUpdateGameTime(NightStarts - hour)
+	EndIf
+EndFunction
+
+
+Event OnUpdateGameTime()
+	Quest q = GetOwningQuest()
+	If q.GetStageDone(20) || q.GetStageDone(30)
+		Return
+	EndIf
+
+	Float hour = GameHour.GetValue()
+	If hour < NightStarts && hour >= NightEnds
+		; Not night (the player slept or waited past it): wait for the next one.
+		RegisterForSingleUpdateGameTime(NightStarts - hour)
+		Return
+	EndIf
+
+	Actor player = GetActorReference()
+	If player.IsInCombat() || !Game.IsMovementControlsEnabled() || !Game.IsFightingControlsEnabled()
+		RegisterForSingleUpdateGameTime(RetryHours)
+		Return
+	EndIf
+
+	ShowMoth(player)
+	WhisperMarker.GetReference().MoveTo(player, 0.0, 0.0, 120.0)
+	MPM_MQ_WhisperScene.Start()
+EndEvent
+
+
+; A Duskwing Moth just in front of the player's face.
+Function ShowMoth(Actor player)
+	Float angle = player.GetAngleZ()
+	moth = player.PlaceAtMe(MPM_CritterMothDuskwing)
+	moth.MoveTo(player, 70.0 * Math.Sin(angle), 70.0 * Math.Cos(angle), 115.0)
+EndFunction
+
+
+; Stage 20 calls this: the moth flies up and away, then is removed.
+Function MothFliesOff()
+	If moth == None
+		Return
+	EndIf
+	Float angle = Utility.RandomFloat(0.0, 360.0)
+	moth.TranslateTo(moth.X + 900.0 * Math.Sin(angle), moth.Y + 900.0 * Math.Cos(angle), moth.Z + 400.0, 0.0, 0.0, angle, 180.0, 180.0)
+	RegisterForSingleUpdate(8.0)
+EndFunction
+
+
+Event OnUpdate()
+	If moth
+		moth.Disable(True)
+		moth.Delete()
+		moth = None
+	EndIf
+EndEvent
