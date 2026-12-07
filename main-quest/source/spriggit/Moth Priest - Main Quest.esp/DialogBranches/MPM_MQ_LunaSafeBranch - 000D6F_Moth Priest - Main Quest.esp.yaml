@@ -1,0 +1,7 @@
+FormKey: 000D6F:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_LunaSafeBranch
+Quest: 000D65:Moth Priest - Main Quest.esp
+Category: Player
+Flags:
+- TopLevel
+StartingTopic: 000D70:Moth Priest - Main Quest.esp

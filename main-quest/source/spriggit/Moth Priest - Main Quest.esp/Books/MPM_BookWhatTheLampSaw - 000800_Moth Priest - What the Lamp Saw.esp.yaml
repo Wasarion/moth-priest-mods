@@ -1,0 +1,164 @@
+FormKey: 000800:Moth Priest - What the Lamp Saw.esp
+EditorID: MPM_BookWhatTheLampSaw
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_Quest_SetStageOnRead
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: QuestToSet
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptIntProperty
+      Name: StageToSet
+      Data: 10
+ObjectBounds:
+  First: -6, -9, 0
+  Second: 6, 8, 1
+Name:
+  TargetLanguage: English
+  Value: What the Lamp Saw
+Model:
+  File: Clutter\Books\JournalLowPoly01.nif
+  Data: 0x02000000080000000000000083E805A264647300B5139F09030E562964647300B5139F09A83708C164647300262C333B9AC3D74964647300B5139F09CD6472C964647300B5139F09F4C8A2A364647300B5139F093338CB5C64647300B5139F09A18C404B64647300B5139F09
+BookText:
+  TargetLanguage: English
+  Value: >+
+    <font face='$HandwrittenFont'><p align="center">What the Lamp Saw
+
+
+    by Sha'veni of the Third Lamp</p>
+
+
+
+    <p align="center">I. The Third Lamp</p>
+
+
+    This one was not born to carry lamps. My mother sold silk on the long road from Elsweyr to the Imperial City, and I was the cub who kept falling asleep under the cart. One spring she haggled too long at the city gates, and I wandered off after a moth. I followed it all the way up the steps of the Moth Priests' tower. When my mother found me, an old priest had already put a lamp in my hands. My mother said the Cult could keep me if they fed me. She was joking. Mostly.
+
+
+    So I became the third lamp-bearer of the evening watch. The first lamp leads, the second lamp follows, and the third lamp is there in case the first two talk too much and forget where they are going. Humans need lamps to read. Khajiit only need them so that humans stop walking into us in the dark.
+
+
+    Velenne was a Moth Priest from the Nibenay, tall and quiet, with ink on her fingers and on her sleeves. She asked for me by name, which no one in the tower had ever done.
+
+
+    "You hold the lamp steady," she said, "and you do not read over my shoulder."
+
+
+    This was a lie. I read over her shoulder all the time. She knew. That is why she chose me.
+
+
+
+    <p align="center">II. The Sealed Scroll</p>
+
+
+    There was one scroll in the tower that no one read. It lay behind a door of iron and old prayers, and the elder priests walked past that door the way you walk past a sleeping bear. Velenne did not walk past. She stood. Some nights she stood there for an hour.
+
+
+    "Why is it sealed?" I asked.
+
+
+    "Because someone was afraid of it."
+
+
+    "Should we be afraid of it?"
+
+
+    "Little lamp," she said, "fear is only a door that has not been opened yet."
+
+
+    I thought this was very wise, until I learned that she had stolen the key.
+
+
+    On a cold night in Evening Star, when half the tower was away at the festival, she opened the door. I held the lamp. She read.
+
+
+
+    <p align="center">III. The Unlit Night</p>
+
+
+    Every Moth Priest goes blind in the end. The scrolls take a little light from your eyes each time you read, like a tax. Velenne paid all of hers in one night.
+
+
+    She read until the oil ran low and the city bells rang the hours we are supposed to sleep through. She did not scream. She only said, very calmly, "Sha'veni, I think you have let the lamp go out."
+
+
+    The lamp was burning. I was holding it right in front of her face.
+
+
+    I cried. Khajiit do not like to admit such things, so you will please forget that I wrote it.
+
+
+    Then the moths came. They came through the high windows, dozens and then hundreds, the pale ones from the gardens and the grey ones from the cellars, and they settled on her shoulders and her hands and her hair until she looked like a statue made of dust and wings. And she smiled.
+
+
+    "I can see you, little lamp," she said. "Through them. You have soot on your nose."
+
+
+    I did have soot on my nose.
+
+
+
+    <p align="center">IV. The Eye in the Dark</p>
+
+
+    In the days after, she told me what the scroll had said. That the stars are holes Magnus tore in the sky when he fled the making of the world, and that the light of Aetherius shines through them. That at the Last Dusk, when the world ends, those holes will open wide, and everyone who has become moth will rise into the light. Everyone else stays behind, in the dark.
+
+
+    "The moth does not fear the flame," she said. "It was made for it."
+
+
+    I asked if a Khajiit could become moth. She said anyone could. I asked if it hurt. She did not answer, which is also an answer.
+
+
+    But she was afraid of something else. Since that night she felt watched. Not by the elder priests; they only whispered. By something patient and very large, something that collects what others know the way a magpie collects rings. She said the ink on her pages sometimes moved when no one touched it. She said she dreamed of an eye that opened in the dark and did not blink.
+
+
+    "It wants what I read," she said. "It will not have it."
+
+
+    I asked how one hides from something that knows everything.
+
+
+    "You become very small," she said. "Like a moth by a lamp. No one counts the moths."
+
+
+
+    <p align="center">V. The Scattering</p>
+
+
+    The Cult did not burn her. They did something worse: they forgot her. Her name was cut from every record and scraped from the stone above her door. For a while they called her Velenne the Unlit. Then they stopped calling her anything.
+
+
+    Her followers left the tower one by one, never two on the same road, so that no single hunt could catch them all. Velenne went last. She did not take a lamp. She did not need one.
+
+
+    Before she left, she put her hand on my head, as if I were still a cub asleep under a silk cart.
+
+
+    "Keep the light," she said. "Someone will need to find their way."
+
+
+    So this one is writing. All night, by the third lamp. I will make copies and leave them where lamps still burn: in shrines, in libraries, in quiet groves where the moths gather. The Cult says Velenne never existed. A book is a very stubborn way of disagreeing.
+
+    [pagebreak]
+
+
+
+    If you are reading this, light a lamp. The moths will know.
+
+
+    <p align="center"><img src='img://Textures/MothPriest/Book/shaveni_moth.png' width='240' height='120'></p>
+
+
+
+    </font>
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+Value: 50
+Weight: 1
+InventoryArt: 0B7E3D:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''
