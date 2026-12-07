@@ -40,3 +40,9 @@ Not released yet.
   - New small quest `MPM_MQ_TalkCheck` (0x011, not start-game enabled) with one alias, `Talker`: the closest person in the loaded area with the condition `IsInDialogueWithPlayer` (the game's own; its script version is how the courier's `WICourierScript` waits for a talk to end).
   - Before the whisper, `MPM_MQ_PlayerAliasScript` starts that quest, looks whether `Talker` was filled, and stops it. If someone is talking with the player, it waits a quarter of a game hour (`RetryHours`) and looks again, as it does in a fight.
   - The player can't be asked: `GetDialogueTarget` and `IsInDialogueWithPlayer` on the player give nothing, and `Utility.IsInMenuMode` is false in a conversation (checked in the game).
+- Part A, piece A5 (7 Dec, plan t41), made in the Creation Kit: the courier brings Solvig's letter and sets stage 27.
+  - New book `MPM_MQ_SolvigLetter` (0x013), *A Letter from Morthal*, with the story's text (`books/solvig-letter.md`). It is a copy of a vanilla letter (`DB06MaroDadLetter`) for the note's look and sounds, with no script.
+  - New alias `SolvigLetter` (optional, filled by script) with our `MPM_MQ_SolvigLetterScript` and the game's own `defaultSetStageOnPlayerAcquire` (stage 27 when the player gets the letter, once stage 10 is done).
+  - Stage 10 makes the letter and waits 3 game days (`CourierDays`). Until then it lies beside the courier's chest in the courier's own holding cell. If stage 30 isn't set by then, it goes into the chest with the game's `WICourierScript.AddRefToContainer`, the way *Hearthfire*'s steward letters are sent, and the courier finds the player in the next town.
+  - Stage 30 (reaching Morthal) calls `CancelLetter`: a letter not sent yet is deleted, and one already with the courier is taken back (`RemoveRefFromContainer`, as Hearthfire does).
+  - The letter is made at stage 10, not when it is sent, because an empty alias gets no game-time events (tried in the game: nothing was ever sent).

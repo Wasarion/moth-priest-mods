@@ -21,6 +21,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 3
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_SolvigLetter
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 5
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_WhisperMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 4
@@ -115,6 +119,27 @@ VirtualMachineAdapter:
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 4
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 5
+    Scripts:
+    - Name: MPM_MQ_SolvigLetterScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SolvigLetter
+        Object: 000013:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WICourier
+        Object: 039F82:Skyrim.esm
+    - Name: defaultsetstageonplayeracquire
+      Properties:
+      - MutagenObjectType: ScriptIntProperty
+        Name: preReqStage
+        Data: 10
+      - MutagenObjectType: ScriptIntProperty
+        Name: StageToSet
+        Data: 27
 Name:
   TargetLanguage: English
   Value: The Last Dusk
@@ -213,7 +238,7 @@ Objectives:
     Value: Talk to Luna
   Targets:
   - {}
-NextAliasID: 5
+NextAliasID: 6
 Aliases:
 - Name: Luna
   Flags:
@@ -243,4 +268,9 @@ Aliases:
   CreateReferenceToObject:
     Object: 00003B:Skyrim.esm
     AliasID: 3
+  VoiceTypes: Null
+- ID: 5
+  Name: SolvigLetter
+  Flags:
+  - Optional
   VoiceTypes: Null
