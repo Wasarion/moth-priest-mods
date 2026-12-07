@@ -1,0 +1,35 @@
+FormKey: 018A53:Skyrim.esm
+EditorID: MorthalLocation
+Version2: 14
+PersistentActorReferencesAdded:
+- Actor: 000D64:Moth Priest - Main Quest.esp
+  Location: 00003C:Skyrim.esm
+  Grid: -10, 15
+UniqueActorReferencesAdded:
+- Actor: 000D63:Moth Priest - Main Quest.esp
+  Ref: 000D64:Moth Priest - Main Quest.esp
+  Location: 018A53:Skyrim.esm
+LocationRefTypeReferencesAdded:
+- LocationRefType: 00E684:Dawnguard.esm
+  Ref: 00E69D:Dawnguard.esm
+  Location: 00003C:Skyrim.esm
+  Grid: -10, 16
+Name:
+  TargetLanguage: English
+  Value: Morthal
+Keywords:
+- 013166:Skyrim.esm
+- 039793:Skyrim.esm
+- 01C4A2:Skyrim.esm
+- 02A455:Skyrim.esm
+- 02A456:Skyrim.esm
+- 0A6E84:Skyrim.esm
+- 0C4EC8:Skyrim.esm
+- 0CAF5B:Skyrim.esm
+- 079AEC:Skyrim.esm
+- 0CE267:Skyrim.esm
+- 0FDC31:Skyrim.esm
+ParentLocation: 01676E:Skyrim.esm
+WorldLocationMarkerRef: 01C1BA:Skyrim.esm
+WorldLocationRadius: 0
+Color: '#0001FFFF'

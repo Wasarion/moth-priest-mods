@@ -5,6 +5,8 @@ Type: main
 Start: when a stage is set, once
 When read: MPM_BookWhatTheLampSaw sets stage 10
 
+**Since 7 Dec 2026 this quest is edited in the Creation Kit.** Do not run `mpm dialogue build` on it: it would write over the CK's work (the book now has the game's `DefaultOnReadSetQuestStageNotAlias`; Luna's alias and the objectives were set in the CK). This file is kept as the draft the quest was started from.
+
 DRAFT (6 Dec 2026, plan step 11). The stages from docs/design/stages.md. The journal lines are
 placeholders until the story is written; only stages 30 and 40 are used by dialogue yet.
 

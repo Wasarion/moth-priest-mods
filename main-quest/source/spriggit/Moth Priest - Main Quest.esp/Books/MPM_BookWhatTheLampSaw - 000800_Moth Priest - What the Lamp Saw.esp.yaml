@@ -2,13 +2,13 @@ FormKey: 000800:Moth Priest - What the Lamp Saw.esp
 EditorID: MPM_BookWhatTheLampSaw
 VirtualMachineAdapter:
   Scripts:
-  - Name: MPM_MQ_Quest_SetStageOnRead
+  - Name: DefaultOnReadSetQuestStageNotAlias
     Properties:
     - MutagenObjectType: ScriptObjectProperty
-      Name: QuestToSet
+      Name: myQuest
       Object: 000D65:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptIntProperty
-      Name: StageToSet
+      Name: myStage
       Data: 10
 ObjectBounds:
   First: -6, -9, 0

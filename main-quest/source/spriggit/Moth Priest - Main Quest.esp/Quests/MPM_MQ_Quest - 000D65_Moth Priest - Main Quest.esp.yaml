@@ -3,6 +3,11 @@ EditorID: MPM_MQ_Quest
 VirtualMachineAdapter:
   Scripts:
   - Name: QF_MPM_MQ_Quest_00000D65
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Luna
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 0
   FileName: QF_MPM_MQ_Quest_00000D65
   Fragments:
   - Stage: 10
@@ -112,11 +117,15 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Find Luna
+  Targets:
+  - {}
 - Index: 40
   Flags: []
   DisplayText:
     TargetLanguage: English
     Value: Talk to Luna
+  Targets:
+  - {}
 NextAliasID: 1
 Aliases:
 - Name: Luna

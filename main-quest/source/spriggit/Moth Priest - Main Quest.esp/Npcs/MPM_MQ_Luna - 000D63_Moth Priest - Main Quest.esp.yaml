@@ -1,7 +1,6 @@
 FormKey: 000D63:Moth Priest - Main Quest.esp
 IsCompressed: True
 MajorRecordFlagsRaw: 262144
-VersionControl: 13702
 EditorID: MPM_MQ_Luna
 SkyrimMajorRecordFlags:
 - Compressed
@@ -18,12 +17,19 @@ Configuration:
     Level: 1
   SpeedMultiplier: 100
   DispositionBase: 35
+Factions:
+- Faction: 02816D:Skyrim.esm
+  Fluff: 0x000000
+- Faction: 02817D:Skyrim.esm
+  Fluff: 0x000000
 Voice: 013ADC:Skyrim.esm
 Race: 013746:Skyrim.esm
 AIData:
   Confidence: Average
   EnergyLevel: 50
   Responsibility: NoCrime
+Packages:
+- 0317C8:Skyrim.esm
 Class: 01326B:Skyrim.esm
 Name:
   TargetLanguage: English
@@ -113,6 +119,7 @@ Height: 1
 Weight: 50
 SoundLevel: Normal
 DefaultOutfit: 02D75D:Skyrim.esm
+CrimeFaction: 02816D:Skyrim.esm
 TextureLighting: '#00DDDDDD'
 MajorFlags:
 - 0x40000

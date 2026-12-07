@@ -11,6 +11,10 @@ ModHeader:
   MasterReferences:
   - Master: Skyrim.esm
     FileSize: 0
+  - Master: Update.esm
+    FileSize: 0
+  - Master: Dawnguard.esm
+    FileSize: 0
   - Master: Moth Priest - What the Lamp Saw.esp
     FileSize: 0
   INTV: 1
