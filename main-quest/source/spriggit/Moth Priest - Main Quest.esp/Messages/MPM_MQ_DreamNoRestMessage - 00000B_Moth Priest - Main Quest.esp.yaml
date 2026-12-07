@@ -1,0 +1,8 @@
+FormKey: 00000B:Moth Priest - Main Quest.esp
+VersionControl: 13703
+EditorID: MPM_MQ_DreamNoRestMessage
+Description:
+  TargetLanguage: English
+  Value: You slept, but you did not rest.
+INAM: 0x00000000
+DisplayTime: 2
