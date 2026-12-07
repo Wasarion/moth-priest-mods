@@ -13,7 +13,8 @@ and the world's voices, sounds and music are muted, so the player never wakes in
 the room: after a few seconds of dark the dream scene plays, Luna's lines, then Velenne's.
 The scene's end sets stage 22, and stage 22 brings the light and the sound
 back, takes the rested bonus away (the dream was no rest) and leaves a
-Duskwing Moth Wing with the player.}
+Duskwing Moth Wing with the player.
+A6, Morthal: entering Morthal after the book is read sets stage 30.}
 
 Scene Property MPM_MQ_DreamScene Auto
 {The dream: Luna's four lines, then Velenne's one, spoken by WhisperMarker.}
@@ -69,6 +70,9 @@ Float Property RetryHours = 0.25 Auto
 Quest Property MPM_MQ_TalkCheck Auto
 {A small quest whose one alias (Talker) finds whoever is talking with the player.}
 
+LocationAlias Property MorthalLoc Auto
+{The quest's alias for MorthalLocation.}
+
 ObjectReference moth
 
 
@@ -81,6 +85,7 @@ Function StartNightWait()
 	Else
 		RegisterForSingleUpdateGameTime(NightStarts - hour)
 	EndIf
+	CheckMorthal(GetActorReference().GetCurrentLocation())
 EndFunction
 
 
@@ -202,6 +207,27 @@ Function Silence(Bool quiet)
 		AudioCategoryVOCGeneral.UnMute()
 		AudioCategorySFXFadeDuringDialogue.UnMute()
 		AudioCategoryMUS.UnMute()
+	EndIf
+EndFunction
+
+
+; A6: reaching Morthal (the town, or any place inside it) after reading the book
+; sets stage 30, which ends Part A. Checked as BYOHHouseBuildingScript checks its
+; lumber mill: the location itself, or IsChild of it.
+Event OnLocationChange(Location akOldLoc, Location akNewLoc)
+	CheckMorthal(akNewLoc)
+EndEvent
+
+
+; Also called at stage 10 (from StartNightWait), for a book read in Morthal itself.
+Function CheckMorthal(Location here)
+	Quest q = GetOwningQuest()
+	If !here || !q.GetStageDone(10) || q.GetStageDone(30)
+		Return
+	EndIf
+	Location morthal = MorthalLoc.GetLocation()
+	If here == morthal || morthal.IsChild(here)
+		q.SetStage(30)
 	EndIf
 EndFunction
 

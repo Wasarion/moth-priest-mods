@@ -22,6 +22,9 @@ Float Property CourierDays = 3.0 Auto
 
 ; Stage 10 calls this.
 Function StartCourierWait()
+	If GetOwningQuest().GetStageDone(30)
+		Return    ; the book was read in Morthal: no letter needed
+	EndIf
 	If GetReference() == None
 		ForceRefTo((WICourier as WICourierScript).pCourierContainer.PlaceAtMe(MPM_MQ_SolvigLetter))
 	EndIf
