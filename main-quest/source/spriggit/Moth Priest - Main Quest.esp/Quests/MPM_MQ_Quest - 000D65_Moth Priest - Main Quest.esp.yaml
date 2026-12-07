@@ -8,6 +8,14 @@ VirtualMachineAdapter:
       Name: Alias_Luna
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_MorthalLoc
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_MorthalMarker
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 2
   FileName: QF_MPM_MQ_Quest_00000D65
   Fragments:
   - Stage: 10
@@ -18,6 +26,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_1
+  - Stage: 22
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_7
   - Stage: 25
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -53,25 +65,31 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: I have read a strange book about a blind order of Moth Priests. Perhaps I should look into it further.
+      Value: I read a little book about a blind priestess, a sealed scroll and a lamp that never went out. When I closed it, I could have sworn a pale moth was sitting on the cover. When I looked again, it was gone. I would like to know more about Velenne the Unlit and her followers.
 - Index: 20
   LogEntries:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: "A moth came to me in the night, and a voice: 'Who reads the Lamp?' I dreamed of a marsh, a mill, and moons in still water."
+      Value: 'A pale moth found me in the night and whispered a question: "Who reads the Lamp?" It knew about the book. Perhaps sleep will bring an answer.'
+- Index: 22
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: I dreamed of reeds and cold water, a mill saw that stops at dusk, and two moons in still black water. A girl's voice asked me to find her. Another voice, older, asked me to be her lamp. When I woke, a pale moth's wing lay beside me.
 - Index: 25
   LogEntries:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: Someone in Morthal has been asking about the blind heretics for years.
+      Value: A herb-woman from Morthal named Solvig has been asking scholars about Velenne's followers, "the blind heretics", for years. She may know more.
 - Index: 27
   LogEntries:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: A letter from a woman in Morthal, Solvig, asks me to come.
+      Value: A courier brought me a letter from Solvig, a herb-woman in Morthal. Her blind daughter knows that I read the book, and they ask me to come.
 - Index: 30
   LogEntries:
   - Flags: []
@@ -96,22 +114,26 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Learn more about the Dusk Wing
+    Value: Learn more about Velenne the Unlit and her followers
 - Index: 20
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Find the place from the dream
+    Value: Sleep
 - Index: 25
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Go to Morthal
-- Index: 27
+    Value: Speak to Solvig in Morthal
+  Targets:
+  - AliasID: 2
+- Index: 22
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Go to Morthal
+    Value: Find the place from the dream
+  Targets:
+  - AliasID: 2
 - Index: 30
   Flags: []
   DisplayText:
@@ -126,10 +148,22 @@ Objectives:
     Value: Talk to Luna
   Targets:
   - {}
-NextAliasID: 1
+NextAliasID: 3
 Aliases:
 - Name: Luna
   Flags:
   - Essential
   ForcedReference: 000D64:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 1
+  Type: Location
+  Name: MorthalLoc
+  Flags: []
+  SpecificLocation: 018A53:Skyrim.esm
+- ID: 2
+  Name: MorthalMarker
+  Flags: []
+  Location:
+    AliasID: 1
+    RefType: 10F63C:Skyrim.esm
   VoiceTypes: Null

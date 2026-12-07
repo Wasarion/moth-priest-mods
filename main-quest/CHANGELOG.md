@@ -13,3 +13,8 @@ Not released yet.
   - The book uses the game's own `DefaultOnReadSetQuestStageNotAlias` (stage 10) instead of our `MPM_MQ_Quest_SetStageOnRead`, which is removed.
   - The CK added Update.esm and Dawnguard.esm as masters, and a change to `MorthalLocation` that lists Luna as one of Morthal's people.
   - The plugin is in the repo as text (`source/spriggit/`), so every CK change shows in the PR.
+- Part A, piece A1 (7 Dec, plan t41), made in the Creation Kit: stages 10 to 27 follow the story.
+  - Journal entries for 10, 20, 22, 25 and 27 are the story's words. Stage 22 (the dream) is new.
+  - Objectives: 10 *Learn more about Velenne the Unlit and her followers*, 20 *Sleep*, 22 *Find the place from the dream*, 25 *Speak to Solvig in Morthal* (shown by stage 25 or 27; objective 27 is gone).
+  - Two new aliases, filled the vanilla way: `MorthalLoc` (MorthalLocation) and `MorthalMarker` (Morthal's map marker, found through the location). Objectives 22 and 25 point at the marker, and their stages put Morthal on the map.
+  - Stages 20, 22, 25 and 27 can come in any order and do nothing once stage 30 is set. Stage 30 completes what is done and hides *Sleep* if the player never dreamed.

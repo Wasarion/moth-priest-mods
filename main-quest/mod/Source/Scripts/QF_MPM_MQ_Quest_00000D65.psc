@@ -1,11 +1,29 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
-;NEXT FRAGMENT INDEX 7
+;NEXT FRAGMENT INDEX 9
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
 ;BEGIN ALIAS PROPERTY Luna
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_Luna Auto
 ;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MorthalMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MorthalMarker Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MorthalLoc
+;ALIAS PROPERTY TYPE LocationAlias
+LocationAlias Property Alias_MorthalLoc Auto
+;END ALIAS PROPERTY
+
+;BEGIN FRAGMENT Fragment_6
+Function Fragment_6()
+;BEGIN CODE
+CompleteAllObjectives()
+;END CODE
+EndFunction
+;END FRAGMENT
 
 ;BEGIN FRAGMENT Fragment_0
 Function Fragment_0()
@@ -18,6 +36,9 @@ EndFunction
 ;BEGIN FRAGMENT Fragment_1
 Function Fragment_1()
 ;BEGIN CODE
+If GetStageDone(30)
+  Return
+EndIf
 If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
@@ -29,16 +50,14 @@ EndFunction
 ;BEGIN FRAGMENT Fragment_3
 Function Fragment_3()
 ;BEGIN CODE
+If GetStageDone(30)
+  Return
+EndIf
 If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
-If IsObjectiveDisplayed(20)
-  SetObjectiveCompleted(20)
-EndIf
-If IsObjectiveDisplayed(25)
-  SetObjectiveCompleted(25)
-EndIf
-SetObjectiveDisplayed(27)
+SetObjectiveDisplayed(25)
+Alias_MorthalMarker.GetReference().AddToMap()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -49,24 +68,16 @@ Function Fragment_4()
 If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
-If IsObjectiveDisplayed(20)
-  SetObjectiveCompleted(20)
+If IsObjectiveDisplayed(20) && !IsObjectiveCompleted(20)
+  SetObjectiveDisplayed(20, False)
+EndIf
+If IsObjectiveDisplayed(22)
+  SetObjectiveCompleted(22)
 EndIf
 If IsObjectiveDisplayed(25)
   SetObjectiveCompleted(25)
 EndIf
-If IsObjectiveDisplayed(27)
-  SetObjectiveCompleted(27)
-EndIf
 SetObjectiveDisplayed(30)
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_6
-Function Fragment_6()
-;BEGIN CODE
-CompleteAllObjectives()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -74,13 +85,33 @@ EndFunction
 ;BEGIN FRAGMENT Fragment_2
 Function Fragment_2()
 ;BEGIN CODE
+If GetStageDone(30)
+
+  Return
+EndIf
+If IsObjectiveDisplayed(10)
+  SetObjectiveCompleted(10)
+EndIf
+SetObjectiveDisplayed(25)
+Alias_MorthalMarker.GetReference().AddToMap()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_7
+Function Fragment_7()
+;BEGIN CODE
+If GetStageDone(30)
+  Return
+EndIf
 If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
 If IsObjectiveDisplayed(20)
   SetObjectiveCompleted(20)
 EndIf
-SetObjectiveDisplayed(25)
+SetObjectiveDisplayed(22)
+Alias_MorthalMarker.GetReference().AddToMap()
 ;END CODE
 EndFunction
 ;END FRAGMENT
