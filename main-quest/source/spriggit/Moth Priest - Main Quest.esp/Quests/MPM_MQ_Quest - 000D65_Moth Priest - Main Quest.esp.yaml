@@ -70,8 +70,8 @@ VirtualMachineAdapter:
         Name: AudioCategorySFXFadeDuringDialogue
         Object: 000E9E:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
-        Name: AudioCategoryVOC
-        Object: 0876BB:Skyrim.esm
+        Name: AudioCategoryVOCGeneral
+        Object: 0876BD:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
         Name: FadeToBlackBackImod
         Object: 0F756F:Skyrim.esm
