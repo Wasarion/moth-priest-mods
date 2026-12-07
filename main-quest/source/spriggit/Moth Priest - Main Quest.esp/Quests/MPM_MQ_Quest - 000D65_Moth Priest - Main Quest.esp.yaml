@@ -67,14 +67,17 @@ VirtualMachineAdapter:
     - Name: MPM_MQ_PlayerAliasScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
+        Name: AudioCategorySFXFadeDuringDialogue
+        Object: 000E9E:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: AudioCategoryVOC
+        Object: 0876BB:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
         Name: FadeToBlackBackImod
         Object: 0F756F:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
         Name: FadeToBlackHoldImod
         Object: 0F756E:Skyrim.esm
-      - MutagenObjectType: ScriptObjectProperty
-        Name: FadeToBlackImod
-        Object: 0F756D:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
         Name: GameHour
         Object: 000038:Skyrim.esm
