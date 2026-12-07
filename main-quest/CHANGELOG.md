@@ -36,3 +36,7 @@ Not released yet.
   - They ask once the book is read (stage 10). Urag and Farengar stop once the player has reached Morthal (stage 30); Lami still answers after that, but only sets stage 25 before it.
   - Each answer's script sets stage 25 (*Speak to Solvig in Morthal*). A line may hold 150 characters, so longer lines are split over several responses.
   - The new records got 0x00C-0x010 through "Compact Active File Form IDs"; the header's next ID was set to 0xD72 again.
+- The whisper (A2) waits for the end of a conversation (7 Dec). It came in the middle of one with Farengar during the A4 test: a conversation takes no controls away, so the old checks didn't see it.
+  - New small quest `MPM_MQ_TalkCheck` (0x011, not start-game enabled) with one alias, `Talker`: the closest person in the loaded area with the condition `IsInDialogueWithPlayer` (the game's own; its script version is how the courier's `WICourierScript` waits for a talk to end).
+  - Before the whisper, `MPM_MQ_PlayerAliasScript` starts that quest, looks whether `Talker` was filled, and stops it. If someone is talking with the player, it waits a quarter of a game hour (`RetryHours`) and looks again, as it does in a fight.
+  - The player can't be asked: `GetDialogueTarget` and `IsInDialogueWithPlayer` on the player give nothing, and `Utility.IsInMenuMode` is false in a conversation (checked in the game).
