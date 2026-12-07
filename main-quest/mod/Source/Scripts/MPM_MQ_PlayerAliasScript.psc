@@ -10,7 +10,7 @@ A3, the dream: stage 20 waits for the next sleep (RegisterForSleep, as
 PlayerSleepQuestScript does). When the sleep starts the screen is held black
 (FadeToBlackHoldImod, as Miraak's vision does it in DLC2StandingStoneScript)
 and the world's voices, sounds and music are muted, so the player never wakes into
-the room: the dream scene plays in the dark, Luna's lines, then Velenne's.
+the room: after a few seconds of dark the dream scene plays, Luna's lines, then Velenne's.
 The scene's end sets stage 22, and stage 22 brings the light and the sound
 back and leaves a Duskwing Moth Wing with the player.}
 
@@ -50,6 +50,9 @@ Float Property NightStarts = 20.0 Auto
 
 Float Property NightEnds = 5.0 Auto
 {The hour the night ends.}
+
+Float Property DarkBeforeDream = 3.0 Auto
+{Seconds of dark silence after waking, before the dream's first line.}
 
 Float Property RetryHours = 0.25 Auto
 {Game hours to wait when the player is busy (fighting, or controls taken).}
@@ -158,6 +161,9 @@ Event OnSleepStop(Bool abInterrupted)
 	UnregisterForSleep()
 
 	Game.DisablePlayerControls()
+	; The game's own "rested" notice shows now. Let it pass: the player wakes
+	; into the dark and the quiet, unable to move, and then the whispers come.
+	Utility.Wait(DarkBeforeDream)
 	WhisperMarker.GetReference().MoveTo(GetActorReference(), 0.0, 0.0, 120.0)
 	MPM_MQ_DreamScene.Start()
 EndEvent
