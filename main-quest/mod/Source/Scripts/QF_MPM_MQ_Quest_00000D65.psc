@@ -1,5 +1,5 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
-;NEXT FRAGMENT INDEX 11
+;NEXT FRAGMENT INDEX 15
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
 ;BEGIN ALIAS PROPERTY Luna
@@ -7,24 +7,14 @@ Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 ReferenceAlias Property Alias_Luna Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Solvig
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Solvig Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY MorthalMarker
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MorthalMarker Auto
-;END ALIAS PROPERTY
-
 ;BEGIN ALIAS PROPERTY WhisperMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_WhisperMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY MorthalLoc
-;ALIAS PROPERTY TYPE LocationAlias
-LocationAlias Property Alias_MorthalLoc Auto
+;BEGIN ALIAS PROPERTY MorthalMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MorthalMarker Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY Player
@@ -40,6 +30,16 @@ ReferenceAlias Property Alias_SolvigLetter Auto
 ;BEGIN ALIAS PROPERTY MillMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_MillMarker Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Solvig
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Solvig Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MorthalLoc
+;ALIAS PROPERTY TYPE LocationAlias
+LocationAlias Property Alias_MorthalLoc Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN FRAGMENT Fragment_5
@@ -61,6 +61,14 @@ If IsObjectiveDisplayed(30)
   SetObjectiveCompleted(30)
 EndIf
 SetObjectiveDisplayed(40)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_11
+Function Fragment_11()
+;BEGIN CODE
+(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -158,17 +166,6 @@ SetObjectiveDisplayed(10)
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_9
-Function Fragment_9()
-;BEGIN CODE
-If IsObjectiveDisplayed(30)
-  SetObjectiveCompleted(30)
-EndIf
-SetObjectiveDisplayed(32)
-;END CODE
-EndFunction
-;END FRAGMENT
-
 ;BEGIN FRAGMENT Fragment_1
 Function Fragment_1()
 ;BEGIN CODE
@@ -181,6 +178,27 @@ If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
 SetObjectiveDisplayed(20)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_9
+Function Fragment_9()
+;BEGIN CODE
+If IsObjectiveDisplayed(30)
+  SetObjectiveCompleted(30)
+EndIf
+SetObjectiveDisplayed(32)
+
+(Alias_Luna as MPM_MQ_LunaAliasScript).StartDarkWait()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_13
+Function Fragment_13()
+;BEGIN CODE
+(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
 ;END CODE
 EndFunction
 ;END FRAGMENT
