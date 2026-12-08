@@ -49,11 +49,11 @@ MaxHeightData:
   - [1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 WaterHeight: 3.4028235E+38
 Regions:
-- 0D794F:Skyrim.esm
-- 08FE40:Skyrim.esm
-- 04B66E:Skyrim.esm
-- 0C5855:Skyrim.esm
 - 0C5859:Skyrim.esm
+- 0C5855:Skyrim.esm
+- 04B66E:Skyrim.esm
+- 08FE40:Skyrim.esm
+- 0D794F:Skyrim.esm
 Location: 018A53:Skyrim.esm
 Water: 001232:Update.esm
 Music: 01BA72:Skyrim.esm

@@ -1,0 +1,9 @@
+FormKey: 0000A4:Moth Priest - Main Quest.esp
+VersionControl: 13704
+EditorID: MPM_MQ_LunaMillSee
+Name:
+  TargetLanguage: English
+  Value: '"I can see you, little lamp."'
+Branch: 000097:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

@@ -1,0 +1,9 @@
+FormKey: 00009E:Moth Priest - Main Quest.esp
+VersionControl: 13704
+EditorID: MPM_MQ_LunaMillWant
+Name:
+  TargetLanguage: English
+  Value: What do you want from me?
+Branch: 000097:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

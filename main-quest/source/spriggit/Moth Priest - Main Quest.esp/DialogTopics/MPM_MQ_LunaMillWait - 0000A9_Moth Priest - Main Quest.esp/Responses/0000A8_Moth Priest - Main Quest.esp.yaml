@@ -1,0 +1,41 @@
+FormKey: 0000A8:Moth Priest - Main Quest.esp
+VersionControl: 13704
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__050000A8
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__050000A8
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__050000A8
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - Goodbye
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: She wants to talk to you. Don't move. They don't like it when people move.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000D63:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetStageConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+  ComparisonValue: 32

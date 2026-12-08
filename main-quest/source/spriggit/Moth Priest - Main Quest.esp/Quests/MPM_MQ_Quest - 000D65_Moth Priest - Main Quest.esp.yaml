@@ -62,6 +62,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_4
+  - Stage: 32
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_9
   - Stage: 40
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -216,6 +220,12 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: This is Morthal, where Solvig lives. They say the blind girl, Luna, waits at the mill every evening, where her father used to work.
+- Index: 32
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Luna was waiting at the lumber mill, as she said she would be. She knew the book, and she asked me what Velenne said in it. Now she wants me to sit with her and wait until dark: someone wants to talk to me.'
 - Index: 40
   LogEntries:
   - Flags: []
@@ -230,6 +240,13 @@ Stages:
   - Flags:
     - CompleteQuest
 Objectives:
+- Index: 32
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Wait with Luna until dark
+  Targets:
+  - {}
 - Index: 10
   Flags: []
   DisplayText:
@@ -274,6 +291,8 @@ Aliases:
   Flags:
   - Essential
   ForcedReference: 000D64:Moth Priest - Main Quest.esp
+  PackageData:
+  - 0000AA:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 1
   Type: Location
