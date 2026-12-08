@@ -1,0 +1,62 @@
+FormKey: 0000B6:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__050000B6
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__050000B6
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__050000B6
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: 0000B5:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I wrote it down. I didn't say I agreed with it.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 38
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 39
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000091:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 35
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetStageConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+  ComparisonValue: 40
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetItemCountConditionData
+    RunOnType: Reference
+    Reference: 000014:Skyrim.esm
+    ItemOrList: 0000B3:Moth Priest - Main Quest.esp
+  ComparisonValue: 1

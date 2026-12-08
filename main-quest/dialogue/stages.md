@@ -20,6 +20,9 @@ placeholders until the story is written; only stages 30 and 40 are used by dialo
 | 30 | The player reaches Morthal | In Morthal I heard of a blind girl who walks by the mill at night. | Find Luna | |
 | 32 | Luna talks with the player at the mill at dusk (plan t42, piece B4) | Luna was waiting at the lumber mill, as she said she would be. She knew the book, and she asked me what Velenne said in it. Now she wants me to sit with her and wait until dark: someone wants to talk to me. | Wait with Luna until dark | |
 | 35 | At dark the moths cover Luna and Velenne speaks through her (plan t42, piece B5). Luna's last line sets this stage. It shows objective 35 *Ask Dexion Evicus about the Scroll of the Last Dusk* if the Dawnguard quest *Prophet* is done (either side), or else 36 *Ask Aurelian Sevo at the Ancestor Glade* (the stage's script picks; no objective column here, so no test is made per objective) | The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before "the eye in the dark" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Dexion Evicus (or: Aurelian Sevo, a Moth Priest of the Cult camped at the Ancestor Glade) may know where it is. | | |
+| 37 | Quiet (plan t42, piece B6): Solvig's supper line gave the player a Venison Stew and *A Letter for the Moth Priest* (set by `MPM_MQ_SolvigAliasScript.GiveSupper`) | | | |
+| 38 | Quiet (B6): with the letter, Luna said "Mother wrote down what I said. Give it to him." | | | |
+| 39 | Quiet (B6): Solvig answered "I wrote it down. I didn't say I agreed with it." | | | |
 | 40 | The player meets Luna and gives her the book | I gave the book to Luna. She says she has dreamed it every night since the marsh. | Talk to Luna | |
 | 50 | Luna explains the Scroll of the Last Dusk | | | |
 | 200 | Quest complete | | | complete |

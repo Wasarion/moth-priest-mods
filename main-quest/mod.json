@@ -138,5 +138,31 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [32]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [36]}, "expect": {"returned": false}}
+   ]},
+  {"name": "Supper at Solvig's: the stew and Luna's letter (B6)",
+   "note": "after stage 35 Solvig's greeting gives the player a Venison Stew and A Letter for the Moth Priest: its end fragment calls GiveSupper on her alias script, which sets the quiet stage 37, so the greeting isn't said again. With the letter, Luna says her line (sets 38), at the mill in the evening (her house by day is private), then Solvig her dry answer (sets 39), by day the next day. The wait steps let the end fragments run after each line",
+   "steps": [
+    {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
+    {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
+    {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 30", "capture": true}},
+    {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 32", "capture": true}},
+    {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 35", "capture": true}},
+    {"time": "12:00"},
+    {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "0x14"}, "args": [{"form": "MPM_MQ_LunaLetter"}]}, "expect": {"returned": 0}},
+    {"greet": "MPM_MQ_SolvigRef", "says": "Eat. Whatever she told you"},
+    {"tool": "wait", "args": {"ms": 5000}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "0x14"}, "args": [{"form": "MPM_MQ_LunaLetter"}]}, "expect": {"returned": 1}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "0x14"}, "args": [{"form": "0x0F431D"}]}, "expect": {"returned": ">=1"}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [37]}, "expect": {"returned": true}},
+    {"greet": "MPM_MQ_SolvigRef", "says": "Eat. Whatever she told you", "said": false},
+    {"time": "19:00"},
+    {"greet": "MPM_MQ_LunaRef", "says": "Mother wrote down what I said."},
+    {"tool": "wait", "args": {"ms": 5000}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [38]}, "expect": {"returned": true}},
+    {"time": "12:00"},
+    {"greet": "MPM_MQ_SolvigRef", "says": "I wrote it down. I didn't say I agreed with it."},
+    {"tool": "wait", "args": {"ms": 5000}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [39]}, "expect": {"returned": true}},
+    {"greet": "MPM_MQ_SolvigRef", "says": "I wrote it down.", "said": false}
    ]}
  ]}
