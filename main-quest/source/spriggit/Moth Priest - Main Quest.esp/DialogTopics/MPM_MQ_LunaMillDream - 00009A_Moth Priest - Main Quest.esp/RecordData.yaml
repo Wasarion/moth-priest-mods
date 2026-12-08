@@ -1,0 +1,9 @@
+FormKey: 00009A:Moth Priest - Main Quest.esp
+VersionControl: 13704
+EditorID: MPM_MQ_LunaMillDream
+Name:
+  TargetLanguage: English
+  Value: You're the girl from my dream.
+Branch: 000097:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

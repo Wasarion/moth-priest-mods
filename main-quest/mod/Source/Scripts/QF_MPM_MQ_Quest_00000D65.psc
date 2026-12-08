@@ -1,30 +1,10 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
-;NEXT FRAGMENT INDEX 9
+;NEXT FRAGMENT INDEX 11
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
-
-;BEGIN ALIAS PROPERTY MorthalMarker
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MorthalMarker Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY MorthalLoc
-;ALIAS PROPERTY TYPE LocationAlias
-LocationAlias Property Alias_MorthalLoc Auto
-;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY Luna
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_Luna Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY MillMarker
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MillMarker Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY SolvigLetter
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_SolvigLetter Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY Solvig
@@ -32,14 +12,34 @@ ReferenceAlias Property Alias_SolvigLetter Auto
 ReferenceAlias Property Alias_Solvig Auto
 ;END ALIAS PROPERTY
 
+;BEGIN ALIAS PROPERTY MorthalMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MorthalMarker Auto
+;END ALIAS PROPERTY
+
 ;BEGIN ALIAS PROPERTY WhisperMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_WhisperMarker Auto
 ;END ALIAS PROPERTY
 
+;BEGIN ALIAS PROPERTY MorthalLoc
+;ALIAS PROPERTY TYPE LocationAlias
+LocationAlias Property Alias_MorthalLoc Auto
+;END ALIAS PROPERTY
+
 ;BEGIN ALIAS PROPERTY Player
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_Player Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY SolvigLetter
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_SolvigLetter Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MillMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MillMarker Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN FRAGMENT Fragment_5
@@ -96,6 +96,34 @@ Alias_MorthalMarker.GetReference().AddToMap()
 EndFunction
 ;END FRAGMENT
 
+;BEGIN FRAGMENT Fragment_7
+Function Fragment_7()
+;BEGIN CODE
+(Alias_Player as MPM_MQ_PlayerAliasScript).WakeFromDream()
+
+If GetStageDone(30)
+  Return
+EndIf
+If IsObjectiveDisplayed(10)
+  SetObjectiveCompleted(10)
+EndIf
+If IsObjectiveDisplayed(20)
+  SetObjectiveCompleted(20)
+EndIf
+SetObjectiveDisplayed(22)
+Alias_MorthalMarker.GetReference().AddToMap()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_6
+Function Fragment_6()
+;BEGIN CODE
+CompleteAllObjectives()
+;END CODE
+EndFunction
+;END FRAGMENT
+
 ;BEGIN FRAGMENT Fragment_4
 Function Fragment_4()
 ;BEGIN CODE
@@ -130,6 +158,17 @@ SetObjectiveDisplayed(10)
 EndFunction
 ;END FRAGMENT
 
+;BEGIN FRAGMENT Fragment_9
+Function Fragment_9()
+;BEGIN CODE
+If IsObjectiveDisplayed(30)
+  SetObjectiveCompleted(30)
+EndIf
+SetObjectiveDisplayed(32)
+;END CODE
+EndFunction
+;END FRAGMENT
+
 ;BEGIN FRAGMENT Fragment_1
 Function Fragment_1()
 ;BEGIN CODE
@@ -142,34 +181,6 @@ If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
 SetObjectiveDisplayed(20)
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_6
-Function Fragment_6()
-;BEGIN CODE
-CompleteAllObjectives()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_7
-Function Fragment_7()
-;BEGIN CODE
-(Alias_Player as MPM_MQ_PlayerAliasScript).WakeFromDream()
-
-If GetStageDone(30)
-  Return
-EndIf
-If IsObjectiveDisplayed(10)
-  SetObjectiveCompleted(10)
-EndIf
-If IsObjectiveDisplayed(20)
-  SetObjectiveCompleted(20)
-EndIf
-SetObjectiveDisplayed(22)
-Alias_MorthalMarker.GetReference().AddToMap()
 ;END CODE
 EndFunction
 ;END FRAGMENT

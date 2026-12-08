@@ -1,0 +1,9 @@
+FormKey: 0000A2:Moth Priest - Main Quest.esp
+VersionControl: 13704
+EditorID: MPM_MQ_LunaMillLamp
+Name:
+  TargetLanguage: English
+  Value: "\"Sha'veni, I think you have let the lamp go out.\""
+Branch: 000097:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

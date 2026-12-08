@@ -1,0 +1,33 @@
+FormKey: 0000A0:Moth Priest - Main Quest.esp
+VersionControl: 13704
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0000A2:Moth Priest - Main Quest.esp
+- 0000A4:Moth Priest - Main Quest.esp
+- 0000A6:Moth Priest - Main Quest.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Mother says I should ask you to supper first. I'd rather ask you something. The book. When the lamp was still burning, what did Velenne say?
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000D63:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetStageConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+  ComparisonValue: 32
