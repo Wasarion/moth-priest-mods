@@ -1,0 +1,63 @@
+FormKey: 0000AC:Moth Priest - Main Quest.esp
+VersionControl: 13704
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060000AC
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060000AC
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060000AC
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - ForceSubtitle
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Reader. You held the lamp steady long enough to read it. Good.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: There is a scroll I read once, and should not have. It did not stay where it was put.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Something patient has turned its eye to this land. It wants what I read. It must not have it.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 4
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Find the Scroll of the Last Dusk before the eye does. I was never in this land; I do not know its roads. The girl cannot see them. You can.
+  ScriptNotes: ''
+  Edits: ''
+Speaker: 000005:Moth Priest - Main Quest.esp

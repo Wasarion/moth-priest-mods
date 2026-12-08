@@ -1,0 +1,49 @@
+FormKey: 0000B2:Moth Priest - Main Quest.esp
+VersionControl: 13704
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060000B2
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060000B2
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060000B2
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: 0000B0:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: The Cult sent a Moth Priest to the Ancestor Glade. Aurelian Sevo. The moths have watched him for weeks. He reads a lot and sleeps badly.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: If anyone knows where a lost Elder Scroll is, it's him.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Mother says never trust the Cult. Mother says a lot of things.
+  ScriptNotes: ''
+  Edits: ''

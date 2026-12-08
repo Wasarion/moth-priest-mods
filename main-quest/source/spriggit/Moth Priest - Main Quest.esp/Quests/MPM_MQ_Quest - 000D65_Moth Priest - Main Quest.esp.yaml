@@ -66,6 +66,15 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_9
+  - Stage: 35
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_11
+  - Stage: 35
+    StageIndex: 1
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_13
   - Stage: 40
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -75,6 +84,36 @@ VirtualMachineAdapter:
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_6
   Aliases:
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 0
+    Scripts:
+    - Name: MPM_MQ_LunaAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: DLC1VQ03Hunter
+        Object: 0098CB:Dawnguard.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: DLC1VQ03Vampire
+        Object: 004C3D:Dawnguard.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: GameHour
+        Object: 000038:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MillMarker
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 6
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_CritterMothDuskwing
+        Object: 000802:Moth Priest - Duskwing Moth.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_DuskScene
+        Object: 0000AB:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WhisperMarker
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 4
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -226,6 +265,29 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: 'Luna was waiting at the lumber mill, as she said she would be. She knew the book, and she asked me what Velenne said in it. Now she wants me to sit with her and wait until dark: someone wants to talk to me.'
+- Index: 35
+  LogEntries:
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetQuestCompletedConditionData
+        Quest: 0098CB:Dawnguard.esm
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetQuestCompletedConditionData
+        Quest: 004C3D:Dawnguard.esm
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: "The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before \"the eye in the dark\" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Dexion Evicus, a Moth Priest of the Cult, may know where it is."
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before \"the eye in the dark\" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Aurelian Sevo, a Moth Priest of the Cult camped at the Ancestor Glade, may know where it is."
 - Index: 40
   LogEntries:
   - Flags: []
@@ -240,13 +302,6 @@ Stages:
   - Flags:
     - CompleteQuest
 Objectives:
-- Index: 32
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Wait with Luna until dark
-  Targets:
-  - {}
 - Index: 10
   Flags: []
   DisplayText:
@@ -278,6 +333,23 @@ Objectives:
     Value: Meet Luna at the lumber mill at dusk
   Targets:
   - AliasID: 6
+- Index: 32
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Wait with Luna until dark
+  Targets:
+  - {}
+- Index: 35
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask Dexion Evicus about the Scroll of the Last Dusk
+- Index: 36
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask Aurelian Sevo at the Ancestor Glade
 - Index: 40
   Flags: []
   DisplayText:

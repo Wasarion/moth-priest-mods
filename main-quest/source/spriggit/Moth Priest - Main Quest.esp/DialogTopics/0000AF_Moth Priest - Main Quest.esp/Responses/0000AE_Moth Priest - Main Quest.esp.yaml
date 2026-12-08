@@ -1,0 +1,28 @@
+FormKey: 0000AE:Moth Priest - Main Quest.esp
+VersionControl: 13704
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: She's gone. She always leaves before I can ask anything.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: She calls us the Dusk Wing. Her, and the ones who came after. And me, she says. Nine years I thought I was the only one.
+  ScriptNotes: ''
+  Edits: ''

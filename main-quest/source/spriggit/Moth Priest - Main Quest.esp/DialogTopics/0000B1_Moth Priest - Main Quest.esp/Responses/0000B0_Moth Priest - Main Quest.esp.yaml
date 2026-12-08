@@ -1,0 +1,51 @@
+FormKey: 0000B0:Moth Priest - Main Quest.esp
+VersionControl: 13704
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060000B0
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060000B0
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060000B0
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: There's a Moth Priest of the Cult in Skyrim. Dexion Evicus. If anyone knows where a lost Elder Scroll is, it's him.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Mother says never trust the Cult. Mother says a lot of things.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Flags:
+  - OR
+  Data:
+    MutagenObjectType: GetQuestCompletedConditionData
+    Quest: 0098CB:Dawnguard.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetQuestCompletedConditionData
+    Quest: 004C3D:Dawnguard.esm
+  ComparisonValue: 1
