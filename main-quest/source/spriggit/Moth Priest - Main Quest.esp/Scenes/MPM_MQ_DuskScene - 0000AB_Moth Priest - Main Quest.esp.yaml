@@ -57,6 +57,14 @@ Actions:
   LoopingMin: 1
   Emotion: Neutral
   EmotionValue: 0
+- Type: Package
+  Name: Luna stands still
+  ActorID: 0
+  Index: 4
+  StartPhase: 0
+  EndPhase: 2
+  Packages:
+  - 0000B7:Moth Priest - Main Quest.esp
 Quest: 000D65:Moth Priest - Main Quest.esp
-LastActionIndex: 3
+LastActionIndex: 4
 VNAM: 0x03000000030000000300000003000000
