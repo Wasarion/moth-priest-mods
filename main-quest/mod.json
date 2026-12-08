@@ -27,5 +27,15 @@
     {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
     {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 30", "capture": true}},
     {"greet": "MPM_MQ_SolvigRef", "says": "You came."}
+   ]},
+  {"name": "Luna's evening at the mill, and home to bed (B3)",
+   "note": "her own packages: the mill 18:00-24:00 (MPM_MQ_LunaMillEvening18x6), then sleep at home (22x7), by day the house (sandbox 512)",
+   "steps": [
+    {"time": "16:00"},
+    {"tool": "console", "args": {"command": "player.moveto MPM_MQ_MillMarker", "capture": true}},
+    {"time": "19:00"},
+    {"where": "MPM_MQ_LunaRef", "cell": "MorthalExterior05", "near": "MPM_MQ_MillMarker", "within": 600, "sitting": true, "wait": 90},
+    {"time": "1:00"},
+    {"where": "MPM_MQ_LunaRef", "cell": "MPM_MQ_SolvigHouse", "wait": 120}
    ]}
  ]}

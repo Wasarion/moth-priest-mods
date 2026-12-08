@@ -3,12 +3,12 @@ EditorID: MorthalLocation
 Version2: 14
 PersistentActorReferencesAdded:
 - Actor: 000D64:Moth Priest - Main Quest.esp
-  Location: 00003C:Skyrim.esm
-  Grid: -10, 15
+  Location: 000019:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
 UniqueActorReferencesAdded:
 - Actor: 000D63:Moth Priest - Main Quest.esp
   Ref: 000D64:Moth Priest - Main Quest.esp
-  Location: 018A53:Skyrim.esm
+  Location: 000090:Moth Priest - Main Quest.esp
 LocationRefTypeReferencesAdded:
 - LocationRefType: 00E684:Dawnguard.esm
   Ref: 00E69D:Dawnguard.esm

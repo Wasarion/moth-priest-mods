@@ -18,6 +18,8 @@ Configuration:
   SpeedMultiplier: 100
   DispositionBase: 35
 Factions:
+- Faction: 000018:Moth Priest - Main Quest.esp
+  Fluff: 0x000000
 - Faction: 02816D:Skyrim.esm
   Fluff: 0x000000
 - Faction: 02817D:Skyrim.esm
@@ -29,7 +31,9 @@ AIData:
   EnergyLevel: 50
   Responsibility: NoCrime
 Packages:
-- 0317C8:Skyrim.esm
+- 000017:Moth Priest - Main Quest.esp
+- 01CB15:Skyrim.esm
+- 01B217:Skyrim.esm
 Class: 01326B:Skyrim.esm
 Name:
   TargetLanguage: English
