@@ -1,5 +1,4 @@
 FormKey: 0000AB:Moth Priest - Main Quest.esp
-VersionControl: 13704
 EditorID: MPM_MQ_DuskScene
 Flags: []
 Phases:
@@ -58,7 +57,6 @@ Actions:
   LoopingMin: 1
   Emotion: Neutral
   EmotionValue: 0
-Unused2: {}
 Quest: 000D65:Moth Priest - Main Quest.esp
 LastActionIndex: 3
 VNAM: 0x03000000030000000300000003000000

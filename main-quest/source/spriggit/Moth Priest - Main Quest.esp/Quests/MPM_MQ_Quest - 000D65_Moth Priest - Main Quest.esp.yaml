@@ -195,6 +195,19 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptIntProperty
         Name: StageToSet
         Data: 27
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 7
+    Scripts:
+    - Name: MPM_MQ_SolvigAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: FoodVenisonStew
+        Object: 0F431D:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LunaLetter
+        Object: 0000B3:Moth Priest - Main Quest.esp
 Name:
   TargetLanguage: English
   Value: The Last Dusk
@@ -288,6 +301,9 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: "The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before \"the eye in the dark\" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Aurelian Sevo, a Moth Priest of the Cult camped at the Ancestor Glade, may know where it is."
+- Index: 37
+- Index: 38
+- Index: 39
 - Index: 40
   LogEntries:
   - Flags: []
