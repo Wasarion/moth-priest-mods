@@ -1,0 +1,9 @@
+FormKey: 0000EC:Moth Priest - Main Quest.esp
+VersionControl: 13705
+EditorID: MPM_MQ_UlpiusFast
+Name:
+  TargetLanguage: English
+  Value: How did you get here so fast?
+Branch: 0000DE:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

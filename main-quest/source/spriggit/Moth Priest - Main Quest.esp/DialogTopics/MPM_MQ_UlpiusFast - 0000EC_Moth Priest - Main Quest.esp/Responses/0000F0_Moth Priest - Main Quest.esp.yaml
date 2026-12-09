@@ -1,0 +1,39 @@
+FormKey: 0000F0:Moth Priest - Main Quest.esp
+VersionControl: 13705
+Flags: {}
+Topic: 0000EB:Moth Priest - Main Quest.esp
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0000EB:Moth Priest - Main Quest.esp
+- 0000ED:Moth Priest - Main Quest.esp
+- 0000EE:Moth Priest - Main Quest.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I carry the Cult's letters in Skyrim. I read them, too. Someone has to.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000D9:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 53
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 54

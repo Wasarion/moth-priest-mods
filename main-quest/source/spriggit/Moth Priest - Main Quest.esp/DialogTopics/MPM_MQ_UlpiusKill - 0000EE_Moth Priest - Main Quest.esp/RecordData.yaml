@@ -1,0 +1,9 @@
+FormKey: 0000EE:Moth Priest - Main Quest.esp
+VersionControl: 13705
+EditorID: MPM_MQ_UlpiusKill
+Name:
+  TargetLanguage: English
+  Value: No. You don't walk away from this.
+Branch: 0000DE:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

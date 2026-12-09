@@ -1,5 +1,15 @@
 FormKey: 0000D7:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_CultWrit
+VirtualMachineAdapter:
+  Scripts:
+  - Name: DefaultOnReadSetQuestStageNotAlias
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: myQuest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptIntProperty
+      Name: myStage
+      Data: 55
 Name:
   TargetLanguage: English
   Value: Writ of the Elder Priests

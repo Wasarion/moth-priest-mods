@@ -1,0 +1,71 @@
+FormKey: 0000F5:Moth Priest - Main Quest.esp
+VersionControl: 13705
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__050000F5
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__050000F5
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__050000F5
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - InvisibleContinue
+Topic: 0000EA:Moth Priest - Main Quest.esp
+PreviousDialog: 0000F4:Moth Priest - Main Quest.esp
+FavorLevel: None
+LinkTo:
+- 0000EA:Moth Priest - Main Quest.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Enough! Enough. I yield.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: You don't know what she is. The unlit woman's words are a sickness.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: They travel by moth. Every blind child who hears them is another wound.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000D9:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 53
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 54
