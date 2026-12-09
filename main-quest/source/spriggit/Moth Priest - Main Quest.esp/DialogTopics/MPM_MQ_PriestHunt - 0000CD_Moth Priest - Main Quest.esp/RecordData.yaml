@@ -1,0 +1,9 @@
+FormKey: 0000CD:Moth Priest - Main Quest.esp
+VersionControl: 13705
+EditorID: MPM_MQ_PriestHunt
+Name:
+  TargetLanguage: English
+  Value: Something is hunting that Scroll.
+Branch: 0000CA:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

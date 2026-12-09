@@ -1,0 +1,9 @@
+FormKey: 0000CC:Moth Priest - Main Quest.esp
+VersionControl: 13705
+EditorID: MPM_MQ_PriestVoices
+Name:
+  TargetLanguage: English
+  Value: Luna hears her voice.
+Branch: 0000CA:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST
