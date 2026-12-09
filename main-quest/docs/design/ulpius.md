@@ -1,0 +1,69 @@
+# C5: Brother Ulpius and the hired swords
+
+Build sheet, 9 Dec 2026 (plan t44, piece C5). Who he is comes from the story (`kb/characters/ulpius-cato.md` in dusk-wing-writer). He is an Imperial zealot in grey lay robes with a mace, a lay brother of the Cult who carries its letters and reads them. After the Moth Priest's report he comes to Luna's house with three hired swords and the Cult's writ. The writ's text is the story's own (`books/cult-writ.md`).
+
+This piece only makes them and has them wait at Solvig's door from stage 40 on. The fight (stage 50) is C6, and his yield and the writ's stage (53, 55) are C7.
+
+## The vanilla way: created at a marker, enabled by a stage
+
+Ambushers are not placed by hand in Morthal. The quest **creates** them at a marker, *Initially Disabled*, and stage 40 enables them. This is the pattern from the CK knowledge base, file 8, The Tools of Kagrenac. They exist from the quest's start, unseen. They appear at stage 40 whether or not the sealed letter is read, as the story wants: the ambush comes either way.
+
+Only one reference is new in Morthal's cell: the marker.
+
+| Reference | Base | Where |
+|---|---|---|
+| `MPM_MQ_AmbushMarker` | `XMarkerHeading` | at the foot of Solvig's porch steps, in front of `MPM_MQ_SolvigHouseDoorOut`: (−40499, 72050, −13600), facing the door; persistent (an alias's Specific Reference) |
+
+## The records
+
+**`MPM_MQ_Ulpius`** (NPC):
+
+| Field | Value | Why |
+|---|---|---|
+| Name | Brother Ulpius | what the player sees before he gives his name. The journal uses his full name from stage 53 |
+| Race | ImperialRace, male | the story |
+| Voice type | MaleCommoner | t44 question 3 |
+| Outfit | `MPM_MQ_UlpiusOutfit`: `ClothesMonkRobesColorGrey` and `ClothesMonkBoots`; an `IronMace` in his inventory | the story; vanilla first |
+| Class, level | `CombatWarrior1H`, level scaled to the player | he fights until he yields (C7) |
+| Flags | Unique, Protected | he yields in C7; Protected (kept from the copy of Aurelian) means only the player can kill him |
+| AI Data | Unaggressive, Brave; Helps Allies | he waits at the door until C6 starts the fight |
+| Faction | `MPM_MQ_CultAmbushFaction`, on the record | as vanilla's hired thugs (WIThug) have theirs |
+| Face | made in the CK from Aurelian's copy: black hair (HairMaleRedguard1), clean-shaven, grey eyes | CK only. **FaceGen not exported yet**: Ctrl+F4 wrote nothing (the C2 trouble), so in the game his face is dark. To do with the other FaceGen fixes |
+
+**`MPM_MQ_CultSword`** (NPC, *Hired Sword*): made as vanilla's hired thug `WIThug` is, through **Template Data** on `LvlBanditBoss`. It inherits Traits, Stats, Inventory, Spells, Script, the default package list, Attack Data and Keywords, so the swords look different and scale with the player. It doesn't inherit Factions or AI Data: those are ours, `MPM_MQ_CultAmbushFaction` on the record and Unaggressive, Brave, Helps Allies, so they are calm until stage 50.
+
+**`MPM_MQ_CultAmbushFaction`**: Ulpius and the swords, allies of each other (a relation to itself, as WIThugFaction has). Neutral to the player for now. C6 turns them on the player.
+
+**`MPM_MQ_AmbushWait`** (package): a copy of `MPM_MQ_AurelianSandboxCamp`: Sandbox near the editor location (for a created reference: where it was made, the marker), radius 300. No sleeping, eating, sitting or furniture: they stand about the door.
+
+**`MPM_MQ_CultWrit`** (Book, *Writ of the Elder Priests*): a copy of `MPM_MQ_LunaLetter` (renamed alone and saved first), without its script. The text is from `books/cult-writ.md`, with its page break and the handwritten last lines. Reading it sets stage 55 in C7, not here.
+
+## The quest's aliases (MPM_MQ_Quest)
+
+In this order, because an alias created *in* or *at* another must come after it:
+
+| Alias | Fill | Flags | On the alias |
+|---|---|---|---|
+| `AmbushMarker` | Specific Reference `MPM_MQ_AmbushMarker` | | |
+| `Ulpius` | Create Reference to Object `MPM_MQ_Ulpius`, **At** `AmbushMarker` | Initially Disabled | package `MPM_MQ_AmbushWait` |
+| `CultSword1`, `CultSword2`, `CultSword3` | Create Reference to Object `MPM_MQ_CultSword`, At `AmbushMarker` | Initially Disabled | the same package |
+| `CultWrit` | Create Reference to Object `MPM_MQ_CultWrit`, **In** `Ulpius` | Quest Object | |
+
+Stage 40's fragment (after `Refused()`) enables the four:
+
+```papyrus
+Alias_Ulpius.GetReference().Enable()
+Alias_CultSword1.GetReference().Enable()
+Alias_CultSword2.GetReference().Enable()
+Alias_CultSword3.GetReference().Enable()
+```
+
+## Test (mod.json)
+
+"Brother Ulpius and his hired swords wait at Solvig's door after stage 40, not before (C5)", from `MPM_C-Glade`, the quest run again to stage 35:
+- before stage 40, Ulpius is disabled;
+- `setstage 40`: he is enabled, the writ is in his pack, he stands about 200 units from the marker, not hostile, and five actors are at the door (the player, Ulpius and the three swords). A screenshot shows them.
+
+Created references get the game's own IDs (FF...). Ulpius kept FF000B49 in every run; the swords' IDs changed, so the test counts them instead, and DevBench lists disabled actors too, so the count only says they are there after stage 40. The swords' enabling was checked by hand on 9 Dec (`IsDisabled` false after stage 40). A kit step that finds a quest alias's reference would let the test check them by name.
+
+Not in this piece: the fight (C6), Luna staying home from stage 40 (C6), his yield, the talk and the writ's stage 55 (C7), his FaceGen.
