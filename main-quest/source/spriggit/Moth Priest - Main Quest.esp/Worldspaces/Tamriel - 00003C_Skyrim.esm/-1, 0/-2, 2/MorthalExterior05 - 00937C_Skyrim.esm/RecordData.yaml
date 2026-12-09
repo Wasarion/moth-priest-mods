@@ -48,11 +48,11 @@ MaxHeightData:
   - [0, 0, 1, 2, 2, 2, 2, 1, 1, 1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 4, 4, 4, 5, 5, 19, 5, 5, 5, 26, 26, 5]
 WaterHeight: 3.4028235E+38
 Regions:
-- 0C5859:Skyrim.esm
-- 0C5855:Skyrim.esm
-- 04B66E:Skyrim.esm
-- 08FE40:Skyrim.esm
 - 0DCAD3:Skyrim.esm
+- 08FE40:Skyrim.esm
+- 04B66E:Skyrim.esm
+- 0C5855:Skyrim.esm
+- 0C5859:Skyrim.esm
 Location: 018A53:Skyrim.esm
 Water: 001232:Update.esm
 Music: 01BA72:Skyrim.esm
@@ -4523,5 +4523,29 @@ Temporary:
   Placement:
     Position: -40498, 71973, -13670
     Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 0000DF:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_AmbushTrigger
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: defaultsetStageTrigSCRIPT
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: myQuest
+        Object: 000D65:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptIntProperty
+        Name: prereqStageOPT
+        Data: 40
+      - MutagenObjectType: ScriptIntProperty
+        Name: stage
+        Data: 50
+  Base: 000F55:Skyrim.esm
+  Primitive:
+    Bounds: 3000, 3000, 1500
+    Color: '#00CC4C33'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: -40500, 72000, -13700
 MajorFlags:
 - 0x40000

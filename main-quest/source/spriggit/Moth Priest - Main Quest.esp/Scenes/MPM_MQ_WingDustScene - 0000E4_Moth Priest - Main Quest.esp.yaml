@@ -1,0 +1,45 @@
+FormKey: 0000E4:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_WingDustScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_WingDustScene_050000E4
+  ScriptFragments:
+    FileName: SF_MPM_MQ_WingDustScene_050000E4
+    PhaseFragments:
+    - Index: 2
+      Unknown: 16777216
+      ScriptName: SF_MPM_MQ_WingDustScene_050000E4
+      FragmentName: Fragment_0
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Type: Package
+  Name: ''
+  ActorID: 0
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Packages:
+  - 0000E2:Moth Priest - Main Quest.esp
+- Type: Timer
+  Name: ''
+  ActorID: 0
+  Index: 2
+  StartPhase: 1
+  EndPhase: 1
+  TimerSeconds: 1
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 2
+VNAM: 0x03000000030000000300000003000000
