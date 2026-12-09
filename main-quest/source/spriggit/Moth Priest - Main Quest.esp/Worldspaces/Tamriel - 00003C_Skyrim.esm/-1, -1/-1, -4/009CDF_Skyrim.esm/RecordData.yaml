@@ -47,11 +47,11 @@ MaxHeightData:
   - [41, 41, 40, 40, 40, 40, 39, 38, 38, 37, 37, 36, 36, 35, 35, 34, 34, 34, 33, 33, 34, 33, 33, 32, 29, 28, 29, 29, 29, 28, 27, 26]
 WaterHeight: 3.4028235E+38
 Regions:
-- 0C5859:Skyrim.esm
-- 08FB97:Skyrim.esm
-- 08EED7:Skyrim.esm
-- 0630D8:Skyrim.esm
-- 06C1DB:Skyrim.esm
 - 04D7FD:Skyrim.esm
+- 06C1DB:Skyrim.esm
+- 0630D8:Skyrim.esm
+- 08EED7:Skyrim.esm
+- 08FB97:Skyrim.esm
+- 0C5859:Skyrim.esm
 MajorFlags:
 - 0x40000

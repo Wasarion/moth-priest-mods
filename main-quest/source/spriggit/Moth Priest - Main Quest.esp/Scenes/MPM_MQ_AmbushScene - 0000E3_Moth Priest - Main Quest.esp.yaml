@@ -1,0 +1,58 @@
+FormKey: 0000E3:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_AmbushScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_AmbushScene_050000E3
+  ScriptFragments:
+    FileName: SF_MPM_MQ_AmbushScene_050000E3
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: SF_MPM_MQ_AmbushScene_050000E3
+      FragmentName: Fragment_0
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 14
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+- ID: 7
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 14
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 0000E6:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 7
+  Index: 2
+  StartPhase: 1
+  EndPhase: 1
+  Topic: 0000E8:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 2
+VNAM: 0x03000000030000000300000003000000

@@ -25,6 +25,9 @@ The table below is what the Creation Kit built (stages 10 to 39, Parts A and B),
 | 39 | Quiet (B6): Solvig answered "I wrote it down. I didn't say I agreed with it." | | | |
 | 40 | The Moth Priest says no (piece C3, `MPM_MQ_PriestKeep` sets it): he keeps Luna's letter and his sealed letter appears (`MPM_MQ_MothPriestAliasScript.Refused`); objective 35 or 36 is done. Brother Ulpius and three hired swords appear at Solvig's door (piece C5: the fragment enables the Ulpius and CultSword aliases) | The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it. | Return to Luna in Morthal | |
 | 45 | The player reads his sealed letter (piece C4, the book's `DefaultOnReadSetQuestStageNotAlias`); below stage 50 objective 40 gives way to 45 | Before his ink was dry on the refusal, the Moth Priest had written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her. | Warn Luna in Morthal | |
+| 50 | The player comes in sight of Solvig's house after stage 40 (piece C6, `MPM_MQ_AmbushTrigger` with the game's `defaultSetStageTrigSCRIPT`): objectives 40 and 45 are done if shown; `MPM_MQ_AmbushScene` plays Ulpius's and Solvig's lines | When I came back to Morthal, armed strangers were at Luna's door, and a man in grey was giving the orders. The Moth Priest's letter had found a reader faster than I had. | Defend Luna and Solvig | |
+| 51 | Quiet (C6): the end of `MPM_MQ_AmbushScene` starts the fight (the Cult's faction turns on the player; Ulpius and the swords attack; Solvig's `MPM_MQ_SolvigFightScript.Fight`) | | | |
+| 52 | Quiet (C6): Solvig goes down, wounded, and stays down (her fight script); `MPM_MQ_WingDustScene` sends Luna out to throw Wing Dust once | | | |
 | 200 | Quest complete | | | complete |
 
 ## Aliases

@@ -76,6 +76,18 @@ VirtualMachineAdapter:
       Name: Alias_WhisperMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_AmbushScene
+      Object: 0000E3:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CultAmbushFaction
+      Object: 0000D6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WingDustScene
+      Object: 0000E4:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PlayerFaction
+      Object: 000DB1:Skyrim.esm
   FileName: QF_MPM_MQ_Quest_00000D65
   Fragments:
   - Stage: 10
@@ -123,6 +135,18 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_17
+  - Stage: 50
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_20
+  - Stage: 51
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_25
+  - Stage: 52
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_27
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -170,6 +194,27 @@ VirtualMachineAdapter:
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 4
+    - Name: MPM_MQ_LunaWingDustScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword1
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 15
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword2
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 16
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword3
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 17
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_WingDust
+        Object: 0000DD:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Ulpius
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 14
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -268,6 +313,15 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_LunaLetter
         Object: 0000B3:Moth Priest - Main Quest.esp
+    - Name: mpm_mq_solvigfightscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: IronDagger
+        Object: 01397E:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Ulpius
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 14
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -400,6 +454,18 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: 'Before his ink was dry on the refusal, the Moth Priest had written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her.'
+- Index: 50
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: When I came back to Morthal, armed strangers were at Luna's door, and a man in grey was giving the orders. The Moth Priest's letter had found a reader faster than I had.
+- Index: 51
+  LogEntries:
+  - Flags: []
+- Index: 52
+  LogEntries:
+  - Flags: []
 - Index: 200
   LogEntries:
   - Flags:
@@ -469,6 +535,13 @@ Objectives:
     Value: Warn Luna in Morthal
   Targets:
   - {}
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Defend Luna and Solvig
+  Targets:
+  - AliasID: 7
 NextAliasID: 19
 Aliases:
 - Name: Luna
@@ -477,6 +550,7 @@ Aliases:
   ForcedReference: 000D64:Moth Priest - Main Quest.esp
   PackageData:
   - 0000AA:Moth Priest - Main Quest.esp
+  - 0000E0:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 1
   Type: Location
@@ -517,6 +591,8 @@ Aliases:
   Flags:
   - Essential
   ForcedReference: 000092:Moth Priest - Main Quest.esp
+  PackageData:
+  - 0000E1:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 8
   Name: Dexion
