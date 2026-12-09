@@ -1,8 +1,0 @@
-FormKey: 000D6D:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_LunaEyes
-Name:
-  TargetLanguage: English
-  Value: What happened to your eyes?
-Branch: 000D6C:Moth Priest - Main Quest.esp
-Quest: 000D65:Moth Priest - Main Quest.esp
-SubtypeName: CUST

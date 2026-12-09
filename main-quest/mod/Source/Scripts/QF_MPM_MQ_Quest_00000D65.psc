@@ -2,14 +2,9 @@
 ;NEXT FRAGMENT INDEX 15
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
-;BEGIN ALIAS PROPERTY Luna
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Luna Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY WhisperMarker
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_WhisperMarker Auto
+;BEGIN ALIAS PROPERTY MorthalLoc
+;ALIAS PROPERTY TYPE LocationAlias
+LocationAlias Property Alias_MorthalLoc Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY MorthalMarker
@@ -22,6 +17,11 @@ ReferenceAlias Property Alias_MorthalMarker Auto
 ReferenceAlias Property Alias_Player Auto
 ;END ALIAS PROPERTY
 
+;BEGIN ALIAS PROPERTY Solvig
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Solvig Auto
+;END ALIAS PROPERTY
+
 ;BEGIN ALIAS PROPERTY SolvigLetter
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_SolvigLetter Auto
@@ -32,41 +32,38 @@ ReferenceAlias Property Alias_SolvigLetter Auto
 ReferenceAlias Property Alias_MillMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Solvig
+;BEGIN ALIAS PROPERTY Luna
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Solvig Auto
+ReferenceAlias Property Alias_Luna Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY MorthalLoc
-;ALIAS PROPERTY TYPE LocationAlias
-LocationAlias Property Alias_MorthalLoc Auto
+;BEGIN ALIAS PROPERTY WhisperMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_WhisperMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN FRAGMENT Fragment_5
-Function Fragment_5()
+;BEGIN FRAGMENT Fragment_7
+Function Fragment_7()
 ;BEGIN CODE
+(Alias_Player as MPM_MQ_PlayerAliasScript).WakeFromDream()
+
+If GetStageDone(30)
+  Return
+EndIf
 If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
 If IsObjectiveDisplayed(20)
   SetObjectiveCompleted(20)
 EndIf
-If IsObjectiveDisplayed(25)
-  SetObjectiveCompleted(25)
-EndIf
-If IsObjectiveDisplayed(27)
-  SetObjectiveCompleted(27)
-EndIf
-If IsObjectiveDisplayed(30)
-  SetObjectiveCompleted(30)
-EndIf
-SetObjectiveDisplayed(40)
+SetObjectiveDisplayed(22)
+Alias_MorthalMarker.GetReference().AddToMap()
 ;END CODE
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_11
-Function Fragment_11()
+;BEGIN FRAGMENT Fragment_13
+Function Fragment_13()
 ;BEGIN CODE
 (Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
 ;END CODE
@@ -89,45 +86,15 @@ Alias_MorthalMarker.GetReference().AddToMap()
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_3
-Function Fragment_3()
+;BEGIN FRAGMENT Fragment_9
+Function Fragment_9()
 ;BEGIN CODE
-If GetStageDone(30)
-  Return
+If IsObjectiveDisplayed(30)
+  SetObjectiveCompleted(30)
 EndIf
-If IsObjectiveDisplayed(10)
-  SetObjectiveCompleted(10)
-EndIf
-SetObjectiveDisplayed(25)
-Alias_MorthalMarker.GetReference().AddToMap()
-;END CODE
-EndFunction
-;END FRAGMENT
+SetObjectiveDisplayed(32)
 
-;BEGIN FRAGMENT Fragment_7
-Function Fragment_7()
-;BEGIN CODE
-(Alias_Player as MPM_MQ_PlayerAliasScript).WakeFromDream()
-
-If GetStageDone(30)
-  Return
-EndIf
-If IsObjectiveDisplayed(10)
-  SetObjectiveCompleted(10)
-EndIf
-If IsObjectiveDisplayed(20)
-  SetObjectiveCompleted(20)
-EndIf
-SetObjectiveDisplayed(22)
-Alias_MorthalMarker.GetReference().AddToMap()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_6
-Function Fragment_6()
-;BEGIN CODE
-CompleteAllObjectives()
+(Alias_Luna as MPM_MQ_LunaAliasScript).StartDarkWait()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -154,14 +121,10 @@ SetObjectiveDisplayed(30)
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_0
-Function Fragment_0()
+;BEGIN FRAGMENT Fragment_11
+Function Fragment_11()
 ;BEGIN CODE
-SetObjectiveDisplayed(10)
-
-(Alias_Player as MPM_MQ_PlayerAliasScript).StartNightWait()
-
-(Alias_SolvigLetter as MPM_MQ_SolvigLetterScript).StartCourierWait()
+(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -182,23 +145,37 @@ SetObjectiveDisplayed(20)
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_9
-Function Fragment_9()
+;BEGIN FRAGMENT Fragment_3
+Function Fragment_3()
 ;BEGIN CODE
-If IsObjectiveDisplayed(30)
-  SetObjectiveCompleted(30)
+If GetStageDone(30)
+  Return
 EndIf
-SetObjectiveDisplayed(32)
-
-(Alias_Luna as MPM_MQ_LunaAliasScript).StartDarkWait()
+If IsObjectiveDisplayed(10)
+  SetObjectiveCompleted(10)
+EndIf
+SetObjectiveDisplayed(25)
+Alias_MorthalMarker.GetReference().AddToMap()
 ;END CODE
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_13
-Function Fragment_13()
+;BEGIN FRAGMENT Fragment_0
+Function Fragment_0()
 ;BEGIN CODE
-(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
+SetObjectiveDisplayed(10)
+
+(Alias_Player as MPM_MQ_PlayerAliasScript).StartNightWait()
+
+(Alias_SolvigLetter as MPM_MQ_SolvigLetterScript).StartCourierWait()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_6
+Function Fragment_6()
+;BEGIN CODE
+CompleteAllObjectives()
 ;END CODE
 EndFunction
 ;END FRAGMENT
