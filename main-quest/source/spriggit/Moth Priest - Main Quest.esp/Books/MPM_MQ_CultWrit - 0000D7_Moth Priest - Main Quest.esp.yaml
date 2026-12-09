@@ -1,0 +1,54 @@
+FormKey: 0000D7:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_CultWrit
+Name:
+  TargetLanguage: English
+  Value: Writ of the Elder Priests
+Model:
+  File: Clutter\Books\Note01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <p align="center">WRIT OF THE ELDER PRIESTS
+
+    of the Cult of the Ancestor Moth</p>
+
+
+    Let it be known to the faithful, and to those they hire:
+
+
+    Any person who claims to hear, follow or teach the one whose name has been struck from our records is to be brought to the Tower of the Cult in the Imperial City, alive, and quietly.
+
+
+    For each such person delivered, the Cult will pay five hundred Septims, and will ask no questions of the one who brings them.
+
+
+    This writ stands until it is revoked.
+
+
+    <p align="center">Copied anew in the Fourth Era,
+
+    from a writ of the Second.</p>
+
+
+    [pagebreak]
+
+
+    <font face='$HandwrittenFont'>
+
+    Luna, of Morthal.
+
+    Blind. Sixteen.
+
+    The house east of the mill.
+
+    </font>
+PickUpSound: 0C7A54:Skyrim.esm
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+InventoryArt: 097788:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''

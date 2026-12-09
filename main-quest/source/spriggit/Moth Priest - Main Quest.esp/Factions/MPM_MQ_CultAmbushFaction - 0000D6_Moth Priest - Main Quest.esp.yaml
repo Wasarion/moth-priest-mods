@@ -1,0 +1,11 @@
+FormKey: 0000D6:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_CultAmbushFaction
+Relations:
+- Target: 0000D6:Moth Priest - Main Quest.esp
+  Reaction: Ally
+Flags:
+- HiddenFromPC
+CrimeValues:
+  Arrest: True
+  AttackOnSight: True
+VendorValues: {}

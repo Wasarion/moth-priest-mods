@@ -23,7 +23,7 @@ The table below is what the Creation Kit built (stages 10 to 39, Parts A and B),
 | 37 | Quiet (piece B6): Solvig's supper line gave the player a Venison Stew and *A Letter for the Moth Priest* (set by `MPM_MQ_SolvigAliasScript.GiveSupper`) | | | |
 | 38 | Quiet (B6): with the letter, Luna said "Mother wrote down what I said. Give it to him." | | | |
 | 39 | Quiet (B6): Solvig answered "I wrote it down. I didn't say I agreed with it." | | | |
-| 40 | The Moth Priest says no (piece C3, `MPM_MQ_PriestKeep` sets it): he keeps Luna's letter and his sealed letter appears (`MPM_MQ_MothPriestAliasScript.Refused`); objective 35 or 36 is done | The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it. | Return to Luna in Morthal | |
+| 40 | The Moth Priest says no (piece C3, `MPM_MQ_PriestKeep` sets it): he keeps Luna's letter and his sealed letter appears (`MPM_MQ_MothPriestAliasScript.Refused`); objective 35 or 36 is done. Brother Ulpius and three hired swords appear at Solvig's door (piece C5: the fragment enables the Ulpius and CultSword aliases) | The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it. | Return to Luna in Morthal | |
 | 45 | The player reads his sealed letter (piece C4, the book's `DefaultOnReadSetQuestStageNotAlias`); below stage 50 objective 40 gives way to 45 | Before his ink was dry on the refusal, the Moth Priest had written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her. | Warn Luna in Morthal | |
 | 200 | Quest complete | | | complete |
 
@@ -34,6 +34,8 @@ Luna is essential while the quest runs (the story needs her); her follow package
 Besides the table's three, an alias, **MothPriest** (optional, essential), starts empty: stage 35 (`MPM_MQ_LunaAliasScript.ShowNextObjective`) fills it with Dexion if *Prophet* is done (either side), else with Aurelian, before it shows objective 35 or 36. Both objectives point at it, so the marker goes to the priest the player must see. (The table can't say "filled by a script", so it's written here.)
 
 Another, **LunaLetter** (optional, quest object), also starts empty: Solvig's supper (`MPM_MQ_SolvigAliasScript.GiveSupper`) places *A Letter for the Moth Priest*, fills the alias with it and puts it in the pack, so it can't be sold or dropped until the Moth Priest keeps it at stage 40.
+
+The ambush (piece C5, `docs/design/ulpius.md`) has six more: **AmbushMarker** (the persistent marker `MPM_MQ_AmbushMarker` at Solvig's door), **Ulpius** and **CultSword1** to **CultSword3** (created at AmbushMarker when the quest starts, initially disabled, with the package `MPM_MQ_AmbushWait`; stage 40 enables them), and **CultWrit** (*Writ of the Elder Priests*, created in Ulpius's inventory, quest object). (The table can't say "created at", so they are written here.)
 
 | Alias | Fill | Flags |
 |---|---|---|

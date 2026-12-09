@@ -5,9 +5,29 @@ VirtualMachineAdapter:
   - Name: QF_MPM_MQ_Quest_00000D65
     Properties:
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_AmbushMarker
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 13
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Aurelian
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 10
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_CultSword1
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 15
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_CultSword2
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 16
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_CultSword3
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 17
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_CultWrit
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 18
     - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Dexion
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -48,6 +68,10 @@ VirtualMachineAdapter:
       Name: Alias_SolvigLetter
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 5
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Ulpius
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 14
     - MutagenObjectType: ScriptObjectProperty
       Name: Alias_WhisperMarker
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -381,18 +405,6 @@ Stages:
   - Flags:
     - CompleteQuest
 Objectives:
-- Index: 45
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Warn Luna in Morthal
-  Targets:
-  - {}
-- Index: 40
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Return to Luna in Morthal
 - Index: 10
   Flags: []
   DisplayText:
@@ -445,7 +457,19 @@ Objectives:
     Value: Ask Aurelian Sevo at the Ancestor Glade
   Targets:
   - AliasID: 11
-NextAliasID: 13
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Return to Luna in Morthal
+- Index: 45
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Warn Luna in Morthal
+  Targets:
+  - {}
+NextAliasID: 19
 Aliases:
 - Name: Luna
   Flags:
@@ -518,4 +542,58 @@ Aliases:
   Flags:
   - Optional
   - QuestObject
+  VoiceTypes: Null
+- ID: 13
+  Name: AmbushMarker
+  Flags: []
+  ForcedReference: 0000DA:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 14
+  Name: Ulpius
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0000D9:Moth Priest - Main Quest.esp
+    AliasID: 13
+  PackageData:
+  - 0000DB:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 15
+  Name: CultSword1
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0000D8:Moth Priest - Main Quest.esp
+    AliasID: 13
+  PackageData:
+  - 0000DB:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 16
+  Name: CultSword2
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0000D8:Moth Priest - Main Quest.esp
+    AliasID: 13
+  PackageData:
+  - 0000DB:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 17
+  Name: CultSword3
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0000D8:Moth Priest - Main Quest.esp
+    AliasID: 13
+  PackageData:
+  - 0000DB:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 18
+  Name: CultWrit
+  Flags:
+  - QuestObject
+  CreateReferenceToObject:
+    Object: 0000D7:Moth Priest - Main Quest.esp
+    AliasID: 14
+    Create: In
   VoiceTypes: Null
