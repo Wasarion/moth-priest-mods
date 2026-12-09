@@ -2,29 +2,14 @@
 ;NEXT FRAGMENT INDEX 15
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
-;BEGIN ALIAS PROPERTY MorthalLoc
-;ALIAS PROPERTY TYPE LocationAlias
-LocationAlias Property Alias_MorthalLoc Auto
+;BEGIN ALIAS PROPERTY Luna
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Luna Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY MorthalMarker
+;BEGIN ALIAS PROPERTY Aurelian
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MorthalMarker Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY Player
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Player Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY Solvig
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Solvig Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY SolvigLetter
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_SolvigLetter Auto
+ReferenceAlias Property Alias_Aurelian Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY MillMarker
@@ -32,14 +17,44 @@ ReferenceAlias Property Alias_SolvigLetter Auto
 ReferenceAlias Property Alias_MillMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Luna
+;BEGIN ALIAS PROPERTY Dexion
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Luna Auto
+ReferenceAlias Property Alias_Dexion Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MorthalMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MorthalMarker Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY SolvigLetter
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_SolvigLetter Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY WhisperMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_WhisperMarker Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Solvig
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Solvig Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Player
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Player Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MorthalLoc
+;ALIAS PROPERTY TYPE LocationAlias
+LocationAlias Property Alias_MorthalLoc Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MothPriest
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MothPriest Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN FRAGMENT Fragment_7

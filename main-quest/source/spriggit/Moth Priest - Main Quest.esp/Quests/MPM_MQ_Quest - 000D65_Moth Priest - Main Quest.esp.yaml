@@ -5,6 +5,14 @@ VirtualMachineAdapter:
   - Name: QF_MPM_MQ_Quest_00000D65
     Properties:
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Aurelian
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 10
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Dexion
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 8
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Luna
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
@@ -20,6 +28,10 @@ VirtualMachineAdapter:
       Name: Alias_MorthalMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_MothPriest
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 11
     - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Player
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -88,6 +100,14 @@ VirtualMachineAdapter:
     - Name: MPM_MQ_LunaAliasScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
+        Name: Aurelian
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 10
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Dexion
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 8
+      - MutagenObjectType: ScriptObjectProperty
         Name: DLC1VQ03Hunter
         Object: 0098CB:Dawnguard.esm
       - MutagenObjectType: ScriptObjectProperty
@@ -100,6 +120,10 @@ VirtualMachineAdapter:
         Name: MillMarker
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 6
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MothPriest
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 11
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_CritterMothDuskwing
         Object: 000802:Moth Priest - Duskwing Moth.esp
@@ -349,12 +373,16 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Ask Dexion Evicus about the Scroll of the Last Dusk
+  Targets:
+  - AliasID: 11
 - Index: 36
   Flags: []
   DisplayText:
     TargetLanguage: English
     Value: Ask Aurelian Sevo at the Ancestor Glade
-NextAliasID: 8
+  Targets:
+  - AliasID: 11
+NextAliasID: 12
 Aliases:
 - Name: Luna
   Flags:
@@ -402,4 +430,23 @@ Aliases:
   Flags:
   - Essential
   ForcedReference: 000092:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 8
+  Name: Dexion
+  Flags:
+  - Optional
+  - AllowDisabled
+  UniqueActor: 0058B0:Dawnguard.esm
+  VoiceTypes: Null
+- ID: 10
+  Name: Aurelian
+  Flags:
+  - Optional
+  ForcedReference: 0000BE:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 11
+  Name: MothPriest
+  Flags:
+  - Optional
+  - Essential
   VoiceTypes: Null

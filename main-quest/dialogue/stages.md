@@ -30,6 +30,11 @@ The table below is what the Creation Kit built (stages 10 to 39, Parts A and B),
 
 Luna is essential while the quest runs (the story needs her); her follow package comes later.
 
+Besides the table's three, an alias, **MothPriest** (optional, essential), starts empty: stage 35 (`MPM_MQ_LunaAliasScript.ShowNextObjective`) fills it with Dexion if *Prophet* is done (either side), else with Aurelian, before it shows objective 35 or 36. Both objectives point at it, so the marker goes to the priest the player must see. (The table can't say "filled by a script", so it's written here.)
+
 | Alias | Fill | Flags |
 |---|---|---|
 | Luna | MPM_MQ_LunaRef | essential |
+| Dexion | unique DLC1Dexion | optional, allow disabled |
+| Aurelian | MPM_MQ_AurelianRef | optional |
+

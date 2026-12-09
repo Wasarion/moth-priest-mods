@@ -28,6 +28,15 @@ Quest Property DLC1VQ03Vampire Auto
 {"Prophet", on the Dawnguard side and on the vampires' side: once it is done,
 Dexion Evicus is free, and Luna sends the player to him instead of Aurelian Sevo.}
 
+ReferenceAlias Property MothPriest Auto
+{The Moth Priest the player is sent to at stage 35. Objectives 35 and 36 point at it.}
+
+ReferenceAlias Property Dexion Auto
+{Dexion Evicus (Dawnguard's DLC1Dexion), once Prophet is done.}
+
+ReferenceAlias Property Aurelian Auto
+{Aurelian Sevo at his camp by the Ancestor Glade, before Prophet.}
+
 Float Property DarkStarts = 20.0 Auto
 {The hour the Duskwing Moths fly.}
 
@@ -164,14 +173,17 @@ EndFunction
 
 
 ; Stage 35 calls this: the objective names Dexion, or Aurelian Sevo before Prophet.
+; The MothPriest alias is filled first, so the objective's marker points at him.
 Function ShowNextObjective()
 	Quest q = GetOwningQuest()
 	If q.IsObjectiveDisplayed(32)
 		q.SetObjectiveCompleted(32)
 	EndIf
 	If DexionIsFree()
+		MothPriest.ForceRefTo(Dexion.GetReference())
 		q.SetObjectiveDisplayed(35)
 	Else
+		MothPriest.ForceRefTo(Aurelian.GetReference())
 		q.SetObjectiveDisplayed(36)
 	EndIf
 EndFunction

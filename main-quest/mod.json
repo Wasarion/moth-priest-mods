@@ -48,7 +48,7 @@
      {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsCompleted", "self": {"form": "DLC1VQ03Hunter"}}, "expect": {"returned": false}},
      {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsCompleted", "self": {"form": "DLC1VQ03Vampire"}}, "expect": {"returned": false}}
    ]}},
- "dialogue": {"speakers": {"Luna": "MPM_MQ_LunaRef", "Solvig": "MPM_MQ_SolvigRef"}},
+ "dialogue": {"speakers": {"Luna": "MPM_MQ_LunaRef", "Solvig": "MPM_MQ_SolvigRef", "Aurelian": "MPM_MQ_AurelianRef"}},
  "tests": [
   {"name": "should fail - the safe topic at stage 30 (it needs stage 40)",
    "note": "on purpose: mpm test must say FAIL here, so we know a failing test shows",
@@ -188,6 +188,32 @@
    "steps": [
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [39]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "0x14"}, "args": [{"form": "MPM_MQ_LunaLetter"}]}, "expect": {"returned": 1}}
+   ]},
+  {"name": "Aurelian at his camp: greeting, the marker, asleep at night (C2)",
+   "note": "plan t44, C2. The save was made before the MothPriest, Dexion and Aurelian aliases existed, so the quest is started again and run to stage 35 (Prophet not done): MothPriest must hold Aurelian (the alias makes him Essential) and objective 36 must show. The night is passed in Morthal: on this PC the game hangs when time passes 20:00 at the Glade (9 Dec), even with the whole camp disabled, so it isn't the camp",
+   "save": "MPM_C-Glade",
+   "steps": [
+    {"where": "MPM_MQ_AurelianRef", "near": "MPM_MQ_AurelianFire", "within": 600, "wait": 60},
+    {"screenshot": "c2-camp"},
+    {"greet": "MPM_MQ_AurelianRef", "says": "Aurelian Sevo, Moth Priest of the Cult."},
+    {"bye": true},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsEssential", "self": {"form": "MPM_MQ_AurelianRef"}}, "expect": {"returned": false}},
+    {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
+    {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
+    {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 30", "capture": true}},
+    {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 32", "capture": true}},
+    {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 35", "capture": true}},
+    {"stage": "MPM_MQ_Quest", "done": 35, "wait": 30},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [36]}, "expect": {"returned": true}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": false}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsEssential", "self": {"form": "MPM_MQ_AurelianRef"}}, "expect": {"returned": true}},
+    {"tool": "console", "args": {"command": "player.moveto MPM_MQ_SolvigRef", "capture": true}},
+    {"tool": "wait", "args": {"ms": 8000}},
+    {"time": "03:00"},
+    {"tool": "console", "args": {"command": "player.moveto 020048D7", "capture": true}},
+    {"tool": "wait", "args": {"ms": 8000}},
+    {"where": "MPM_MQ_AurelianRef", "near": "MPM_MQ_AurelianBedroll", "within": 300, "asleep": true, "wait": 120},
+    {"screenshot": "c2-asleep"}
    ]},
   {"name": "Supper at Solvig's: the stew and Luna's letter (B6)",
    "note": "after stage 35 Solvig's greeting gives the player a Venison Stew and A Letter for the Moth Priest: its end fragment calls GiveSupper on her alias script, which sets the quiet stage 37, so the greeting isn't said again. With the letter, Luna says her line (sets 38), at the mill in the evening (her house by day is private). She often says it as a hello while the player walks up, before a greet step listens, so the test checks stage 38 (only her line sets it) instead of her words; the same for Solvig's answer and stage 39, then Solvig her dry answer (sets 39), by day the next day. The wait steps let each line end (with a voice file it lasts several seconds) and its end fragment run",
