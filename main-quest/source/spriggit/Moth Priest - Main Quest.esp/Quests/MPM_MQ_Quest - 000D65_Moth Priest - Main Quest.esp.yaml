@@ -73,6 +73,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 14
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_UlpiusGuard
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 19
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_WhisperMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 4
@@ -147,6 +151,14 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_27
+  - Stage: 53
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_29
+  - Stage: 54
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_31
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -346,6 +358,43 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_SealedLetterDexion
         Object: 0000C8:Moth Priest - Main Quest.esp
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 14
+    Scripts:
+    - Name: mpm_mq_ulpiusyieldscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword1
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 15
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword2
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 16
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword3
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 17
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultWrit
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 18
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_CultAmbushFaction
+        Object: 0000D6:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: PlayerFaction
+        Object: 000DB1:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Solvig
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 7
+      - MutagenObjectType: ScriptObjectProperty
+        Name: UlpiusGuard
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 19
 Name:
   TargetLanguage: English
   Value: The Last Dusk
@@ -466,11 +515,33 @@ Stages:
 - Index: 52
   LogEntries:
   - Flags: []
+- Index: 53
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: The man in grey yielded. His name is Brother Ulpius Cato. He carries the Cult's letters in Skyrim, and he reads them. He called Velenne's teaching a sickness.
+- Index: 54
+  LogEntries:
+  - Flags: []
+- Index: 55
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "The Cult has a standing writ against anyone who follows \"the one whose name has been struck\": five hundred Septims, alive and quietly. Someone had written Luna's name at the bottom."
 - Index: 200
   LogEntries:
   - Flags:
     - CompleteQuest
 Objectives:
+- Index: 53
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Decide what to do with Brother Ulpius
+  Targets:
+  - AliasID: 14
 - Index: 10
   Flags: []
   DisplayText:
@@ -542,7 +613,7 @@ Objectives:
     Value: Defend Luna and Solvig
   Targets:
   - AliasID: 7
-NextAliasID: 19
+NextAliasID: 20
 Aliases:
 - Name: Luna
   Flags:
@@ -632,6 +703,8 @@ Aliases:
     Object: 0000D9:Moth Priest - Main Quest.esp
     AliasID: 13
   PackageData:
+  - 0000F6:Moth Priest - Main Quest.esp
+  - 0000F7:Moth Priest - Main Quest.esp
   - 0000DB:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 15
@@ -672,4 +745,10 @@ Aliases:
     Object: 0000D7:Moth Priest - Main Quest.esp
     AliasID: 14
     Create: In
+  VoiceTypes: Null
+- ID: 19
+  Name: UlpiusGuard
+  Flags:
+  - Optional
+  - Essential
   VoiceTypes: Null

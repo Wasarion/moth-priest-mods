@@ -28,6 +28,9 @@ The table below is what the Creation Kit built (stages 10 to 39, Parts A and B),
 | 50 | The player comes in sight of Solvig's house after stage 40 (piece C6, `MPM_MQ_AmbushTrigger` with the game's `defaultSetStageTrigSCRIPT`): objectives 40 and 45 are done if shown; `MPM_MQ_AmbushScene` plays Ulpius's and Solvig's lines | When I came back to Morthal, armed strangers were at Luna's door, and a man in grey was giving the orders. The Moth Priest's letter had found a reader faster than I had. | Defend Luna and Solvig | |
 | 51 | Quiet (C6): the end of `MPM_MQ_AmbushScene` starts the fight (the Cult's faction turns on the player; Ulpius and the swords attack; Solvig's `MPM_MQ_SolvigFightScript.Fight`) | | | |
 | 52 | Quiet (C6): Solvig goes down, wounded, and stays down (her fight script); `MPM_MQ_WingDustScene` sends Luna out to throw Wing Dust once | | | |
+| 53 | Brother Ulpius yields (piece C7, `MPM_MQ_UlpiusYieldScript` sets it: he is down and the swords are dead or gone). Objective 50 is done; the fight stops and he walks up to talk (`MPM_MQ_UlpiusForceGreet`). He hands over his writ. Objective 53 is done when he is let go, or killed and the player has the writ | The man in grey yielded. His name is Brother Ulpius Cato. He carries the Cult's letters in Skyrim, and he reads them. He called Velenne's teaching a sickness. | Decide what to do with Brother Ulpius | |
+| 54 | Quiet (C7): the player lets him go. He walks out of town (`MPM_MQ_UlpiusLeave`) and is disabled once he is far off. Never set if he is killed | | | |
+| 55 | The player reads the *Writ of the Elder Priests* (C7, the book's `DefaultOnReadSetQuestStageNotAlias`) | The Cult has a standing writ against anyone who follows "the one whose name has been struck": five hundred Septims, alive and quietly. Someone had written Luna's name at the bottom. | | |
 | 200 | Quest complete | | | complete |
 
 ## Aliases
@@ -39,6 +42,8 @@ Besides the table's three, an alias, **MothPriest** (optional, essential), start
 Another, **LunaLetter** (optional, quest object), also starts empty: Solvig's supper (`MPM_MQ_SolvigAliasScript.GiveSupper`) places *A Letter for the Moth Priest*, fills the alias with it and puts it in the pack, so it can't be sold or dropped until the Moth Priest keeps it at stage 40.
 
 The ambush (piece C5, `docs/design/ulpius.md`) has six more: **AmbushMarker** (the persistent marker `MPM_MQ_AmbushMarker` at Solvig's door), **Ulpius** and **CultSword1** to **CultSword3** (created at AmbushMarker when the quest starts, initially disabled, with the package `MPM_MQ_AmbushWait`; stage 40 enables them), and **CultWrit** (*Writ of the Elder Priests*, created in Ulpius's inventory, quest object). (The table can't say "created at", so they are written here.)
+
+C7 adds **UlpiusGuard** (optional, essential), which starts empty: stage 40 puts Ulpius in it (`MPM_MQ_UlpiusYieldScript.Guard`), so he can't die before he yields. It is cleared once he has said "I yield".
 
 | Alias | Fill | Flags |
 |---|---|---|

@@ -1,0 +1,76 @@
+# C7: Brother Ulpius yields (stages 53 and 54), and the writ (stage 55)
+
+Build sheet, 9 Dec 2026 (plan t44, piece C7). The lines are the story's own (`quest.md`, "Stage 53, the zealot yields"), and the writ's text is `books/cult-writ.md`, both in dusk-wing-writer. Two short texts aren't in the story; they are marked *new* below and are Wasarion's to change.
+
+## The vanilla way
+
+- **The yield:** in the brawls (`DGIntimidateQuest`) the loser's `OnEnterBleedout` sets a stage, and a force-greet package follows. A Jarl's surrender in the civil war does the same, then stops the fight for everyone (`CWScript.pacifyAliasForSurrender`: `StopCombatAlarm`, `StopCombat`).
+- **He can't die before he yields:** the Essential flag of a quest alias, not of the NPC. Since an alias's flag can't be changed in the game, it sits on an alias of its own, `UlpiusGuard`, which is filled at stage 40 and cleared once he has said he yields.
+
+## Stages
+
+| Stage | Set by | Fragment |
+|---|---|---|
+| 40 (already there) | the Moth Priest's refusal | new last line: `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Guard()` |
+| 53 | he is down, and the swords are dead or gone | objective 50 done, 53 shown; `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()` |
+| 54 (quiet) | the player lets him go | `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).LetGo()` |
+| 55 | reading the writ: the game's `DefaultOnReadSetQuestStageNotAlias` on the book (myQuest `MPM_MQ_Quest`, myStage 55) | none |
+
+- **Journal 53:** "The man in grey yielded. His name is Brother Ulpius Cato. He carries the Cult's letters in Skyrim, and he reads them. He called Velenne's teaching a sickness."
+- **Journal 55:** "The Cult has a standing writ against anyone who follows "the one whose name has been struck": five hundred Septims, alive and quietly. Someone had written Luna's name at the bottom."
+- **Objective 53:** "Decide what to do with Brother Ulpius", target: the Ulpius alias.
+
+Killed or spared is read later (stage 87) from whether he is dead. Stage 54 is only there for his leave package.
+
+## Aliases
+
+| Alias | Fill | Flags |
+|---|---|---|
+| `UlpiusGuard` (new, after `Ulpius`) | none: the script fills it | Optional, Essential |
+| `Ulpius` (already there) | unchanged | new script `MPM_MQ_UlpiusYieldScript`; the two packages below, above `MPM_MQ_AmbushWait` |
+
+## Packages (on the Ulpius alias)
+
+| Package | What | Conditions |
+|---|---|---|
+| `MPM_MQ_UlpiusForceGreet` | a copy of `MPM_MQ_LunaMillForceGreet`: topic `MPM_MQ_UlpiusYield`, waits within 400 of the `AmbushMarker` alias, and greets the player anywhere within 4000 of it | stage 53 done, 54 not done |
+| `MPM_MQ_UlpiusLeave` | Travel, walking, toward Dragon Bridge (the game's own `DragonBridgeLocationCenterMarkerREF`, radius 500) | stage 54 done |
+
+## The dialogue
+
+A **Normal** branch, `MPM_MQ_UlpiusBranch` (reached only by the force-greet). Every info: `GetIsID MPM_MQ_Ulpius == 1`, `GetStageDone 53 == 1`, `GetStageDone 54 == 0`.
+
+| Topic | Player says | He says | End fragment | Links to |
+|---|---|---|---|---|
+| `MPM_MQ_UlpiusYield`, info 1: the player has the writ (`GetItemCount MPM_MQ_CultWrit >= 1` on the Target) | (force-greet) | Kill me or don't. If I don't come back, they'll send someone who doesn't yield. | | the four |
+| `MPM_MQ_UlpiusYield`, info 2 | (force-greet) | Enough! Enough. I yield. / You don't know what she is. The unlit woman's words are a sickness. / They travel by moth. Every blind child who hears them is another wound. | `Yielded()` | Writ (Invisible Continue) |
+| `MPM_MQ_UlpiusWrit` | (none) | Read it. It's older than both of us. / Kill me or don't. If I don't come back, they'll send someone who doesn't yield. | `GiveWrit()` | the four |
+| `MPM_MQ_UlpiusWho` | Who sent you? | No one sent me. The Elders write letters. Men like me read them. | | Fast, Go, Kill |
+| `MPM_MQ_UlpiusFast` | How did you get here so fast? | I carry the Cult's letters in Skyrim. I read them, too. Someone has to. | | Who, Go, Kill |
+| `MPM_MQ_UlpiusGo` | Go. Tell them she isn't easy to find anymore. | (no words: one response that is a single space) | `SetStage(54)` | (Goodbye) |
+| `MPM_MQ_UlpiusKill` | No. You don't walk away from this. *(new)* | Then do it. *(new)* | `FightToTheDeath()` | (Goodbye) |
+
+**One change of order:** in the story he hands over the writ after the player's two questions. Here he hands it over first, and the questions come with the choice. Otherwise the player would have to ask both, or a new prompt ("Anything else?") would be needed.
+
+Info 1 is for a player who walked off in the middle and is greeted again. The player can also just attack him after he yields: he fights back and can be killed.
+
+## What the script does (`MPM_MQ_UlpiusYieldScript`)
+
+- Down in the fight, he stays down until each sword is dead or more than 4000 units away.
+- `Yield()` makes the Cult neutral to the player again, stops the fight, and gets him up.
+- Let go, he walks off and is disabled once he is out of sight (unloaded, or 6000 units away). He is not deleted: he comes back at stage 87.
+- Killed, objective 53 is done once the player has the writ. If it's still on his body, the marker stays there, so the writ can't be missed.
+
+## Tests (mod.json)
+
+Two tests, from `MPM_C-Glade`. The quest is run again to stage 51 as in the C6 test. Ulpius is then beaten down by the console, and `killall` ends the swords.
+- **Spared:** no stage 53 while the swords live. Then stage 53, objective 50 done and 53 showing. He walks up and says his lines, the writ is in the player's pack and the questions are answered. *Go* sets 54, objective 53 is done, and he is over 1000 units away 20 seconds later.
+- **Killed:** the same until the choice. Then he fights, can die, objective 53 is done and 54 is never set.
+
+Two things about testing him:
+- The game's help popup (Tutorial Menu) pauses the fight, so the tests dismiss it.
+- **Don't load a save while a conversation is open.** On 9 Dec that broke every force-greet for the rest of the game session, Luna's too: Ulpius walked up and never spoke. Restarting the game cures it.
+
+Checked by hand on 9 Dec: he is disabled once he is 6000 units away, and reading the writ sets stage 55 (he dropped it, the player read it).
+
+Not in this piece: that night (stage 58, C8), his return on the bridge (stage 87).

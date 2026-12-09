@@ -1,0 +1,61 @@
+FormKey: 0000F3:Moth Priest - Main Quest.esp
+VersionControl: 13705
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__050000F3
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__050000F3
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__050000F3
+      FragmentName: Fragment_0
+Flags: {}
+Topic: 0000EC:Moth Priest - Main Quest.esp
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0000EB:Moth Priest - Main Quest.esp
+- 0000EC:Moth Priest - Main Quest.esp
+- 0000ED:Moth Priest - Main Quest.esp
+- 0000EE:Moth Priest - Main Quest.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Read it. It's older than both of us.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Kill me or don't. If I don't come back, they'll send someone who doesn't yield.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000D9:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 53
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 54
