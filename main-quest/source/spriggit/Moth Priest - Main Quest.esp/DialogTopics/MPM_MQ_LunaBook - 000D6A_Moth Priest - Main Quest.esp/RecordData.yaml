@@ -1,8 +1,0 @@
-FormKey: 000D6A:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_LunaBook
-Name:
-  TargetLanguage: English
-  Value: I read a book called What the Lamp Saw.
-Branch: 000D69:Moth Priest - Main Quest.esp
-Quest: 000D65:Moth Priest - Main Quest.esp
-SubtypeName: CUST

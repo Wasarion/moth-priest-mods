@@ -75,10 +75,6 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_13
-  - Stage: 40
-    Unknown2: 1
-    ScriptName: QF_MPM_MQ_Quest_00000D65
-    FragmentName: Fragment_5
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -305,14 +301,6 @@ Stages:
 - Index: 38
 - Index: 39
 - Index: 40
-  LogEntries:
-  - Flags: []
-    Entry:
-      TargetLanguage: English
-      Value: I gave the book to Luna. She says she has dreamed it every night since the marsh.
-- Index: 50
-  LogEntries:
-  - Flags: []
 - Index: 200
   LogEntries:
   - Flags:
@@ -366,13 +354,6 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Ask Aurelian Sevo at the Ancestor Glade
-- Index: 40
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Talk to Luna
-  Targets:
-  - {}
 NextAliasID: 8
 Aliases:
 - Name: Luna

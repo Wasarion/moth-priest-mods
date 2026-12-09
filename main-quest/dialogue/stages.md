@@ -5,26 +5,25 @@ Type: main
 Start: when a stage is set, once
 When read: MPM_BookWhatTheLampSaw sets stage 10
 
-**Since 7 Dec 2026 this quest is edited in the Creation Kit.** Do not run `mpm dialogue build` on it: it would write over the CK's work (the book now has the game's `DefaultOnReadSetQuestStageNotAlias`; Luna's alias and the objectives were set in the CK). This file is kept as the draft the quest was started from.
+**Since 7 Dec 2026 this quest is edited in the Creation Kit.** Do not run `mpm dialogue build` on it: it would write over the CK's work (the book now has the game's `DefaultOnReadSetQuestStageNotAlias`; Luna's alias and the objectives were set in the CK). This file only writes down what the CK built.
 
-DRAFT (6 Dec 2026, plan step 11). The stages from docs/design/stages.md. The journal lines are
-placeholders until the story is written; only stages 30 and 40 are used by dialogue yet.
+The table below is what the Creation Kit built (stages 10 to 39, Parts A and B), written down on 9 Dec 2026 (plan t44, C0); the draft stages 40 and 50 are gone from the plugin. The journal lines are the plugin's own. **No tests are made from this table** (`"stage_tests": false` in mod.json): the quest sets stage 30 by itself in Morthal, so a test made from the table can't hold it at stage 10. The quest's real tests are in mod.json. Part C (plan t44) adds stages 40 to 58 here as they are built.
 
 | Stage | What happens | Journal | Objective | Ends |
 |---|---|---|---|---|
 | 0 | Not started | | | |
-| 10 | The player reads What the Lamp Saw | I have read a strange book about a blind order of Moth Priests. Perhaps I should look into it further. | Learn more about the Dusk Wing | |
-| 20 | Night: a Duskwing Moth, a whisper, a dream | A moth came to me in the night, and a voice: 'Who reads the Lamp?' I dreamed of a marsh, a mill, and moons in still water. | Find the place from the dream | |
-| 25 | A scholar tells of a herb-woman from Morthal | Someone in Morthal has been asking about the blind heretics for years. | Go to Morthal | |
-| 27 | A courier brings Solvig's letter | A letter from a woman in Morthal, Solvig, asks me to come. | Go to Morthal | |
-| 30 | The player reaches Morthal | In Morthal I heard of a blind girl who walks by the mill at night. | Find Luna | |
-| 32 | Luna talks with the player at the mill at dusk (plan t42, piece B4) | Luna was waiting at the lumber mill, as she said she would be. She knew the book, and she asked me what Velenne said in it. Now she wants me to sit with her and wait until dark: someone wants to talk to me. | Wait with Luna until dark | |
-| 35 | At dark the moths cover Luna and Velenne speaks through her (plan t42, piece B5). Luna's last line sets this stage. It shows objective 35 *Ask Dexion Evicus about the Scroll of the Last Dusk* if the Dawnguard quest *Prophet* is done (either side), or else 36 *Ask Aurelian Sevo at the Ancestor Glade* (the stage's script picks; no objective column here, so no test is made per objective) | The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before "the eye in the dark" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Dexion Evicus (or: Aurelian Sevo, a Moth Priest of the Cult camped at the Ancestor Glade) may know where it is. | | |
-| 37 | Quiet (plan t42, piece B6): Solvig's supper line gave the player a Venison Stew and *A Letter for the Moth Priest* (set by `MPM_MQ_SolvigAliasScript.GiveSupper`) | | | |
+| 10 | The player reads What the Lamp Saw (the book's `DefaultOnReadSetQuestStageNotAlias`) | I read a little book about a blind priestess, a sealed scroll and a lamp that never went out. When I closed it, I could have sworn a pale moth was sitting on the cover. When I looked again, it was gone. I would like to know more about Velenne the Unlit and her followers. | Learn more about Velenne the Unlit and her followers | |
+| 20 | Night: a Duskwing Moth whispers to the player (piece A2) | A pale moth found me in the night and whispered a question: "Who reads the Lamp?" It knew about the book. Perhaps sleep will bring an answer. | Sleep | |
+| 22 | The dream of the marsh and the mill (piece A3) | I dreamed of reeds and cold water, a mill saw that stops at dusk, and two moons in still black water. A girl's voice asked me to find her. Another voice, older, asked me to be her lamp. When I woke, a pale moth's wing lay beside me. | Find the place from the dream | |
+| 25 | A scholar tells of a herb-woman from Morthal (piece A4) | A herb-woman from Morthal named Solvig has been asking scholars about Velenne's followers, "the blind heretics", for years. She may know more. | Speak to Solvig in Morthal | |
+| 27 | A courier brings Solvig's letter (piece A4); shows objective 25 | A courier brought me a letter from Solvig, a herb-woman in Morthal. Her blind daughter knows that I read the book, and they ask me to come. | | |
+| 30 | The player reaches Morthal (pieces A5, B1, B2). The journal has two lines: the first after the dream (stage 22 done), the other without it | This is Morthal, the place from the dream: reeds, cold water and a lumber mill. They say the blind girl, Luna, waits at the mill every evening, where her father used to work. | Meet Luna at the lumber mill at dusk | |
+| 32 | Luna talks with the player at the mill at dusk (piece B4) | Luna was waiting at the lumber mill, as she said she would be. She knew the book, and she asked me what Velenne said in it. Now she wants me to sit with her and wait until dark: someone wants to talk to me. | Wait with Luna until dark | |
+| 35 | At dark the moths cover Luna and Velenne speaks through her (piece B5). Shows objective 35 *Ask Dexion Evicus about the Scroll of the Last Dusk* if the Dawnguard quest *Prophet* is done (either side), or else 36 *Ask Aurelian Sevo at the Ancestor Glade*; the journal line names the same priest | The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before "the eye in the dark" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Aurelian Sevo, a Moth Priest of the Cult camped at the Ancestor Glade (or: Dexion Evicus, a Moth Priest of the Cult), may know where it is. | | |
+| 37 | Quiet (piece B6): Solvig's supper line gave the player a Venison Stew and *A Letter for the Moth Priest* (set by `MPM_MQ_SolvigAliasScript.GiveSupper`) | | | |
 | 38 | Quiet (B6): with the letter, Luna said "Mother wrote down what I said. Give it to him." | | | |
 | 39 | Quiet (B6): Solvig answered "I wrote it down. I didn't say I agreed with it." | | | |
-| 40 | The player meets Luna and gives her the book | I gave the book to Luna. She says she has dreamed it every night since the marsh. | Talk to Luna | |
-| 50 | Luna explains the Scroll of the Last Dusk | | | |
+| 40 | Empty for now: Part C's piece C3 builds it (the Moth Priest says no) | | | |
 | 200 | Quest complete | | | complete |
 
 ## Aliases
