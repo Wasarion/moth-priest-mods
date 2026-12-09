@@ -23,7 +23,8 @@ The table below is what the Creation Kit built (stages 10 to 39, Parts A and B),
 | 37 | Quiet (piece B6): Solvig's supper line gave the player a Venison Stew and *A Letter for the Moth Priest* (set by `MPM_MQ_SolvigAliasScript.GiveSupper`) | | | |
 | 38 | Quiet (B6): with the letter, Luna said "Mother wrote down what I said. Give it to him." | | | |
 | 39 | Quiet (B6): Solvig answered "I wrote it down. I didn't say I agreed with it." | | | |
-| 40 | Empty for now: Part C's piece C3 builds it (the Moth Priest says no) | | | |
+| 40 | The Moth Priest says no (piece C3, `MPM_MQ_PriestKeep` sets it): he keeps Luna's letter and his sealed letter appears (`MPM_MQ_MothPriestAliasScript.Refused`); objective 35 or 36 is done | The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it. | Return to Luna in Morthal | |
+| 45 | The player reads his sealed letter (piece C4, the book's `DefaultOnReadSetQuestStageNotAlias`); below stage 50 objective 40 gives way to 45 | Before his ink was dry on the refusal, the Moth Priest had written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her. | Warn Luna in Morthal | |
 | 200 | Quest complete | | | complete |
 
 ## Aliases
@@ -31,6 +32,8 @@ The table below is what the Creation Kit built (stages 10 to 39, Parts A and B),
 Luna is essential while the quest runs (the story needs her); her follow package comes later.
 
 Besides the table's three, an alias, **MothPriest** (optional, essential), starts empty: stage 35 (`MPM_MQ_LunaAliasScript.ShowNextObjective`) fills it with Dexion if *Prophet* is done (either side), else with Aurelian, before it shows objective 35 or 36. Both objectives point at it, so the marker goes to the priest the player must see. (The table can't say "filled by a script", so it's written here.)
+
+Another, **LunaLetter** (optional, quest object), also starts empty: Solvig's supper (`MPM_MQ_SolvigAliasScript.GiveSupper`) places *A Letter for the Moth Priest*, fills the alias with it and puts it in the pack, so it can't be sold or dropped until the Moth Priest keeps it at stage 40.
 
 | Alias | Fill | Flags |
 |---|---|---|

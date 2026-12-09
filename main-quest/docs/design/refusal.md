@@ -1,0 +1,63 @@
+# C3 + C4: the Moth Priest says no (stage 40), and his sealed letter (stage 45)
+
+Build sheet, 9 Dec 2026 (plan t44, pieces C3 and C4). The lines and the letter are the story's own (`quest.md`, "Stage 40 and 45: the Moth Priest says no", and `books/dexion-letter.md` in dusk-wing-writer). Two player prompts aren't in the story; they are marked *new* below and are Wasarion's to change.
+
+## The dialogue (CK: MPM_MQ_Quest, Player Dialogue)
+
+A new branch, **MPM_MQ_PriestBranch** (Player, Top-Level), with its starting topic **MPM_MQ_PriestLetter**. Every info has the same conditions, so Aurelian and Dexion speak one tree:
+
+| Condition | Run on | Value |
+|---|---|---|
+| GetIsID MPM_MQ_Aurelian **OR** | Subject | == 1 |
+| GetIsID DLC1Dexion | Subject | == 1 |
+| GetIsAliasRef MothPriest | Subject | == 1 |
+| GetStageDone MPM_MQ_Quest 35 | Subject | == 1 |
+| GetStage MPM_MQ_Quest | Subject | < 40 |
+
+The first two give the CK the two voice types (MaleEvenToned and DLC1MaleUniqueDexion); GetIsAliasRef picks the one the quest sent the player to. The starting topic also needs the letter: **GetItemCount MPM_MQ_LunaLetter >= 1, run on the Target** (the player).
+
+| Topic | Player says | He says | Links to |
+|---|---|---|---|
+| MPM_MQ_PriestLetter | I have a letter for you, from Morthal. *(new)* | An honest hand. Not a scholar's. / The Cult keeps very good records. Velenne the Unlit is not in them. / A woman who is not in the records founded no order, and an order that was never founded has no Scroll. | the other four |
+| MPM_MQ_PriestVoices | Luna hears her voice. | Many people hear voices in the marshes. Most of them are the marsh. | Hunt, Look, Keep |
+| MPM_MQ_PriestHunt | Something is hunting that Scroll. | Then it will be disappointed. There is nothing to find. | Voices, Look, Keep |
+| MPM_MQ_PriestLook | You could at least look. | I have looked. I have read Elder Scrolls until my eyes bled light. I know what is real. | Voices, Hunt, Keep |
+| MPM_MQ_PriestKeep | That's all I came to say. *(new)* | May I keep this? For the records. / Tell the girl I am sorry. I am. Good day. | (Goodbye) |
+
+The three answers loop back to each other and to the last one, so the player can try all three; *That's all I came to say* ends it. A response holds at most 150 characters, so the story's reply to the letter is three responses here (the "/" marks). MPM_MQ_PriestKeep has two infos, the first for Dexion once he is blind:
+
+- **Dexion, after Unseen Visions** (`GetIsID DLC1Dexion == 1` and `GetQuestCompleted DLC1VQ06 == 1`, on top of the five): May I keep this? For the records. / I am blind now. The Scrolls take their tax. Please do not tell me how she sees. I would rather not know. / Tell the girl I am sorry. I am. Good day.
+- **Everyone else:** May I keep this? For the records. / Tell the girl I am sorry. I am. Good day.
+
+Both end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodbye*.
+
+## The quest
+
+| Stage | Journal | Fragment | Objective |
+|---|---|---|---|
+| 40 | The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it. | `(Alias_MothPriest as MPM_MQ_MothPriestAliasScript).Refused()` | 40 *Return to Luna in Morthal* (target: Luna) |
+| 45 | Before his ink was dry on the refusal, the Moth Priest had written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her. | if the quest is below stage 50 (the ambush): hide objective 40, show 45 | 45 *Warn Luna in Morthal* (target: Luna) |
+
+`Refused()` (MPM_MQ_MothPriestAliasScript, on the MothPriest alias): he keeps Luna's letter (it goes into his inventory, with the game's "removed" note), objective 35 or 36 is done, 40 shows, and his sealed letter appears (below).
+
+**A new alias, LunaLetter** (optional, *Quest Object*), empty at first. Solvig's supper (`MPM_MQ_SolvigAliasScript.GiveSupper`, B6) now places the letter, fills the alias and puts it in the pack, so it can't be sold or dropped until he keeps it (t44 question 4). A save made before C3 has the letter without the alias; `Refused()` then finds it by its book.
+
+## The sealed letters (C4)
+
+Two Book records, copied from `MPM_MQ_LunaLetter` (renamed alone and saved first), both named **Sealed Letter to the Cult**, text from `books/dexion-letter.md`:
+
+- **MPM_MQ_SealedLetterAurelian**, signed *Aurelian Sevo / Moth Priest, Keeper of the Glade*. One reference, **MPM_MQ_AurelianSealedLetterRef**, on his camp table, *Initially Disabled*: `Refused()` enables it.
+- **MPM_MQ_SealedLetterDexion**, signed *Dexion Evicus / Moth Priest*. No reference: `Refused()` places it by Dexion.
+
+Both carry the game's **DefaultOnReadSetQuestStageNotAlias** (myQuest MPM_MQ_Quest, myStage 45), as *What the Lamp Saw* does for stage 10. The letter only exists after stage 40, so reading it can't set 45 early; stage 45's fragment shows the objective only if the ambush (stage 50) hasn't come. It asks `GetStage() < 50`, not `GetStageDone(50)`: stage 50 doesn't exist yet, and mpm lint refuses a check of a missing stage.
+
+## Tests (mod.json)
+
+From `MPM_C-Glade`, after stage 35 runs again (the save has no MothPriest alias yet):
+- Aurelian offers *I have a letter for you, from Morthal.*; picking it, then each of the three answers; *That's all I came to say* ends it.
+- Stage 40 is done, objective 40 shows, the letter is in Aurelian's inventory and not the player's, his sealed letter is enabled.
+- Reading the sealed letter sets stage 45: objective 45 shows, 40 doesn't.
+
+Passed in the game on 9 Dec (`mpm test main-quest`), Aurelian's side: every line was said, the blind line wasn't, no Papyrus errors.
+
+Not in this piece: Dexion's tree in the game needs a save with *Prophet* done (C-Dexion, made with its piece); Luna staying home from stage 40 (t44 question 8) comes with the ambush (C6).

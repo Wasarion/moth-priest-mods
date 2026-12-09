@@ -1,0 +1,67 @@
+FormKey: 0000C7:Moth Priest - Main Quest.esp
+VersionControl: 13705
+EditorID: MPM_MQ_SealedLetterAurelian
+VirtualMachineAdapter:
+  Scripts:
+  - Name: DefaultOnReadSetQuestStageNotAlias
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: myQuest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptIntProperty
+      Name: myStage
+      Data: 45
+ObjectBounds:
+  First: -8, -5, 0
+  Second: 8, 5, 0
+Name:
+  TargetLanguage: English
+  Value: Sealed Letter to the Cult
+Model:
+  File: Clutter\Books\Note01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <font face='$HandwrittenFont'>
+
+    To the Elder Priests of the Cult of the Ancestor Moth,
+
+    Imperial City
+
+
+    Reverend Elders,
+
+
+    I write to report a matter that is, I am confident, nothing.
+
+
+    A traveller came to me today with a letter from Morthal, in Hjaalmarch. It was written for a blind girl of sixteen named Luna, who claims that a voice speaks to her through moths and calls itself Velenne the Unlit. She asks the Cult's help in finding a lost Elder Scroll. I enclose her letter.
+
+
+    I told the traveller what our records say.
+
+
+    I know the name is not to be written. I have written it once, so that you may strike it out.
+
+
+    Should the Elders wish the matter looked into, the girl lives in a small house by the lumber mill in Morthal. She is easy to find. She does not leave the town.
+
+
+    I remain the Cult's obedient servant,
+
+
+    Aurelian Sevo
+
+    Moth Priest, Keeper of the Glade
+
+    </font>
+PickUpSound: 0C7A54:Skyrim.esm
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+InventoryArt: 097788:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''

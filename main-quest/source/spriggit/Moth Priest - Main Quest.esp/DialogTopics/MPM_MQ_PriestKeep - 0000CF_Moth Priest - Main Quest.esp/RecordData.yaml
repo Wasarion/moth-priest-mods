@@ -1,0 +1,9 @@
+FormKey: 0000CF:Moth Priest - Main Quest.esp
+VersionControl: 13705
+EditorID: MPM_MQ_PriestKeep
+Name:
+  TargetLanguage: English
+  Value: That's all I came to say.
+Branch: 0000CA:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

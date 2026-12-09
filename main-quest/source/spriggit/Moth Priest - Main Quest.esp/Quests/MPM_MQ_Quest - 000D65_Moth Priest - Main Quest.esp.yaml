@@ -17,6 +17,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_LunaLetter
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 12
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_MillMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 6
@@ -87,6 +91,14 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_13
+  - Stage: 40
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_15
+  - Stage: 45
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_17
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -226,8 +238,36 @@ VirtualMachineAdapter:
         Name: FoodVenisonStew
         Object: 0F431D:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
+        Name: LunaLetter
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 12
+      - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_LunaLetter
         Object: 0000B3:Moth Priest - Main Quest.esp
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 11
+    Scripts:
+    - Name: MPM_MQ_MothPriestAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Aurelian
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 10
+      - MutagenObjectType: ScriptObjectProperty
+        Name: LunaLetter
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 12
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_AurelianSealedLetterRef
+        Object: 0000C9:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LunaLetter
+        Object: 0000B3:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SealedLetterDexion
+        Object: 0000C8:Moth Priest - Main Quest.esp
 Name:
   TargetLanguage: English
   Value: The Last Dusk
@@ -325,11 +365,34 @@ Stages:
 - Index: 38
 - Index: 39
 - Index: 40
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it.
+- Index: 45
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'Before his ink was dry on the refusal, the Moth Priest had written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her.'
 - Index: 200
   LogEntries:
   - Flags:
     - CompleteQuest
 Objectives:
+- Index: 45
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Warn Luna in Morthal
+  Targets:
+  - {}
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Return to Luna in Morthal
 - Index: 10
   Flags: []
   DisplayText:
@@ -382,7 +445,7 @@ Objectives:
     Value: Ask Aurelian Sevo at the Ancestor Glade
   Targets:
   - AliasID: 11
-NextAliasID: 12
+NextAliasID: 13
 Aliases:
 - Name: Luna
   Flags:
@@ -449,4 +512,10 @@ Aliases:
   Flags:
   - Optional
   - Essential
+  VoiceTypes: Null
+- ID: 12
+  Name: LunaLetter
+  Flags:
+  - Optional
+  - QuestObject
   VoiceTypes: Null
