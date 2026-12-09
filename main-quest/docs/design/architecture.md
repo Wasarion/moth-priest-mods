@@ -31,9 +31,9 @@ Splitting it like this keeps each quest small and lets parts start and stop on t
 
 ## The way in (how the quest starts)
 
-Reading *What the Lamp Saw* starts the quest. The book lives in the lamp-book plugin, so our plugin **overrides that BOOK record** and adds one script, `MPM_MQ_Quest_SetStageOnRead`, whose `OnRead` event sets stage 10 (only if the quest hasn't got that far, so reading it again does nothing). Only the script line changes; the text and look stay as published. (Vanilla does the same: a script on the book.) The lamp-book plugin is a master of ours for this.
+Reading *What the Lamp Saw* starts the quest. The book lives in the lamp-book plugin, so our plugin **overrides that BOOK record** and gives it the game's own book script, `DefaultOnReadSetQuestStageNotAlias`, set to stage 10 (it does nothing once the quest has got that far, so reading it again does nothing). Only the script line changes; the text and look stay as published. (Vanilla does the same: a script on the book.) The lamp-book plugin is a master of ours for this.
 
-All of it is one line in `dialogue/stages.md`: `When read: MPM_BookWhatTheLampSaw sets stage 10`. The dev kit's `dialogue build` writes the script, copies the book in with it and adds the master. Build again after changing the book in lamp-book, so our copy has the new text. The quest itself is `Start: when a stage is set, once` (it waits for the book and never runs twice) and `Type: main` (the journal's main tab), and its alias `Luna` makes her essential while it runs; all in the same file.
+This is set up in the Creation Kit (7 Dec 2026). Before that, the dev kit's `dialogue build` wrote our own script for it, `MPM_MQ_Quest_SetStageOnRead`, now removed. Copy the book's text in again after changing it in lamp-book, so our override has the new text. The quest itself is `Start: when a stage is set, once` (it waits for the book and never runs twice) and `Type: main` (the journal's main tab), and its alias `Luna` makes her essential while it runs; all in the same file.
 
 Then three ways lead to Luna, so nobody gets stuck (decided 4 Dec 2026):
 1. **Moth Whisper:** the next night, a Duskwing Moth near the player, a whisper, a dream with the clues (marsh, mill, moons in still water). Morthal becomes the objective.
@@ -58,7 +58,7 @@ Morthal (Luna's home, the marsh where she went blind, the Movarth's Lair spot), 
 
 | Script | On | Does |
 |---|---|---|
-| `MPM_MQ_Quest_SetStageOnRead` | the book | `OnRead`: start the quest (stage 10), once; written by the dev kit from `stages.md` |
+| `DefaultOnReadSetQuestStageNotAlias` (the game's own) | the book | `OnRead`: start the quest (stage 10), once |
 | `MPM_MQ_WhisperScript` | the whisper quest | waits for night, places a Duskwing Moth near the player, plays the whisper, shows the dream |
 | stage and dialogue fragments | quests, lines, scenes | written by the dev kit from `dialogue/` (or the Creation Kit); their sources are in `mod/Source/Scripts` |
 

@@ -105,3 +105,11 @@ Not released yet.
   - The two B5 tests were changed, not the mod: the test's time steps (DevBench's wait) pass game time without the game's Wait menu, so a scene that starts during one has its lines cut short and stalls. Now dark comes first: the talk at the mill is after 20:00 in the Aurelian test, and in the Dexion test stage 32 is set after 20:00, before the player is at the mill (there Luna's force-greet would open a talk, and a scene started while she talks waits for it: *Dialogue Pause*). The waits are longer, for lines with voices.
   - The B6 test checks stages 38 and 39 instead of Luna's and Solvig's words: with voices each often says her line as a hello while the player walks up, before the test listens. Its waits are longer too.
   - Tested in game from Save9, the two dusk tests and the B6 test one after the other (`mpm test main-quest`), with stand-in voices (Windows' voice) for the B5 and B6 lines on the PC only: silent lines flash by and made the scene's timing unreliable. Not in the repo.
+- Part C (9 Dec, plan t44), made in the Creation Kit: stages 40 to 55, the Moth Priest says no and the Cult comes to Morthal.
+  - C0: the draft topics and stages from before the CK work are out of the plugin, and `dialogue/stages.md` describes what is built.
+  - C2: Aurelian Sevo and his camp by the Ancestor Glade, and the aliases `Dexion`, `Aurelian` and `MothPriest` (stage 35 fills it; objectives 35 and 36 point at it).
+  - C3 and C4: the Moth Priest reads Luna's letter, keeps it and says no (stage 40). His sealed letter to the Cult appears, and reading it sets stage 45.
+  - C5: Brother Ulpius Cato and three hired swords wait at Solvig's door from stage 40, with the Cult's writ.
+  - C6: the fight at the door (stages 50 to 52). Solvig is wounded, and Luna throws Wing Dust (a copy of the game's Calm) at a hired sword. Objective 50 *Defend Luna and Solvig*.
+  - C7: Ulpius yields once he is down and his swords are dead or gone (stage 53), hands over the writ, and is let go (54) or killed. Reading the writ sets stage 55. The alias `UlpiusGuard` (Essential) keeps him alive until he yields.
+  - Voices are stand-ins (Windows' voice) on the PC only, not in the repo.
