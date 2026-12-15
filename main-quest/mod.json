@@ -50,7 +50,7 @@
    ]},
   "MPM_C-Night": {
    "from": "MPM_C-Glade",
-   "note": "plan t44 C8: as C7's 'let go' test up to stage 54 (Ulpius yielded, gave the writ and left; the swords dead; Solvig up again), then in Solvig's house at 17:00, before dark. The console's killall (the test's shortcut for the swords) also knocks Luna and Solvig down, as if the player had: Luna then fights the player from then on, even in a save made later (stopcombat, StopCombatAlarmOnActor, resetai and paying the bounty it gives don't end it; seen 15 Dec), and a fight breaks Ulpius's yield talk. So both are disabled and moved into the house before the killall (it passes over disabled people), and enabled again once Ulpius has gone. STAND-IN (15 Dec): before the player goes into the house the steps add the player to MPM_MQ_SolvigHouseFaction, the house's owner. Without it the player is trespassing there in the evening: a 5 gold bounty, Luna (of the household) attacks, and the game won't Wait. The mod must do this itself (when the fight is over, in the Creation Kit); once it does, this step goes. Solvig gets up later there than at the door, so she is checked only after the evening has come. Before saving the steps check neither is in combat. God mode (tgm, on since step 10) stays on to the end: with it off, Luna could kill the player in the house, and the game then loads the last save by itself (seen 15 Dec as the \"continue loading this save?\" box). The game doesn't keep god mode in the save. Time passes in real time at timescale 360 (the two hours after stage 40, and the afternoon), then the clock is set to 17:30, not with the game's Wait: on 15 Dec the Wait there froze the game in about half the runs with C8's plugin (never with C7's), not understood yet. Stage 55 (the writ read) is not set: the test sets it. For C8 (that night)",
+   "note": "plan t44 C8: as C7's 'let go' test up to stage 54 (Ulpius yielded, gave the writ and left; the swords dead; Solvig up again), then in Solvig's house at 17:00, before dark. The console's killall (the test's shortcut for the swords) also knocks Luna and Solvig down, as if the player had: Luna then fights the player from then on, even in a save made later (stopcombat, StopCombatAlarmOnActor, resetai and paying the bounty it gives don't end it; seen 15 Dec), and a fight breaks Ulpius's yield talk. So both are disabled and moved into the house before the killall (it passes over disabled people), and enabled again once Ulpius has gone. Stage 53 adds the player to MPM_MQ_SolvigHouseFaction, the house's owner (Solvig's night script; C8 part 2): the steps check it before the player goes into the house. Without it the player is trespassing there in the evening: a 5 gold bounty, Luna (of the household) attacks, and the game won't Wait. Solvig gets up later there than at the door, so she is checked only after the evening has come. Before saving the steps check neither is in combat. God mode (tgm, on since step 10) stays on to the end: with it off, Luna could kill the player in the house, and the game then loads the last save by itself (seen 15 Dec as the \"continue loading this save?\" box). The game doesn't keep god mode in the save. Time passes in real time at timescale 360 (the two hours after stage 40, and the afternoon), then the clock is set to 17:30, not with the game's Wait: on 15 Dec the Wait there froze the game in about half the runs with C8's plugin (never with C7's). Found later on 15 Dec: it is DevBench's own wait (the kit's \"time\" step), not the game's: pressing T and Enter (the real Wait menu) never froze it. Stage 55 (the writ read) is not set: the test sets it. For C8 (that night)",
    "steps": [
      {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
      {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
@@ -106,7 +106,7 @@
      {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.enable", "capture": true}},
      {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.StopCombatAlarmOnActor", "capture": true}},
      {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.stopcombat", "capture": true}},
-     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "AddToFaction", "self": {"form": "0x14"}, "args": [{"form": "MPM_MQ_SolvigHouseFaction"}]}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsInFaction", "self": {"form": "0x14"}, "args": [{"form": "MPM_MQ_SolvigHouseFaction"}]}, "expect": {"returned": true}},
      {"tool": "console", "args": {"command": "player.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
      {"tool": "wait", "args": {"ms": 8000}},
      {"tool": "console", "args": {"command": "set timescale to 360", "capture": true}},
@@ -482,7 +482,7 @@
     {"tool": "console", "args": {"command": "tgm", "capture": true}}
    ]},
   {"name": "That night: the moth, Jodanya's whisper, Solvig sends Luna away (C8)",
-   "note": "plan t44, C8. From MPM_C-Night (in the house, 17:00, stage 54 done). Reading the writ is stage 55: set by the console. Nothing happens before dark. The game's own Wait to past 20:00 (a scene doesn't start in the Wait menu, so the script tries again when it closes); then the moth comes in from behind Luna, Jodanya's whisper and the four lines play, and the scene's end sets 58",
+   "note": "plan t44, C8. From MPM_C-Night (in the house, 17:00, stage 54 done). Reading the writ is stage 55: set by the console. Nothing happens before dark. Time passes to 20:00 at timescale 360, not with the game's own Wait: on 15 Dec the Wait there froze the game. Found later on 15 Dec: it is DevBench's own wait (the kit's \"time\" step, which the test used), which freezes the game while Luna's night timer (stage 55) is waiting; the real Wait menu (T, Enter) worked every time and the scene then set 58. Then the moth comes in from behind Luna, Jodanya's whisper and the four lines play, and the scene's end sets 58",
    "save": "MPM_C-Night",
    "steps": [
     {"tool": "menu", "args": {"action": "autoDismiss", "names": ["Tutorial Menu"]}},
@@ -492,7 +492,9 @@
     {"stage": "MPM_MQ_Quest", "done": 55, "wait": 30},
     {"tool": "wait", "args": {"ms": 8000}},
     {"stage": "MPM_MQ_Quest", "done": 58, "is": false},
-    {"time": "21:00"},
+    {"tool": "console", "args": {"command": "set timescale to 360", "capture": true}},
+    {"tool": "wait", "args": {"ms": 25000}},
+    {"tool": "console", "args": {"command": "set timescale to 20", "capture": true}},
     {"heard": "Little moth of the marsh. Come where the lamps never sleep.", "wait": 90},
     {"screenshot": "c8-moth"},
     {"heard": "That's a city. A big one.", "wait": 30},

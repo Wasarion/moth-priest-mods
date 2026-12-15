@@ -340,18 +340,6 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 7
     Scripts:
-    - Name: MPM_MQ_SolvigAliasScript
-      Properties:
-      - MutagenObjectType: ScriptObjectProperty
-        Name: FoodVenisonStew
-        Object: 0F431D:Skyrim.esm
-      - MutagenObjectType: ScriptObjectProperty
-        Name: LunaLetter
-        Object: 000D65:Moth Priest - Main Quest.esp
-        Alias: 12
-      - MutagenObjectType: ScriptObjectProperty
-        Name: MPM_MQ_LunaLetter
-        Object: 0000B3:Moth Priest - Main Quest.esp
     - Name: mpm_mq_solvigfightscript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
@@ -372,6 +360,21 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: IronDagger
         Object: 01397E:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SolvigHouseFaction
+        Object: 000018:Moth Priest - Main Quest.esp
+    - Name: MPM_MQ_SolvigAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: FoodVenisonStew
+        Object: 0F431D:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: LunaLetter
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 12
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LunaLetter
+        Object: 0000B3:Moth Priest - Main Quest.esp
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp

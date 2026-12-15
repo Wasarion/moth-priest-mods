@@ -82,14 +82,31 @@ Made once with `mpm test-save` (question 1 allows it): from `MPM_C-Glade`, the q
 "That night: the moth, Jodanya's whisper, Solvig sends Luna away (C8)", from `MPM_C-Night`:
 - Solvig is up (not bleeding out).
 - `setstage 55`: a few seconds later stage 58 is still not done (it isn't dark).
-- The game's own Wait to past 20:00 (`"time": "21:00"`).
+- Time passes to 20:00 at timescale 360 (25 s), not with the game's own Wait, which froze the game here (see below).
 - The five lines are heard, in order; stage 58 is done; objectives 58 and 59 show; screenshots of the moth and of the talk.
 
-C3/C4, C5, C6 and C7's tests were not run again on 15 Dec (see below).
-
 ## What the test found (15 Dec), and what's left for the Creation Kit
+
+*Both fixed in C8 part 2 (15 Dec evening); see "C8 part 2" at the end.*
 
 The test ran to the end of the talk: the moth came in, Jodanya's whisper and all four lines played. Two things are wrong, and both need the Creation Kit:
 
 1. **The player trespasses in Solvig's house at night.** The house belongs to `MPM_MQ_SolvigHouseFaction` (Solvig and Luna are in it). After hours the player inside is trespassing: a 5 gold bounty, Luna attacks the player, and the game refuses the Wait. Tried by hand in the game: adding the player to `MPM_MQ_SolvigHouseFaction` ends all three. **Fix:** when the fight is over (stage 53, where `MPM_MQ_SolvigNightScript.GetUp` runs), add the player to the faction: a `Faction` property on `MPM_MQ_SolvigNightScript`, filled in the CK, and `Game.GetPlayer().AddToFaction(...)` in `GetUp`. Until then the test save does it by console (marked STAND-IN in mod.json).
 2. **The scene doesn't end, so stage 58 is never set.** Luna's package action (`MPM_MQ_LunaNightStand`, a copy of B5's sandbox-stand) never finishes, and a phase waits for every action that ends in it: with the action to phase 5 the scene stays in phase 5 after Solvig's last line; with it to phase 4 (a scratch test build only) phase 4 ended, but then Solvig's last line in phase 5 didn't start within 30 s. **Fix to try in the CK:** a completion condition on phase 5 (`IsSceneActionComplete MPM_MQ_NightScene 5 == 1`), as the knowledge base describes, keeping Luna's package to phase 5; or a package that ends (a Simultaneous node with a Wait).
+
+## C8 part 2 (15 Dec evening): the fixes, and what the tests show
+
+- **Trespass, fixed.** `MPM_MQ_SolvigNightScript` has a new property `MPM_MQ_SolvigHouseFaction`, filled in the CK on the Solvig alias, and `GetUp` (stage 53) adds the player to that faction. Checked in the game: after C7's test reached stage 53 from `MPM_C-Glade`, `IsInFaction` on the player returned true. The test save's recipe no longer adds the player by console: it checks the faction instead.
+- **The scene's end, fixed.** `MPM_MQ_NightScene`'s last phase (phase 5) now ends on a condition: `IsSceneActionComplete MPM_MQ_NightScene 5 == 1` (Solvig's last line), so Luna's never-ending stand package no longer holds it. The C8 test passes: the moth, the whisper, the four lines, stage 58, objectives 58 and 59.
+- **B5's dusk scene** had the same never-ending package action to its last phase (`MPM_MQ_LunaDuskStand`); it had no End fragment, so nothing showed, but the scene may have kept playing and kept Luna in that package. Its last phase (phase 3) now ends on `IsSceneActionComplete MPM_MQ_DuskScene 3 == 1`. The B5 tests were not run again.
+- **Stray masters removed** with xEdit's Clean Masters (through `mpm xedit`): `GSQTutorial.esp` and `Moth Priest - Dialogue Probe.esp`. The masters are now Skyrim, Update, Dawnguard, What the Lamp Saw and Duskwing Moth. xEdit's save also reordered some lists in the Spriggit text (regions of six vanilla cells we override, the navmesh info map, one quest's script order) and cleared an unused bit in those cells' grid flags (bit 0x400, outside the land-hiding bits). The navmesh map's lines are the same when sorted.
+- **The test's Wait froze the game again** in Solvig's house (the game stopped answering at step 8 of the C8 test; see the next point for why). C6 and C7's 2-hour Wait after stage 40 at the door went fine. The C8 test now passes time at timescale 360, as the test save's recipe does.
+- **Found later that evening: the freeze is DevBench's wait, not the game's.** The kit's `"time"` step uses DevBench's `wait hours`, which runs the wait itself without the menu. From `MPM_C-Night`:
+
+  | | DevBench `wait hours` | The real Wait menu (T, then Enter, pressed through DevBench's input) |
+  |---|---|---|
+  | stage 55 set (Luna's night timer waiting, `RegisterForSingleUpdateGameTime`) | froze the game 2 of 2 times, already on a 1-hour wait (17:30 to 18:30) | worked 3 of 3 times: 17:38 to 18:39 to 19:43, then across 20:00; the scene started once the menu closed and set stage 58 |
+  | before stage 55, or after 58 (no timer waiting) | worked 4 of 4 times | |
+
+  The Papyrus log showed nothing from our scripts when it froze. So a player's Wait is fine and the mod needs no change. Tests can use the real menu once the kit's `"time"` step presses the keys instead (an mpm-devkit change).
+- **Tests run on 15 Dec evening:** C8, C3/C4, C5, C6, both C7 tests: all 6 pass. `MPM_C-Night` was not made again: it already has the player in the faction (by the old console step), so the C8 test runs the same from it.

@@ -40,6 +40,7 @@ Actions:
   StartPhase: 1
   EndPhase: 1
   TimerSeconds: 1
+Unused2: {}
 Quest: 000D65:Moth Priest - Main Quest.esp
 LastActionIndex: 2
 VNAM: 0x03000000030000000300000003000000
