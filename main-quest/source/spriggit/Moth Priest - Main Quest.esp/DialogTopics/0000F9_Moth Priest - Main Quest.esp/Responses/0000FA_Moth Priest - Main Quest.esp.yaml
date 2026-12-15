@@ -1,0 +1,21 @@
+FormKey: 0000FA:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - ForceSubtitle
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Little moth of the marsh. Come where the lamps never sleep. Find the one lit at noon.
+  ScriptNotes: ''
+  Edits: ''
+Speaker: 0000F8:Moth Priest - Main Quest.esp
+AudioOutputOverride: 0B5183:Skyrim.esm

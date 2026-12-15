@@ -1,0 +1,16 @@
+FormKey: 000102:Moth Priest - Main Quest.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Take your cloak. And take the stranger. They look like they know the roads.
+  ScriptNotes: ''
+  Edits: ''

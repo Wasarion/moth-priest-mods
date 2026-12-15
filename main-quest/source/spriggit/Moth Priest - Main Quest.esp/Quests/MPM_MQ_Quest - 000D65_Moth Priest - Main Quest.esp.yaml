@@ -159,6 +159,14 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_31
+  - Stage: 55
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_33
+  - Stage: 58
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_35
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -202,6 +210,25 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_DuskScene
         Object: 0000AB:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WhisperMarker
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 4
+    - Name: MPM_MQ_LunaNightScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: GameHour
+        Object: 000038:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_CritterMothDuskwing
+        Object: 000802:Moth Priest - Duskwing Moth.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_NightScene
+        Object: 000106:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Solvig
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 7
       - MutagenObjectType: ScriptObjectProperty
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
@@ -334,6 +361,17 @@ VirtualMachineAdapter:
         Name: Ulpius
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 14
+    - Name: MPM_MQ_SolvigNightScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: ClothesArmBandages
+        Object: 04F006:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: ClothesHeadBandages
+        Object: 04F000:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: IronDagger
+        Object: 01397E:Skyrim.esm
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -530,18 +568,17 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: "The Cult has a standing writ against anyone who follows \"the one whose name has been struck\": five hundred Septims, alive and quietly. Someone had written Luna's name at the bottom."
+- Index: 58
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'That night a moth came to Luna from Solitude, with a riddle: "Little moth of the marsh, come where the lamps never sleep. Find the one lit at noon." Solvig is hurt, but she sent Luna away with me.'
 - Index: 200
   LogEntries:
   - Flags:
     - CompleteQuest
 Objectives:
-- Index: 53
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Decide what to do with Brother Ulpius
-  Targets:
-  - AliasID: 14
 - Index: 10
   Flags: []
   DisplayText:
@@ -613,6 +650,25 @@ Objectives:
     Value: Defend Luna and Solvig
   Targets:
   - AliasID: 7
+- Index: 53
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Decide what to do with Brother Ulpius
+  Targets:
+  - AliasID: 14
+- Index: 58
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Bring Luna to Solitude
+  Targets:
+  - {}
+- Index: 59
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the lamp lit at noon
 NextAliasID: 20
 Aliases:
 - Name: Luna
@@ -663,6 +719,7 @@ Aliases:
   - Essential
   ForcedReference: 000092:Moth Priest - Main Quest.esp
   PackageData:
+  - 000103:Moth Priest - Main Quest.esp
   - 0000E1:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 8

@@ -487,6 +487,17 @@ Persistent:
   LocationReference: 000090:Moth Priest - Main Quest.esp
   Placement:
     Position: 820.76416, -203.91486, 272
+- MutagenObjectType: PlacedObject
+  FormKey: 000069:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_SolvigBed
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 03B6E8:Skyrim.esm
+  Owner: 000018:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 525.022, -132.75098, 272
+    Rotation: 0, -0, 1.5707964
 - MutagenObjectType: PlacedNpc
   FormKey: 000092:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
@@ -988,13 +999,6 @@ Temporary:
   Placement:
     Position: 558.7041, -321.0995, 427.02838
     Rotation: -1.5831838, 0.04052252, 4.2288904
-- MutagenObjectType: PlacedObject
-  FormKey: 000069:Moth Priest - Main Quest.esp
-  Base: 03B6E8:Skyrim.esm
-  Owner: 000018:Moth Priest - Main Quest.esp
-  Placement:
-    Position: 525.022, -132.75098, 272
-    Rotation: 0, -0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 00006A:Moth Priest - Main Quest.esp
   Base: 031941:Skyrim.esm
