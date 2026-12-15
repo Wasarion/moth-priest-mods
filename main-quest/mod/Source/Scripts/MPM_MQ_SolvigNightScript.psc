@@ -15,6 +15,10 @@ Armor Property ClothesArmBandages Auto
 Armor Property ClothesHeadBandages Auto
 {The game's own head bandages.}
 
+Faction Property MPM_MQ_SolvigHouseFaction Auto
+{Solvig's household (Luna and Solvig): it owns the house. The player joins it here, so staying the
+night isn't trespassing (no bounty, no fight with Luna, and the Wait isn't blocked).}
+
 
 ; Stage 53's fragment calls this: the fight is over.
 Function GetUp()
@@ -32,6 +36,10 @@ Function GetUp()
 	Bandage(solvig, ClothesArmBandages)
 	Bandage(solvig, ClothesHeadBandages)
 	solvig.EvaluatePackage()
+	; Solvig takes the player in for the night: welcome in the house after hours.
+	If MPM_MQ_SolvigHouseFaction
+		Game.GetPlayer().AddToFaction(MPM_MQ_SolvigHouseFaction)
+	EndIf
 EndFunction
 
 
