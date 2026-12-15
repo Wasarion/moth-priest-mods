@@ -1,0 +1,95 @@
+# C8: that night (stage 58)
+
+Build sheet, 14 Dec 2026 (plan t44, piece C8). The lines are the story's own (`quest.md`, "Stage 58, that night", and the Stages table row 58), in dusk-wing-writer.
+
+After the fight, once Brother Ulpius yields, Solvig gets up from her wound and goes to lie in her bed. When the player has read the writ (stage 55), the quest waits for full dark (20:00) and for the player to be in the house. Then a Duskwing Moth comes in out of the dark behind Luna and flies to her face. A woman's voice that nobody here knows whispers through it (Jodanya, Solitude's lamplighter, by Moth Whisper). Luna and Solvig talk, and Solvig sends Luna away with the player. The scene's end sets stage 58.
+
+Not in this piece: Luna following the player to Solitude, and the objective's marker on Solitude (C9).
+
+## The vanilla way
+
+- **Waiting for dark:** as B5 waits (`MPM_MQ_LunaAliasScript`): one `RegisterForSingleUpdateGameTime`, and a retry on a real-time update while the Wait or Sleep menu is open.
+- **A voice from nowhere:** as A2 and B5 do it: the `WhisperMarker` alias (an XMarker) is the scene's actor, and the line's **Speaker** is an NPC record that is never placed, for her voice type. Force Subtitle, and the audio override `SOMDialogue2D`. DA10 gives Molag Bal a voice the same way.
+- **People in a scene don't sit:** a scene package for each for the whole scene (B5's lesson).
+- **Lying hurt in bed:** the wounded soldiers in Whiterun's Temple of Kynareth: `WhiterunTempleWoundedSoldierRestingPackage` is a **Sit** package (template Sit) whose Sit Location and Search Criteria are a bed reference (`WRTempleHealingAltar01`, a furniture with a Sleep marker). Sitting in a bed is lying in it, awake.
+- **Bandages:** the game's own `ClothesArmBandages` and `ClothesHeadBandages` (the civil war's wounded soldiers wear them, from `CWSoldierWoundedOutfit…BandagesList`).
+
+## Stages
+
+| Stage | Set by | Fragment |
+|---|---|---|
+| 53 (already there) | Ulpius yields | new last line: `(Alias_Solvig as MPM_MQ_SolvigNightScript).GetUp()` |
+| 55 (already there) | reading the writ | new: `(Alias_Luna as MPM_MQ_LunaNightScript).StartNightWait()` |
+| 58 (new) | the end of `MPM_MQ_NightScene` | objectives 58 and 59 shown |
+
+- **Journal 58** (the story's): "That night a moth came to Luna from Solitude, with a riddle: "Little moth of the marsh, come where the lamps never sleep. Find the one lit at noon." Solvig is hurt, but she sent Luna away with me."
+- **Objective 58:** "Bring Luna to Solitude" (target: the Luna alias for now; C9 puts the marker on Solitude).
+- **Objective 59:** "Find the lamp lit at noon" (no target: Part E).
+
+## New records
+
+| Record | What |
+|---|---|
+| `MPM_JodanyaVoice` | voice type, a copy of `MPM_VelenneVoice` (question 6) |
+| `MPM_MQ_Jodanya` | NPC, a copy of `MPM_MQ_Velenne`: female, Unique, voice `MPM_JodanyaVoice`, name "Jodanya". Never placed: only the Speaker of the whisper. Part E finishes this same record. |
+| `MPM_MQ_NightScene` | the scene (below) |
+| `MPM_MQ_SolvigRest` | package on the Solvig alias (below) |
+| `MPM_MQ_SolvigBed` | not a new record: the editor ID given to the double bed already in the house (ref 0x069 in `MPM_MQ_SolvigHouse`), so the package can point at it |
+| `MPM_MQ_LunaNightStand` | scene package for Luna: a copy of `MPM_MQ_LunaDuskStand`, sandbox near her editor location (home), radius 150, with sitting, furniture, idle markers, eating, sleeping and conversation off |
+
+## Solvig in bed
+
+- `MPM_MQ_SolvigRest`, on the Solvig alias, above her other packages: she lies in her bed in the house, awake, conditions: stage 53 done, stage 200 not done. (200 for now, as `MPM_MQ_LunaStayHome` does: she stays in bed while Luna is away; Part E may change it.)
+- A copy of `WhiterunTempleWoundedSoldierRestingPackage` (Sit), with Sit Location and Search Criteria set to her own bed in the house.
+- In the scene, her action is the same package for all phases, so she stays lying while she talks.
+- The vanilla package came with its own fragment, kept as `PF_MPM_MQ_SolvigRest_07000103`: `SetRestrained(True)` when it starts, so she can't get out of bed. Nothing sets it back yet: **when Solvig gets up again (Part E), call `SetRestrained(False)` on her.**
+
+## The scene: `MPM_MQ_NightScene`
+
+Actors: WhisperMarker, Luna, Solvig. Flags: none (not Begin on quest start). Its end fragment: `GetOwningQuest().SetStage(58)`.
+
+| Phase | Who | Line |
+|---|---|---|
+| 1 | WhisperMarker (Speaker `MPM_MQ_Jodanya`; Force Subtitle; audio `SOMDialogue2D`) | Little moth of the marsh. Come where the lamps never sleep. Find the one lit at noon. |
+| 2 | Luna | Lamps that never sleep. That's a city. A big one. The moths say west, over the water. |
+| 3 | Solvig | Go. I'll be here when you come back. I always am. |
+| 4 | Luna | Mother... |
+| 5 | Solvig | Take your cloak. And take the stranger. They look like they know the roads. |
+
+- Phase 1's end fragment: `(GetOwningQuest().GetAlias(0) as MPM_MQ_LunaNightScript).MothFliesOff()` (alias 0 is Luna, as in C6's Wing Dust scene).
+- Luna: package action `MPM_MQ_LunaNightStand`, phases 1 to 5. Solvig: package action `MPM_MQ_SolvigRest`, phases 1 to 5.
+- Luna's lines head-track Solvig, and Solvig's Luna.
+
+## Scripts (new, on the aliases next to the old ones)
+
+New scripts keep the scripts already in the test saves unchanged (rule 4).
+
+- **`MPM_MQ_SolvigNightScript`** (Solvig alias): `GetUp()` stops her fight, ends her bleedout (`SetNoBleedoutRecovery(False)`, health back), takes the herb knife away, puts the game's arm and head bandages on her, and re-evaluates her packages.
+- **`MPM_MQ_LunaNightScript`** (Luna alias): `StartNightWait()` waits for 20:00 (at once if it is already dark). Then, once the player, Luna and Solvig are in the same cell (the house), nobody fights and Solvig is up, a moth is placed 300 units behind Luna at head height (`MothFrom`) and flies to her face, the `WhisperMarker` moves to her head, and the scene starts. (A window marker was the first plan; starting behind Luna needs no new reference and works in any room.) Otherwise it looks again a quarter of an hour later. `MothFliesOff()` sends the moth away and removes it.
+
+Properties: `MPM_MQ_NightScene`, `WhisperMarker`, `Solvig`, `MPM_CritterMothDuskwing` (Moth Priest - Duskwing Moth), `GameHour`; and `IronDagger`, `ClothesArmBandages`, `ClothesHeadBandages` on the Solvig script.
+
+## Question 7, and why inside only
+
+Question 7's answer was: stage 58 also starts if the player is near the house, not only inside. That doesn't work in the game: Luna and Solvig are inside, and while the player is outside the house's interior isn't loaded, so their lines can't play. So the scene waits for the player to come in. **Open for Wasarion:** if players don't think to go in, a short objective at 55 ("Go back to the house after dark" or your words) is the other way.
+
+## The test save `MPM_C-Night`
+
+Made once with `mpm test-save` (question 1 allows it): from `MPM_C-Glade`, the quest run again as in C7's "let go" test to stage 54 (Ulpius gone), then the player in the house at 17:30, before dark (the steps and why are in the recipe's note in mod.json). The writ is in the pack; stage 55 is not set yet, so the test sets it.
+
+## Tests (mod.json)
+
+"That night: the moth, Jodanya's whisper, Solvig sends Luna away (C8)", from `MPM_C-Night`:
+- Solvig is up (not bleeding out).
+- `setstage 55`: a few seconds later stage 58 is still not done (it isn't dark).
+- The game's own Wait to past 20:00 (`"time": "21:00"`).
+- The five lines are heard, in order; stage 58 is done; objectives 58 and 59 show; screenshots of the moth and of the talk.
+
+C3/C4, C5, C6 and C7's tests were not run again on 15 Dec (see below).
+
+## What the test found (15 Dec), and what's left for the Creation Kit
+
+The test ran to the end of the talk: the moth came in, Jodanya's whisper and all four lines played. Two things are wrong, and both need the Creation Kit:
+
+1. **The player trespasses in Solvig's house at night.** The house belongs to `MPM_MQ_SolvigHouseFaction` (Solvig and Luna are in it). After hours the player inside is trespassing: a 5 gold bounty, Luna attacks the player, and the game refuses the Wait. Tried by hand in the game: adding the player to `MPM_MQ_SolvigHouseFaction` ends all three. **Fix:** when the fight is over (stage 53, where `MPM_MQ_SolvigNightScript.GetUp` runs), add the player to the faction: a `Faction` property on `MPM_MQ_SolvigNightScript`, filled in the CK, and `Game.GetPlayer().AddToFaction(...)` in `GetUp`. Until then the test save does it by console (marked STAND-IN in mod.json).
+2. **The scene doesn't end, so stage 58 is never set.** Luna's package action (`MPM_MQ_LunaNightStand`, a copy of B5's sandbox-stand) never finishes, and a phase waits for every action that ends in it: with the action to phase 5 the scene stays in phase 5 after Solvig's last line; with it to phase 4 (a scratch test build only) phase 4 ended, but then Solvig's last line in phase 5 didn't start within 30 s. **Fix to try in the CK:** a completion condition on phase 5 (`IsSceneActionComplete MPM_MQ_NightScene 5 == 1`), as the knowledge base describes, keeping Luna's package to phase 5; or a package that ends (a Simultaneous node with a Wait).

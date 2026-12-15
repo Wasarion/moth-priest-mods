@@ -1,15 +1,20 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
-;NEXT FRAGMENT INDEX 33
+;NEXT FRAGMENT INDEX 37
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
-;BEGIN ALIAS PROPERTY CultWrit
+;BEGIN ALIAS PROPERTY Dexion
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_CultWrit Auto
+ReferenceAlias Property Alias_Dexion Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY LunaLetter
+;BEGIN ALIAS PROPERTY MothPriest
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_LunaLetter Auto
+ReferenceAlias Property Alias_MothPriest Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Solvig
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Solvig Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY WhisperMarker
@@ -17,9 +22,9 @@ ReferenceAlias Property Alias_LunaLetter Auto
 ReferenceAlias Property Alias_WhisperMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Aurelian
+;BEGIN ALIAS PROPERTY CultSword1
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Aurelian Auto
+ReferenceAlias Property Alias_CultSword1 Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY SolvigLetter
@@ -27,14 +32,19 @@ ReferenceAlias Property Alias_Aurelian Auto
 ReferenceAlias Property Alias_SolvigLetter Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Ulpius
+;BEGIN ALIAS PROPERTY MorthalMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Ulpius Auto
+ReferenceAlias Property Alias_MorthalMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Luna
+;BEGIN ALIAS PROPERTY AmbushMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Luna Auto
+ReferenceAlias Property Alias_AmbushMarker Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY LunaLetter
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_LunaLetter Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY CultSword3
@@ -47,14 +57,9 @@ ReferenceAlias Property Alias_CultSword3 Auto
 LocationAlias Property Alias_MorthalLoc Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY MillMarker
+;BEGIN ALIAS PROPERTY Luna
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MillMarker Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY MorthalMarker
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MorthalMarker Auto
+ReferenceAlias Property Alias_Luna Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY UlpiusGuard
@@ -62,9 +67,9 @@ ReferenceAlias Property Alias_MorthalMarker Auto
 ReferenceAlias Property Alias_UlpiusGuard Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Dexion
+;BEGIN ALIAS PROPERTY CultWrit
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Dexion Auto
+ReferenceAlias Property Alias_CultWrit Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY CultSword2
@@ -72,52 +77,50 @@ ReferenceAlias Property Alias_Dexion Auto
 ReferenceAlias Property Alias_CultSword2 Auto
 ;END ALIAS PROPERTY
 
+;BEGIN ALIAS PROPERTY MillMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MillMarker Auto
+;END ALIAS PROPERTY
+
 ;BEGIN ALIAS PROPERTY Player
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_Player Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Solvig
+;BEGIN ALIAS PROPERTY Ulpius
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Solvig Auto
+ReferenceAlias Property Alias_Ulpius Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY CultSword1
+;BEGIN ALIAS PROPERTY Aurelian
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_CultSword1 Auto
+ReferenceAlias Property Alias_Aurelian Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY AmbushMarker
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_AmbushMarker Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY MothPriest
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MothPriest Auto
-;END ALIAS PROPERTY
-
-;BEGIN FRAGMENT Fragment_15
-Function Fragment_15()
+;BEGIN FRAGMENT Fragment_7
+Function Fragment_7()
 ;BEGIN CODE
-(Alias_MothPriest as MPM_MQ_MothPriestAliasScript).Refused()
-Alias_Ulpius.GetReference().Enable()
-Alias_CultSword1.GetReference().Enable()
-Alias_CultSword2.GetReference().Enable()
-Alias_CultSword3.GetReference().Enable()
-(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Guard()
+(Alias_Player as MPM_MQ_PlayerAliasScript).WakeFromDream()
+
+If GetStageDone(30)
+  Return
+EndIf
+If IsObjectiveDisplayed(10)
+  SetObjectiveCompleted(10)
+EndIf
+If IsObjectiveDisplayed(20)
+  SetObjectiveCompleted(20)
+EndIf
+SetObjectiveDisplayed(22)
+Alias_MorthalMarker.GetReference().AddToMap()
 ;END CODE
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_0
-Function Fragment_0()
+;BEGIN FRAGMENT Fragment_13
+Function Fragment_13()
 ;BEGIN CODE
-SetObjectiveDisplayed(10)
-
-(Alias_Player as MPM_MQ_PlayerAliasScript).StartNightWait()
-
-(Alias_SolvigLetter as MPM_MQ_SolvigLetterScript).StartCourierWait()
+(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -131,6 +134,62 @@ Alias_CultSword1.GetActorReference().StartCombat(Game.GetPlayer())
 Alias_CultSword2.GetActorReference().StartCombat(Game.GetPlayer())
 Alias_CultSword3.GetActorReference().StartCombat(Game.GetPlayer())
 (Alias_Solvig as MPM_MQ_SolvigFightScript).Fight()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_3
+Function Fragment_3()
+;BEGIN CODE
+If GetStageDone(30)
+  Return
+EndIf
+If IsObjectiveDisplayed(10)
+  SetObjectiveCompleted(10)
+EndIf
+SetObjectiveDisplayed(25)
+Alias_MorthalMarker.GetReference().AddToMap()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_35
+Function Fragment_35()
+;BEGIN CODE
+SetObjectiveDisplayed(58)
+SetObjectiveDisplayed(59)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_2
+Function Fragment_2()
+;BEGIN CODE
+If GetStageDone(30)
+
+  Return
+EndIf
+If IsObjectiveDisplayed(10)
+  SetObjectiveCompleted(10)
+EndIf
+SetObjectiveDisplayed(25)
+Alias_MorthalMarker.GetReference().AddToMap()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_31
+Function Fragment_31()
+;BEGIN CODE
+(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).LetGo()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_11
+Function Fragment_11()
+;BEGIN CODE
+(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -157,6 +216,35 @@ SetObjectiveDisplayed(30)
 EndFunction
 ;END FRAGMENT
 
+;BEGIN FRAGMENT Fragment_27
+Function Fragment_27()
+;BEGIN CODE
+MPM_MQ_WingDustScene.Start()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_33
+Function Fragment_33()
+;BEGIN CODE
+(Alias_Luna as MPM_MQ_LunaNightScript).StartNightWait()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_9
+Function Fragment_9()
+;BEGIN CODE
+If IsObjectiveDisplayed(30)
+  SetObjectiveCompleted(30)
+EndIf
+SetObjectiveDisplayed(32)
+
+(Alias_Luna as MPM_MQ_LunaAliasScript).StartDarkWait()
+;END CODE
+EndFunction
+;END FRAGMENT
+
 ;BEGIN FRAGMENT Fragment_20
 Function Fragment_20()
 ;BEGIN CODE
@@ -172,10 +260,14 @@ MPM_MQ_AmbushScene.Start()
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_6
-Function Fragment_6()
+;BEGIN FRAGMENT Fragment_0
+Function Fragment_0()
 ;BEGIN CODE
-CompleteAllObjectives()
+SetObjectiveDisplayed(10)
+
+(Alias_Player as MPM_MQ_PlayerAliasScript).StartNightWait()
+
+(Alias_SolvigLetter as MPM_MQ_SolvigLetterScript).StartCourierWait()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -191,65 +283,22 @@ EndIf
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_11
-Function Fragment_11()
+;BEGIN FRAGMENT Fragment_29
+Function Fragment_29()
 ;BEGIN CODE
-(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
+SetObjectiveCompleted(50)
+SetObjectiveDisplayed(53)
+(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()
+
+(Alias_Solvig as MPM_MQ_SolvigNightScript).GetUp()
 ;END CODE
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_2
-Function Fragment_2()
+;BEGIN FRAGMENT Fragment_6
+Function Fragment_6()
 ;BEGIN CODE
-If GetStageDone(30)
-
-  Return
-EndIf
-If IsObjectiveDisplayed(10)
-  SetObjectiveCompleted(10)
-EndIf
-SetObjectiveDisplayed(25)
-Alias_MorthalMarker.GetReference().AddToMap()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_13
-Function Fragment_13()
-;BEGIN CODE
-(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_27
-Function Fragment_27()
-;BEGIN CODE
-MPM_MQ_WingDustScene.Start()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_31
-Function Fragment_31()
-;BEGIN CODE
-(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).LetGo()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_3
-Function Fragment_3()
-;BEGIN CODE
-If GetStageDone(30)
-  Return
-EndIf
-If IsObjectiveDisplayed(10)
-  SetObjectiveCompleted(10)
-EndIf
-SetObjectiveDisplayed(25)
-Alias_MorthalMarker.GetReference().AddToMap()
+CompleteAllObjectives()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -270,45 +319,15 @@ SetObjectiveDisplayed(20)
 EndFunction
 ;END FRAGMENT
 
-;BEGIN FRAGMENT Fragment_29
-Function Fragment_29()
+;BEGIN FRAGMENT Fragment_15
+Function Fragment_15()
 ;BEGIN CODE
-SetObjectiveCompleted(50)
-SetObjectiveDisplayed(53)
-(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_9
-Function Fragment_9()
-;BEGIN CODE
-If IsObjectiveDisplayed(30)
-  SetObjectiveCompleted(30)
-EndIf
-SetObjectiveDisplayed(32)
-
-(Alias_Luna as MPM_MQ_LunaAliasScript).StartDarkWait()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_7
-Function Fragment_7()
-;BEGIN CODE
-(Alias_Player as MPM_MQ_PlayerAliasScript).WakeFromDream()
-
-If GetStageDone(30)
-  Return
-EndIf
-If IsObjectiveDisplayed(10)
-  SetObjectiveCompleted(10)
-EndIf
-If IsObjectiveDisplayed(20)
-  SetObjectiveCompleted(20)
-EndIf
-SetObjectiveDisplayed(22)
-Alias_MorthalMarker.GetReference().AddToMap()
+(Alias_MothPriest as MPM_MQ_MothPriestAliasScript).Refused()
+Alias_Ulpius.GetReference().Enable()
+Alias_CultSword1.GetReference().Enable()
+Alias_CultSword2.GetReference().Enable()
+Alias_CultSword3.GetReference().Enable()
+(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Guard()
 ;END CODE
 EndFunction
 ;END FRAGMENT

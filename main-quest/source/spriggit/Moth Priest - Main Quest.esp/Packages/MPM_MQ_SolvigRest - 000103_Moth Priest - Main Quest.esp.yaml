@@ -1,0 +1,84 @@
+FormKey: 000103:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_SolvigRest
+VirtualMachineAdapter:
+  Scripts:
+  - Name: PF_MPM_MQ_SolvigRest_07000103
+  ScriptFragments:
+    FileName: PF_MPM_MQ_SolvigRest_07000103
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: PF_MPM_MQ_SolvigRest_07000103
+      FragmentName: Fragment_0
+Flags:
+- IgnoreCombat
+Type: Package
+PreferredSpeed: Run
+InterruptFlags:
+- AllowIdleChatter
+- 0x400
+- 0x800
+- 0x1000
+- 0x2000
+- 0x4000
+- 0x8000
+ScheduleMonth: -1
+ScheduleDayOfWeek: Any
+ScheduleHour: -1
+ScheduleMinute: -1
+Unknown3: 0x000000
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 200
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 53
+  ComparisonValue: 1
+OwnerQuest: 000D65:Moth Priest - Main Quest.esp
+PackageTemplate: 019715:Skyrim.esm
+DataInputVersion: 5
+Data:
+- Key: 0
+  Value:
+    MutagenObjectType: PackageDataLocation
+    Location:
+      Target:
+        MutagenObjectType: LocationTarget
+        Link: 000069:Moth Priest - Main Quest.esp
+      Radius: 500
+- Key: 1
+  Value:
+    MutagenObjectType: PackageDataTarget
+    Target:
+      MutagenObjectType: PackageTargetSpecificReference
+      Reference: 000069:Moth Priest - Main Quest.esp
+- Key: 2
+  Value:
+    MutagenObjectType: PackageDataObjectList
+    Data: 0
+- Key: 3
+  Value:
+    MutagenObjectType: PackageDataFloat
+- Key: 4
+  Value:
+    MutagenObjectType: PackageDataBool
+- Key: 6
+  Value:
+    MutagenObjectType: PackageDataBool
+- Key: 8
+  Value:
+    MutagenObjectType: PackageDataBool
+XnamMarker: 0x0E
+OnBegin:
+  Topics:
+  - MutagenObjectType: TopicReference
+OnEnd:
+  Topics:
+  - MutagenObjectType: TopicReference
+OnChange:
+  Topics:
+  - MutagenObjectType: TopicReference

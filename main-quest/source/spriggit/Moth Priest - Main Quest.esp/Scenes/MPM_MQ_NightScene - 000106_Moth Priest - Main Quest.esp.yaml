@@ -1,0 +1,127 @@
+FormKey: 000106:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_NightScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_NightScene_07000106
+  ScriptFragments:
+    FileName: SF_MPM_MQ_NightScene_07000106
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: SF_MPM_MQ_NightScene_07000106
+      FragmentName: Fragment_0
+    PhaseFragments:
+    - Flags:
+      - OnCompletion
+      Unknown: 16777216
+      ScriptName: SF_MPM_MQ_NightScene_07000106
+      FragmentName: Fragment_1
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 4
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+- Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+- ID: 7
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 4
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 0000F9:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 0
+  Index: 2
+  StartPhase: 1
+  EndPhase: 1
+  Topic: 0000FB:Moth Priest - Main Quest.esp
+  HeadtrackActorID: 7
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 7
+  Index: 3
+  StartPhase: 2
+  EndPhase: 2
+  Topic: 0000FD:Moth Priest - Main Quest.esp
+  HeadtrackActorID: 0
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 0
+  Index: 4
+  StartPhase: 3
+  EndPhase: 3
+  Topic: 0000FF:Moth Priest - Main Quest.esp
+  HeadtrackActorID: 7
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 7
+  Index: 5
+  StartPhase: 4
+  EndPhase: 4
+  Topic: 000101:Moth Priest - Main Quest.esp
+  HeadtrackActorID: 0
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Type: Package
+  Name: ''
+  ActorID: 0
+  Index: 6
+  StartPhase: 0
+  EndPhase: 4
+  Packages:
+  - 000104:Moth Priest - Main Quest.esp
+- Type: Package
+  Name: ''
+  ActorID: 7
+  Index: 7
+  StartPhase: 0
+  EndPhase: 4
+  Packages:
+  - 000103:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 7
+VNAM: 0x03000000030000000300000003000000
