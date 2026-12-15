@@ -482,7 +482,7 @@
     {"tool": "console", "args": {"command": "tgm", "capture": true}}
    ]},
   {"name": "That night: the moth, Jodanya's whisper, Solvig sends Luna away (C8)",
-   "note": "plan t44, C8. From MPM_C-Night (in the house, 17:00, stage 54 done). Reading the writ is stage 55: set by the console. Nothing happens before dark. Time passes to 20:00 at timescale 360, not with the game's own Wait: on 15 Dec the Wait there froze the game. Found later on 15 Dec: it is DevBench's own wait (the kit's \"time\" step, which the test used), which freezes the game while Luna's night timer (stage 55) is waiting; the real Wait menu (T, Enter) worked every time and the scene then set 58. Then the moth comes in from behind Luna, Jodanya's whisper and the four lines play, and the scene's end sets 58",
+   "note": "plan t44, C8. From MPM_C-Night (in the house, 17:00, stage 54 done). Reading the writ is stage 55: set by the console. Nothing happens before dark. Time passes to 21:00 with the game's Wait menu (the kit's \"time\" step presses T, Right and Enter since mpm-devkit #110). DevBench's own wait, which the step used before, froze the game here on 15 Dec while Luna's night timer (stage 55) was waiting; the real menu never did. Then the moth comes in from behind Luna, Jodanya's whisper and the four lines play, and the scene's end sets 58",
    "save": "MPM_C-Night",
    "steps": [
     {"tool": "menu", "args": {"action": "autoDismiss", "names": ["Tutorial Menu"]}},
@@ -492,9 +492,7 @@
     {"stage": "MPM_MQ_Quest", "done": 55, "wait": 30},
     {"tool": "wait", "args": {"ms": 8000}},
     {"stage": "MPM_MQ_Quest", "done": 58, "is": false},
-    {"tool": "console", "args": {"command": "set timescale to 360", "capture": true}},
-    {"tool": "wait", "args": {"ms": 25000}},
-    {"tool": "console", "args": {"command": "set timescale to 20", "capture": true}},
+    {"time": "21:00"},
     {"heard": "Little moth of the marsh. Come where the lamps never sleep.", "wait": 90},
     {"screenshot": "c8-moth"},
     {"heard": "That's a city. A big one.", "wait": 30},
