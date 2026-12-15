@@ -82,7 +82,7 @@ Made once with `mpm test-save` (question 1 allows it): from `MPM_C-Glade`, the q
 "That night: the moth, Jodanya's whisper, Solvig sends Luna away (C8)", from `MPM_C-Night`:
 - Solvig is up (not bleeding out).
 - `setstage 55`: a few seconds later stage 58 is still not done (it isn't dark).
-- Time passes to 20:00 at timescale 360 (25 s), not with the game's own Wait, which froze the game here (see below).
+- Time passes to 21:00 with the game's Wait menu (the kit's `"time"` step presses T, Right and Enter). Not with DevBench's own wait, which froze the game here (see below).
 - The five lines are heard, in order; stage 58 is done; objectives 58 and 59 show; screenshots of the moth and of the talk.
 
 ## What the test found (15 Dec), and what's left for the Creation Kit
@@ -108,5 +108,5 @@ The test ran to the end of the talk: the moth came in, Jodanya's whisper and all
   | stage 55 set (Luna's night timer waiting, `RegisterForSingleUpdateGameTime`) | froze the game 2 of 2 times, already on a 1-hour wait (17:30 to 18:30) | worked 3 of 3 times: 17:38 to 18:39 to 19:43, then across 20:00; the scene started once the menu closed and set stage 58 |
   | before stage 55, or after 58 (no timer waiting) | worked 4 of 4 times | |
 
-  The Papyrus log showed nothing from our scripts when it froze. So a player's Wait is fine and the mod needs no change. Tests can use the real menu once the kit's `"time"` step presses the keys instead (an mpm-devkit change).
+  The Papyrus log showed nothing from our scripts when it froze. So a player's Wait is fine and the mod needs no change. Since mpm-devkit #110 the kit's `"time"` step presses the keys in the real menu, and the C8 test uses it again (`{"time": "21:00"}`): it passed on 15 Dec, 17:33 to 21:34, then the scene and stage 58. The test save's recipe (`MPM_C-Night`) still passes its time at timescale 360; it wasn't made again.
 - **Tests run on 15 Dec evening:** C8, C3/C4, C5, C6, both C7 tests: all 6 pass. `MPM_C-Night` was not made again: it already has the player in the faction (by the old console step), so the C8 test runs the same from it.
