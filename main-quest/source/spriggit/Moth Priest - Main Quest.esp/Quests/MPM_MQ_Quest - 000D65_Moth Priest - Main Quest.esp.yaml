@@ -61,6 +61,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 3
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_SolitudeMarker
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 20
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Solvig
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 7
@@ -92,6 +96,9 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptObjectProperty
       Name: PlayerFaction
       Object: 000DB1:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SolitudeMapmarkerRef
+      Object: 04D0F4:Skyrim.esm
   FileName: QF_MPM_MQ_Quest_00000D65
   Fragments:
   - Stage: 10
@@ -666,19 +673,20 @@ Objectives:
     TargetLanguage: English
     Value: Bring Luna to Solitude
   Targets:
-  - {}
+  - AliasID: 20
 - Index: 59
   Flags: []
   DisplayText:
     TargetLanguage: English
     Value: Find the lamp lit at noon
-NextAliasID: 20
+NextAliasID: 21
 Aliases:
 - Name: Luna
   Flags:
   - Essential
   ForcedReference: 000D64:Moth Priest - Main Quest.esp
   PackageData:
+  - 000107:Moth Priest - Main Quest.esp
   - 0000AA:Moth Priest - Main Quest.esp
   - 0000E0:Moth Priest - Main Quest.esp
   VoiceTypes: Null
@@ -811,4 +819,10 @@ Aliases:
   Flags:
   - Optional
   - Essential
+  VoiceTypes: Null
+- ID: 20
+  Name: SolitudeMarker
+  Flags:
+  - Optional
+  ForcedReference: 04D0F4:Skyrim.esm
   VoiceTypes: Null

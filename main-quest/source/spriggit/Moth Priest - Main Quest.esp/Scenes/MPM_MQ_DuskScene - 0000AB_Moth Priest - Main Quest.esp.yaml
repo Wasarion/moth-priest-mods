@@ -72,7 +72,6 @@ Actions:
   EndPhase: 2
   Packages:
   - 0000B7:Moth Priest - Main Quest.esp
-Unused2: {}
 Quest: 000D65:Moth Priest - Main Quest.esp
 LastActionIndex: 4
 VNAM: 0x03000000030000000300000003000000
