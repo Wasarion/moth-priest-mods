@@ -7,9 +7,19 @@
    "mpm": ["release", "--check", "{folder}"],
    "inputs": ["mod/**", "CHANGELOG.md"]}
 ],
- "test_save": "Save9_00000000_1_507269736F6E6572_Tamriel_000045_20261206104448_1_1",
+ "test_save": "MPM_B-Start",
  "stage_tests": false,
  "test_saves": {
+  "MPM_B-Start": {
+   "from": "Save9_00000000_1_507269736F6E6572_Tamriel_000045_20261206104448_1_1",
+   "note": "the Main Quest's first test save (made by hand on 6 Dec), its player's keys woken. That save loads with T, W, S, Tab, J and E dead (Escape still works; found 16 Dec): before mpm-devkit #110 no test pressed a key, so nobody saw it. Opening and closing the Dialogue Menu wakes them, as any talk does, and a save made after that loads with them working (MPM_C-Night, made from the dead MPM_C-Glade after a talk, always did). Nothing else is changed: the quest, the place and the clock are the 6 Dec save's. For the A and B tests, and MPM_C-Glade",
+   "steps": [
+     {"tool": "wait", "args": {"ms": 3000}},
+     {"tool": "menu", "args": {"action": "open", "name": "Dialogue Menu"}},
+     {"tool": "wait", "args": {"ms": 2000}},
+     {"tool": "menu", "args": {"action": "close", "name": "Dialogue Menu"}},
+     {"tool": "wait", "args": {"ms": 2000}}
+   ]},
   "MPM_C-Glade": {
    "note": "plan t44 C1: stage 39 done (the supper and Luna's letter played as in B6's test), the letter in the pack, Prophet not done; outside the Ancestor Glade's entrance (its outer door, 020048D7), noon. For C2, C3 and C4 (Aurelian)",
    "steps": [
@@ -403,7 +413,7 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "Scene", "function": "IsPlaying", "self": {"form": "MPM_MQ_WingDustScene"}}, "expect": {"returned": false}},
     {"tool": "console", "args": {"command": "tgm", "capture": true}}
    ]},  {"name": "Brother Ulpius yields, hands over the writ, and is let go (C7)",
-   "note": "plan t44, C7. As in C6 up to the fight (stage 51). Ulpius is beaten down by the console (UlpiusGuard keeps him alive) and stays down: no stage 53 while a sword lives. killall then ends the swords (the game's own command: it spares essential actors, so Solvig, Luna and Ulpius live; nothing is saved). The game's own help popup (Tutorial Menu) would pause the fight, so it is dismissed. He walks up by himself (MPM_MQ_UlpiusForceGreet) and talks; nobody opens the dialogue for him",
+   "note": "plan t44, C7. As in C6 up to the fight (stage 51). Ulpius is beaten down by the console (UlpiusGuard keeps him alive) and stays down: no stage 53 while a sword lives. killall then ends the swords (the game's own command; nothing is saved). It also knocks Luna and Solvig down, as if the player had: Luna then fights the player, and that fight broke Ulpius's yield talk in 3 of 6 runs on 16 Dec (no \"I yield\", or no line after it). So, as in MPM_C-Night's recipe, both are disabled and moved into the house first (killall passes over disabled people); this test doesn't need them again. The game's own help popup (Tutorial Menu) would pause the fight, so it is dismissed. He walks up by himself (MPM_MQ_UlpiusForceGreet) and talks; nobody opens the dialogue for him",
    "save": "MPM_C-Glade",
    "forms": {"ulpius": {"alias": "Ulpius", "quest": "MPM_MQ_Quest"}},
    "steps": [
@@ -426,6 +436,11 @@
     {"tool": "wait", "args": {"ms": 5000}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsDead", "self": {"form": "{ulpius}"}}, "expect": {"returned": false}},
     {"stage": "MPM_MQ_Quest", "done": 53, "is": false},
+    {"tool": "console", "args": {"command": "MPM_MQ_LunaRef.disable", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.disable", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_LunaRef.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
+    {"tool": "wait", "args": {"ms": 3000}},
     {"tool": "console", "args": {"command": "killall", "capture": true}},
     {"stage": "MPM_MQ_Quest", "done": 53, "wait": 30},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [50]}, "expect": {"returned": true}},
@@ -455,7 +470,7 @@
     {"tool": "console", "args": {"command": "tgm", "capture": true}}
    ]},
   {"name": "Brother Ulpius yields, and the player won't let him go (C7)",
-   "note": "plan t44, C7. As in C6 up to the fight (stage 51). Ulpius is beaten down by the console (UlpiusGuard keeps him alive) and stays down: no stage 53 while a sword lives. killall then ends the swords (the game's own command: it spares essential actors, so Solvig, Luna and Ulpius live; nothing is saved). The game's own help popup (Tutorial Menu) would pause the fight, so it is dismissed. The player's choice turns him hostile again and he can die now; his death closes the objective, since the player has the writ",
+   "note": "plan t44, C7. As in C6 up to the fight (stage 51). Ulpius is beaten down by the console (UlpiusGuard keeps him alive) and stays down: no stage 53 while a sword lives. killall then ends the swords (the game's own command; nothing is saved). It also knocks Luna and Solvig down, as if the player had: Luna then fights the player, and that fight broke Ulpius's yield talk in 3 of 6 runs on 16 Dec (no \"I yield\", or no line after it). So, as in MPM_C-Night's recipe, both are disabled and moved into the house first (killall passes over disabled people); this test doesn't need them again. The game's own help popup (Tutorial Menu) would pause the fight, so it is dismissed. The player's choice turns him hostile again and he can die now; his death closes the objective, since the player has the writ",
    "save": "MPM_C-Glade",
    "forms": {"ulpius": {"alias": "Ulpius", "quest": "MPM_MQ_Quest"}},
    "steps": [
@@ -478,6 +493,11 @@
     {"tool": "wait", "args": {"ms": 5000}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsDead", "self": {"form": "{ulpius}"}}, "expect": {"returned": false}},
     {"stage": "MPM_MQ_Quest", "done": 53, "is": false},
+    {"tool": "console", "args": {"command": "MPM_MQ_LunaRef.disable", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.disable", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_LunaRef.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
+    {"tool": "wait", "args": {"ms": 3000}},
     {"tool": "console", "args": {"command": "killall", "capture": true}},
     {"stage": "MPM_MQ_Quest", "done": 53, "wait": 30},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [50]}, "expect": {"returned": true}},
