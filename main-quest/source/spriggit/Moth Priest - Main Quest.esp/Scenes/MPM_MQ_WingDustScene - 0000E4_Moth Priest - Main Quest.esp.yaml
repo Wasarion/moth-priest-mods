@@ -13,6 +13,15 @@ VirtualMachineAdapter:
 Flags: []
 Phases:
 - Name: ''
+  CompletionConditions:
+  - MutagenObjectType: ConditionFloat
+    CompareOperator: LessThan
+    Data:
+      MutagenObjectType: GetDistanceConditionData
+      RunOnType: QuestAlias
+      RunOnTypeIndex: 0
+      Target: 00008D:Moth Priest - Main Quest.esp
+    ComparisonValue: 250
   Unused2: {}
   EditorWidth: 200
 - Name: ''
