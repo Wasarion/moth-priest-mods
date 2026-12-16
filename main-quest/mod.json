@@ -143,7 +143,117 @@
      {"where": "MPM_MQ_LunaRef", "near": "0x14", "within": 600, "wait": 60},
      {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "GetCombatState", "self": {"form": "MPM_MQ_LunaRef"}}, "expect": {"returned": 0}},
      {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsWeaponDrawn", "self": {"form": "MPM_MQ_LunaRef"}}, "expect": {"returned": false}}
-   ]}},
+   ]},
+  "MPM_E-Lamp": {
+   "from": "MPM_C-Road",
+   "note": "plan t46 E0: from MPM_C-Road (stage 58, Luna following), Game.FastTravel to the lighthouse's map marker (SolitudeLighthouseMapmarkerRef, as the map does): the player lands at its heading marker, -49890, 128358, in the wilderness cell west of the lighthouse (no location, so not yet in SolitudeLocation), about 1,950 units west of the cellar door's rock. Luna comes along (Accompany). Then the game's Wait to 10:00 (the Wait menu's whole hours land it at about 11:00). Stage 58 done, 60 not. For Part E's tests (E2, E4, E5)",
+   "steps": [
+    {
+     "tool": "menu",
+     "args": {
+      "action": "autoDismiss",
+      "names": [
+       "Tutorial Menu"
+      ]
+     }
+    },
+    {
+     "where": "MPM_MQ_LunaRef",
+     "near": "0x14",
+     "within": 600,
+     "wait": 60
+    },
+    {
+     "tool": "wait",
+     "args": {
+      "ms": 10000
+     }
+    },
+    {
+     "tool": "papyrus",
+     "args": {
+      "action": "call",
+      "script": "Game",
+      "function": "FastTravel",
+      "args": [
+       {
+        "form": "SolitudeLighthouseMapmarkerRef"
+       }
+      ]
+     }
+    },
+    {
+     "tool": "wait",
+     "args": {
+      "ms": 20000
+     }
+    },
+    {
+     "where": "0x14",
+     "near": "SolitudeLighthouseMapmarkerRef",
+     "within": 2500,
+     "wait": 60
+    },
+    {
+     "where": "MPM_MQ_LunaRef",
+     "near": "0x14",
+     "within": 800,
+     "wait": 60
+    },
+    {
+     "tool": "wait",
+     "args": {
+      "ms": 10000
+     }
+    },
+    {
+     "time": "10:00"
+    },
+    {
+     "tool": "wait",
+     "args": {
+      "ms": 5000
+     }
+    },
+    {
+     "where": "MPM_MQ_LunaRef",
+     "near": "0x14",
+     "within": 800,
+     "wait": 60
+    },
+    {
+     "tool": "papyrus",
+     "args": {
+      "action": "call",
+      "script": "Quest",
+      "function": "GetStageDone",
+      "self": {
+       "form": "MPM_MQ_Quest"
+      },
+      "args": [
+       58
+      ]
+     },
+     "expect": {
+      "returned": true
+     }
+    },
+    {
+     "tool": "papyrus",
+     "args": {
+      "action": "call",
+      "script": "ObjectReference",
+      "function": "IsInInterior",
+      "self": {
+       "form": "0x14"
+      }
+     },
+     "expect": {
+      "returned": false
+     }
+    }
+   ]
+  }},
  "dialogue": {"speakers": {"Luna": "MPM_MQ_LunaRef", "Solvig": "MPM_MQ_SolvigRef", "Aurelian": "MPM_MQ_AurelianRef"}},
  "tests": [
   {"name": "should fail - the safe topic at stage 30 (it needs stage 40)",
@@ -623,5 +733,6 @@
     {"bye": true},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [39]}, "expect": {"returned": true}},
     {"greet": "MPM_MQ_SolvigRef", "says": "I wrote it down.", "said": false}
-   ]}
+   ]},
+  {"name": "MPM_E-Lamp loads clean: Luna by the player, stage 58 done, and the keys answer (E0)", "note": "plan t46 E0. The test save for Part E (made 16 Dec): outside the lighthouse's location, by day, Luna following. The dead-keys check: the game's own Wait menu (T, the kit's time step) opens and passes time; old saves made after a resetquest ignored every key (C9)", "save": "MPM_E-Lamp", "steps": [{"tool": "menu", "args": {"action": "autoDismiss", "names": ["Tutorial Menu"]}}, {"where": "MPM_MQ_LunaRef", "near": "0x14", "within": 600, "wait": 60}, {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [58]}, "expect": {"returned": true}}, {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStage", "self": {"form": "MPM_MQ_Quest"}}, "expect": {"returned": "<60"}}, {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [59]}, "expect": {"returned": true}}, {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetDistance", "self": {"form": "0x14"}, "args": [{"form": "SolitudeLighthouseMapmarkerRef"}]}, "expect": {"returned": ">=1500"}}, {"tool": "wait", "args": {"ms": 10000}}, {"time": "13:00"}, {"tool": "wait", "args": {"ms": 5000}}, {"where": "MPM_MQ_LunaRef", "near": "0x14", "within": 600, "wait": 60}, {"screenshot": "e0-lamp-save"}]}
  ]}
