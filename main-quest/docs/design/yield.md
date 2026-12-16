@@ -67,9 +67,10 @@ Two tests, from `MPM_C-Glade`. The quest is run again to stage 51 as in the C6 t
 - **Spared:** no stage 53 while the swords live. Then stage 53, objective 50 done and 53 showing. He walks up and says his lines, the writ is in the player's pack and the questions are answered. *Go* sets 54, objective 53 is done, and he is over 1000 units away 20 seconds later.
 - **Killed:** the same until the choice. Then he fights, can die, objective 53 is done and 54 is never set.
 
-Three things about testing him:
+Four things about testing him:
 - The game's help popup (Tutorial Menu) pauses the fight, so the tests dismiss it.
-- **`killall` also knocks Luna and Solvig down, as if the player had.** Luna then fights the player, and that fight breaks his yield talk: on 16 Dec it failed 3 times in 6 runs (no "I yield", or no line after it). So the tests disable both and move them into the house first, as `MPM_C-Night`'s recipe does: `killall` passes over disabled people. A player who never hits them never sees this.
+- **`killall` also knocks Luna and Solvig down, as if the player had.** Luna then fights the player, and that fight breaks his yield talk (no "I yield", or no line after it). So the tests disable both and move them into the house first, as `MPM_C-Night`'s recipe does: `killall` passes over disabled people. A player who never hits them never sees this.
+- **Not `tgm` for god mode.** `tgm` switches god mode over, and the game keeps it through a load. A test that failed before its own closing `tgm` left it on, and the next test's `tgm` turned it off. On 16 Dec C7 failed every time it ran right after C6: the player could die, the swords killed the player in kill moves, and he never yielded. The tests give the player 100000 health instead (`player.setav health 100000`): it can't be switched the wrong way, and the next load undoes it.
 - **Don't load a save while a conversation is open.** On 9 Dec that broke every force-greet for the rest of the game session, Luna's too: Ulpius walked up and never spoke. Restarting the game cures it.
 
 Checked by hand on 9 Dec: he is disabled once he is 6000 units away, and reading the writ sets stage 55 (he dropped it, the player read it).
