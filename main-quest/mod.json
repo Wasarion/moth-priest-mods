@@ -7,10 +7,21 @@
    "mpm": ["release", "--check", "{folder}"],
    "inputs": ["mod/**", "CHANGELOG.md"]}
 ],
- "test_save": "Save9_00000000_1_507269736F6E6572_Tamriel_000045_20261206104448_1_1",
+ "test_save": "MPM_B-Start",
  "stage_tests": false,
  "test_saves": {
+  "MPM_B-Start": {
+   "from": "Save9_00000000_1_507269736F6E6572_Tamriel_000045_20261206104448_1_1",
+   "note": "the Main Quest's first test save (made by hand on 6 Dec), its player's keys woken. That save loads with T, W, S, Tab, J and E dead every time, even in a game session whose keys work (Escape still works; checked 16 Dec): before mpm-devkit #110 no test pressed a key, so nobody saw it. Opening and closing the Dialogue Menu wakes them, as any talk does, and this save, made right after, loads with them working. Nothing else is changed: the quest, the place and the clock are the 6 Dec save's. Keys can still go dead later in a test (seen in B3, B4 and B5 at their second Wait, by the mill; why is not known); the kit's time step wakes them then (mpm-devkit #111). For the A and B tests. MPM_C-Glade stays made from the 6 Dec save: a remake from this one changed its state, and C2's greeting failed",
+   "steps": [
+     {"tool": "wait", "args": {"ms": 3000}},
+     {"tool": "menu", "args": {"action": "open", "name": "Dialogue Menu"}},
+     {"tool": "wait", "args": {"ms": 2000}},
+     {"tool": "menu", "args": {"action": "close", "name": "Dialogue Menu"}},
+     {"tool": "wait", "args": {"ms": 2000}}
+   ]},
   "MPM_C-Glade": {
+   "from": "Save9_00000000_1_507269736F6E6572_Tamriel_000045_20261206104448_1_1",
    "note": "plan t44 C1: stage 39 done (the supper and Luna's letter played as in B6's test), the letter in the pack, Prophet not done; outside the Ancestor Glade's entrance (its outer door, 020048D7), noon. For C2, C3 and C4 (Aurelian)",
    "steps": [
      {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
@@ -367,17 +378,19 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": false}}
    ]},
   {"name": "Velenne speaks through Luna at dusk, after Prophet (B5)",
-   "note": "the same, with the Dawnguard quest Prophet completed in this game session only (completequest; nothing is saved), so Luna names Dexion Evicus (objective 35). After stage 32 the Luna alias script waits for dark (20:00), covers her with moths and starts MPM_MQ_DuskScene: Velenne, then Luna, whose last line sets stage 35. Here stage 32 is set by the console after dark, without the talk (the other B5 test has it), before the player is at the mill: there Luna's force-greet would open a talk, and a scene started while she talks waits (Dialogue Pause) and stalls. In the game the talk itself sets stage 32. The test's time steps (DevBench's wait) pass game time without the Wait menu, so a scene started during one has its lines cut short and stalls (8 Dec). The wait steps give the scene time to play",
+   "note": "the same, with the Dawnguard quest Prophet completed in this game session only (completequest; nothing is saved), so Luna names Dexion Evicus (objective 35). After stage 32 the Luna alias script waits for dark (20:00), covers her with moths and starts MPM_MQ_DuskScene: Velenne, then Luna, whose last line sets stage 35. The steps are the other B5 test's, talk and all: the player is at the mill from 16:00 and Waits there until dark, so Luna walks out of her house to the mill with the player nearby. Before (16 Dec) the test Waited from 22:48 to 20:49 with the player far from Morthal, then set stage 32 and moved to the mill: Luna had left her house during the Wait and stood frozen outside its door (no 3D, not moving), 2700 units from the mill, so the scene never started. Leaving Morthal and coming back didn't wake her. Prophet had nothing to do with it: without completequest the same happened. The wait steps give the scene time to play",
    "steps": [
     {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
     {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
     {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 30", "capture": true}},
     {"tool": "console", "args": {"command": "completequest DLC1VQ03Hunter", "capture": true}},
-    {"time": "20:00"},
-    {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 32", "capture": true}},
+    {"time": "16:00"},
     {"tool": "console", "args": {"command": "player.moveto MPM_MQ_MillMarker", "capture": true}},
-    {"tool": "wait", "args": {"ms": 25000}},
-    {"tool": "wait", "args": {"ms": 25000}},
+    {"time": "20:00"},
+    {"where": "MPM_MQ_LunaRef", "near": "0x14", "within": 150, "wait": 120},
+    {"pick": "What do you want from me?"},
+    {"pick": "I don't remember."},
+    {"bye": true},
     {"tool": "wait", "args": {"ms": 25000}},
     {"tool": "wait", "args": {"ms": 25000}},
     {"tool": "wait", "args": {"ms": 25000}},
@@ -481,7 +494,7 @@
     {"screenshot": "c5-at-solvigs-door"}
    ]},
   {"name": "The fight at Solvig's door: the two lines, Solvig goes down and lives, Luna's Wing Dust (C6)",
-   "note": "plan t44, C6. As in C5 the quest runs again from the Glade save to stage 40 by the console (C3's test has the talk that sets it in the game). tgm keeps the player alive in the fight (this game session only; nothing is saved). Arriving at the door puts the player in MPM_MQ_AmbushTrigger (stage 50, needs 40): MPM_MQ_AmbushScene plays Ulpius's line, then Solvig's, and its end sets 51 (the fight). Solvig falls within 8 seconds (her alias script), which sets 52 and starts MPM_MQ_WingDustScene: Luna comes out to her door and throws Wing Dust at the nearest sword. The lines have stand-in voices. Which sword gets the dust can't be checked here (their IDs change from run to run): the test checks that Luna came out and that the scene ran to its end",
+   "note": "plan t44, C6. As in C5 the quest runs again from the Glade save to stage 40 by the console (C3's test has the talk that sets it in the game). A player with 100000 health stays alive in the fight (not the console's tgm: tgm switches god mode over, and the game keeps god mode through a load, so a test that failed before its own closing tgm left it on, and the next test's tgm turned it off (16 Dec: C7 then failed after C6 every time, the swords killing the player in kill moves); a load undoes the health). Arriving at the door puts the player in MPM_MQ_AmbushTrigger (stage 50, needs 40): MPM_MQ_AmbushScene plays Ulpius's line, then Solvig's, and its end sets 51 (the fight). Solvig falls within 8 seconds (her alias script), which sets 52 and starts MPM_MQ_WingDustScene: Luna comes out to her door and throws Wing Dust at the nearest sword. Her walk out ends when she is within 250 units of the door (the scene's phase condition): her Travel package to the door never counts as done (16 Dec: she stopped 124 units away every run). The lines have stand-in voices. Which sword gets the dust can't be checked here (their IDs change from run to run): the test checks that Luna came out and that the scene ran to its end",
    "save": "MPM_C-Glade",
    "steps": [
     {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
@@ -493,7 +506,7 @@
     {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 40", "capture": true}},
     {"stage": "MPM_MQ_Quest", "done": 40, "wait": 30},
     {"time": "14:00"},
-    {"tool": "console", "args": {"command": "tgm", "capture": true}},
+    {"tool": "console", "args": {"command": "player.setav health 100000", "capture": true}},
     {"listen": true},
     {"tool": "console", "args": {"command": "player.moveto MPM_MQ_AmbushMarker", "capture": true}},
     {"tool": "wait", "args": {"ms": 10000}},
@@ -510,10 +523,9 @@
     {"where": "MPM_MQ_LunaRef", "near": "MPM_MQ_SolvigHouseDoorOut", "within": 400, "wait": 60},
     {"screenshot": "c6-wing-dust"},
     {"tool": "wait", "args": {"ms": 10000}},
-    {"tool": "papyrus", "args": {"action": "call", "script": "Scene", "function": "IsPlaying", "self": {"form": "MPM_MQ_WingDustScene"}}, "expect": {"returned": false}},
-    {"tool": "console", "args": {"command": "tgm", "capture": true}}
+    {"tool": "papyrus", "args": {"action": "call", "script": "Scene", "function": "IsPlaying", "self": {"form": "MPM_MQ_WingDustScene"}}, "expect": {"returned": false}}
    ]},  {"name": "Brother Ulpius yields, hands over the writ, and is let go (C7)",
-   "note": "plan t44, C7. As in C6 up to the fight (stage 51). Ulpius is beaten down by the console (UlpiusGuard keeps him alive) and stays down: no stage 53 while a sword lives. killall then ends the swords (the game's own command: it spares essential actors, so Solvig, Luna and Ulpius live; nothing is saved). The game's own help popup (Tutorial Menu) would pause the fight, so it is dismissed. He walks up by himself (MPM_MQ_UlpiusForceGreet) and talks; nobody opens the dialogue for him",
+   "note": "plan t44, C7. As in C6 up to the fight (stage 51). Ulpius is beaten down by the console (UlpiusGuard keeps him alive) and stays down: no stage 53 while a sword lives. killall then ends the swords (the game's own command; nothing is saved). It also knocks Luna and Solvig down, as if the player had: Luna then fights the player, and that fight broke Ulpius's yield talk in 3 of 6 runs on 16 Dec (no \"I yield\", or no line after it). So, as in MPM_C-Night's recipe, both are disabled and moved into the house first (killall passes over disabled people); this test doesn't need them again. The game's own help popup (Tutorial Menu) would pause the fight, so it is dismissed. The player gets 100000 health to live through the fight (not the console's tgm: tgm switches god mode over, and the game keeps god mode through a load, so a test that failed before its own closing tgm left it on, and the next test's tgm turned it off (16 Dec: C7 then failed after C6 every time, the swords killing the player in kill moves); a load undoes the health). He walks up by himself (MPM_MQ_UlpiusForceGreet) and talks; nobody opens the dialogue for him",
    "save": "MPM_C-Glade",
    "forms": {"ulpius": {"alias": "Ulpius", "quest": "MPM_MQ_Quest"}},
    "steps": [
@@ -526,7 +538,7 @@
     {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 40", "capture": true}},
     {"stage": "MPM_MQ_Quest", "done": 40, "wait": 30},
     {"time": "14:00"},
-    {"tool": "console", "args": {"command": "tgm", "capture": true}},
+    {"tool": "console", "args": {"command": "player.setav health 100000", "capture": true}},
     {"tool": "menu", "args": {"action": "autoDismiss", "names": ["Tutorial Menu"]}},
     {"listen": true},
     {"tool": "console", "args": {"command": "player.moveto MPM_MQ_AmbushMarker", "capture": true}},
@@ -536,6 +548,11 @@
     {"tool": "wait", "args": {"ms": 5000}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsDead", "self": {"form": "{ulpius}"}}, "expect": {"returned": false}},
     {"stage": "MPM_MQ_Quest", "done": 53, "is": false},
+    {"tool": "console", "args": {"command": "MPM_MQ_LunaRef.disable", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.disable", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_LunaRef.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
+    {"tool": "wait", "args": {"ms": 3000}},
     {"tool": "console", "args": {"command": "killall", "capture": true}},
     {"stage": "MPM_MQ_Quest", "done": 53, "wait": 30},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [50]}, "expect": {"returned": true}},
@@ -561,11 +578,10 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsDead", "self": {"form": "{ulpius}"}}, "expect": {"returned": false}},
     {"tool": "wait", "args": {"ms": 20000}},
     {"screenshot": "c7-leaves"},
-    {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetDistance", "self": {"form": "{ulpius}"}, "args": [{"form": "0x14"}]}, "expect": {"returned": ">=1000"}},
-    {"tool": "console", "args": {"command": "tgm", "capture": true}}
+    {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetDistance", "self": {"form": "{ulpius}"}, "args": [{"form": "0x14"}]}, "expect": {"returned": ">=1000"}}
    ]},
   {"name": "Brother Ulpius yields, and the player won't let him go (C7)",
-   "note": "plan t44, C7. As in C6 up to the fight (stage 51). Ulpius is beaten down by the console (UlpiusGuard keeps him alive) and stays down: no stage 53 while a sword lives. killall then ends the swords (the game's own command: it spares essential actors, so Solvig, Luna and Ulpius live; nothing is saved). The game's own help popup (Tutorial Menu) would pause the fight, so it is dismissed. The player's choice turns him hostile again and he can die now; his death closes the objective, since the player has the writ",
+   "note": "plan t44, C7. As in C6 up to the fight (stage 51). Ulpius is beaten down by the console (UlpiusGuard keeps him alive) and stays down: no stage 53 while a sword lives. killall then ends the swords (the game's own command; nothing is saved). It also knocks Luna and Solvig down, as if the player had: Luna then fights the player, and that fight broke Ulpius's yield talk in 3 of 6 runs on 16 Dec (no \"I yield\", or no line after it). So, as in MPM_C-Night's recipe, both are disabled and moved into the house first (killall passes over disabled people); this test doesn't need them again. The game's own help popup (Tutorial Menu) would pause the fight, so it is dismissed. The player gets 100000 health to live through the fight (not the console's tgm: tgm switches god mode over, and the game keeps god mode through a load, so a test that failed before its own closing tgm left it on, and the next test's tgm turned it off (16 Dec: C7 then failed after C6 every time, the swords killing the player in kill moves); a load undoes the health). The player's choice turns him hostile again and he can die now; his death closes the objective, since the player has the writ",
    "save": "MPM_C-Glade",
    "forms": {"ulpius": {"alias": "Ulpius", "quest": "MPM_MQ_Quest"}},
    "steps": [
@@ -578,7 +594,7 @@
     {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 40", "capture": true}},
     {"stage": "MPM_MQ_Quest", "done": 40, "wait": 30},
     {"time": "14:00"},
-    {"tool": "console", "args": {"command": "tgm", "capture": true}},
+    {"tool": "console", "args": {"command": "player.setav health 100000", "capture": true}},
     {"tool": "menu", "args": {"action": "autoDismiss", "names": ["Tutorial Menu"]}},
     {"listen": true},
     {"tool": "console", "args": {"command": "player.moveto MPM_MQ_AmbushMarker", "capture": true}},
@@ -588,6 +604,11 @@
     {"tool": "wait", "args": {"ms": 5000}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsDead", "self": {"form": "{ulpius}"}}, "expect": {"returned": false}},
     {"stage": "MPM_MQ_Quest", "done": 53, "is": false},
+    {"tool": "console", "args": {"command": "MPM_MQ_LunaRef.disable", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.disable", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_LunaRef.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
+    {"tool": "console", "args": {"command": "MPM_MQ_SolvigRef.moveto MPM_MQ_SolvigHouseCenterMarker", "capture": true}},
+    {"tool": "wait", "args": {"ms": 3000}},
     {"tool": "console", "args": {"command": "killall", "capture": true}},
     {"stage": "MPM_MQ_Quest", "done": 53, "wait": 30},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [50]}, "expect": {"returned": true}},
@@ -613,8 +634,7 @@
     {"tool": "wait", "args": {"ms": 5000}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsDead", "self": {"form": "{ulpius}"}}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [53]}, "expect": {"returned": true}},
-    {"stage": "MPM_MQ_Quest", "done": 54, "is": false},
-    {"tool": "console", "args": {"command": "tgm", "capture": true}}
+    {"stage": "MPM_MQ_Quest", "done": 54, "is": false}
    ]},
   {"name": "That night: the moth, Jodanya's whisper, Solvig sends Luna away (C8)",
    "note": "plan t44, C8. From MPM_C-Night (in the house, 17:00, stage 54 done). Reading the writ is stage 55: set by the console. Nothing happens before dark. Time passes to 21:00 with the game's Wait menu (the kit's \"time\" step presses T, Right and Enter since mpm-devkit #110). DevBench's own wait, which the step used before, froze the game here on 15 Dec while Luna's night timer (stage 55) was waiting; the real menu never did. Then the moth comes in from behind Luna, Jodanya's whisper and the four lines play, and the scene's end sets 58",
@@ -669,12 +689,12 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsWeaponDrawn", "self": {"form": "MPM_MQ_LunaRef"}}, "expect": {"returned": false}}
    ]},
   {"name": "On the road Luna keeps following in a fight: no weapon, no fighting (C9)",
-   "note": "plan t44, C9. Wasarion's choice (16 Dec): she keeps following, through the follow package's Ignore Combat flag; her NPC record is unchanged. God mode on, a bandit (EncBandit01Melee1HNordM) placed by the player attacks the player. Ignore Combat doesn't keep her out of combat (GetCombatState reads 1, seen 16 Dec): it keeps her on her package, so the test checks the package she runs, her weapon and her distance",
+   "note": "plan t44, C9. Wasarion's choice (16 Dec): she keeps following, through the follow package's Ignore Combat flag; her NPC record is unchanged. The player has 100000 health (as in C6 and C7, not tgm), a bandit (EncBandit01Melee1HNordM) placed by the player attacks the player. Ignore Combat doesn't keep her out of combat (GetCombatState reads 1, seen 16 Dec): it keeps her on her package, so the test checks the package she runs, her weapon and her distance",
    "save": "MPM_C-Road",
    "steps": [
     {"tool": "menu", "args": {"action": "autoDismiss", "names": ["Tutorial Menu"]}},
     {"where": "MPM_MQ_LunaRef", "near": "0x14", "within": 600, "wait": 60},
-    {"tool": "console", "args": {"command": "tgm", "capture": true}},
+    {"tool": "console", "args": {"command": "player.setav health 100000", "capture": true}},
     {"tool": "console", "args": {"command": "player.placeatme 0001BCD8 1", "capture": true}},
     {"tool": "wait", "args": {"ms": 10000}},
     {"screenshot": "c9-fight"},
