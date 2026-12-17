@@ -33,6 +33,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 8
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Jodanya
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 21
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Luna
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
@@ -679,7 +683,7 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Find the lamp lit at noon
-NextAliasID: 21
+NextAliasID: 22
 Aliases:
 - Name: Luna
   Flags:
@@ -825,4 +829,11 @@ Aliases:
   Flags:
   - Optional
   ForcedReference: 04D0F4:Skyrim.esm
+  VoiceTypes: Null
+- ID: 21
+  Name: Jodanya
+  Flags:
+  - Optional
+  - Essential
+  ForcedReference: 0001B1:Moth Priest - Main Quest.esp
   VoiceTypes: Null
