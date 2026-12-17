@@ -132,6 +132,38 @@ TopCell:
     Placement:
       Position: -40499, 72050, -13600
   - MutagenObjectType: PlacedObject
+    FormKey: 000109:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1073742848
+    EditorID: MPM_MQ_LibraryDoorOutside
+    SkyrimMajorRecordFlags:
+    - 0x400
+    - 0x40000000
+    Base: 037CFE:Skyrim.esm
+    TeleportDestination:
+      Door: 000167:Moth Priest - Main Quest.esp
+      Position: 1420, 640, 290
+      Rotation: 0, 0, 4.712389
+    Lock:
+      Level: 255
+      Unused: 0x000000
+      Unused2: 0x0000000000000000000000
+    NavigationDoorLink:
+      NavMesh: 10588F:Skyrim.esm
+      TeleportMarkerTriangle: 27
+    Placement:
+      Position: -47928, 127945, -13615
+      Rotation: 0, 0, 1.9198622
+  - MutagenObjectType: PlacedObject
+    FormKey: 00010A:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_JodanyaDoorMarker
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 000034:Skyrim.esm
+    Placement:
+      Position: -48143, 127938, -13615
+      Rotation: 0, 0, 5.061455
+  - MutagenObjectType: PlacedObject
     FormKey: 0177B4:Skyrim.esm
     MajorRecordFlagsRaw: 1024
     Version2: 10
@@ -141,14 +173,32 @@ TopCell:
     TeleportDestination:
       Door: 01737C:Skyrim.esm
       Position: 800.24414, -347.02658, 272
-      Rotation: 0, -0, 1.7484555E-07
+      Rotation: 0, 0, 1.7484555E-07
     NavigationDoorLink:
       NavMesh: 10483F:Skyrim.esm
       TeleportMarkerTriangle: 6
     LocationReference: 018A53:Skyrim.esm
     Placement:
       Position: -40034.96, 70698.96, -13801.259
-      Rotation: 0, -0, 4.712389
+      Rotation: 0, 0, 4.712389
+  - MutagenObjectType: PlacedObject
+    FormKey: 03BE8A:Skyrim.esm
+    MajorRecordFlagsRaw: 1024
+    Version2: 2
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 05D7EA:Skyrim.esm
+    TeleportDestination:
+      Door: 016B6A:Skyrim.esm
+      Position: 553.6309, -1346.8389, 0
+      Rotation: 0, 0, 0.041598737
+    NavigationDoorLink:
+      NavMesh: 10588F:Skyrim.esm
+      TeleportMarkerTriangle: 121
+    LocationReference: 10FE44:Skyrim.esm
+    Placement:
+      Position: -47827.74, 128851.7, -13532.831
+      Rotation: 0, 0, 6.195919
   MajorFlags:
   - Persistent
   - 0x40000

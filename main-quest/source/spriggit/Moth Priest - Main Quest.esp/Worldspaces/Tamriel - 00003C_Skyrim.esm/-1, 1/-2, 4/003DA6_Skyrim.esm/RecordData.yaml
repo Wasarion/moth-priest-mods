@@ -1,0 +1,1279 @@
+FormKey: 003DA6:Skyrim.esm
+IsCompressed: True
+MajorRecordFlagsRaw: 262144
+Version2: 14
+SkyrimMajorRecordFlags:
+- Compressed
+Flags:
+- HasWater
+Grid:
+  Point: -12, 32
+  Flags: 1192822528
+OcclusionData: 0x03000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000004050000000000000E228801F83B003F05A08201E83900292DBFFEFFFFFFCEFFEDE3A70024B08C040627D7FBFFFF5750EEFFFE00000000000000000000200000000000010031000B04000000000000000400ACC1B81900002C07800300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000E4E4D0000E0FF6F000080010039000B1C00640000F0060F0000800B2C000000061FD40024000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000080000000000000000000000000000000000000000000000000000000000000000000000000000000000003E408D07C82028003C00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000005F010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+MaxHeightData:
+  Offset: -13952
+  HeightMap:
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+  - [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+WaterHeight: 3.4028235E+38
+Regions:
+- 0C5859:Skyrim.esm
+- 0C5852:Skyrim.esm
+- 1085C1:Skyrim.esm
+- 101226:Skyrim.esm
+- 09BA23:Skyrim.esm
+- 039991:Skyrim.esm
+- 10FE79:Skyrim.esm
+NavigationMeshes:
+- FormKey: 1085DF:Skyrim.esm
+  IsCompressed: True
+  MajorRecordFlagsRaw: 262144
+  Version2: 4
+  SkyrimMajorRecordFlags:
+  - Compressed
+  Data:
+    Parent:
+      MutagenObjectType: WorldspaceNavmeshParent
+      Parent: 00003C:Skyrim.esm
+      Coordinates: 32, -12
+    Vertices:
+    - -45056, 135168, -14688
+    - -45056, 134144, -14640
+    - -45056, 133248, -14456
+    - -45056, 132352, -14544
+    - -45056, 131072, -14336
+    - -45696, 132544, -14516
+    - -45952, 133504, -14592
+    - -45952, 131072, -14336
+    - -46208, 135168, -14368
+    - -46208, 131456, -14424
+    - -46400, 134784, -14512
+    - -46656, 132864, -14520
+    - -46720, 133760, -14488
+    - -47104, 131328, -14272
+    - -47104, 131136, -14172
+    - -47168, 131200, -14224
+    - -47168, 131072, -14124
+    - -47232, 134976, -14268
+    - -47232, 132352, -14520
+    - -47232, 131200, -14232
+    - -47360, 135168, -14240
+    - -47360, 131072, -14152
+    - -47488, 135104, -14236
+    - -47488, 131072, -14176
+    - -47552, 135168, -14176
+    - -47552, 135104, -14196
+    - -47552, 135040, -14236
+    - -47616, 135168, -14136
+    - -47616, 135104, -14176
+    - -47616, 135040, -14216
+    - -47616, 131264, -14248
+    - -47744, 135040, -14144
+    - -47744, 134784, -14272
+    - -47872, 135168, -14040
+    - -47872, 131264, -14213.74
+    - -47936, 131264, -14232
+    - -48064, 131136, -14215.3125
+    - -48128, 133504, -14368
+    - -48263.566, 131307.81, -14324
+    - -48192, 131136, -14208
+    - -48256, 133504, -14320
+    - -48256, 133248, -14304
+    - -48391.566, 132203.81, -14360
+    - -48256, 131072, -14208
+    - -48384, 133632, -14256
+    - -48384, 133376, -14184
+    - -48384, 133120, -14216
+    - -48384, 131072, -14176
+    - -48512, 133760, -14224
+    - -48512, 133696, -14200
+    - -48512, 132736, -14296
+    - -48647.566, 132011.81, -14376
+    - -48512, 131136, -14164
+    - -48576, 133632, -14132
+    - -48576, 131200, -14188
+    - -48576, 131072, -14104
+    - -48640, 134528, -14192
+    - -48640, 133888, -14168
+    - -48640, 133696, -14104
+    - -48640, 132608, -14296
+    - -48640, 131264, -14192
+    - -48640, 131072, -14072
+    - -48704, 131328, -14196
+    - -48704, 131264, -14152
+    - -48704, 131200, -14144
+    - -48768, 133760, -14048
+    - -48768, 131264, -14148
+    - -48768, 131200, -14104
+    - -48768, 131136, -14060
+    - -48832, 133760, -14013.714
+    - -48832, 131200, -14072
+    - -48832, 131136, -14056
+    - -48832, 131072, -14012
+    - -48896, 132864, -14144
+    - -48896, 131328, -14136
+    - -48896, 131200, -14040
+    - -48896, 131136, -14024
+    - -48960, 134208, -14056
+    - -48960, 133952, -14088
+    - -48960, 133888, -14023.095
+    - -48960, 133312, -14044
+    - -49024, 133952, -14088
+    - -49024, 133760, -14019.579
+    - -49024, 133248, -14056
+    - -49024, 132864, -14080
+    - -49024, 132736, -14184
+    - -49088, 134336, -14020
+    - -49088, 134016, -14096
+    - -49088, 133888, -14088
+    - -49088, 133824, -14066.597
+    - -49088, 133312, -14005.084
+    - -49088, 133248, -14060
+    - -49152, 135168, -14128
+    - -49152, 134912, -14144
+    - -49152, 134336, -13984
+    - -49152, 134080, -14044
+    - -49152, 134016, -14096
+    - -49152, 133760, -14072
+    - -49152, 133376, -14019.396
+    - -49152, 133312, -14064
+    - -49152, 133184, -14046.924
+    - -49152, 132864, -14088
+    - -49152, 132608, -14264
+    - -49152, 131840, -14272
+    - -49152, 131072, -14024
+    - -49152, 132994.97, -14071.1875
+    - -49152, 133952.56, -14090.053
+    - -45056, 132994.45, -14480.902
+    - -45056, 132224.77, -14523.323
+    - -45562.27, 135168, -14547.369
+    - -47235.316, 135168, -14253.854
+    - -47482.4, 135168, -14199.2
+    - -46591.305, 131072, -14224.542
+    - -48471.68, 131072, -14143.12
+    - -46932.207, 131072, -14165.108
+    Triangles:
+    - Vertices: 87, 81, 78
+      EdgeLink_0_1: 25
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 78, 77, 87
+      EdgeLink_0_1: 103
+      EdgeLink_1_2: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 80, 69, 82
+      EdgeLink_0_1: 4
+      EdgeLink_1_2: 14
+      EdgeLink_2_0: 3
+      Flags:
+      - Water
+      - Found
+    - Vertices: 82, 90, 80
+      EdgeLink_0_1: 116
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 2
+      Flags:
+      - Water
+      - Found
+    - Vertices: 80, 65, 69
+      EdgeLink_0_1: 5
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 2
+      Flags:
+      - Water
+      - Found
+    - Vertices: 80, 58, 65
+      EdgeLink_0_1: 6
+      EdgeLink_1_2: 90
+      EdgeLink_2_0: 4
+      Flags:
+      - Water
+      - Found
+    - Vertices: 80, 53, 58
+      EdgeLink_0_1: 7
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 5
+      Flags:
+      - Water
+      - Found
+    - Vertices: 80, 45, 53
+      EdgeLink_0_1: 8
+      EdgeLink_1_2: 21
+      EdgeLink_2_0: 6
+      Flags:
+      - Water
+      - Found
+    - Vertices: 80, 46, 45
+      EdgeLink_0_1: 32
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 7
+      Flags:
+      - Water
+      - Found
+    - Vertices: 48, 37, 32
+      EdgeLink_0_1: 78
+      EdgeLink_1_2: 18
+      EdgeLink_2_0: 10
+      Flags:
+      - Water
+      - Found
+    - Vertices: 32, 56, 48
+      EdgeLink_0_1: 83
+      EdgeLink_1_2: 13
+      EdgeLink_2_0: 9
+      Flags:
+      - Water
+      - Found
+    - Vertices: 11, 12, 37
+      EdgeLink_0_1: 48
+      EdgeLink_1_2: 18
+      EdgeLink_2_0: 12
+      Flags:
+      - Water
+      - Found
+    - Vertices: 37, 18, 11
+      EdgeLink_0_1: 30
+      EdgeLink_1_2: 49
+      EdgeLink_2_0: 11
+      Flags:
+      - Water
+      - Found
+    - Vertices: 56, 57, 48
+      EdgeLink_0_1: 98
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 10
+      Flags:
+      - Water
+      - Found
+    - Vertices: 82, 69, 79
+      EdgeLink_0_1: 2
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 9, 13, 14
+      EdgeLink_0_1: 52
+      EdgeLink_1_2: 54
+      EdgeLink_2_0: 16
+      Flags:
+      - Water
+      - Found
+    - Vertices: 14, 7, 9
+      EdgeLink_0_1: 53
+      EdgeLink_1_2: 46
+      EdgeLink_2_0: 15
+      Flags:
+      - Water
+      - Found
+    - Vertices: 12, 17, 32
+      EdgeLink_0_1: 55
+      EdgeLink_1_2: 33
+      EdgeLink_2_0: 18
+      Flags:
+      - Water
+      - Found
+    - Vertices: 32, 37, 12
+      EdgeLink_0_1: 9
+      EdgeLink_1_2: 11
+      EdgeLink_2_0: 17
+      Flags:
+      - Water
+      - Found
+    - Vertices: 83, 100, 84
+      EdgeLink_0_1: 129
+      EdgeLink_1_2: 133
+      EdgeLink_2_0: 20
+      Flags:
+      - Water
+      - Found
+    - Vertices: 84, 73, 83
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 117
+      EdgeLink_2_0: 19
+      Flags:
+      - Water
+      - Found
+    - Vertices: 45, 44, 53
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 31
+      EdgeLink_2_0: 7
+      Flags:
+      - Water
+      - Found
+    - Vertices: 42, 51, 38
+      EdgeLink_0_1: 80
+      EdgeLink_1_2: 76
+      EdgeLink_2_0: 23
+      Flags:
+      - Water
+      - Found
+    - Vertices: 38, 18, 42
+      EdgeLink_0_1: 60
+      EdgeLink_1_2: 30
+      EdgeLink_2_0: 22
+      Flags:
+      - Water
+      - Found
+    - Vertices: 87, 96, 88
+      EdgeLink_0_1: 125
+      EdgeLink_1_2: 134
+      EdgeLink_2_0: 25
+      Flags:
+      - Water
+      - Found
+    - Vertices: 88, 81, 87
+      EdgeLink_0_1: -1
+      EdgeLink_2_0: 24
+      Flags:
+      - Water
+      - Found
+    - Vertices: 25, 28, 29
+      EdgeLink_0_1: 64
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 27
+      Flags:
+      - Water
+      - Found
+    - Vertices: 29, 26, 25
+      EdgeLink_0_1: 65
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 26
+      Flags:
+      - Water
+      - Found
+    - Vertices: 17, 20, 22
+      EdgeLink_0_1: 50
+      EdgeLink_1_2: 139
+      EdgeLink_2_0: 29
+      Flags:
+      - Water
+      - Found
+    - Vertices: 22, 26, 17
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 33
+      EdgeLink_2_0: 28
+      Flags:
+      - Water
+      - Found
+    - Vertices: 37, 42, 18
+      EdgeLink_0_1: 71
+      EdgeLink_1_2: 23
+      EdgeLink_2_0: 12
+      Flags:
+      - Water
+      - Found
+    - Vertices: 53, 44, 49
+      EdgeLink_0_1: 21
+      EdgeLink_1_2: 79
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 46, 80, 73
+      EdgeLink_0_1: 8
+      EdgeLink_1_2: 117
+      EdgeLink_2_0: 34
+      Flags:
+      - Water
+      - Found
+    - Vertices: 26, 32, 17
+      EdgeLink_0_1: 65
+      EdgeLink_1_2: 17
+      EdgeLink_2_0: 29
+      Flags:
+      - Water
+      - Found
+    - Vertices: 46, 73, 50
+      EdgeLink_0_1: 32
+      EdgeLink_1_2: 84
+      EdgeLink_2_0: 35
+      Flags:
+      - Water
+      - Found
+    - Vertices: 50, 42, 46
+      EdgeLink_0_1: 80
+      EdgeLink_1_2: 75
+      EdgeLink_2_0: 34
+      Flags:
+      - Water
+      - Found
+    - Vertices: 10, 1, 0
+      EdgeLink_0_1: 38
+      EdgeLink_2_0: 137
+      Flags:
+      - EdgeLink_1_2
+      - Water
+      - Found
+    - Vertices: 2, 1, 6
+      EdgeLink_0_1: 5
+      EdgeLink_1_2: 38
+      EdgeLink_2_0: 41
+      Flags:
+      - EdgeLink_0_1
+      - Water
+      - Found
+    - Vertices: 6, 1, 10
+      EdgeLink_0_1: 37
+      EdgeLink_1_2: 36
+      EdgeLink_2_0: 47
+      Flags:
+      - Water
+      - Found
+    - Vertices: 2, 5, 107
+      EdgeLink_0_1: 41
+      EdgeLink_1_2: 135
+      EdgeLink_2_0: 2
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 5, 9, 3
+      EdgeLink_0_1: 44
+      EdgeLink_1_2: 42
+      EdgeLink_2_0: 135
+      Flags:
+      - Water
+      - Found
+    - Vertices: 5, 2, 6
+      EdgeLink_0_1: 39
+      EdgeLink_1_2: 37
+      EdgeLink_2_0: 43
+      Flags:
+      - Water
+      - Found
+    - Vertices: 3, 9, 108
+      EdgeLink_0_1: 40
+      EdgeLink_1_2: 136
+      EdgeLink_2_0: 1
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 11, 5, 6
+      EdgeLink_0_1: 44
+      EdgeLink_1_2: 41
+      EdgeLink_2_0: 48
+      Flags:
+      - Water
+      - Found
+    - Vertices: 5, 11, 9
+      EdgeLink_0_1: 43
+      EdgeLink_1_2: 49
+      EdgeLink_2_0: 40
+      Flags:
+      - Water
+      - Found
+    - Vertices: 8, 10, 109
+      EdgeLink_0_1: 51
+      EdgeLink_1_2: 137
+      EdgeLink_2_0: 21
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 9, 7, 4
+      EdgeLink_0_1: 16
+      EdgeLink_1_2: 26
+      EdgeLink_2_0: 136
+      Flags:
+      - EdgeLink_1_2
+      - Water
+      - Found
+    - Vertices: 10, 12, 6
+      EdgeLink_0_1: 55
+      EdgeLink_1_2: 48
+      EdgeLink_2_0: 38
+      Flags:
+      - Water
+      - Found
+    - Vertices: 6, 12, 11
+      EdgeLink_0_1: 47
+      EdgeLink_1_2: 11
+      EdgeLink_2_0: 43
+      Flags:
+      - Water
+      - Found
+    - Vertices: 18, 9, 11
+      EdgeLink_0_1: 52
+      EdgeLink_1_2: 44
+      EdgeLink_2_0: 12
+      Flags:
+      - Water
+      - Found
+    - Vertices: 20, 17, 110
+      EdgeLink_0_1: 28
+      EdgeLink_1_2: 138
+      EdgeLink_2_0: 22
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 17, 10, 8
+      EdgeLink_0_1: 55
+      EdgeLink_1_2: 45
+      EdgeLink_2_0: 138
+      Flags:
+      - Water
+      - Found
+    - Vertices: 18, 13, 9
+      EdgeLink_0_1: 60
+      EdgeLink_1_2: 15
+      EdgeLink_2_0: 49
+      Flags:
+      - Water
+      - Found
+    - Vertices: 7, 14, 112
+      EdgeLink_0_1: 16
+      EdgeLink_1_2: 140
+      EdgeLink_2_0: 25
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 13, 15, 14
+      EdgeLink_0_1: 56
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 15
+      Flags:
+      - Water
+      - Found
+    - Vertices: 12, 10, 17
+      EdgeLink_0_1: 47
+      EdgeLink_1_2: 51
+      EdgeLink_2_0: 17
+      Flags:
+      - Water
+      - Found
+    - Vertices: 19, 15, 13
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 54
+      EdgeLink_2_0: 57
+      Flags:
+      - Water
+      - Found
+    - Vertices: 19, 13, 30
+      EdgeLink_0_1: 56
+      EdgeLink_1_2: 62
+      EdgeLink_2_0: 58
+      Flags:
+      - Water
+      - Found
+    - Vertices: 30, 23, 19
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 59
+      EdgeLink_2_0: 57
+      Flags:
+      - Water
+      - Found
+    - Vertices: 19, 23, 21
+      EdgeLink_0_1: 58
+      EdgeLink_1_2: 27
+      EdgeLink_2_0: -1
+      Flags:
+      - EdgeLink_1_2
+      - Water
+      - Found
+    - Vertices: 13, 18, 38
+      EdgeLink_0_1: 52
+      EdgeLink_1_2: 23
+      EdgeLink_2_0: 66
+      Flags:
+      - Water
+      - Found
+    - Vertices: 24, 22, 111
+      EdgeLink_0_1: 63
+      EdgeLink_1_2: 139
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 13, 34, 30
+      EdgeLink_0_1: 66
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 57
+      Flags:
+      - Water
+      - Found
+    - Vertices: 24, 25, 22
+      EdgeLink_0_1: 64
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 61
+      Flags:
+      - Water
+      - Found
+    - Vertices: 28, 25, 24
+      EdgeLink_0_1: 26
+      EdgeLink_1_2: 63
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 32, 26, 29
+      EdgeLink_0_1: 33
+      EdgeLink_1_2: 27
+      EdgeLink_2_0: 67
+      Flags:
+      - Water
+      - Found
+    - Vertices: 34, 13, 38
+      EdgeLink_0_1: 62
+      EdgeLink_1_2: 60
+      EdgeLink_2_0: 70
+      Flags:
+      - Water
+      - Found
+    - Vertices: 29, 31, 32
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 69
+      EdgeLink_2_0: 65
+      Flags:
+      - Water
+      - Found
+    - Vertices: 33, 31, 27
+      EdgeLink_0_1: 69
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 23
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 32, 31, 33
+      EdgeLink_0_1: 67
+      EdgeLink_1_2: 68
+      EdgeLink_2_0: 83
+      Flags:
+      - Water
+      - Found
+    - Vertices: 35, 34, 38
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 66
+      EdgeLink_2_0: 85
+      Flags:
+      - Water
+      - Found
+    - Vertices: 42, 37, 41
+      EdgeLink_0_1: 30
+      EdgeLink_1_2: 73
+      EdgeLink_2_0: 75
+      Flags:
+      - Water
+      - Found
+    - Vertices: 40, 37, 44
+      EdgeLink_0_1: 73
+      EdgeLink_1_2: 78
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 41, 37, 40
+      EdgeLink_0_1: 71
+      EdgeLink_1_2: 72
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 35, 39, 36
+      EdgeLink_0_1: 85
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 46, 42, 41
+      EdgeLink_0_1: 35
+      EdgeLink_1_2: 71
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 51, 38, 59
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 22
+      EdgeLink_2_0: 119
+      Flags:
+      - Water
+      - Found
+    - Vertices: 39, 47, 43
+      EdgeLink_0_1: 81
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 37, 48, 44
+      EdgeLink_0_1: 9
+      EdgeLink_1_2: 79
+      EdgeLink_2_0: 72
+      Flags:
+      - Water
+      - Found
+    - Vertices: 44, 48, 49
+      EdgeLink_0_1: 78
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 31
+      Flags:
+      - Water
+      - Found
+    - Vertices: 51, 42, 50
+      EdgeLink_0_1: 22
+      EdgeLink_1_2: 35
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 39, 52, 47
+      EdgeLink_0_1: 86
+      EdgeLink_1_2: 82
+      EdgeLink_2_0: 77
+      Flags:
+      - Water
+      - Found
+    - Vertices: 47, 52, 113
+      EdgeLink_0_1: 81
+      EdgeLink_1_2: 141
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 56, 32, 33
+      EdgeLink_0_1: 10
+      EdgeLink_1_2: 69
+      EdgeLink_2_0: 93
+      Flags:
+      - Water
+      - Found
+    - Vertices: 50, 73, 59
+      EdgeLink_0_1: 34
+      EdgeLink_1_2: 108
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 39, 35, 38
+      EdgeLink_0_1: 74
+      EdgeLink_1_2: 70
+      EdgeLink_2_0: 87
+      Flags:
+      - Water
+      - Found
+    - Vertices: 52, 39, 54
+      EdgeLink_0_1: 81
+      EdgeLink_1_2: 88
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 38, 60, 39
+      EdgeLink_0_1: 91
+      EdgeLink_1_2: 88
+      EdgeLink_2_0: 85
+      Flags:
+      - Water
+      - Found
+    - Vertices: 54, 39, 60
+      EdgeLink_0_1: 86
+      EdgeLink_1_2: 87
+      EdgeLink_2_0: 89
+      Flags:
+      - Water
+      - Found
+    - Vertices: 60, 64, 54
+      EdgeLink_0_1: 92
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 88
+      Flags:
+      - Water
+      - Found
+    - Vertices: 57, 65, 58
+      EdgeLink_0_1: 104
+      EdgeLink_1_2: 5
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 60, 38, 62
+      EdgeLink_0_1: 87
+      EdgeLink_1_2: 111
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 64, 60, 63
+      EdgeLink_0_1: 89
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 95
+      Flags:
+      - Water
+      - Found
+    - Vertices: 92, 56, 33
+      EdgeLink_0_1: 120
+      EdgeLink_1_2: 83
+      EdgeLink_2_0: 24
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 62, 66, 63
+      EdgeLink_0_1: 99
+      EdgeLink_1_2: 95
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 64, 63, 66
+      EdgeLink_0_1: 92
+      EdgeLink_1_2: 94
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 67, 68, 61
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 97
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 68, 72, 61
+      EdgeLink_0_1: 102
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 96
+      Flags:
+      - Water
+      - Found
+    - Vertices: 57, 56, 77
+      EdgeLink_0_1: 13
+      EdgeLink_1_2: 107
+      EdgeLink_2_0: 103
+      Flags:
+      - Water
+      - Found
+    - Vertices: 66, 62, 74
+      EdgeLink_0_1: 94
+      EdgeLink_1_2: 111
+      EdgeLink_2_0: 100
+      Flags:
+      - Water
+      - Found
+    - Vertices: 74, 67, 66
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 99
+      Flags:
+      - Water
+      - Found
+    - Vertices: 70, 71, 68
+      EdgeLink_0_1: 105
+      EdgeLink_1_2: 102
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 72, 68, 71
+      EdgeLink_0_1: 97
+      EdgeLink_1_2: 101
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 78, 57, 77
+      EdgeLink_0_1: 104
+      EdgeLink_1_2: 98
+      EdgeLink_2_0: 1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 65, 57, 78
+      EdgeLink_0_1: 90
+      EdgeLink_1_2: 103
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 71, 70, 75
+      EdgeLink_0_1: 101
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 106
+      Flags:
+      - Water
+      - Found
+    - Vertices: 75, 76, 71
+      EdgeLink_0_1: 113
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 105
+      Flags:
+      - Water
+      - Found
+    - Vertices: 77, 56, 86
+      EdgeLink_0_1: 98
+      EdgeLink_1_2: 121
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 59, 73, 85
+      EdgeLink_0_1: 84
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 109
+      Flags:
+      - Water
+      - Found
+    - Vertices: 85, 102, 59
+      EdgeLink_0_1: 131
+      EdgeLink_1_2: 118
+      EdgeLink_2_0: 108
+      Flags:
+      - Water
+      - Found
+    - Vertices: 103, 74, 38
+      EdgeLink_0_1: 132
+      EdgeLink_1_2: 111
+      EdgeLink_2_0: 119
+      Flags:
+      - Water
+      - Found
+    - Vertices: 38, 62, 74
+      EdgeLink_0_1: 110
+      EdgeLink_1_2: 91
+      EdgeLink_2_0: 99
+      Flags:
+      - Water
+      - Found
+    - Vertices: 75, 74, 104
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 132
+      EdgeLink_2_0: 113
+      Flags:
+      - Water
+      - Found
+    - Vertices: 76, 75, 104
+      EdgeLink_0_1: 106
+      EdgeLink_1_2: 112
+      EdgeLink_2_0: 114
+      Flags:
+      - Water
+      - Found
+    - Vertices: 104, 72, 76
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 113
+      Flags:
+      - Water
+      - Found
+    - Vertices: 93, 94, 56
+      EdgeLink_0_1: 13
+      EdgeLink_1_2: 121
+      EdgeLink_2_0: 120
+      Flags:
+      - EdgeLink_0_1
+      - Found
+    - Vertices: 90, 82, 98
+      EdgeLink_0_1: 3
+      EdgeLink_1_2: 123
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 83, 73, 80
+      EdgeLink_0_1: 20
+      EdgeLink_1_2: 32
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 59, 102, 103
+      EdgeLink_0_1: 109
+      EdgeLink_1_2: 11
+      EdgeLink_2_0: 119
+      Flags:
+      - EdgeLink_1_2
+      - Water
+      - Found
+    - Vertices: 59, 103, 38
+      EdgeLink_0_1: 118
+      EdgeLink_1_2: 110
+      EdgeLink_2_0: 76
+      Flags:
+      - Water
+      - Found
+    - Vertices: 92, 93, 56
+      EdgeLink_0_1: 6
+      EdgeLink_1_2: 115
+      EdgeLink_2_0: 93
+      Flags:
+      - EdgeLink_0_1
+      - Water
+      - Found
+    - Vertices: 94, 86, 56
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 107
+      EdgeLink_2_0: 115
+      Flags:
+      - Found
+    - Vertices: 89, 97, 82
+      EdgeLink_0_1: 126
+      EdgeLink_1_2: 123
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 97, 98, 82
+      EdgeLink_0_1: 15
+      EdgeLink_1_2: 116
+      EdgeLink_2_0: 122
+      Flags:
+      - EdgeLink_0_1
+      - Water
+      - Found
+    - Vertices: 101, 84, 105
+      EdgeLink_0_1: 130
+      EdgeLink_1_2: 133
+      EdgeLink_2_0: 10
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 95, 96, 87
+      EdgeLink_0_1: 7
+      EdgeLink_1_2: 24
+      EdgeLink_2_0: -1
+      Flags:
+      - EdgeLink_0_1
+      - Water
+      - Found
+    - Vertices: 97, 89, 88
+      EdgeLink_0_1: 122
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 127
+      Flags:
+      - Water
+      - Found
+    - Vertices: 97, 88, 106
+      EdgeLink_0_1: 126
+      EdgeLink_1_2: 134
+      EdgeLink_2_0: 8
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 99, 100, 91
+      EdgeLink_0_1: 9
+      EdgeLink_1_2: 129
+      EdgeLink_2_0: -1
+      Flags:
+      - EdgeLink_0_1
+      - Water
+      - Found
+    - Vertices: 83, 91, 100
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 128
+      EdgeLink_2_0: 19
+      Flags:
+      - Water
+      - Found
+    - Vertices: 85, 84, 101
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 124
+      EdgeLink_2_0: 131
+      Flags:
+      - Water
+      - Found
+    - Vertices: 101, 102, 85
+      EdgeLink_0_1: 17
+      EdgeLink_1_2: 109
+      EdgeLink_2_0: 130
+      Flags:
+      - EdgeLink_0_1
+      - Water
+      - Found
+    - Vertices: 103, 104, 74
+      EdgeLink_0_1: 12
+      EdgeLink_1_2: 112
+      EdgeLink_2_0: 110
+      Flags:
+      - EdgeLink_0_1
+      - Water
+      - Found
+    - Vertices: 105, 84, 100
+      EdgeLink_0_1: 124
+      EdgeLink_1_2: 19
+      EdgeLink_2_0: 16
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 106, 88, 96
+      EdgeLink_0_1: 127
+      EdgeLink_1_2: 24
+      EdgeLink_2_0: 14
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 107, 5, 3
+      EdgeLink_0_1: 39
+      EdgeLink_1_2: 40
+      EdgeLink_2_0: 4
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 108, 9, 4
+      EdgeLink_0_1: 42
+      EdgeLink_1_2: 46
+      EdgeLink_2_0: 3
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 109, 10, 0
+      EdgeLink_0_1: 45
+      EdgeLink_1_2: 36
+      EdgeLink_2_0: 20
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 110, 17, 8
+      EdgeLink_0_1: 50
+      EdgeLink_1_2: 51
+      EdgeLink_2_0: 19
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 111, 22, 20
+      EdgeLink_0_1: 61
+      EdgeLink_1_2: 28
+      EdgeLink_2_0: 18
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 112, 14, 114
+      EdgeLink_0_1: 53
+      EdgeLink_1_2: 142
+      EdgeLink_2_0: 28
+      Flags:
+      - EdgeLink_2_0
+      - Water
+      - Found
+    - Vertices: 113, 52, 55
+      EdgeLink_0_1: 82
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    - Vertices: 114, 14, 16
+      EdgeLink_0_1: 140
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: -1
+      Flags:
+      - Water
+      - Found
+    EdgeLinks:
+    - Mesh: 1085E0:Skyrim.esm
+      TriangleIndex: 8
+    - Mesh: 1085E0:Skyrim.esm
+      TriangleIndex: 17
+    - Mesh: 1085E0:Skyrim.esm
+      TriangleIndex: 69
+    - Mesh: 1085E0:Skyrim.esm
+      TriangleIndex: 71
+    - Mesh: 1085E0:Skyrim.esm
+      TriangleIndex: 72
+    - Mesh: 1085E0:Skyrim.esm
+      TriangleIndex: 73
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 117
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 156
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 157
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 158
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 160
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 170
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 171
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 223
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 225
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 226
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 227
+    - Mesh: 1085DE:Skyrim.esm
+      TriangleIndex: 228
+    - Mesh: 108656:Skyrim.esm
+      TriangleIndex: 141
+    - Mesh: 108656:Skyrim.esm
+      TriangleIndex: 129
+    - Mesh: 108656:Skyrim.esm
+      TriangleIndex: 109
+    - Mesh: 108656:Skyrim.esm
+      TriangleIndex: 125
+    - Mesh: 108656:Skyrim.esm
+      TriangleIndex: 134
+    - Mesh: 108656:Skyrim.esm
+      TriangleIndex: 152
+    - Mesh: 108656:Skyrim.esm
+      TriangleIndex: 51
+    - Mesh: 105893:Skyrim.esm
+      TriangleIndex: 1
+    - Mesh: 105893:Skyrim.esm
+      TriangleIndex: 2
+    - Mesh: 105893:Skyrim.esm
+      TriangleIndex: 8
+    - Mesh: 105893:Skyrim.esm
+      TriangleIndex: 11
+    NavmeshGridDivisor: 4
+    MaxDistanceX: 1024
+    MaxDistanceY: 1024
+    Min: -49152, 131072, -14688
+    Max: -45056, 135168, -13984
+    NavmeshGrid: 0x25000000160017003C00420046004A004C004D00500051005200550056005700580059005B005C005E005F0060006100630064006500660069006A006E006F007000710072007600770084008D000E000000170034003600380039003A003B003C003E00420046004A0055008E00120000000F00100028002A002C002E003100340035003600380039003C003E00420088008C008E0007000000100028002A002C002E00350088001600000013001400160017001E0020002200230047004B004C00500054006C006D007500760077007C00820083008500070000000B000C0017001E00310034003C00090000000B000C0028002A002B002C00300031003400080000002700280029002A002B002C00870088002C00000000000100020003000400050006000700080009000A000D000E00130014001500180019001E001F002000220023004700480049004B004E004F005A00620067006800740075007A007B007D007E007F0080008100850086000900000009000B000C0012001E004700480049004E00080000000B001100120026002B002F00300037000700000025002600270029002B002F0030000C000000010009000A000D0053005D00620067006B007300780079001700000009000A00110012001A001B001C001D0021003200330037003D003F004000410043004400450053005D008A008B00090000001100240026002D002F003300370089008A00050000002400250026002D008900
+  MajorFlags:
+  - 0x40000
+MajorFlags:
+- 0x40000

@@ -34,9 +34,6 @@ Data:
         MutagenObjectType: LocationFallback
         Type: NearSelf
       Radius: 100
-- Key: 14
-  Value:
-    MutagenObjectType: PackageDataBool
 - Key: 1
   Value:
     MutagenObjectType: PackageDataBool
@@ -53,6 +50,9 @@ Data:
   Value:
     MutagenObjectType: PackageDataBool
 - Key: 7
+  Value:
+    MutagenObjectType: PackageDataBool
+- Key: 14
   Value:
     MutagenObjectType: PackageDataBool
 - Key: 25

@@ -1,4 +1,4 @@
-# E0/E1: the hidden library under Solitude Lighthouse
+# E0/E1/E2: the hidden library under Solitude Lighthouse
 
 Build sheet, 16 Dec 2026 (plan t46, pieces E0 and E1). The story (`quest.md`, "Stage 60 and 65: the lamp lit at noon"): at the foot of Solitude Lighthouse a **new cellar door** in the rock, with a small lamp beside it that burns day and night; behind it **stairs down** into the **hidden library** cut into the rock: shelves, reading lamps, moths, a bed for Luna. Jodanya, Solitude's blind old lamplighter, lives there. Wasarion's concept picture (`Solitude Hideout\Concept\hideout-concept-1.png`, 30 Nov): stone groin vaults, a lantern hanging from the vault, a lamplighter's store (shelves of lanterns, poles, a workbench with jars and lantern parts), a bed with a fur, a chest, a desk with letters and a map, candles in a wall niche with a moth.
 
@@ -118,3 +118,30 @@ The whole floor of both levels and the stair (Jodanya and Luna live here). Gener
 
 - The outside door, the lamp and the trigger (E2). The inside door leads nowhere until then; the test uses `coc`.
 - Jodanya and Luna in the room (E3, E4, E5).
+
+## E2: the door in the rock and the lamp (17 Dec)
+
+All new references in `SolitudeLighthouseExterior01` (cell -12,31); no vanilla reference was edited by hand.
+
+| Ref (Form ID in the plugin) | Base | Where and how |
+|---|---|---|
+| `MPM_MQ_LibraryDoorOutside` (0x109) | `MineDoor01Load` 037CFE (a wooden mine door with its rock collar) | -47928, 127945, -13615, turned 110° so its front (local −y) faces west-north-west, to the path. Persistent. **Locked at level 255 (Requires Key) with no key**: the player can't pick it, and nothing opens it until E4's script does. Load door to the inside door 0x167 of `MPM_MQ_LibraryCell`. |
+| `MPM_MQ_LampPost` (0x10B) | a vanilla lamp post, 0D8759 | -48081, 127788, -13595, turned 20°, beside the door. |
+| `MPM_MQ_Lamp` (0x10C) | a vanilla hanging lantern, 02D847, scale 1.5 | under the post's arm. |
+| the lamp's light (0x113) | 0B735D (the same light the lighthouse's lanterns use) | in the lantern. Default radius 512, **no enable parent and no Emittance**, so it burns day and night (the vanilla lantern beside the tower fades by day; ours must be "the lamp lit at noon"). |
+| `MPM_MQ_LampTrigger` (0x114) | `defaultBlankTrigger` 000F55 | a 400×400×300 box round the lamp and the door, no script yet (E4 adds it). |
+| `MPM_MQ_JodanyaDoorMarker` (0x10A) | `XMarkerHeading` 000034 | -48143, 127938, -13615, facing 290° (towards the path): where Jodanya waits by the door. |
+
+**The first spot was too close to the tower.** Seen from the front, the tower wall hid the left third of the door, so the door, the lamp, the trigger and both markers moved 90 units south-south-west (along the rock); now the whole door and its collar show.
+
+**Teleport markers and navmesh.** No navmesh was patched: both arrival points sit on existing triangles.
+- Outside (where the player comes out): -48069, 127996, facing 290°, on **vanilla triangle 27** of the lighthouse navmesh 10588F. The outside door links to it.
+- Inside: 1420, 640, 288 facing west, on **our triangle 291** of navmesh 0x112 (its door triangle lists door 0x167).
+- Then **Finalize** in the lighthouse cell, and again in the library cell. Finalize also re-saved the vanilla keeper's-house door 03BE8A (its link to triangle 121, unchanged in the game), overrode both lighthouse navmeshes (10588F, 105893), stitched the neighbouring cells 0091AF, 0091B1, 0091D1 and 003DA6, and changed the navmesh info map NAVI 012FB4. Those are the normal Finalize records; `record_conflicts` shows no new conflict.
+
+## E2's test (17 Dec, from `MPM_E-Lamp`, never saved)
+
+- The lamp: its light is on at 11:00 and, after the game's own Wait menu to 00:23, still on (radius 512); at night it glows about as faintly as the vanilla lantern beside the tower.
+- The door: locked, lock level 255, no key; pressing E does not open it.
+- After `Lock(false)`: through the door into "Lamplighter's Cellar", landing on the floor at 1364, 640, 288, with Luna beside the player; back out, landing in front of the door, with Luna at the outside marker.
+- `release --check`: 0 errors. `record_conflicts`: the same groups as before E2.
