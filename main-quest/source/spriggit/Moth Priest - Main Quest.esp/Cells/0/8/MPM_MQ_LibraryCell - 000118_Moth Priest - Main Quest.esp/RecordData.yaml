@@ -1829,6 +1829,27 @@ Persistent:
     TeleportMarkerTriangle: 291
   Placement:
     Position: 1520, 640, 416
+- MutagenObjectType: PlacedObject
+  FormKey: 000168:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_JodanyaBed
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 021377:Skyrim.esm
+  Placement:
+    Position: 932, 962, 289
+    Rotation: 0, 0, 3.1415927
+- MutagenObjectType: PlacedNpc
+  FormKey: 0001B1:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_JodanyaRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 0000F8:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 946.5421, 813.083, 288.00012
+  MajorFlags:
+  - Persistent
 Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 000108:Moth Priest - Main Quest.esp
@@ -2300,12 +2321,6 @@ Temporary:
   Base: 05F21D:Skyrim.esm
   Placement:
     Position: 1248, 140, 251
-- MutagenObjectType: PlacedObject
-  FormKey: 000168:Moth Priest - Main Quest.esp
-  Base: 021377:Skyrim.esm
-  Placement:
-    Position: 932, 962, 289
-    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000169:Moth Priest - Main Quest.esp
   Base: 02D847:Skyrim.esm
