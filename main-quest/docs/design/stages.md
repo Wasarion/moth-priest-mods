@@ -1,27 +1,56 @@
-# Main quest: stages (draft)
+# Main quest: stages
 
-Draft, 4 Dec 2026, from the quest notes in the writing workspace (`kb/threads.md`, `kb/characters/luna.md`). Only stages 10 to 40 follow decisions already made; the rest is a skeleton for the story to fill. Journal lines are placeholders until the story is written.
+The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 18 Dec 2026 (Parts A, B, C and E). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 65 aren't built: the story's table has them, and each part adds its rows here when it is built.
 
-Stage numbers leave gaps (10, 20, 30...) so new stages can go in between later, as vanilla quests do.
+Stage numbers leave gaps, so new stages can go in between later, as vanilla quests do. A **quiet** stage has no journal entry: it only marks that something has happened.
 
-| Stage | What happens | Journal (draft) | Objective |
-|---|---|---|---|
-| 0 | Not started | | |
-| 10 | The player reads *What the Lamp Saw* | "I have read a strange book about a blind order of Moth Priests. Perhaps I should look into it further." | Learn more about the Dusk Wing |
-| 20 | Night: a Duskwing Moth comes to the player, a whisper, a dream of marsh, mill and moons in still water | "A moth came to me in the night, and a voice: 'Who reads the Lamp?' I dreamed of a marsh, a mill, and moons in still water." | Find the place from the dream |
-| 25 | (Trail) A scholar tells of a herb-woman from Morthal asking about "the blind heretics" | "Someone in Morthal has been asking about the blind heretics for years." | Go to Morthal |
-| 27 | (Fallback) A courier brings Solvig's letter | "A letter from a woman in Morthal, Solvig, asks me to come." | Go to Morthal |
-| 30 | The player reaches Morthal, meets Solvig | | Find Luna |
-| 40 | The player meets Luna and gives her the book; she understands she is Dusk Wing | | |
-| 50 | Luna explains: the Scroll of the Last Dusk must be found before the eye in the dark finds it; she asks the player's help | | |
-| 60 | The Arcanaeum: Urag gro-Shub | | |
-| 70 | Solitude: the Dusk Wing hideout | | |
-| 80 | The dungeon | | |
-| 90 | The Scroll of the Last Dusk | | |
-| 100 | The ending and the rewards | | |
-| 200 | Quest complete | | |
+| Stage | What happens | Set by | Journal | Objective shown | Piece |
+|---|---|---|---|---|---|
+| 0 | Not started | | | | |
+| 10 | The player reads *What the Lamp Saw* | the book's script (`DefaultOnReadSetQuestStageNotAlias`) | yes | 10 *Learn more about Velenne the Unlit and her followers* | A1 |
+| 20 | The first night after reading: a Duskwing Moth, and the whisper "Who reads the Lamp?" | the end of `MPM_MQ_WhisperScene` | yes | 20 *Sleep* | A2 |
+| 22 | The next whole sleep: the dream | the end of `MPM_MQ_DreamScene` | yes | 22 *Find the place from the dream* (Morthal) | A3 |
+| 25 | A scholar (Urag, Farengar or Lami) names Solvig | the end of their answer | yes | 25 *Speak to Solvig in Morthal* | A4 |
+| 27 | The courier brings Solvig's letter, if nothing else led the player to Morthal | picking up the letter | yes | 25 *Speak to Solvig in Morthal* | A5 |
+| 30 | The player reaches Morthal | `MPM_MQ_PlayerAliasScript` (the player's location) | yes, two versions: with or without the dream (22) | 30 *Meet Luna at the lumber mill at dusk* | A6 |
+| 32 | Luna at the mill, and her question about the book | the end of her talk | yes | 32 *Wait with Luna until dark* | B4 |
+| 35 | Full dark: the moths cover Luna and Velenne speaks | the last line of `MPM_MQ_DuskScene` | yes, two versions: Dexion, or Aurelian before *Prophet* | 35 *Ask Dexion Evicus about the Scroll of the Last Dusk*, or 36 *Ask Aurelian Sevo at the Ancestor Glade* | B5 |
+| 37 | Quiet: Solvig has given the stew and *A Letter for the Moth Priest* | `MPM_MQ_SolvigAliasScript` | | | B6 |
+| 38 | Quiet: Luna's line about the letter is said | the end of her line | | | B6 |
+| 39 | Quiet: Solvig's answer is said | the end of her line | | | B6 |
+| 40 | The Moth Priest keeps Luna's letter and says no | the end of his talk | yes | 40 *Return to Luna in Morthal* | C3 |
+| 45 | Optional: the player reads his sealed letter to the Cult | the letter's script (as the book's) | yes | 45 *Warn Luna in Morthal* (in place of 40) | C4 |
+| 50 | The player comes in sight of the house: Brother Ulpius and his hired swords are at the door | the trigger `MPM_MQ_AmbushTrigger` | yes | 50 *Defend Luna and Solvig* | C5, C6 |
+| 51 | Quiet: the two lines are said, the fight starts | the end of `MPM_MQ_AmbushScene` | | | C6 |
+| 52 | Quiet: Solvig goes down (she lives), and Luna throws Wing Dust | `MPM_MQ_SolvigFightScript` | | | C6 |
+| 53 | Ulpius yields | `MPM_MQ_UlpiusYieldScript` | yes | 53 *Decide what to do with Brother Ulpius* | C7 |
+| 54 | Quiet: the player lets him go | the end of that answer | | | C7 |
+| 55 | The player reads the Cult's writ | the writ's script (as the book's) | yes | | C7 |
+| 58 | That night: Jodanya's moth, and Solvig sends Luna away with the player | the end of `MPM_MQ_NightScene` | yes | 58 *Bring Luna to Solitude* and 59 *Find the lamp lit at noon* | C8, C9 |
+| 59 | Quiet: on reaching Solitude with the player, Luna gives a hint. Objective 59's marker now points at the lamp | `MPM_MQ_PlayerSolitudeScript` | | | E4 |
+| 60 | The player and Luna are at the lamp. Jodanya unlocks and opens the door, and the library is public from now on | the trigger `MPM_MQ_LampTrigger` | yes | 60 *Speak with Jodanya* | E4 |
+| 61 | Quiet: the talk at the door is over. It sets 62 at once | the end of either answer | | | E4 |
+| 62 | Quiet: Luna and Jodanya go in | stage 61 | | | E4 |
+| 63 | Quiet: Luna and Jodanya have had their talk in the library | the end of `MPM_MQ_LibraryScene` | | | E5 |
+| 65 | Jodanya tells the player what she won't send by moth: a black book in the Arcanaeum | the end of her last line | yes | 65 *Ask Urag gro-Shub about the black book* (Urag) | E6 |
+| 200 | The quest is complete. Nothing sets it yet | | | | |
 
-Stages 20, 25 and 27 are three ways to the same place: whichever comes first moves the quest on to 30, and the other two stop.
+**20, 22, 25 and 27** can come in any order, and do nothing once the player has reached Morthal (30).
+
+**The plans used older numbers.** t46 says "stage 61" for the end of the library scene. The door talk took 61 and 62, so the library scene ends on **63**, and Jodanya's warning waits for 63.
+
+## What each stage changes in the world
+
+| From stage | What |
+|---|---|
+| 30 | Luna, Solvig and their days in Morthal are part of the quest |
+| 40 | Ulpius and three hired swords stand at Solvig's door |
+| 53 | The player is welcome in Solvig's house at any hour |
+| 58 to 62 | Luna follows the player |
+| 60 | Solvig is up from her bed again. The door by the lighthouse is unlocked, and stays so |
+| 62 | Luna lives in the library |
+
+How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md).
 
 ## Where Shelur fits
 
