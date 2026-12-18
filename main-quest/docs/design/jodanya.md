@@ -45,6 +45,13 @@ Two tests in `mod.json`, each loading `MPM_E-Lamp` again, with the game's own Wa
 
 Why the Waits are outside: the library is owned by her (E1), so inside it the player is trespassing and the game refuses to wait ("You cannot wait while trespassing"), and that holds after a `moveto` out of it too. So each test loads the save again. E4 makes the player her guest.
 
+**Before the `coc` both tests make the library public** (`Cell.SetPublic(True)`, what stage 60 does). Without that, `coc` puts the player in her locked home as a trespasser. There are no guards there, so an awake Jodanya fights the player and kills them in about a minute. The game then loads the autosave that its Wait menu made (`bSaveOnWait`), without asking. This was the night test's flake (18 Dec, after E4):
+- When she wasn't in bed yet as the player came in, she went into combat with the player (combat target = the player).
+- The player died about 60 seconds later. The game loaded the 21:09 autosave, so the test read her at her door on her dusk package.
+- When she was already asleep she never saw the player, and the test passed.
+
+Her packages were right all along. Neither the dusk package's time conditions nor the EvaluatePackage script (E4) was needed for this. A real player can't get in at night before stage 60: the door needs a key.
+
 Also checked by hand: her face in the game (free camera, close up: no dark face, no band at the neck); the C8 whisper test in her voice; `release --check` 0 errors, no new conflict.
 
 ## Not in E3
