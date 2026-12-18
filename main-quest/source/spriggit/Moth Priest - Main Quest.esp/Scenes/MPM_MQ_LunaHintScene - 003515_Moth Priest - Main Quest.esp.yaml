@@ -1,0 +1,40 @@
+FormKey: 003515:Moth Priest - Main Quest.esp
+VersionControl: 13714
+EditorID: MPM_MQ_LunaHintScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_LunaHintScene_05003515
+  ScriptFragments:
+    FileName: SF_MPM_MQ_LunaHintScene_05003515
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: SF_MPM_MQ_LunaHintScene_05003515
+      FragmentName: Fragment_0
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 0
+  Index: 1
+  Flags:
+  - HeadtrackPlayer
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 003516:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 1
+VNAM: 0x03000000030000000300000003000000

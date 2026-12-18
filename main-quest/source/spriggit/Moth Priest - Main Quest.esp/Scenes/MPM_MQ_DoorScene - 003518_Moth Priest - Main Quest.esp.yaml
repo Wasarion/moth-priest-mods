@@ -1,0 +1,58 @@
+FormKey: 003518:Moth Priest - Main Quest.esp
+VersionControl: 13714
+EditorID: MPM_MQ_DoorScene
+Flags: []
+Phases:
+- Name: ''
+  CompletionConditions:
+  - MutagenObjectType: ConditionFloat
+    Data:
+      MutagenObjectType: IsSceneActionCompleteConditionData
+      Scene: 003518:Moth Priest - Main Quest.esp
+      SceneActionIndex: 1
+    ComparisonValue: 1
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 21
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+- Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 21
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 003519:Moth Priest - Main Quest.esp
+  HeadtrackActorID: 0
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Type: Package
+  Name: ''
+  ActorID: 21
+  Index: 2
+  StartPhase: 0
+  EndPhase: 0
+  Packages:
+  - 003514:Moth Priest - Main Quest.esp
+- Type: Package
+  Name: ''
+  ActorID: 0
+  Index: 3
+  StartPhase: 0
+  EndPhase: 0
+  Packages:
+  - 000104:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 3
+VNAM: 0x03000000030000000300000003000000

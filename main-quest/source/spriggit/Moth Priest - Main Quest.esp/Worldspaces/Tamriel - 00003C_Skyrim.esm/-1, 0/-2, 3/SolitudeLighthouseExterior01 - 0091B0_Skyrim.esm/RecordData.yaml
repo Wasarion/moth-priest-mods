@@ -49,12 +49,12 @@ MaxHeightData:
   - [0, 0, 0, 0, 0, 0, 0, 2, 2, 2, 2, 2, 2, 0, 0, 0, 2, 2, 2, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 WaterHeight: 3.4028235E+38
 Regions:
-- 0C5859:Skyrim.esm
-- 039991:Skyrim.esm
-- 09BA23:Skyrim.esm
-- 101226:Skyrim.esm
-- 0C5852:Skyrim.esm
 - 10FE79:Skyrim.esm
+- 0C5852:Skyrim.esm
+- 101226:Skyrim.esm
+- 09BA23:Skyrim.esm
+- 039991:Skyrim.esm
+- 0C5859:Skyrim.esm
 Location: 10FE44:Skyrim.esm
 NavigationMeshes:
 - FormKey: 105893:Skyrim.esm
@@ -2037,14 +2037,6 @@ Temporary:
     Position: -48081, 127788, -13595
     Rotation: 0, 0, 0.34906584
 - MutagenObjectType: PlacedObject
-  FormKey: 00010C:Moth Priest - Main Quest.esp
-  EditorID: MPM_MQ_Lamp
-  Base: 02D847:Skyrim.esm
-  Scale: 1.5
-  Placement:
-    Position: -48053.6, 127864.9, -13362.85
-    Rotation: 0, 0, 3.1579988
-- MutagenObjectType: PlacedObject
   FormKey: 000113:Moth Priest - Main Quest.esp
   Base: 0B735D:Skyrim.esm
   Placement:
@@ -2052,6 +2044,16 @@ Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 000114:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LampTrigger
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: MPM_MQ_LampTriggerScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LunaRef
+        Object: 000D64:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: myQuest
+        Object: 000D65:Moth Priest - Main Quest.esp
   Base: 000F55:Skyrim.esm
   Primitive:
     Bounds: 400, 400, 300

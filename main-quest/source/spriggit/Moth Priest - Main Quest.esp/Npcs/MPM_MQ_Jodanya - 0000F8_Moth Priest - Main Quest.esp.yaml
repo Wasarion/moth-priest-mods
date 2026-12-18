@@ -4,6 +4,9 @@ MajorRecordFlagsRaw: 262144
 EditorID: MPM_MQ_Jodanya
 SkyrimMajorRecordFlags:
 - Compressed
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_JodanyaActorScript
 ObjectBounds:
   First: -22, -14, 0
   Second: 22, 14, 128
