@@ -1,0 +1,17 @@
+FormKey: 0001BD:Moth Priest - Main Quest.esp
+VersionControl: 13714
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Velenne teaches her the old things. Someone has to teach her where the privy is.
+  ScriptNotes: ''
+  Edits: ''

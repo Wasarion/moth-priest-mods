@@ -136,6 +136,7 @@ Function Fragment_44()
 ;BEGIN CODE
 Alias_Luna.GetActorReference().EvaluatePackage()
 MPM_MQ_JodanyaRef.EvaluatePackage()
+(Alias_Luna as MPM_MQ_LunaLibraryScript).StartLibraryWait()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -273,6 +274,7 @@ MPM_MQ_JodanyaRef.MoveTo(MPM_MQ_JodanyaDoorMarker)
 MPM_MQ_JodanyaRef.EvaluatePackage()
 MPM_MQ_LibraryCell.SetPublic(True)
 SetObjectiveDisplayed(60)
+(Alias_Solvig as MPM_MQ_SolvigUpScript).GetUpForGood()
 ;END CODE
 EndFunction
 ;END FRAGMENT
