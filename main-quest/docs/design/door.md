@@ -6,7 +6,7 @@ Build sheet, 18 Dec 2026. The story (`quest.md`, "Stage 60 and 65: the lamp lit 
 
 **Luna's line (new, Wasarion chose it 18 Dec):** "The moths say the lamp is by the sea. Under the tallest light."
 
-- **When:** the first time the player comes into `SolitudeLocation` (the city, or a place in it: the lighthouse cell's `SolitudeLighthouseExteriorLocation` is one) after stage 58 and before 60, with Luna within 1,500 units and no fight on. The vanilla way: an `OnLocationChange` on the player alias, as our own Morthal check (`MPM_MQ_PlayerAliasScript`, stage 30) does it, with `IsChild` for places inside the city. A **new** script, `MPM_MQ_PlayerSolitudeScript`, on the `Player` alias (rule 4: the test saves hold the old script). If Luna isn't close yet (after fast travel she comes a moment later), it looks again every 3 seconds while the player is in Solitude.
+- **When:** the first time the player comes into `SolitudeLocation` (the city, or a place in it) or the lighthouse's own location (0x10FE44: it belongs to Haafingar Hold, not to Solitude, so the script has a `LighthouseLocation` property and checks it on its own; found in the E4 test) after stage 58 and before 60, with Luna within 1,500 units and no fight on. The vanilla way: an `OnLocationChange` on the player alias, as our own Morthal check (`MPM_MQ_PlayerAliasScript`, stage 30) does it, with `IsChild` for places inside the city. A **new** script, `MPM_MQ_PlayerSolitudeScript`, on the `Player` alias (rule 4: the test saves hold the old script). If Luna isn't close yet (after fast travel she comes a moment later), it looks again every 3 seconds while the player is in Solitude.
 - **Stage 59** (quiet, no journal) is the "done" flag (never Say Once). Its fragment fills the new alias `LampMarker` with the lamp (`MPM_MQ_Lamp`, 0x10C) and starts the one-line scene `MPM_MQ_LunaHintScene` (Luna's line).
 - **The scene's End fragment** shows objective 59 again, now with its marker (`SetObjectiveDisplayed(59, True, True)`: the alias was filled first, as C9 did).
 - **`LampMarker`**: a new reference alias, Optional, **no fill** (filled only by stage 59: a forced fill would put the marker on the lamp from stage 58 in a new game, before the hint). Objective 59 "Find the lamp lit at noon" targets it. (The quest doctor's "objective 59 has no target alias" goes away.)
@@ -35,7 +35,9 @@ Jodanya force-greets the player (B4/C7's way: a ForceGreet package on her alias,
 
 All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `GetIsID MPM_MQ_Jodanya`, stage 60 done, stage 61 not done.
 
-**Stage 61** (quiet, no journal): the door talk is over. Its fragment starts `MPM_MQ_DoorScene`, Jodanya's one line to Luna, and re-evaluates both. E5's library scene ends on stage **62** (t46 said 61 before E4 took it; stages only go up).
+**Stage 61** (quiet, no journal): the door talk is over. Its fragment starts `MPM_MQ_DoorScene`, Jodanya's one line to Luna, and re-evaluates both.
+
+**Stage 62** (quiet, no journal): the door scene is over. The scene's End fragment sets it, and its own fragment re-evaluates Luna and Jodanya, so they go in now. Luna's `MPM_MQ_LunaFollowRoad` runs until 62 and `MPM_MQ_LunaLibrary` waits for 62. Found in the E4 tests: with 61 for both, Luna walked through the open door before the scene took her, and the scene's line never played (a scene can't play a line across a load door). E5's library scene ends on stage **63** (t46 said 61; E4 took 61 and 62; stages only go up).
 
 **`MPM_MQ_DoorScene`:** Jodanya, to Luna, gently: "Little moth. Come in. Mind the third step. It's older than I am, and I am very old." One phase. Scene packages for both, so neither walks through the door before the line (a scene can't play across a load door): Luna `MPM_MQ_LunaNightStand` (C8's stand, near herself); Jodanya `MPM_MQ_JodanyaToDoor` (Travel to her door marker, radius 100: a marker in front of the door, never the door itself, C6). The phase ends on `IsSceneActionComplete` of the line (C8: a stand package never ends). When the scene ends, both go in by their own packages.
 
@@ -43,8 +45,8 @@ All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `Get
 
 | Package | On | What | Conditions |
 |---|---|---|---|
-| `MPM_MQ_LunaFollowRoad` (0x107, C9) | Luna alias | **changed:** `GetStage < 60` becomes `GetStage < 61` | she keeps following through the door talk |
-| `MPM_MQ_LunaLibrary` (new) | Luna alias, **above** StayHome (0x0E0) | Sandbox in the library (near Jodanya's bed `MPM_MQ_JodanyaBed`, radius 1200, both floors), sleeping off. Through the door by herself (she travels into the cell) | `GetStageDone 61 == 1` |
+| `MPM_MQ_LunaFollowRoad` (0x107, C9) | Luna alias | **changed:** `GetStage < 60` becomes `GetStage < 62` | she keeps following through the door talk and the door scene |
+| `MPM_MQ_LunaLibrary` (new) | Luna alias, **above** StayHome (0x0E0) | Sandbox in the library (near Jodanya's bed `MPM_MQ_JodanyaBed`, radius 1200, both floors), sleeping off. Through the door by herself (she travels into the cell) | `GetStageDone 62 == 1` (after the door scene) |
 | `MPM_MQ_JodanyaDoorForceGreet` (new) | Jodanya alias | ForceGreet the player with `MPM_MQ_JodanyaDoorLate`, near her door marker | `GetStageDone 60 == 1`, `GetStageDone 61 == 0` |
 | `MPM_MQ_JodanyaToDoor` (new) | the door scene only | Travel to `MPM_MQ_JodanyaDoorMarker`, radius 100 | — |
 

@@ -215,6 +215,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_42
+  - Stage: 62
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_44
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -364,6 +368,9 @@ VirtualMachineAdapter:
         Alias: 4
     - Name: MPM_MQ_PlayerSolitudeScript
       Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: LighthouseLocation
+        Object: 10FE44:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
         Name: Luna
         Object: 000D65:Moth Priest - Main Quest.esp
@@ -644,6 +651,9 @@ Stages:
       TargetLanguage: English
       Value: The lamp lit at noon burned by a cellar door at the foot of Solitude's lighthouse. The lamplighter, Jodanya, an old High Elf and blind, opened it before I knocked. Under the rock there is a library, and Luna is safe in it.
 - Index: 61
+  LogEntries:
+  - Flags: []
+- Index: 62
   LogEntries:
   - Flags: []
 - Index: 200

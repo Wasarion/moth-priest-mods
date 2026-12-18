@@ -1,7 +1,7 @@
 Scriptname MPM_MQ_PlayerSolitudeScript extends ReferenceAlias
 {E4: the player (the Player alias of MPM_MQ_Quest) reaches Solitude with Luna.
-When the player first comes into SolitudeLocation (the city, or any place in it:
-the lighthouse cell is one) after stage 58, with Luna close by, stage 59 is set:
+When the player first comes into SolitudeLocation (the city, or any place in it)
+or to the lighthouse below it after stage 58, with Luna close by, stage 59 is set:
 Luna says her hint and objective 59 gets its marker on the lamp.
 Checked as MPM_MQ_PlayerAliasScript checks Morthal (the location itself, or
 IsChild of it). A new script, not new lines in that one: the test saves already
@@ -12,6 +12,10 @@ Solitude. Not in a fight.}
 
 Location Property SolitudeLocation Auto
 {The city of Solitude (vanilla).}
+
+Location Property LighthouseLocation Auto
+{The lighthouse's own location (vanilla SolitudeLighthouseLocation, 0x10FE44).
+It belongs to Haafingar Hold, not to Solitude, so it is checked on its own.}
 
 ReferenceAlias Property Luna Auto
 {The quest's Luna alias.}
@@ -40,7 +44,7 @@ Function TryHint()
 	EndIf
 	Actor player = GetActorReference()
 	Location here = player.GetCurrentLocation()
-	If !here || (here != SolitudeLocation && !SolitudeLocation.IsChild(here))
+	If !here || (here != SolitudeLocation && !SolitudeLocation.IsChild(here) && here != LighthouseLocation)
 		; Not in Solitude: OnLocationChange calls again when the player gets there.
 		Return
 	EndIf

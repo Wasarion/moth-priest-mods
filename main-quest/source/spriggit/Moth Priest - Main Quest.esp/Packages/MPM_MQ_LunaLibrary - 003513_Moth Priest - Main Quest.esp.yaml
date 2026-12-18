@@ -29,7 +29,7 @@ Conditions:
   Data:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
-    Stage: 61
+    Stage: 62
   ComparisonValue: 1
 OwnerQuest: 000D65:Moth Priest - Main Quest.esp
 PackageTemplate: 01C254:Skyrim.esm

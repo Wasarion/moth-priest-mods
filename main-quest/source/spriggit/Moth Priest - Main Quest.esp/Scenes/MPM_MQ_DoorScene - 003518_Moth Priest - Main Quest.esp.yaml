@@ -1,5 +1,14 @@
 FormKey: 003518:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_DoorScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_DoorScene_05003518
+  ScriptFragments:
+    FileName: SF_MPM_MQ_DoorScene_05003518
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: SF_MPM_MQ_DoorScene_05003518
+      FragmentName: Fragment_0
 Flags: []
 Phases:
 - Name: ''
