@@ -1,0 +1,16 @@
+FormKey: 000D7E:Moth Priest - Main Quest.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: The moths say the lamp is by the sea. Under the tallest light.
+  ScriptNotes: ''
+  Edits: ''

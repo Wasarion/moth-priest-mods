@@ -37,6 +37,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 21
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_LampMarker
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 22
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Luna
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
@@ -94,6 +98,27 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_CultAmbushFaction
       Object: 0000D6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_DoorScene
+      Object: 000D7F:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_JodanyaDoorMarker
+      Object: 00010A:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_JodanyaRef
+      Object: 0001B1:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Lamp
+      Object: 00010C:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryCell
+      Object: 000118:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryDoorOutside
+      Object: 000109:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LunaHintScene
+      Object: 000D7C:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_WingDustScene
       Object: 0000E4:Moth Priest - Main Quest.esp
@@ -178,6 +203,22 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_35
+  - Stage: 59
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_37
+  - Stage: 60
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_40
+  - Stage: 61
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_42
+  - Stage: 62
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_44
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -325,6 +366,18 @@ VirtualMachineAdapter:
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 4
+    - Name: MPM_MQ_PlayerSolitudeScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: LighthouseLocation
+        Object: 10FE44:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Luna
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 0
+      - MutagenObjectType: ScriptObjectProperty
+        Name: SolitudeLocation
+        Object: 018A5A:Skyrim.esm
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -588,6 +641,21 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: 'That night a moth came to Luna from Solitude, with a riddle: "Little moth of the marsh, come where the lamps never sleep. Find the one lit at noon." Solvig is hurt, but she sent Luna away with me.'
+- Index: 59
+  LogEntries:
+  - Flags: []
+- Index: 60
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: The lamp lit at noon burned by a cellar door at the foot of Solitude's lighthouse. The lamplighter, Jodanya, an old High Elf and blind, opened it before I knocked. Under the rock there is a library, and Luna is safe in it.
+- Index: 61
+  LogEntries:
+  - Flags: []
+- Index: 62
+  LogEntries:
+  - Flags: []
 - Index: 200
   LogEntries:
   - Flags:
@@ -683,7 +751,16 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Find the lamp lit at noon
-NextAliasID: 22
+  Targets:
+  - AliasID: 22
+- Index: 60
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Speak with Jodanya
+  Targets:
+  - AliasID: 21
+NextAliasID: 23
 Aliases:
 - Name: Luna
   Flags:
@@ -692,6 +769,7 @@ Aliases:
   PackageData:
   - 000107:Moth Priest - Main Quest.esp
   - 0000AA:Moth Priest - Main Quest.esp
+  - 000D7A:Moth Priest - Main Quest.esp
   - 0000E0:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 1
@@ -836,4 +914,11 @@ Aliases:
   - Optional
   - Essential
   ForcedReference: 0001B1:Moth Priest - Main Quest.esp
+  PackageData:
+  - 000D79:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 22
+  Name: LampMarker
+  Flags:
+  - Optional
   VoiceTypes: Null
