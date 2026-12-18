@@ -1,4 +1,4 @@
-FormKey: 003518:Moth Priest - Main Quest.esp
+FormKey: 000D7F:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_DoorScene
 VirtualMachineAdapter:
   Scripts:
@@ -16,7 +16,7 @@ Phases:
   - MutagenObjectType: ConditionFloat
     Data:
       MutagenObjectType: IsSceneActionCompleteConditionData
-      Scene: 003518:Moth Priest - Main Quest.esp
+      Scene: 000D7F:Moth Priest - Main Quest.esp
       SceneActionIndex: 1
     ComparisonValue: 1
   Unused2: {}
@@ -37,20 +37,12 @@ Actions:
   Index: 1
   StartPhase: 0
   EndPhase: 0
-  Topic: 003519:Moth Priest - Main Quest.esp
+  Topic: 000D80:Moth Priest - Main Quest.esp
   HeadtrackActorID: 0
   LoopingMax: 10
   LoopingMin: 1
   Emotion: Neutral
   EmotionValue: 0
-- Type: Package
-  Name: ''
-  ActorID: 21
-  Index: 2
-  StartPhase: 0
-  EndPhase: 0
-  Packages:
-  - 003514:Moth Priest - Main Quest.esp
 - Type: Package
   Name: ''
   ActorID: 0
@@ -59,6 +51,14 @@ Actions:
   EndPhase: 0
   Packages:
   - 000104:Moth Priest - Main Quest.esp
+- Type: Package
+  Name: ''
+  ActorID: 21
+  Index: 4
+  StartPhase: 0
+  EndPhase: 0
+  Packages:
+  - 000104:Moth Priest - Main Quest.esp
 Quest: 000D65:Moth Priest - Main Quest.esp
-LastActionIndex: 3
+LastActionIndex: 4
 VNAM: 0x03000000030000000300000003000000

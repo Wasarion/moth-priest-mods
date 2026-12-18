@@ -1,10 +1,10 @@
-FormKey: 003511:Moth Priest - Main Quest.esp
+FormKey: 000D78:Moth Priest - Main Quest.esp
 Flags: {}
 PreviousDialog: Null
 FavorLevel: None
 LinkTo:
-- 00350D:Moth Priest - Main Quest.esp
-- 00350E:Moth Priest - Main Quest.esp
+- 000D74:Moth Priest - Main Quest.esp
+- 000D75:Moth Priest - Main Quest.esp
 Responses:
 - EmotionValue: 50
   ResponseNumber: 1

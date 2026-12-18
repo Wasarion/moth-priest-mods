@@ -1,4 +1,4 @@
-FormKey: 003515:Moth Priest - Main Quest.esp
+FormKey: 000D7C:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_LunaHintScene
 VirtualMachineAdapter:
   Scripts:
@@ -28,7 +28,7 @@ Actions:
   - HeadtrackPlayer
   StartPhase: 0
   EndPhase: 0
-  Topic: 003516:Moth Priest - Main Quest.esp
+  Topic: 000D7D:Moth Priest - Main Quest.esp
   HeadtrackActorID: -1
   LoopingMax: 10
   LoopingMin: 1

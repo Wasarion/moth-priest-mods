@@ -1,4 +1,4 @@
-FormKey: 00351A:Moth Priest - Main Quest.esp
+FormKey: 000D7E:Moth Priest - Main Quest.esp
 Flags: {}
 PreviousDialog: Null
 FavorLevel: None
@@ -11,6 +11,6 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Little moth. Come in. Mind the third step. It's older than I am, and I am very old.
+    Value: The moths say the lamp is by the sea. Under the tallest light.
   ScriptNotes: ''
   Edits: ''

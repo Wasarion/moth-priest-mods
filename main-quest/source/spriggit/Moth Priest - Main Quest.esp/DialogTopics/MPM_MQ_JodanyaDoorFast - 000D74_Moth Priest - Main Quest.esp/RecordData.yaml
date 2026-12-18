@@ -1,8 +1,8 @@
-FormKey: 00350D:Moth Priest - Main Quest.esp
+FormKey: 000D74:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_JodanyaDoorFast
 Name:
   TargetLanguage: English
   Value: We came as fast as we could.
-Branch: 00350B:Moth Priest - Main Quest.esp
+Branch: 000D72:Moth Priest - Main Quest.esp
 Quest: 000D65:Moth Priest - Main Quest.esp
 SubtypeName: CUST

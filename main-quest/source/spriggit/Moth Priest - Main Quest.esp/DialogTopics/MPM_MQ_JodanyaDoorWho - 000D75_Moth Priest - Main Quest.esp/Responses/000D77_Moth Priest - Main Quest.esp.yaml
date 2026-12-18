@@ -1,13 +1,13 @@
-FormKey: 00350F:Moth Priest - Main Quest.esp
+FormKey: 000D77:Moth Priest - Main Quest.esp
 VirtualMachineAdapter:
   Scripts:
-  - Name: TIF__0500350F
+  - Name: TIF__05003510
   ScriptFragments:
     MutagenObjectType: ScriptFragments
-    FileName: TIF__0500350F
+    FileName: TIF__05003510
     OnEnd:
       ExtraBindDataVersion: 1
-      ScriptName: TIF__0500350F
+      ScriptName: TIF__05003510
       FragmentName: Fragment_0
 Flags:
   Flags:
@@ -23,7 +23,18 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Everyone says that. Only the moths mean it.
+    Value: Jodanya. I light the lamps. Some of them for people.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Little moth. Come in. Mind the third step. It's older than I am, and I am very old.
   ScriptNotes: ''
   Edits: ''
 Conditions:

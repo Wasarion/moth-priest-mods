@@ -30,16 +30,16 @@ Jodanya force-greets the player (B4/C7's way: a ForceGreet package on her alias,
 | Topic | Who | Line | Then |
 |---|---|---|---|
 | `MPM_MQ_JodanyaDoorLate` (force-greet) | Jodanya | "You're late. The moths said noon." | the two answers below |
-| `MPM_MQ_JodanyaDoorFast` | player: "We came as fast as we could." | Jodanya: "Everyone says that. Only the moths mean it." | end fragment: stage 61 |
-| `MPM_MQ_JodanyaDoorWho` | player: "Who are you?" | Jodanya: "Jodanya. I light the lamps. Some of them for people." | end fragment: stage 61 |
+| `MPM_MQ_JodanyaDoorFast` | player: "We came as fast as we could." | Jodanya: "Everyone says that. Only the moths mean it." then, to Luna, gently: "Little moth. Come in. Mind the third step. It's older than I am, and I am very old." | **Goodbye**; end fragment: stage 61 |
+| `MPM_MQ_JodanyaDoorWho` | player: "Who are you?" | Jodanya: "Jodanya. I light the lamps. Some of them for people." then the same "Little moth. Come in…" line | **Goodbye**; end fragment: stage 61 |
 
 All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `GetIsID MPM_MQ_Jodanya`, stage 60 done, stage 61 not done.
 
-**Stage 61** (quiet, no journal): the door talk is over. Its fragment starts `MPM_MQ_DoorScene`, Jodanya's one line to Luna, and re-evaluates both.
+**Stage 61** (quiet, no journal): the door talk is over (set by both answers' end fragment). Its fragment sets stage 62 at once.
 
-**Stage 62** (quiet, no journal): the door scene is over. The scene's End fragment sets it, and its own fragment re-evaluates Luna and Jodanya, so they go in now. Luna's `MPM_MQ_LunaFollowRoad` runs until 62 and `MPM_MQ_LunaLibrary` waits for 62. Found in the E4 tests: with 61 for both, Luna walked through the open door before the scene took her, and the scene's line never played (a scene can't play a line across a load door). E5's library scene ends on stage **63** (t46 said 61; E4 took 61 and 62; stages only go up).
+**Stage 62** (quiet, no journal): both go in. Its fragment re-evaluates Luna and Jodanya, so they go in now. Luna's `MPM_MQ_LunaFollowRoad` runs until 62 and `MPM_MQ_LunaLibrary` waits for 62. Luna's packages wait for 62 rather than 61 because of the first E4 design (a scene between 61 and 62, below). E5's library scene ends on stage **63** (t46 said 61; E4 took 61 and 62; stages only go up).
 
-**`MPM_MQ_DoorScene`:** Jodanya, to Luna, gently: "Little moth. Come in. Mind the third step. It's older than I am, and I am very old." One phase. Scene packages for both, so neither walks through the door before the line (a scene can't play across a load door): Luna `MPM_MQ_LunaNightStand` (C8's stand, near herself); Jodanya `MPM_MQ_JodanyaToDoor` (Travel to her door marker, radius 100: a marker in front of the door, never the door itself, C6). The phase ends on `IsSceneActionComplete` of the line (C8: a stand package never ends). When the scene ends, both go in by their own packages.
+**Jodanya's line to Luna is part of the talk** (the second response of both answers), not a scene. The first build had it in a scene, `MPM_MQ_DoorScene`, started by stage 61, and its line played in only about 1 game test in 5: by day almost never. The tests ruled out Luna walking through the door first (now held by stage 62), *Dialogue Pause*, a Travel package on Jodanya, and her idle chatter (a quiet stand package on both); live, both actors were in their scene packages next to the player, with no menu open, and the line still never started. Inside the talk the line always plays. The scene record stays, unused, with its End fragment (stage 62); its Dialogue Pause is off and both actors have `MPM_MQ_LunaNightStand`.
 
 ## The packages
 
@@ -48,7 +48,7 @@ All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `Get
 | `MPM_MQ_LunaFollowRoad` (0x107, C9) | Luna alias | **changed:** `GetStage < 60` becomes `GetStage < 62` | she keeps following through the door talk and the door scene |
 | `MPM_MQ_LunaLibrary` (new) | Luna alias, **above** StayHome (0x0E0) | Sandbox in the library (near Jodanya's bed `MPM_MQ_JodanyaBed`, radius 1200, both floors), sleeping off. Through the door by herself (she travels into the cell) | `GetStageDone 62 == 1` (after the door scene) |
 | `MPM_MQ_JodanyaDoorForceGreet` (new) | Jodanya alias | ForceGreet the player with `MPM_MQ_JodanyaDoorLate`, near her door marker | `GetStageDone 60 == 1`, `GetStageDone 61 == 0` |
-| `MPM_MQ_JodanyaToDoor` (new) | the door scene only | Travel to `MPM_MQ_JodanyaDoorMarker`, radius 100 | — |
+| `MPM_MQ_JodanyaToDoor` (new) | **unused** (was for the first door scene) | Travel to `MPM_MQ_JodanyaDoorMarker`, radius 100 | — |
 
 After the talk Jodanya needs no new package: her own day (E3) takes her back into the library (sandbox), to bed at 23:00, and to her door at 19:00.
 
@@ -68,3 +68,6 @@ Six lines: Luna's hint, Jodanya's four, and the door scene's line (`mpm stand-in
 2. **Without Luna nothing; with her, the door (first answer):** Luna disabled, the player at the lamp: 20 seconds, no stage 60, the door still locked. Luna enabled and brought to the player: stage 60, the door unlocked, Jodanya by the door; she greets the player: "You're late…", answer "We came as fast as we could." → her reply, stage 61, the door scene's line; Luna and Jodanya in the library within 90 seconds; objective 60 shown.
 3. **The second answer at 02:00:** as 2, with the real Wait to 02:00 first, then "Who are you?".
 4. **E3's night test** again, 3 to 5 runs. E3's two tests now disable Luna first: they start at Jodanya's door marker, which stands in the lamp's trigger.
+
+
+**Record numbers:** E4's 16 new records were first made as 0x350B–0x351A, past a light plugin's 0x000–0xFFF (the header's next object ID was wrong when the CK work began; `release --check` and `pull` stop on it). They were renumbered in the Spriggit text to 0xD72–0xD81, in order, and the voice files renamed to match. Fragment script names (`TIF__0500350F`, `SF_MPM_MQ_DoorScene_05003518`, `SF_MPM_MQ_LunaHintScene_05003515`) keep the old numbers: they are only names.

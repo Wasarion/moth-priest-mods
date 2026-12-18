@@ -100,7 +100,7 @@ VirtualMachineAdapter:
       Object: 0000D6:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_DoorScene
-      Object: 003518:Moth Priest - Main Quest.esp
+      Object: 000D7F:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_JodanyaDoorMarker
       Object: 00010A:Moth Priest - Main Quest.esp
@@ -118,7 +118,7 @@ VirtualMachineAdapter:
       Object: 000109:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_LunaHintScene
-      Object: 003515:Moth Priest - Main Quest.esp
+      Object: 000D7C:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_WingDustScene
       Object: 0000E4:Moth Priest - Main Quest.esp
@@ -769,7 +769,7 @@ Aliases:
   PackageData:
   - 000107:Moth Priest - Main Quest.esp
   - 0000AA:Moth Priest - Main Quest.esp
-  - 003513:Moth Priest - Main Quest.esp
+  - 000D7A:Moth Priest - Main Quest.esp
   - 0000E0:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 1
@@ -915,7 +915,7 @@ Aliases:
   - Essential
   ForcedReference: 0001B1:Moth Priest - Main Quest.esp
   PackageData:
-  - 003512:Moth Priest - Main Quest.esp
+  - 000D79:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 22
   Name: LampMarker

@@ -1,4 +1,4 @@
-FormKey: 003512:Moth Priest - Main Quest.esp
+FormKey: 000D79:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_JodanyaDoorForceGreet
 Type: Package
 PreferredSpeed: Run
@@ -45,7 +45,7 @@ Data:
     MutagenObjectType: PackageDataTopic
     Topics:
     - MutagenObjectType: TopicReference
-      Reference: 00350C:Moth Priest - Main Quest.esp
+      Reference: 000D73:Moth Priest - Main Quest.esp
 - Key: 8
   Value:
     MutagenObjectType: PackageDataLocation

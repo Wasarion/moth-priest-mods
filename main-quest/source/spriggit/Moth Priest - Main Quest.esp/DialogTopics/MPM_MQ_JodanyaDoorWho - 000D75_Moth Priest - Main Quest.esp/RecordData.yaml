@@ -1,8 +1,8 @@
-FormKey: 00350E:Moth Priest - Main Quest.esp
+FormKey: 000D75:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_JodanyaDoorWho
 Name:
   TargetLanguage: English
   Value: Who are you?
-Branch: 00350B:Moth Priest - Main Quest.esp
+Branch: 000D72:Moth Priest - Main Quest.esp
 Quest: 000D65:Moth Priest - Main Quest.esp
 SubtypeName: CUST
