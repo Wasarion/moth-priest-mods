@@ -27,12 +27,10 @@ Actors:
   BehaviorFlags:
   - DeathEnd
   - CombatEnd
-  - DialoguePause
 - Flags: []
   BehaviorFlags:
   - DeathEnd
   - CombatEnd
-  - DialoguePause
 Actions:
 - Name: ''
   ActorID: 21
