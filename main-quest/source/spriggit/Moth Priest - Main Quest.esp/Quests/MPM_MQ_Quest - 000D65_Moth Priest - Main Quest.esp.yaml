@@ -696,13 +696,6 @@ Stages:
   - Flags:
     - CompleteQuest
 Objectives:
-- Index: 65
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Ask Urag gro-Shub about the black book
-  Targets:
-  - AliasID: 23
 - Index: 10
   Flags: []
   DisplayText:
@@ -802,6 +795,13 @@ Objectives:
     Value: Speak with Jodanya
   Targets:
   - AliasID: 21
+- Index: 65
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask Urag gro-Shub about the black book
+  Targets:
+  - AliasID: 23
 NextAliasID: 24
 Aliases:
 - Name: Luna

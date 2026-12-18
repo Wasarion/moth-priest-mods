@@ -33,17 +33,21 @@ A **Blocking** branch, `MPM_MQ_JodanyaWarningBranch`: its first topic takes the 
 ## After the talk
 
 - **The door stays open** (question 5): stage 60 unlocked it and made the library public. Nothing locks it again.
-- **Greetings:** Wasarion writes or approves new words, and none are written yet, so none are added. Luna has the game's own greetings. Jodanya's voice type is our own, so the game has no greeting for her, and she says nothing until her lines are written.
+- **Jodanya's greetings**, approved by Wasarion on 18 Dec. Her voice type is our own, so the game has no greeting for her. Both are in the quest's greetings topic (`MPM_MQ_LunaHellos`, which all our people share), for Jodanya once stage 65 is done; the game picks one at random:
+  - "Winterhold is a long walk. The book will wait. That is what worries me." Only before stage 70, because the player has the book after that.
+  - "Mind the lamps. Luna is learning which ones are for people." No end.
+- Luna has the game's own greetings.
 
 ## Tests (mod.json), from `MPM_E-Library`
 
 1. **The warning:** the player talks to Jodanya; her five responses in order; stage 65; objective 60 completed, 65 shown; `Urag` holds Urag gro-Shub. Then out of the library and back in through the door: it isn't locked, and the player isn't trespassing.
 2. **She says it once:** talking to her again doesn't start the warning.
 3. **The marker:** in the Arcanaeum, the objective's marker is over Urag (picture).
+4. **The greetings:** neither is said before stage 65; after it, both are heard in ten talks.
 
 ## Stand-in voices
 
-Five responses, `mpm stand-in`, PC only.
+The five responses and the two greetings, `mpm stand-in`, PC only.
 
 ## Not in E6
 
@@ -56,6 +60,7 @@ Five responses, `mpm stand-in`, PC only.
 | branch `MPM_MQ_JodanyaWarningBranch` | 0x1C1 |
 | topics `...WarningMoths`, `...WarningBook`, `...WarningDoors` | 0x1C2, 0x1C3, 0x1C4 |
 | their lines: Moths, Book, Doors (script `TIF__050001C7`) | 0x1C6, 0x1C5, 0x1C7 |
+| greetings "Winterhold is a long walk", "Mind the lamps" | 0x1C8, 0x1C9 |
 | alias `Urag` | alias 23 |
 
 The header's next ID is 0xD82 again.
