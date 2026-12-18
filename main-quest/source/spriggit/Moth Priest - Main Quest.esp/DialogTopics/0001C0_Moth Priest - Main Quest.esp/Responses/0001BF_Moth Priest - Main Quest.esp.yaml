@@ -1,0 +1,17 @@
+FormKey: 0001BF:Moth Priest - Main Quest.esp
+VersionControl: 13714
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Come back. I'll be listening to the moths. Not all of them are mine, she says.
+  ScriptNotes: ''
+  Edits: ''

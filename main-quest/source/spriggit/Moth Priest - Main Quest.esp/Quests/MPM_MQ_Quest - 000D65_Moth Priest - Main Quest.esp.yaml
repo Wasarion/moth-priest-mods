@@ -229,6 +229,25 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
     Scripts:
+    - Name: MPM_MQ_LunaNightScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: GameHour
+        Object: 000038:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_CritterMothDuskwing
+        Object: 000802:Moth Priest - Duskwing Moth.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_NightScene
+        Object: 000106:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Solvig
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 7
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WhisperMarker
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 4
     - Name: MPM_MQ_LunaAliasScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
@@ -266,25 +285,6 @@ VirtualMachineAdapter:
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 4
-    - Name: MPM_MQ_LunaNightScript
-      Properties:
-      - MutagenObjectType: ScriptObjectProperty
-        Name: GameHour
-        Object: 000038:Skyrim.esm
-      - MutagenObjectType: ScriptObjectProperty
-        Name: MPM_CritterMothDuskwing
-        Object: 000802:Moth Priest - Duskwing Moth.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: MPM_MQ_NightScene
-        Object: 000106:Moth Priest - Main Quest.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: Solvig
-        Object: 000D65:Moth Priest - Main Quest.esp
-        Alias: 7
-      - MutagenObjectType: ScriptObjectProperty
-        Name: WhisperMarker
-        Object: 000D65:Moth Priest - Main Quest.esp
-        Alias: 4
     - Name: MPM_MQ_LunaWingDustScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
@@ -306,6 +306,18 @@ VirtualMachineAdapter:
         Name: Ulpius
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 14
+    - Name: mpm_mq_lunalibraryscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Jodanya
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 21
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LibraryCell
+        Object: 000118:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LibraryScene
+        Object: 0001B8:Moth Priest - Main Quest.esp
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -404,15 +416,6 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 7
     Scripts:
-    - Name: mpm_mq_solvigfightscript
-      Properties:
-      - MutagenObjectType: ScriptObjectProperty
-        Name: IronDagger
-        Object: 01397E:Skyrim.esm
-      - MutagenObjectType: ScriptObjectProperty
-        Name: Ulpius
-        Object: 000D65:Moth Priest - Main Quest.esp
-        Alias: 14
     - Name: MPM_MQ_SolvigNightScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
@@ -439,6 +442,20 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_LunaLetter
         Object: 0000B3:Moth Priest - Main Quest.esp
+    - Name: mpm_mq_solvigfightscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: IronDagger
+        Object: 01397E:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Ulpius
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 14
+    - Name: mpm_mq_solvigupscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SolvigRest
+        Object: 000103:Moth Priest - Main Quest.esp
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -656,6 +673,7 @@ Stages:
 - Index: 62
   LogEntries:
   - Flags: []
+- Index: 63
 - Index: 200
   LogEntries:
   - Flags:
@@ -769,6 +787,7 @@ Aliases:
   PackageData:
   - 000107:Moth Priest - Main Quest.esp
   - 0000AA:Moth Priest - Main Quest.esp
+  - 0001B7:Moth Priest - Main Quest.esp
   - 000D7A:Moth Priest - Main Quest.esp
   - 0000E0:Moth Priest - Main Quest.esp
   VoiceTypes: Null

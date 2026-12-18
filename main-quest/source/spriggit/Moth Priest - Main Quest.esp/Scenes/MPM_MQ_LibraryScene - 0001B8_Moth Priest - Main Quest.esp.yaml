@@ -1,0 +1,113 @@
+FormKey: 0001B8:Moth Priest - Main Quest.esp
+VersionControl: 13714
+EditorID: MPM_MQ_LibraryScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_LibraryScene_050001B8
+  ScriptFragments:
+    FileName: SF_MPM_MQ_LibraryScene_050001B8
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: SF_MPM_MQ_LibraryScene_050001B8
+      FragmentName: Fragment_0
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  CompletionConditions:
+  - MutagenObjectType: ConditionFloat
+    Data:
+      MutagenObjectType: IsSceneActionCompleteConditionData
+      Scene: 0001B8:Moth Priest - Main Quest.esp
+      SceneActionIndex: 4
+    ComparisonValue: 1
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+- ID: 21
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 0
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 0001BA:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 21
+  Index: 2
+  StartPhase: 1
+  EndPhase: 1
+  Topic: 0001BC:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 21
+  Index: 3
+  Flags:
+  - HeadtrackPlayer
+  StartPhase: 2
+  EndPhase: 2
+  Topic: 0001BE:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 0
+  Index: 4
+  Flags:
+  - HeadtrackPlayer
+  StartPhase: 3
+  EndPhase: 3
+  Topic: 0001C0:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Type: Package
+  Name: ''
+  ActorID: 0
+  Index: 5
+  StartPhase: 0
+  EndPhase: 3
+  Packages:
+  - 000104:Moth Priest - Main Quest.esp
+- Type: Package
+  Name: ''
+  ActorID: 21
+  Index: 6
+  StartPhase: 0
+  EndPhase: 3
+  Packages:
+  - 000104:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 6
+VNAM: 0x03000000030000000300000003000000
