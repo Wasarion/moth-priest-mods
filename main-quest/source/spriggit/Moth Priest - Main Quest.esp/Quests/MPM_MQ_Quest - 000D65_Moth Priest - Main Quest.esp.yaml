@@ -89,6 +89,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 19
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Urag
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 23
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_WhisperMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 4
@@ -128,6 +132,9 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptObjectProperty
       Name: SolitudeMapmarkerRef
       Object: 04D0F4:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: UraggroShubRef
+      Object: 01C1B4:Skyrim.esm
   FileName: QF_MPM_MQ_Quest_00000D65
   Fragments:
   - Stage: 10
@@ -219,6 +226,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_44
+  - Stage: 65
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_46
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -674,11 +685,24 @@ Stages:
   LogEntries:
   - Flags: []
 - Index: 63
+- Index: 65
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Jodanya would not trust this to the moths, because something listens to them now. A black book has appeared on the shelves of the Arcanaeum in Winterhold, and no one remembers it arriving. She told me not to open it until I know who is on the other side.
 - Index: 200
   LogEntries:
   - Flags:
     - CompleteQuest
 Objectives:
+- Index: 65
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask Urag gro-Shub about the black book
+  Targets:
+  - AliasID: 23
 - Index: 10
   Flags: []
   DisplayText:
@@ -778,7 +802,7 @@ Objectives:
     Value: Speak with Jodanya
   Targets:
   - AliasID: 21
-NextAliasID: 23
+NextAliasID: 24
 Aliases:
 - Name: Luna
   Flags:
@@ -940,4 +964,11 @@ Aliases:
   Name: LampMarker
   Flags:
   - Optional
+  VoiceTypes: Null
+- ID: 23
+  Name: Urag
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 01C193:Skyrim.esm
   VoiceTypes: Null

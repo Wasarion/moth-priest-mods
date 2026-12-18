@@ -1,30 +1,25 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
-;NEXT FRAGMENT INDEX 46
+;NEXT FRAGMENT INDEX 48
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
+
+;BEGIN ALIAS PROPERTY LunaLetter
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_LunaLetter Auto
+;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY MorthalLoc
 ;ALIAS PROPERTY TYPE LocationAlias
 LocationAlias Property Alias_MorthalLoc Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY SolvigLetter
+;BEGIN ALIAS PROPERTY CultSword1
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_SolvigLetter Auto
+ReferenceAlias Property Alias_CultSword1 Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY MothPriest
+;BEGIN ALIAS PROPERTY LampMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MothPriest Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY SolitudeMarker
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_SolitudeMarker Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY Solvig
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Solvig Auto
+ReferenceAlias Property Alias_LampMarker Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY WhisperMarker
@@ -32,9 +27,19 @@ ReferenceAlias Property Alias_Solvig Auto
 ReferenceAlias Property Alias_WhisperMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY LampMarker
+;BEGIN ALIAS PROPERTY CultSword2
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_LampMarker Auto
+ReferenceAlias Property Alias_CultSword2 Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY CultSword3
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_CultSword3 Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Aurelian
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Aurelian Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY UlpiusGuard
@@ -47,49 +52,9 @@ ReferenceAlias Property Alias_UlpiusGuard Auto
 ReferenceAlias Property Alias_Player Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Luna
+;BEGIN ALIAS PROPERTY SolvigLetter
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Luna Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY MillMarker
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_MillMarker Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY CultSword3
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_CultSword3 Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY Ulpius
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Ulpius Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY LunaLetter
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_LunaLetter Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY Dexion
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Dexion Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY Jodanya
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Jodanya Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY Aurelian
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Aurelian Auto
-;END ALIAS PROPERTY
-
-;BEGIN ALIAS PROPERTY CultSword2
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_CultSword2 Auto
+ReferenceAlias Property Alias_SolvigLetter Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY AmbushMarker
@@ -97,9 +62,44 @@ ReferenceAlias Property Alias_CultSword2 Auto
 ReferenceAlias Property Alias_AmbushMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY CultWrit
+;BEGIN ALIAS PROPERTY SolitudeMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_CultWrit Auto
+ReferenceAlias Property Alias_SolitudeMarker Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Luna
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Luna Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Ulpius
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Ulpius Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Dexion
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Dexion Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Urag
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Urag Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Solvig
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Solvig Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY Jodanya
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_Jodanya Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MothPriest
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MothPriest Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY MorthalMarker
@@ -107,15 +107,30 @@ ReferenceAlias Property Alias_CultWrit Auto
 ReferenceAlias Property Alias_MorthalMarker Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY CultSword1
+;BEGIN ALIAS PROPERTY CultWrit
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_CultSword1 Auto
+ReferenceAlias Property Alias_CultWrit Auto
+;END ALIAS PROPERTY
+
+;BEGIN ALIAS PROPERTY MillMarker
+;ALIAS PROPERTY TYPE ReferenceAlias
+ReferenceAlias Property Alias_MillMarker Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN FRAGMENT Fragment_11
 Function Fragment_11()
 ;BEGIN CODE
 (Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_46
+Function Fragment_46()
+;BEGIN CODE
+SetObjectiveCompleted(60)
+Alias_Urag.ForceRefTo(UraggroShubRef)
+SetObjectiveDisplayed(65)
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -418,3 +433,5 @@ ObjectReference Property MPM_MQ_JodanyaDoorMarker  Auto
 Cell Property MPM_MQ_LibraryCell  Auto  
 
 Scene Property MPM_MQ_DoorScene  Auto
+
+Actor Property UraggroShubRef  Auto  
