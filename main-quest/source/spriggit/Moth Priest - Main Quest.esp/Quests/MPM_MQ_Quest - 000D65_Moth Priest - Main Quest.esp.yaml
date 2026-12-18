@@ -362,6 +362,15 @@ VirtualMachineAdapter:
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 4
+    - Name: MPM_MQ_PlayerSolitudeScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Luna
+        Object: 000D65:Moth Priest - Main Quest.esp
+        Alias: 0
+      - MutagenObjectType: ScriptObjectProperty
+        Name: SolitudeLocation
+        Object: 018A5A:Skyrim.esm
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -642,13 +651,6 @@ Stages:
   - Flags:
     - CompleteQuest
 Objectives:
-- Index: 60
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Speak with Jodanya
-  Targets:
-  - AliasID: 21
 - Index: 10
   Flags: []
   DisplayText:
@@ -741,6 +743,13 @@ Objectives:
     Value: Find the lamp lit at noon
   Targets:
   - AliasID: 22
+- Index: 60
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Speak with Jodanya
+  Targets:
+  - AliasID: 21
 NextAliasID: 23
 Aliases:
 - Name: Luna
