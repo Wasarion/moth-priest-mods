@@ -413,6 +413,86 @@
      "wait": 30
     }
    ]
+  },
+  "MPM_F-Arcanaeum": {
+   "from": "MPM_E-Library",
+   "note": "plan t47 F0, index.md: from MPM_E-Library, Jodanya's warning (E6) sets stage 65, then the player is moved to Urag gro-Shub in the Arcanaeum. The player stands beside Urag by day, stage 65 done, 25 and 26 not set by him, no black book yet. For F1 and F3. Made before F1: Urag's desk copy is switched on by stage 65's fragment, so it's still off in this save, and F1's tests switch it on themselves",
+   "steps": [
+    {
+     "tool": "menu",
+     "args": {
+      "action": "autoDismiss",
+      "names": [
+       "Tutorial Menu"
+      ]
+     }
+    },
+    {
+     "listen": true
+    },
+    {
+     "greet": "MPM_MQ_JodanyaRef",
+     "says": "There are things I won't whisper."
+    },
+    {
+     "heard": "You'll open it anyway. Everyone does.",
+     "wait": 90
+    },
+    {
+     "stage": "MPM_MQ_Quest",
+     "done": 65,
+     "wait": 30
+    },
+    {
+     "tool": "wait",
+     "args": {
+      "ms": 4000
+     }
+    },
+    {
+     "tool": "papyrus",
+     "args": {
+      "action": "call",
+      "script": "Quest",
+      "function": "IsObjectiveDisplayed",
+      "self": {
+       "form": "MPM_MQ_Quest"
+      },
+      "args": [
+       65
+      ]
+     },
+     "expect": {
+      "returned": true
+     }
+    },
+    {
+     "tool": "console",
+     "args": {
+      "command": "player.moveto 0x1C1B4",
+      "capture": true
+     }
+    },
+    {
+     "tool": "wait",
+     "args": {
+      "ms": 15000
+     }
+    },
+    {
+     "where": "0x14",
+     "cell": "WinterholdCollegeArcanaeum",
+     "near": "0x1C1B4",
+     "within": 400,
+     "wait": 30
+    },
+    {
+     "tool": "wait",
+     "args": {
+      "ms": 5000
+     }
+    }
+   ]
   }},
  "dialogue": {"speakers": {"Luna": "MPM_MQ_LunaRef", "Solvig": "MPM_MQ_SolvigRef", "Aurelian": "MPM_MQ_AurelianRef"}},
  "tests": [
