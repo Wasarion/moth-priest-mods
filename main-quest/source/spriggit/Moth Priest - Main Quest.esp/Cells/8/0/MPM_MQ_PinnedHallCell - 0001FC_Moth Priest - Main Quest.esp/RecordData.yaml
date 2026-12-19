@@ -1603,13 +1603,167 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D9:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   EditorID: MPM_MQ_PinnedHallMarker
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 000034:Skyrim.esm
   Placement: {}
+- MutagenObjectType: PlacedObject
+  FormKey: 000211:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_WhisperCase2Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1080, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000215:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_WhisperCase4Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 2104, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000218:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_WhisperCase5Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 2616, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00021C:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_WhisperCase3Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1592, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000220:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_WhisperCase1Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 568, 93
+    Rotation: 0, 0, 1.5707964
 Temporary:
+- MutagenObjectType: PlacedObject
+  FormKey: 0001EF:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_WhisperTrigger1Ref
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: MPM_MQ_WhisperTriggerScript
+      Properties:
+      - MutagenObjectType: ScriptIntProperty
+        Name: CaseNumber
+        Data: 1
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Whispers
+        Object: 0001DF:Moth Priest - Main Quest.esp
+  Base: 000F55:Skyrim.esm
+  Primitive:
+    Bounds: 200, 128, 128
+    Color: '#00CC4C33'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 0, 504, 128
+- MutagenObjectType: PlacedObject
+  FormKey: 0001F0:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_WhisperTrigger2Ref
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: MPM_MQ_WhisperTriggerScript
+      Properties:
+      - MutagenObjectType: ScriptIntProperty
+        Name: CaseNumber
+        Data: 2
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Whispers
+        Object: 0001DF:Moth Priest - Main Quest.esp
+  Base: 000F55:Skyrim.esm
+  Primitive:
+    Bounds: 200, 128, 128
+    Color: '#00CC4C33'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 0, 1016, 128
+- MutagenObjectType: PlacedObject
+  FormKey: 0001F1:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_WhisperTrigger3Ref
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: MPM_MQ_WhisperTriggerScript
+      Properties:
+      - MutagenObjectType: ScriptIntProperty
+        Name: CaseNumber
+        Data: 3
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Whispers
+        Object: 0001DF:Moth Priest - Main Quest.esp
+  Base: 000F55:Skyrim.esm
+  Primitive:
+    Bounds: 200, 128, 128
+    Color: '#00CC4C33'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 0, 1528, 128
+- MutagenObjectType: PlacedObject
+  FormKey: 0001F2:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_WhisperTrigger4Ref
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: MPM_MQ_WhisperTriggerScript
+      Properties:
+      - MutagenObjectType: ScriptIntProperty
+        Name: CaseNumber
+        Data: 4
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Whispers
+        Object: 0001DF:Moth Priest - Main Quest.esp
+  Base: 000F55:Skyrim.esm
+  Primitive:
+    Bounds: 200, 128, 128
+    Color: '#00CC4C33'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 0, 2040, 128
+- MutagenObjectType: PlacedObject
+  FormKey: 0001F3:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_WhisperTrigger5Ref
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: MPM_MQ_WhisperTriggerScript
+      Properties:
+      - MutagenObjectType: ScriptIntProperty
+        Name: CaseNumber
+        Data: 5
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Whispers
+        Object: 0001DF:Moth Priest - Main Quest.esp
+  Base: 000F55:Skyrim.esm
+  Primitive:
+    Bounds: 200, 128, 128
+    Color: '#00CC4C33'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 0, 2552, 128
 - MutagenObjectType: PlacedObject
   FormKey: 0001FF:Moth Priest - Main Quest.esp
   Base: 019A82:Dragonborn.esm
@@ -1712,12 +1866,6 @@ Temporary:
     Position: -150, 968, 93
     Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
-  FormKey: 000211:Moth Priest - Main Quest.esp
-  Base: 0001FE:Moth Priest - Main Quest.esp
-  Placement:
-    Position: -150, 1080, 93
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
   FormKey: 000212:Moth Priest - Main Quest.esp
   Base: 0001FE:Moth Priest - Main Quest.esp
   Placement:
@@ -1736,12 +1884,6 @@ Temporary:
     Position: -150, 1992, 93
     Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
-  FormKey: 000215:Moth Priest - Main Quest.esp
-  Base: 0001FE:Moth Priest - Main Quest.esp
-  Placement:
-    Position: -150, 2104, 93
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
   FormKey: 000216:Moth Priest - Main Quest.esp
   Base: 0001FE:Moth Priest - Main Quest.esp
   Placement:
@@ -1753,12 +1895,6 @@ Temporary:
   Placement:
     Position: -150, 2616, 93
     Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000218:Moth Priest - Main Quest.esp
-  Base: 0001FE:Moth Priest - Main Quest.esp
-  Placement:
-    Position: 150, 2616, 93
-    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000219:Moth Priest - Main Quest.esp
   Base: 0001FE:Moth Priest - Main Quest.esp
@@ -1778,12 +1914,6 @@ Temporary:
     Position: 150, 1992, 93
     Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
-  FormKey: 00021C:Moth Priest - Main Quest.esp
-  Base: 0001FE:Moth Priest - Main Quest.esp
-  Placement:
-    Position: 150, 1592, 93
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
   FormKey: 00021D:Moth Priest - Main Quest.esp
   Base: 0001FE:Moth Priest - Main Quest.esp
   Placement:
@@ -1800,12 +1930,6 @@ Temporary:
   Base: 0001FE:Moth Priest - Main Quest.esp
   Placement:
     Position: 150, 968, 93
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 000220:Moth Priest - Main Quest.esp
-  Base: 0001FE:Moth Priest - Main Quest.esp
-  Placement:
-    Position: 150, 568, 93
     Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000221:Moth Priest - Main Quest.esp

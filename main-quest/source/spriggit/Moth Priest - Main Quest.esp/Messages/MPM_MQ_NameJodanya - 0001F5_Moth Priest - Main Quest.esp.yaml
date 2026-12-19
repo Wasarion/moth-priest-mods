@@ -1,0 +1,12 @@
+FormKey: 0001F5:Moth Priest - Main Quest.esp
+VersionControl: 13715
+EditorID: MPM_MQ_NameJodanya
+Description:
+  TargetLanguage: English
+  Value: ''
+Name:
+  TargetLanguage: English
+  Value: Jodanya
+INAM: 0x00000000
+Flags:
+- MessageBox

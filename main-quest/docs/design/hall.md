@@ -54,7 +54,34 @@ In the order the player meets them. One in each bay, on alternate sides, always 
 | 4 | left, y 2104 | Jodanya | "Little moth of the marsh. Come where the lamps never sleep." | Jodanya |
 | 5 | right, y 2616 | Luna, nearest Mora | "Who reads the Lamp?" | Luna |
 
-They are 512 units apart. Walking, a whisper has time to end before the next case. **Running, it doesn't**, so F4 must make a case wait until the one before it is done.
+They are 512 units apart. Walking, a whisper has time to end before the next case. Running, it doesn't, so a case waits until the one before it is done.
+
+## Built (F4, 19 Dec)
+
+| What | Record |
+|---|---|
+| The quest `MPM_MQ_Whispers`, with `MPM_MQ_WhispersScript` | 0x1DF |
+| Its five scenes, `MPM_MQ_WhisperScene1` to `5`, one line each | 0x1E0, 1E3, 1E6, 1E9, 1EC |
+| Their lines (the voice files carry these numbers) | 0x1E1, 1E4, 1E7, 1EA, 1ED |
+| Five trigger boxes across the walkway, `MPM_MQ_WhisperTrigger1Ref` to `5Ref`, with `MPM_MQ_WhisperTriggerScript` | 0x1EF to 1F3 |
+| Who lends the strangers a voice, never placed: `MPM_MQ_PinnedPriest`, `MPM_MQ_PinnedScattered`, `MPM_MQ_PinnedWatcher` (Kota-Wasseek) | 0x1DC to 1DE |
+| The names in the subtitles: `MPM_MQ_NamePinnedMoth`, `NameJodanya`, `NameLuna` | 0x1F4 to 1F6 |
+
+**How it fits together.** A box tells the quest that the player passes a case. The quest plays that case's scene, and marks it heard with its own stage: 10, 20, 30, 40, 50. The scene's actor is the glass case itself, so the voice comes from there (`SOMDialogue3D4000`, the game's own 3D voice setting).
+
+**How it behaves:**
+- **Each whisper is heard once.** Turning back gives silence.
+- **Never two at once.** A case the player passes too early waits for its turn, with a short silence between.
+- **A whisper left far behind comes from beside the player**, from a marker, the way the whispers of stages 20 and 58 do. The game shows no subtitle for a voice more than about 1200 units away, even with Force Subtitle on (measured), so a running player would miss the words. The limit is the script's `TooFar`, 900.
+- **Leaving in the middle** stops the whisper. One that wasn't heard to its end starts again when the player passes its case on the next visit.
+
+**The names** are set the way the game names Miraak's voice at the pillars: each case's alias has a *Display Name* message.
+
+**For the voices:** Luna's line uses the recording of stage 20 (line 0x002). Jodanya's uses the one of stage 58 (line 0x0FA) without its last sentence, "Find the one lit at noon." The same whisper, kept. Until then all five have stand-ins on the PC only.
+
+**For F5:** running straight through, the fifth whisper ends about 30 seconds after the first began. Mora's scene must wait for `MPM_MQ_Whispers` to be quiet, or it talks over them.
+
+**Tests:** four in `mod.json`, with (F4) in their names, all from `MPM_F-Hall`: at a walk, at a run, turning back, and leaving in the middle.
 
 ## Light, sky and sound
 
@@ -72,6 +99,7 @@ They are 512 units apart. Walking, a whisper has time to end before the next cas
 | What | Where | Piece |
 |---|---|---|
 | The player arrives, facing the hall | (0, 0, 0). F2 put a `COCMarkerHeading` there, for `coc` in tests. F3 put `MPM_MQ_PinnedHallMarker` there | F2, F3 |
+| The whispers start | five boxes across the walkway, y 504, 1016, 1528, 2040 and 2552, each 400 x 256 x 256 | F4 |
 | Mora's scene starts | where the hall meets the platform, y 3072 | F5 |
 | Mora's eyes | about (0, 4330, 250), past the edge | F5 |
 

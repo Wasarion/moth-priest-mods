@@ -1,0 +1,29 @@
+FormKey: 0001E9:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_WhisperScene4
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 3
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 3
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 0001EB:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+Quest: 0001DF:Moth Priest - Main Quest.esp
+LastActionIndex: 1
+VNAM: 0x03000000030000000300000003000000

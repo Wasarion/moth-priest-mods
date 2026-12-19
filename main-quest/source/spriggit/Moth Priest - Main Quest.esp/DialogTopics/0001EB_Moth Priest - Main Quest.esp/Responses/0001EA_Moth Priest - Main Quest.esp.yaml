@@ -1,0 +1,21 @@
+FormKey: 0001EA:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - ForceSubtitle
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Little moth of the marsh. Come where the lamps never sleep.
+  ScriptNotes: 'Jodanya. The same recording as her whisper at stage 58, without its last sentence: the same whisper, kept.'
+  Edits: ''
+Speaker: 0000F8:Moth Priest - Main Quest.esp
+AudioOutputOverride: 10F216:Skyrim.esm

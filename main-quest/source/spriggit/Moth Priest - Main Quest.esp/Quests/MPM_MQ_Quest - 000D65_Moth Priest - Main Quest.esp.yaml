@@ -727,11 +727,6 @@ Stages:
   - Flags:
     - CompleteQuest
 Objectives:
-- Index: 72
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Find the keeper of the index
 - Index: 10
   Flags: []
   DisplayText:
@@ -843,6 +838,11 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Read Index of Lost Things
+- Index: 72
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the keeper of the index
 NextAliasID: 25
 Aliases:
 - Name: Luna
