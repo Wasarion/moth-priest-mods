@@ -39,4 +39,4 @@ Most of it is built in the **Creation Kit** (quests, dialogue, scenes, AI, placi
 
 ## Requirements (planned)
 
-Skyrim Special Edition with Dawnguard, *What the Lamp Saw* (the quest starts when you read it) and *Duskwing Moths* (her moths). The outfit and the spells are planned as part of the family; whether they are separate mods or included is decided later.
+Skyrim Special Edition with Dawnguard and Dragonborn, *What the Lamp Saw* (the quest starts when you read it) and *Duskwing Moths* (her moths). The outfit and the spells are planned as part of the family; whether they are separate mods or included is decided later.

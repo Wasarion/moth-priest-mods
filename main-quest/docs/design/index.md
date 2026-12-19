@@ -1,6 +1,6 @@
 # F0/F1/F3: *Index of Lost Things* (stages 70 to 75)
 
-Build sheet, 18 Dec 2026 (plan t47, Part F). The story (`quest.md`, "Stage 70 to 75: Index of Lost Things"): Urag gro-Shub gives the player a black book that keeps coming back to his shelf. Reading it pulls the player into Hermaeus Mora's Hall of Pinned Moths. The Hall itself is in [hall.md](hall.md).
+Build sheet, 18 Dec 2026 (plan t47, Part F). F1 was built on 19 Dec (see "Built"). The story (`quest.md`, "Stage 70 to 75: Index of Lost Things"): Urag gro-Shub gives the player a black book that keeps coming back to his shelf. Reading it pulls the player into Hermaeus Mora's Hall of Pinned Moths. The Hall itself is in [hall.md](hall.md).
 
 ## The stages
 
@@ -20,7 +20,7 @@ Build sheet, 18 Dec 2026 (plan t47, Part F). The story (`quest.md`, "Stage 70 to
 - It is a quest item through a new alias, `IndexBook` (**Optional**, **Quest Object**), so it can't be sold, dropped or lost. Stage 70 makes the book, puts it in the alias, then in the pack. That is how Solvig's letter to the Moth Priest is given in this quest, and it also works in a running save, where a new alias is empty.
 
 **The book on the counter**, `MPM_MQ_IndexDeskRef`: the game's own *static* of the same book, `HighPolyDLC02BlackBook` (Dragonborn.esm 025A36). A static can be seen but not picked up, read, stolen or knocked over, so nobody can open it before Urag hands it over. One new reference, no new record.
-- **Where:** on the empty stretch of Urag's counter, to the right of his hands as the player faces him: about x 50, y 420, z 80 in `WinterholdCollegeArcanaeum`. F1 sets the height in the Creation Kit.
+- **Where:** on the empty stretch of Urag's counter, to the right of his hands as the player faces him: x 55, y 417, z 81.8, turned 345 degrees, in `WinterholdCollegeArcanaeum`. The height is set by hand: the static has no collision, so the Creation Kit's *F* (fall) sinks it into the wood.
 - **When:** *Initially Disabled*. Stage 65 switches it on, stage 70 switches it off.
 - If another mod hides it, nothing breaks: Urag still gives the book.
 
@@ -43,6 +43,20 @@ Two versions of the answer: the one with the extra line stands **first**, becaus
 **Stage 26:** Urag's old answer (0x00E) now also sets 26. A save where he answered before F1 has no 26, and he skips the extra line.
 
 **Stage 70** has the story's journal text and the objective *Read Index of Lost Things*, with no marker: the book is in the pack. Its fragment completes objective 65, gives the book, and switches the counter's copy off. Jodanya's "The book will wait" stops at 70 already (E6).
+
+## Built (F1, 19 Dec)
+
+| What | Record |
+|---|---|
+| The book `MPM_MQ_IndexOfLostThings` | 0x1CA |
+| The counter's copy `MPM_MQ_IndexDeskRef` | 0x1CB |
+| Urag's branch `MPM_MQ_UragIndexBranch` (Top-Level) and topic `MPM_MQ_UragIndex` | 0x1CC, 0x1CD |
+| His answer with "You again" (needs 26), then the one for everyone | 0x1CE, 0x1CF |
+| The alias `IndexBook` (Optional, Quest Object) | 24 in `MPM_MQ_Quest` |
+
+The fragments: stage 65 switches the copy on; stage 70 completes objective 65, gives the book, switches the copy off and shows objective 70. Urag's answer about Velenne (0x00E) sets 25, then 26; only its script changed. The Arcanaeum's own cell record in our plugin is the same as the game's and USSEP's.
+
+**A game already past 65 when F1 comes in** never sees the copy on the counter. Urag gives the book all the same.
 
 ## The pull (F3)
 
@@ -98,3 +112,5 @@ The player can't get stuck. It wasn't tried live because of that autosave: our t
 4. **Only once:** the topic is gone after stage 70.
 5. **His stage 25 answer** sets 25 and 26.
 6. **Jodanya** no longer says "The book will wait" after 70.
+
+All six pass (19 Dec). They are in `mod.json`, with (F1) in their names.
