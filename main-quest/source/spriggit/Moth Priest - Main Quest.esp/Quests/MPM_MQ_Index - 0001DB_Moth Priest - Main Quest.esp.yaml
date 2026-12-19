@@ -1,0 +1,62 @@
+FormKey: 0001DB:Moth Priest - Main Quest.esp
+VersionControl: 13715
+EditorID: MPM_MQ_Index
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_IndexScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2ApocryphaBookEnter
+      Object: 0366AA:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2ApocryphaBookExit
+      Object: 03805E:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2ApocryphaBookWarpArmor
+      Object: 0323FE:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2ApocryphaLocation
+      Object: 016E2B:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2ApocryphaRewardBookEnter
+      Object: 038060:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2ApocryphaRewardBookExit
+      Object: 03805F:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2ApocryphaWorld
+      Object: 01C0B2:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2BookFailureCombatMSG
+      Object: 01FF37:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2BookFailureGenericMSG
+      Object: 01FF38:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FadeToBlackHoldImod
+      Object: 0F756E:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IdleDLC2TentacleWarpBook
+      Object: 0354DC:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_IndexReturnMarker
+      Object: 0001DA:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_PinnedHallLocation
+      Object: 0001FB:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_PinnedHallMarker
+      Object: 0001D9:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: OBJApocryphaBookTentaclesTamriel
+      Object: 03C343:Dragonborn.esm
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Flags:
+- RunOnce
+NextAliasID: 0

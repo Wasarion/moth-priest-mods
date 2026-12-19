@@ -1,5 +1,12 @@
 FormKey: 0001CA:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_IndexOfLostThings
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_IndexBookScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Index
+      Object: 0001DB:Moth Priest - Main Quest.esp
 Name:
   TargetLanguage: English
   Value: Index of Lost Things

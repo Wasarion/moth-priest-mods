@@ -244,6 +244,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_48
+  - Stage: 72
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_50
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -712,11 +716,22 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: Urag gro-Shub was glad to be rid of the black book. He has thrown it into the sea three times, and every morning it is back on his shelf, dry. It is called Index of Lost Things.
+- Index: 72
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "The book pulled me into Apocrypha, into a hall of moths pinned under glass. Each one still whispers the message it carried. I heard Luna's among them: \"Who reads the Lamp?\""
 - Index: 200
   LogEntries:
   - Flags:
     - CompleteQuest
 Objectives:
+- Index: 72
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the keeper of the index
 - Index: 10
   Flags: []
   DisplayText:

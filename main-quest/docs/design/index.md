@@ -1,6 +1,6 @@
 # F0/F1/F3: *Index of Lost Things* (stages 70 to 75)
 
-Build sheet, 18 Dec 2026 (plan t47, Part F). F1 was built on 19 Dec (see "Built"). The story (`quest.md`, "Stage 70 to 75: Index of Lost Things"): Urag gro-Shub gives the player a black book that keeps coming back to his shelf. Reading it pulls the player into Hermaeus Mora's Hall of Pinned Moths. The Hall itself is in [hall.md](hall.md).
+Build sheet, 18 Dec 2026 (plan t47, Part F). F1 and F3 were built on 19 Dec (see "Built (F1" and "Built (F3"). The story (`quest.md`, "Stage 70 to 75: Index of Lost Things"): Urag gro-Shub gives the player a black book that keeps coming back to his shelf. Reading it pulls the player into Hermaeus Mora's Hall of Pinned Moths. The Hall itself is in [hall.md](hall.md).
 
 ## The stages
 
@@ -86,6 +86,30 @@ The steps are Dragonborn's own (`DLC2BookDungeonControllerScript`), in its order
 
 It all lives in a small quest of our own, `MPM_MQ_Index`, with new scripts.
 
+## Built (F3, 19 Dec)
+
+| What | Record |
+|---|---|
+| Where the player arrives, `MPM_MQ_PinnedHallMarker`, at (0, 0, 0) in the Hall | 0x1D9 |
+| The way back, `MPM_MQ_IndexReturnMarker` | 0x1DA |
+| The quest `MPM_MQ_Index`, with `MPM_MQ_IndexScript` | 0x1DB |
+| The book's script, `MPM_MQ_IndexBookScript` | on 0x1CA |
+| Stage 72, its journal text and objective 72 *Find the keeper of the index* | in `MPM_MQ_Quest` |
+
+**How it fits together.** The book only tells the quest that it was opened. The quest does the rest: it waits for the book to close, asks whether the player may go, and then pulls the player in or brings the player back. It looks at where the player is (`MPM_MQ_PinnedHallLocation`), not at a note of its own, so it can't get out of step.
+
+**Choices made while building:**
+- **The quest isn't Start Game Enabled.** The book starts it the first time it is read, so it works in a game that is already running.
+- **The return marker starts beside Urag's counter.** Someone who gets into the Hall without the book (the console) still has a way out.
+- **It refuses inside Dragonborn's own Apocrypha.** Otherwise our book could take the player out of the middle of one of the game's Black Books.
+- **Switched-off fast travel doesn't count as "without control"**, as it does in Dragonborn outside Solstheim. Survival Mode keeps it off all the time.
+- **A second reading while the first is handled does nothing.**
+- **The weapon is checked after the book is closed**, when the controls are taken.
+- **The messages are the game's own message boxes**, with an OK to press.
+- **No stuck player without the book:** it is a quest item, so it can't be dropped, sold or stored.
+
+**Followers stay behind**, as in Dragonborn, and are there when the player comes back. Nothing had to be built for that: the game doesn't bring them along. Dragonborn also plays a short scene with the follower; ours doesn't.
+
 ## What F0 found
 
 **USSEP and the Black Book scripts.** Both versions were decompiled and compared, function by function. The book's script, the controller, its player script and the Mora script of *At the Summit of Apocrypha* work **the same** with and without USSEP. One differs: `DLC2HermaeusMoraFaceFXScript` (Mora's faces). USSEP checks that each of its eight face slots is filled before switching it off. So F5 **fills all eight**, and the bug can't happen for players without USSEP either.
@@ -94,7 +118,7 @@ It all lives in a small quest of our own, `MPM_MQ_Index`, with new scripts.
 
 **Names.** Nothing in Skyrim, Dawnguard, Dragonborn or USSEP begins with `MPM_`, and the books, places, people and talking activators there have no "Index of Lost Things", "Pinned Moth" or "Pinned Hall".
 
-**One of the game's Black Books, read in our Hall** (from its script, **not tried in the game**). Our Hall is neither Solstheim nor Apocrypha, so:
+**One of the game's Black Books, read in our Hall** (from its script, **not tried in the game**, F3 neither). Our Hall is neither Solstheim nor Apocrypha, so:
 - **the first reading** takes the controls, moves nobody, gives the controls back, makes an **autosave**, and sets that book's own quest stage;
 - **later readings** are refused, with a shake of the screen.
 
@@ -114,3 +138,18 @@ The player can't get stuck. It wasn't tried live because of that autosave: our t
 6. **Jodanya** no longer says "The book will wait" after 70.
 
 All six pass (19 Dec). They are in `mod.json`, with (F1) in their names.
+
+## Tests for F3
+
+`MPM_F-Hall` (in `mod.json`) is the second test save of Part F: stage 72, just arrived in the Hall, the return marker beside Urag. Made once, from `MPM_F-Arcanaeum`. For F4 to F6.
+
+Four tests in `mod.json`, with (F3) in their names:
+
+1. **The pull and the way back:** stage 72, objectives 70 and 72, the tentacles gone, all controls back, and the player beside Urag again.
+2. **Out before talking to Mora, in again, and out with a weapon drawn.**
+3. **In a fight:** the game's message, and the player stays.
+4. **Sitting:** the same.
+
+The kit can't press keys in the pack. Test 1, 3 and 4 put the book on the floor with a script and read it there, which runs the book's own script. Where a test is in the Hall, it calls the quest's `BookRead`.
+
+Tried by hand as well (19 Dec), with the book **read from the pack**: the pull and the way back, sitting, in a fight, with a sword drawn, with a follower, and on Solstheim. There, Dragonborn's *The Winds of Change* took the player to its own Apocrypha and back, and our book refused in the middle of it.
