@@ -1522,7 +1522,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D0:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
@@ -1532,7 +1531,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D1:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
@@ -1542,7 +1540,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D2:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
@@ -1552,7 +1549,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D3:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
@@ -1562,7 +1558,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D4:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
@@ -1572,7 +1567,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D5:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
@@ -1582,7 +1576,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D6:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
@@ -1592,7 +1585,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D7:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
@@ -1602,13 +1594,21 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001D8:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
-  VersionControl: 13715
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 01EECB:Dragonborn.esm
   Scale: 10
   Placement:
     Position: 10240, -8700, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D9:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  EditorID: MPM_MQ_PinnedHallMarker
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 000034:Skyrim.esm
+  Placement: {}
 Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 0001FF:Moth Priest - Main Quest.esp

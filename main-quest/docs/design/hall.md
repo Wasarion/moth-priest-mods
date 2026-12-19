@@ -71,7 +71,7 @@ They are 512 units apart. Walking, a whisper has time to end before the next cas
 
 | What | Where | Piece |
 |---|---|---|
-| The player arrives, facing the hall | (0, 0, 0). F2 put a `COCMarkerHeading` there, for `coc` in tests | F3 |
+| The player arrives, facing the hall | (0, 0, 0). F2 put a `COCMarkerHeading` there, for `coc` in tests. F3 put `MPM_MQ_PinnedHallMarker` there | F2, F3 |
 | Mora's scene starts | where the hall meets the platform, y 3072 | F5 |
 | Mora's eyes | about (0, 4330, 250), past the edge | F5 |
 
