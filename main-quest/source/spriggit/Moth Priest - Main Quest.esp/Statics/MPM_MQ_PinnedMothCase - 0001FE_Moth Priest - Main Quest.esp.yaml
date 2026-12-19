@@ -1,0 +1,10 @@
+FormKey: 0001FE:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_PinnedMothCase
+ObjectBounds:
+  First: -34, -12, 0
+  Second: 34, 13, 22
+Model:
+  File: Clutter\DisplayCases\DisplayCaseSmAngled01.nif
+  Data: 0x020000000000000000000000
+MaxAngle: 90
+Unused: 0x000000

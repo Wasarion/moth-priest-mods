@@ -717,11 +717,6 @@ Stages:
   - Flags:
     - CompleteQuest
 Objectives:
-- Index: 70
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Read Index of Lost Things
 - Index: 10
   Flags: []
   DisplayText:
@@ -828,6 +823,11 @@ Objectives:
     Value: Ask Urag gro-Shub about the black book
   Targets:
   - AliasID: 23
+- Index: 70
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read Index of Lost Things
 NextAliasID: 25
 Aliases:
 - Name: Luna

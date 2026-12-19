@@ -13,6 +13,7 @@ The name is a working name. Choose the real one before the first release (plugin
 | `docs/design/architecture.md` | How the mod is built: every kind of record, the quests, the scripts, the masters, the names. Read this first. |
 | `docs/design/stages.md` | Every stage the plugin has: what happens, what sets it, its journal and its objective. |
 | `source/make_plugin.py` | Writes the empty starting plugin. After the first Creation Kit save, the plugin in `mod/` is the Creation Kit's file. |
+| `source/make_pinned_moth.py` | Makes the pinned moth for the Hall of Pinned Moths (`mod/Meshes/MothPriest/MainQuest/PinnedDuskwingMoth.nif`) from our own Duskwing Moth mesh. |
 | `dialogue/` | The quest's dialogue and stages as text: `luna.md` (Luna's lines), `stages.md` (the quest's start, the book that starts it, its aliases, stages, journal and objectives), `ids.json` (the form IDs the build gave, kept between builds). `py mpm.py dialogue build main-quest --apply` builds them into the plugin and compiles their scripts; then copy the build into `mod/`. `py mpm.py build main-quest --apply` checks the text (`mod.json` is the recipe). |
 | `mod/` | Exactly what goes into the release zip: the plugin, Luna's face (`Meshes/`, `Textures/`, exported by the CK), and the compiled scripts (`Scripts/`; their sources in `Source/Scripts/`, where the CK reads them: the stage and dialogue fragments and the book's script, all written by the dev kit). Her voice files are placeholders for now and are not in the repo. |
 | `CHANGELOG.md` | One section per version. |

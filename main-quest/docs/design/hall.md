@@ -1,8 +1,8 @@
 # F0/F2: the Hall of Pinned Moths
 
-Build sheet, 18 Dec 2026 (plan t47). The story: a long hall in Apocrypha's green and black, lined with glass cases. In each, a Duskwing Moth is pinned, and each still whispers the message it carried when it was taken. At the end waits Hermaeus Mora.
+Build sheet, 18 Dec 2026 (plan t47), brought up to date with what F2 built on 19 Dec. The story: a long hall in Apocrypha's green and black, lined with glass cases. In each, a Duskwing Moth is pinned, and each still whispers the message it carried when it was taken. At the end waits Hermaeus Mora.
 
-F2 builds this without waiting for an OK (Wasarion's choice, 18 Dec). He changes what he likes from the pictures.
+F2 built this without waiting for an OK (Wasarion's choice, 18 Dec). He changes what he likes from the pictures.
 
 ![The hall from above](hall-plan.svg)
 
@@ -19,24 +19,26 @@ All from Dragonborn's own Apocrypha set, used by name. The player walks along +y
 
 | What | Piece | Where |
 |---|---|---|
-| The closed end | `ApoLgHall1CapClosed01` | behind the start, y -512 to -256 |
+| The closed end | `ApoLgHall1CapClosed01` | placed at y -512, turn 0; it fills y -512 to -256 |
 | The hall, six bays | `ApoLgHall1way01` (472 wide, 512 long) | centres at y 0, 512, 1024, 1536, 2048, 2560 |
-| The open end | `ApoLgHall1CapOpen01` | y 2816 to 3072 |
+| The open end | `ApoLgHall1CapOpen01` | placed at y 3072, turn 180; it fills y 2816 to 3072 |
 | The platform | `ApoPlatFree01` (1024 x 1024, its top at z 0) | centre (0, 3584) |
-| Its edge | `ApoPlatRailCurveLong01`, plus invisible collision, so nobody falls off | around the platform, open towards the hall |
+| The step between hall and platform | `ApoPlatFreeSm01` | centre (0, 3030), z -13: it covers the gap in the floor |
+| Its edge | three `ApoPlatRailCurveLong01` | all at (0, 3584), turns 135, 225 and 315: the open quarter faces the hall |
+| So nobody falls off | nine invisible boxes (`CollisionMarker`, 400 x 16 x 512) | seven round the platform, 470 from its middle, and one on each side of the step |
 | Under each case | `ApoStand01` (91 high) | see below |
-| Paper on the floor | `ApoPaperPile02` | one or two in each bay |
-| Outside | `ApoStacksSingle02` and its kind | seen past the platform and through the vault |
-| Dark water | the cell's own water | far below, out of reach |
+| Paper on the floor | `ApoPaperPile02` | one in each bay |
+| Outside | four `ApoStacksFull01` and five `ApoStacksTriple01Low` | seen past the platform; they stand in the water |
+| Dark water | nine `DLC2WaterApocrypha1024`, scale 10, side by side | z -900, out of reach. **The cell's own water setting isn't drawn inside**: vanilla places these sheets by hand too |
 
 **In vanilla** this is the corridor in `DLC2Book03Dungeon` at about (-7104, -9440, 1344): three of the same bays in a row, with paper, dust and two lamps.
 
 ## The cases
 
-- **The case:** the game's small glass case, `DisplayCaseSmAngled01` (0C5893), its lid tilted towards the player. In vanilla it is a *door* record whose lid opens, so ours is **locked shut or made a static** in F2, and gives no prompt.
-- **Two pairs in each bay** from the second to the sixth, 128 units either side of the bay's middle. The first bay stays empty.
-- **Stands** at x -125 and 125. **Cases** on top at z 93, turned to face the walkway.
-- **In each:** one Duskwing Moth, still, wings spread. F2 makes that mesh from our own moth.
+- **The case:** the game's small glass case, `DisplayCaseSmAngled01` (0C5893), its lid tilted towards the player. In vanilla it is a *door* record whose lid opens. Ours is a static with the same mesh, `MPM_MQ_PinnedMothCase`: it can't be opened and gives no prompt.
+- **Two pairs in each bay** from the second to the sixth, 56 units either side of the bay's middle, in the wall's alcove. The first bay stays empty. (The sheet first said 128, but there the stands sink into the sloping book piles.)
+- **Stands** at x -150 (turn 270) and 150 (turn 90). **Cases** on top at z 93, turned the same way, facing the walkway.
+- **In each:** one Duskwing Moth, still, wings spread, with a silver pin: the static `MPM_MQ_PinnedMoth`. `source/make_pinned_moth.py` makes its mesh from our own moth.
 
 **Tried in the game on 18 Dec**, in the vanilla corridor and without saving: six stands with cases, at this distance and height. They fit under the sloping walls, the walkway is wide, and the player looks down into the glass.
 
@@ -46,40 +48,35 @@ In the order the player meets them. One in each bay, on alternate sides, always 
 
 | # | Case at | Whose | Words | Subtitle name |
 |---|---|---|---|---|
-| 1 | right, y 640 | an old priest of Cyrodiil | "The lamps of the Imperial City are watched again. Stay small." | Pinned Moth |
-| 2 | left, y 1152 | the Scattering | "The tower is watched. Leave by different roads." | Pinned Moth |
-| 3 | right, y 1664 | Kota-Wasseek | "Skyrim has no priest. Skyrim has no priest. Skyrim has..." | Pinned Moth |
-| 4 | left, y 2176 | Jodanya | "Little moth of the marsh. Come where the lamps never sleep." | Jodanya |
-| 5 | right, y 2688 | Luna, nearest Mora | "Who reads the Lamp?" | Luna |
+| 1 | right, y 568 | an old priest of Cyrodiil | "The lamps of the Imperial City are watched again. Stay small." | Pinned Moth |
+| 2 | left, y 1080 | the Scattering | "The tower is watched. Leave by different roads." | Pinned Moth |
+| 3 | right, y 1592 | Kota-Wasseek | "Skyrim has no priest. Skyrim has no priest. Skyrim has..." | Pinned Moth |
+| 4 | left, y 2104 | Jodanya | "Little moth of the marsh. Come where the lamps never sleep." | Jodanya |
+| 5 | right, y 2616 | Luna, nearest Mora | "Who reads the Lamp?" | Luna |
 
 They are 512 units apart. Walking, a whisper has time to end before the next case. **Running, it doesn't**, so F4 must make a case wait until the one before it is done.
 
 ## Light, sky and sound
 
-- **The light set:** `DLC2ApocryphaLightingTemplate` (019A81). The darker one (034CE0) is there if the hall looks too bright.
-- **The cell** copies `DLC2POIBookLevel01`'s settings: an interior that shows the sky, with the sky from Apocrypha's region, water, its image space and sound space.
+- **The light set:** `DLC2ApocryphaNewLightingTemplate` (034C19), the one `DLC2Book03Dungeon` uses, where the corridor we copied is. (The sheet first named 019A81.)
+- **The cell** copies `DLC2POIBookLevel01`'s settings: an interior that shows the sky, with the sky from Apocrypha's region, its water, image space and sound space. Its water height is -1000.
 - **The music:** `DLC2MUSDungeonApocrypha`.
-- **Green lamps:** `ApoHeadScone01` in pairs in every second bay, and two where the hall opens. Each has a light of its own, so the cases near it can be read.
-- **At each whispering case,** a faint light on the glass. The silent ones stay darker, so the eye goes to the right case.
-- **Dust:** `FXSlowDustMist`.
+- **Stone heads:** `ApoHeadScone01` in four pairs, as in vanilla.
+- **The light itself:** `DLC2ApoMagicLight01NS` over the middle of every bay (z 230, radius 420, fade 2.2) and a wider one over the platform (radius 600, fade 2.5). None of them casts shadows.
+- **At each whispering case,** a faint green light on the glass (`DLC2ApoMagicLight02NS`, radius 160). The silent ones stay darker, so the eye goes to the right case.
+- **Dust:** four `FXSlowDustMist`.
 - **Dark, but readable** is the goal. Pictures of every bay go to Wasarion in F2.
 
 ## Where things happen
 
 | What | Where | Piece |
 |---|---|---|
-| The player arrives, facing the hall | (0, 0, 0) | F3 |
+| The player arrives, facing the hall | (0, 0, 0). F2 put a `COCMarkerHeading` there, for `coc` in tests | F3 |
 | Mora's scene starts | where the hall meets the platform, y 3072 | F5 |
 | Mora's eyes | about (0, 4330, 250), past the edge | F5 |
 
 ## Names and place
 
 - The cell is `MPM_MQ_PinnedHallCell`, shown as "Apocrypha", as Dragonborn's Black Book places are.
-- It gets **its own location**, *not* under `DLC2ApocryphaLocation`. Dragonborn's script checks for that one, and would send the player to its own marker.
-- **Navmesh** from the arrival to the platform's edge.
-
-## Still open for F2
-
-- Whether the platform's corners (it is a square with round corners) look right where the hall meets it. If not, `ApoPlatFreeSm01` can fill the gap.
-- Which way the two end pieces turn.
-- How the case is kept shut: a locked door record, or a static.
+- It has **its own location**, `MPM_MQ_PinnedHallLocation`, *not* under `DLC2ApocryphaLocation`. Dragonborn's script checks for that one, and would send the player to its own marker.
+- **Navmesh** in one piece from the closed end to the platform's edge.

@@ -45,7 +45,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0001CB:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 3072
-  VersionControl: 13715
   EditorID: MPM_MQ_IndexDeskRef
   SkyrimMajorRecordFlags:
   - 0x400
