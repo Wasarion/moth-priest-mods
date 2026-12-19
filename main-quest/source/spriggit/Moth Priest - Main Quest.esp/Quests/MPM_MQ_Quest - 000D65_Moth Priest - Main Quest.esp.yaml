@@ -33,6 +33,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 8
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_IndexBook
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 24
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Jodanya
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 21
@@ -105,6 +109,12 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_DoorScene
       Object: 000D7F:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_IndexDeskRef
+      Object: 0001CB:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_IndexOfLostThings
+      Object: 0001CA:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_JodanyaDoorMarker
       Object: 00010A:Moth Priest - Main Quest.esp
@@ -230,6 +240,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_46
+  - Stage: 70
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_48
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -562,6 +576,7 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: A herb-woman from Morthal named Solvig has been asking scholars about Velenne's followers, "the blind heretics", for years. She may know more.
+- Index: 26
 - Index: 27
   LogEntries:
   - Flags: []
@@ -691,11 +706,22 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: Jodanya would not trust this to the moths, because something listens to them now. A black book has appeared on the shelves of the Arcanaeum in Winterhold, and no one remembers it arriving. She told me not to open it until I know who is on the other side.
+- Index: 70
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Urag gro-Shub was glad to be rid of the black book. He has thrown it into the sea three times, and every morning it is back on his shelf, dry. It is called Index of Lost Things.
 - Index: 200
   LogEntries:
   - Flags:
     - CompleteQuest
 Objectives:
+- Index: 70
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read Index of Lost Things
 - Index: 10
   Flags: []
   DisplayText:
@@ -802,7 +828,7 @@ Objectives:
     Value: Ask Urag gro-Shub about the black book
   Targets:
   - AliasID: 23
-NextAliasID: 24
+NextAliasID: 25
 Aliases:
 - Name: Luna
   Flags:
@@ -971,4 +997,10 @@ Aliases:
   - Optional
   - AllowReserved
   UniqueActor: 01C193:Skyrim.esm
+  VoiceTypes: Null
+- ID: 24
+  Name: IndexBook
+  Flags:
+  - Optional
+  - QuestObject
   VoiceTypes: Null

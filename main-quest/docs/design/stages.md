@@ -1,6 +1,6 @@
 # Main quest: stages
 
-The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 18 Dec 2026 (Parts A, B, C and E). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 65 aren't built: the story's table has them, and each part adds its rows here when it is built.
+The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 19 Dec 2026 (Parts A, B, C and E, and Part F up to F1). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 70 aren't built: the story's table has them, and each part adds its rows here when it is built.
 
 Stage numbers leave gaps, so new stages can go in between later, as vanilla quests do. A **quiet** stage has no journal entry: it only marks that something has happened.
 
@@ -11,6 +11,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 20 | The first night after reading: a Duskwing Moth, and the whisper "Who reads the Lamp?" | the end of `MPM_MQ_WhisperScene` | yes | 20 *Sleep* | A2 |
 | 22 | The next whole sleep: the dream | the end of `MPM_MQ_DreamScene` | yes | 22 *Find the place from the dream* (Morthal) | A3 |
 | 25 | A scholar (Urag, Farengar or Lami) names Solvig | the end of their answer | yes | 25 *Speak to Solvig in Morthal* | A4 |
+| 26 | Quiet: it was Urag who answered at 25, so he knows the player when the black book comes up (70) | the end of Urag's answer | | | F1 |
 | 27 | The courier brings Solvig's letter, if nothing else led the player to Morthal | picking up the letter | yes | 25 *Speak to Solvig in Morthal* | A5 |
 | 30 | The player reaches Morthal | `MPM_MQ_PlayerAliasScript` (the player's location) | yes, two versions: with or without the dream (22) | 30 *Meet Luna at the lumber mill at dusk* | A6 |
 | 32 | Luna at the mill, and her question about the book | the end of her talk | yes | 32 *Wait with Luna until dark* | B4 |
@@ -33,6 +34,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 62 | Quiet: Luna and Jodanya go in | stage 61 | | | E4 |
 | 63 | Quiet: Luna and Jodanya have had their talk in the library | the end of `MPM_MQ_LibraryScene` | | | E5 |
 | 65 | Jodanya tells the player what she won't send by moth: a black book in the Arcanaeum | the end of her last line | yes | 65 *Ask Urag gro-Shub about the black book* (Urag) | E6 |
+| 70 | Urag gives the player the black book, *Index of Lost Things* | the end of his answer | yes | 70 *Read Index of Lost Things* (no marker: it is in the pack) | F1 |
 | 200 | The quest is complete. Nothing sets it yet | | | | |
 
 **20, 22, 25 and 27** can come in any order, and do nothing once the player has reached Morthal (30).
@@ -49,8 +51,9 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 58 to 62 | Luna follows the player |
 | 60 | Solvig is up from her bed again. The door by the lighthouse is unlocked, and stays so |
 | 62 | Luna lives in the library |
+| 65 to 70 | A copy of the black book lies on Urag's counter in the Arcanaeum, to look at only |
 
-How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md).
+How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md), [the black book](index.md), [the Hall](hall.md).
 
 ## Where Shelur fits
 
