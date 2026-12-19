@@ -1,6 +1,6 @@
 # Main quest: stages
 
-The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 19 Dec 2026 (Parts A, B, C and E, and Part F up to F3). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 72 aren't built: the story's table has them, and each part adds its rows here when it is built.
+The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 19 Dec 2026 (Parts A, B, C and E, and Part F up to F4). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 72 aren't built: the story's table has them, and each part adds its rows here when it is built.
 
 Stage numbers leave gaps, so new stages can go in between later, as vanilla quests do. A **quiet** stage has no journal entry: it only marks that something has happened.
 

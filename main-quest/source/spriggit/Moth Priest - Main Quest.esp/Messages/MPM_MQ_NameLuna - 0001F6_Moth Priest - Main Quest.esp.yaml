@@ -1,0 +1,12 @@
+FormKey: 0001F6:Moth Priest - Main Quest.esp
+VersionControl: 13715
+EditorID: MPM_MQ_NameLuna
+Description:
+  TargetLanguage: English
+  Value: ''
+Name:
+  TargetLanguage: English
+  Value: Luna
+INAM: 0x00000000
+Flags:
+- MessageBox

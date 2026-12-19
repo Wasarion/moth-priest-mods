@@ -1,0 +1,21 @@
+FormKey: 0001ED:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - ForceSubtitle
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Who reads the Lamp?
+  ScriptNotes: 'Luna. The same recording as her whisper at stage 20: the same whisper, kept.'
+  Edits: ''
+Speaker: 000D63:Moth Priest - Main Quest.esp
+AudioOutputOverride: 10F216:Skyrim.esm

@@ -1,0 +1,21 @@
+FormKey: 0001E7:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - ForceSubtitle
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Skyrim has no priest. Skyrim has no priest. Skyrim has...
+  ScriptNotes: Kota-Wasseek. A whisper from a pinned moth, the same report over and over. It breaks off at the end.
+  Edits: ''
+Speaker: 0001DE:Moth Priest - Main Quest.esp
+AudioOutputOverride: 10F216:Skyrim.esm

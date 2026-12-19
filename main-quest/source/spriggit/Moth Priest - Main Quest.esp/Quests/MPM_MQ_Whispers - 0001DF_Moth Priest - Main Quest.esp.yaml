@@ -1,0 +1,74 @@
+FormKey: 0001DF:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_Whispers
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_WhispersScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_PinnedHallLocation
+      Object: 0001FB:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectListProperty
+      Name: Whispers
+      Objects:
+      - Name: ''
+        Object: 0001E0:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 0001E3:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 0001E6:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 0001E9:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 0001EC:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: XMarkerHeading
+      Object: 000034:Skyrim.esm
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Flags:
+- RunOnce
+Priority: 60
+Stages:
+- Index: 10
+- Index: 20
+- Index: 30
+- Index: 40
+- Index: 50
+NextAliasID: 5
+Aliases:
+- Name: WhisperCase1
+  Flags:
+  - UsesStoredText
+  ForcedReference: 000220:Moth Priest - Main Quest.esp
+  DisplayName: 0001F4:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 1
+  Name: WhisperCase2
+  Flags:
+  - UsesStoredText
+  ForcedReference: 000211:Moth Priest - Main Quest.esp
+  DisplayName: 0001F4:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 2
+  Name: WhisperCase3
+  Flags:
+  - UsesStoredText
+  ForcedReference: 00021C:Moth Priest - Main Quest.esp
+  DisplayName: 0001F4:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 3
+  Name: WhisperCase4
+  Flags:
+  - UsesStoredText
+  ForcedReference: 000215:Moth Priest - Main Quest.esp
+  DisplayName: 0001F5:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 4
+  Name: WhisperCase5
+  Flags:
+  - UsesStoredText
+  ForcedReference: 000218:Moth Priest - Main Quest.esp
+  DisplayName: 0001F6:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
