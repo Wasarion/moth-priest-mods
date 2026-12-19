@@ -142,6 +142,12 @@ MapInfos:
   Parent:
     MutagenObjectType: NavigationMapInfoCellParent
     ParentCell: 000019:Moth Priest - Main Quest.esp
+- NavigationMesh: 00027A:Moth Priest - Main Quest.esp
+  Point: 3.0494478, 1629.6156, -0.014196719
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoCellParent
+    ParentCell: 0001FC:Moth Priest - Main Quest.esp
 - NavigationMesh: 103120:Skyrim.esm
   Unknown: 64
   Point: 173984.75, -88130.71, 10525.382
@@ -6772,22 +6778,22 @@ PreferredPathing:
   - Navmeshes:
     - 0A3F44:Skyrim.esm
   NavmeshTree:
-  - NavMesh: 100F4B:Skyrim.esm
-    NodeIndex: 3
-  - NavMesh: 105E9A:Skyrim.esm
   - NavMesh: 0B87DF:Skyrim.esm
     NodeIndex: 4
-  - NavMesh: 079BBF:Skyrim.esm
-    NodeIndex: 6
-  - NavMesh: 103120:Skyrim.esm
-    NodeIndex: 2
-  - NavMesh: 1030CB:Skyrim.esm
-    NodeIndex: 8
-  - NavMesh: 0A3F44:Skyrim.esm
-    NodeIndex: 9
+  - NavMesh: 105E9A:Skyrim.esm
+  - NavMesh: 100F4B:Skyrim.esm
+    NodeIndex: 3
+  - NavMesh: 098776:Skyrim.esm
+    NodeIndex: 5
   - NavMesh: 10377B:Skyrim.esm
     NodeIndex: 1
   - NavMesh: 0E88CC:Skyrim.esm
     NodeIndex: 7
-  - NavMesh: 098776:Skyrim.esm
-    NodeIndex: 5
+  - NavMesh: 103120:Skyrim.esm
+    NodeIndex: 2
+  - NavMesh: 0A3F44:Skyrim.esm
+    NodeIndex: 9
+  - NavMesh: 1030CB:Skyrim.esm
+    NodeIndex: 8
+  - NavMesh: 079BBF:Skyrim.esm
+    NodeIndex: 6

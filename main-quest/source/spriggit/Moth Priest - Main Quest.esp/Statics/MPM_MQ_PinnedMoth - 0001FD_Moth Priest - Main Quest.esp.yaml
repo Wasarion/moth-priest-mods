@@ -1,0 +1,10 @@
+FormKey: 0001FD:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_PinnedMoth
+ObjectBounds:
+  First: -11, -10, 2
+  Second: 10, 10, 11
+Model:
+  File: MothPriest\MainQuest\PinnedDuskwingMoth.nif
+  Data: 0x020000000000000000000000
+MaxAngle: 90
+Unused: 0x000000

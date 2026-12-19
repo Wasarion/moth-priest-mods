@@ -1,0 +1,2446 @@
+FormKey: 0001FC:Moth Priest - Main Quest.esp
+IsCompressed: True
+MajorRecordFlagsRaw: 262144
+EditorID: MPM_MQ_PinnedHallCell
+SkyrimMajorRecordFlags:
+- Compressed
+Name:
+  TargetLanguage: English
+  Value: Apocrypha
+Flags:
+- IsInteriorCell
+- HasWater
+- ShowSky
+Lighting:
+  AmbientColor: '#00000000'
+  DirectionalColor: '#00000000'
+  FogNearColor: '#00000000'
+  FogPower: 1
+  AmbientColors:
+    DirectionalXPlus: '#00FFFFFF'
+    DirectionalXMinus: '#00FFFFFF'
+    DirectionalYPlus: '#00FFFFFF'
+    DirectionalYMinus: '#00FFFFFF'
+    DirectionalZPlus: '#00FFFFFF'
+    DirectionalZMinus: '#00FFFFFF'
+    Specular: '#00000000'
+    Scale: 1
+  FogFarColor: '#00000000'
+  FogMax: 1
+  Inherits:
+  - AmbientColor
+  - DirectionalColor
+  - FogColor
+  - FogNear
+  - FogFar
+  - ClipDistance
+  - FogPower
+  - FogMax
+  - LightFadeDistances
+LightingTemplate: 034C19:Dragonborn.esm
+WaterHeight: -1000
+Location: 0001FB:Moth Priest - Main Quest.esp
+Water: 01DFF1:Dragonborn.esm
+SkyAndWeatherFromRegion: 071E66:Skyrim.esm
+AcousticSpace: 039E50:Dragonborn.esm
+Music: 034281:Dragonborn.esm
+ImageSpace: 01C48C:Dragonborn.esm
+NavigationMeshes:
+- FormKey: 00027A:Moth Priest - Main Quest.esp
+  IsCompressed: True
+  MajorRecordFlagsRaw: 262144
+  SkyrimMajorRecordFlags:
+  - Compressed
+  Data:
+    Parent:
+      MutagenObjectType: CellNavmeshParent
+      Parent: 0001FC:Moth Priest - Main Quest.esp
+    Vertices:
+    - 96.00215, 2870.0178, 0.48425102
+    - 161.88647, 3124.1414, 0
+    - -151.12381, 3134.8625, 0
+    - 256.02795, 3030, 0.96850204
+    - 345.6168, 3238.4531, 0
+    - 345.6168, 3929.6167, 0
+    - -345.5468, 3929.6167, 0
+    - -42.624672, 4091.0166, 0
+    - -345.5468, 3238.4531, 0
+    - -495.88803, 3671.279, 0
+    - -495.88803, 3496.791, 0
+    - 507.01663, 3626.6946, 0
+    - -74.274445, 2839.8267, -5.125306
+    - -255.95793, 3030, 0.96850204
+    - 96.02797, 2669.3962, 0
+    - -95.95799, 2669.3962, 0
+    - -95.97723, 2856.2944, 0
+    - 118.71392, 2616.1553, 0
+    - 137.54343, 2650.5874, 0
+    - 181.35608, 2656.4546, 0
+    - 220.19243, 2669.3962, 0
+    - 181.35606, 2575.4749, 0
+    - 220.19243, 2450.6736, 0
+    - 181.35608, 2544.4546, 0
+    - 118.71392, 2544.4546, 0
+    - 118.71391, 2575.4749, 0
+    - -118.71391, 2544.5247, 0
+    - -95.95799, 2450.6736, 0
+    - -118.71392, 2483.948, 0
+    - -181.35608, 2463.545, 0
+    - -220.12244, 2450.6736, 0
+    - -181.35606, 2544.5247, 0
+    - -181.35608, 2575.545, 0
+    - -220.12244, 2669.3962, 0
+    - -181.35606, 2656.5247, 0
+    - -118.71391, 2656.5247, 0
+    - -118.71393, 2575.545, 0
+    - 96.02797, 2450.6736, 0
+    - -95.95799, 2157.3962, 0
+    - 96.02797, 2157.3962, 0
+    - 118.71393, 2104.1555, 0
+    - 137.54343, 2132.4548, 0
+    - -118.71393, 2063.5452, 0
+    - -118.71391, 2144.525, 0
+    - -181.35606, 2144.525, 0
+    - -220.12244, 2157.3962, 0
+    - -181.35608, 2063.5452, 0
+    - -220.12244, 1938.6737, 0
+    - -181.35606, 2032.5248, 0
+    - -181.35608, 1951.5449, 0
+    - -95.95799, 1938.6737, 0
+    - -118.71393, 1971.9481, 0
+    - -118.71391, 2032.5248, 0
+    - 96.02797, 1938.6737, 0
+    - -95.95799, 1645.3964, 0
+    - 96.02797, 1645.3964, 0
+    - 118.71391, 1592.1556, 0
+    - 137.54343, 1620.4551, 0
+    - 181.35608, 1632.4548, 0
+    - 220.19243, 1645.3964, 0
+    - 181.35606, 1551.475, 0
+    - 220.19243, 1426.6737, 0
+    - 181.35608, 1520.455, 0
+    - 118.71392, 1520.455, 0
+    - 118.71391, 1551.475, 0
+    - -118.71391, 1520.5249, 0
+    - -95.95799, 1426.6737, 0
+    - -118.71393, 1459.948, 0
+    - -137.54343, 1445.4125, 0
+    - -181.35608, 1439.545, 0
+    - -220.12244, 1426.6737, 0
+    - -181.35606, 1520.5249, 0
+    - -181.35608, 1551.5449, 0
+    - -220.12244, 1645.3964, 0
+    - -181.35606, 1632.5248, 0
+    - -118.71391, 1632.5248, 0
+    - -118.71393, 1551.5449, 0
+    - 96.02797, 1426.6737, 0
+    - -95.95799, 1133.3964, 0
+    - 96.02797, 1133.3964, 0
+    - 118.71391, 1080.1556, 0
+    - 137.54343, 1108.4551, 0
+    - 181.35608, 1120.455, 0
+    - 220.19243, 1133.3964, 0
+    - 181.35606, 1039.4751, 0
+    - 220.19243, 914.6737, 0
+    - 181.35608, 1008.4549, 0
+    - 149.26567, 1008.4549, 0
+    - 118.71391, 1039.4751, 0
+    - 140.53978, 1000.9584, 0
+    - 96.02797, 914.6737, 0
+    - -118.71391, 1008.52484, 0
+    - -95.95799, 914.6737, 0
+    - -118.71392, 947.948, 0
+    - -181.35608, 927.545, 0
+    - -220.12244, 914.6737, 0
+    - -181.35606, 1008.5249, 0
+    - -181.35608, 1039.545, 0
+    - -220.12244, 1133.3964, 0
+    - -181.35606, 1120.5249, 0
+    - -118.71391, 1120.5249, 0
+    - -118.71393, 1039.545, 0
+    - -95.95799, 621.3963, 0
+    - 96.02797, 621.3963, 0
+    - 118.71391, 568.15564, 0
+    - 137.54343, 596.4551, 0
+    - -118.71393, 527.54504, 0
+    - -118.71391, 608.5249, 0
+    - -181.35606, 608.5249, 0
+    - -220.12244, 621.3963, 0
+    - -181.35608, 527.54504, 0
+    - -220.12244, 402.6737, 0
+    - -181.35606, 496.52493, 0
+    - -180.56354, 415.54507, 0
+    - -95.95799, 402.6737, 0
+    - -118.71393, 415.54507, 0
+    - -118.71391, 496.52493, 0
+    - 118.71392, 496.45493, 0
+    - 118.71391, 527.4751, 0
+    - 181.35606, 527.4751, 0
+    - 181.35608, 496.45493, 0
+    - 220.19243, 402.6737, 0
+    - 181.35606, 415.47507, 0
+    - 96.02797, 402.6737, 0
+    - 118.71391, 415.47507, 0
+    - -95.95799, 109.39631, 0
+    - 96.02797, 109.39631, 0
+    - 96.02797, -109.32631, 0
+    - -95.95799, -109.32631, 0
+    - -220.12244, 109.39631, 0
+    - -220.12244, -109.32631, 0
+    - -95.95799, -352, 0
+    - 96.02797, -352, 0
+    - 220.19243, 109.39631, 0
+    - 220.19243, -109.32631, 0
+    - 220.19243, 621.3963, 0
+    - 181.35608, 608.45496, 0
+    - 140.53978, 600.9584, 0
+    - 118.71391, 927.47504, 0
+    - 181.35606, 927.475, 0
+    - 118.71391, 1439.4751, 0
+    - 181.35606, 1439.4751, 0
+    - 118.71391, 2063.475, 0
+    - 137.54343, 2026.5875, 0
+    - 149.26566, 2032.4548, 0
+    - 181.35606, 2063.475, 0
+    - 181.35608, 2032.4548, 0
+    - 220.19243, 1938.6737, 0
+    - 181.35606, 1951.475, 0
+    - 118.71391, 1951.475, 0
+    - 220.19243, 2157.3962, 0
+    - 181.35608, 2144.4548, 0
+    - 140.53978, 2136.9583, 0
+    - 118.71391, 2463.4749, 0
+    - 181.35606, 2463.4749, 0
+    - 137.54343, 2633.0845, 0
+    - 176.01505, 2950.0088, 0.72637653
+    - -203.54086, 3082.4312, 0.48425102
+    - -195.39677, 2966.609, -1.0627673
+    - 96.01506, 2769.707, 0.24212551
+    - -95.967606, 2762.8452, 0
+    - -95.95799, -230.66315, 0
+    - 96.02797, -230.66316, 0
+    Triangles:
+    - Vertices: 0, 1, 2
+      EdgeLink_0_1: 192
+      EdgeLink_1_2: 2
+      EdgeLink_2_0: 10
+      Flags:
+      - Found
+    - Vertices: 156, 3, 1
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 192
+      Flags:
+      - Found
+      CoverFlags: 17536
+      IsCover: True
+    - Vertices: 2, 1, 4
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 3
+      Flags:
+      - Found
+    - Vertices: 5, 2, 4
+      EdgeLink_0_1: 4
+      EdgeLink_1_2: 2
+      EdgeLink_2_0: 9
+      Flags:
+      - Found
+    - Vertices: 2, 5, 6
+      EdgeLink_0_1: 3
+      EdgeLink_1_2: 5
+      EdgeLink_2_0: 6
+      Flags:
+      - Found
+    - Vertices: 5, 7, 6
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 4
+      Flags:
+      - Found
+      CoverFlags: 16644
+      IsCover: True
+    - Vertices: 6, 8, 2
+      EdgeLink_0_1: 7
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 4
+      Flags:
+      - Found
+    - Vertices: 6, 9, 8
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 8
+      EdgeLink_2_0: 6
+      Flags:
+      - Found
+      CoverFlags: 16388
+      IsCover: True
+    - Vertices: 10, 8, 9
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 7
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+      CoverFlags: 16388
+      IsCover: True
+    - Vertices: 4, 11, 5
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 3
+      Flags:
+      - Found
+      CoverFlags: 16644
+      IsCover: True
+    - Vertices: 2, 12, 0
+      EdgeLink_0_1: 193
+      EdgeLink_1_2: 12
+      Flags:
+      - Found
+    - Vertices: 158, 12, 157
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 193
+      EdgeLink_2_0: 194
+      Flags:
+      - Found
+      CoverFlags: 16404
+      IsCover: True
+    - Vertices: 159, 0, 12
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 10
+      EdgeLink_2_0: 195
+      Flags:
+      - Found
+      CoverFlags: 16393
+      IsCover: True
+    - Vertices: 12, 15, 14
+      EdgeLink_0_1: 14
+      EdgeLink_1_2: 15
+      EdgeLink_2_0: 195
+      Flags:
+      - Found
+    - Vertices: 160, 15, 12
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 13
+      EdgeLink_2_0: 19
+      Flags:
+      - Found
+      CoverFlags: 16406
+      IsCover: True
+    - Vertices: 17, 14, 15
+      EdgeLink_0_1: 16
+      EdgeLink_1_2: 13
+      EdgeLink_2_0: 36
+      Flags:
+      - Found
+    - Vertices: 18, 14, 17
+      EdgeLink_0_1: 17
+      EdgeLink_1_2: 15
+      EdgeLink_2_0: 191
+      Flags:
+      - Found
+    - Vertices: 19, 14, 18
+      EdgeLink_0_1: 18
+      EdgeLink_1_2: 16
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 20, 14, 19
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 17
+      EdgeLink_2_0: 32
+      Flags:
+      - Found
+    - Vertices: 12, 16, 160
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 14
+      Flags:
+      - Found
+      CoverFlags: 16960
+      IsCover: True
+    - Vertices: 22, 20, 21
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 32
+      EdgeLink_2_0: 21
+      Flags:
+      - Found
+    - Vertices: 21, 23, 22
+      EdgeLink_0_1: 22
+      EdgeLink_1_2: 190
+      EdgeLink_2_0: 20
+      Flags:
+      - Found
+    - Vertices: 24, 23, 21
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 21
+      EdgeLink_2_0: 23
+      Flags:
+      - Found
+    - Vertices: 25, 24, 21
+      EdgeLink_0_1: 24
+      EdgeLink_1_2: 22
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 26, 24, 25
+      EdgeLink_0_1: 25
+      EdgeLink_1_2: 23
+      EdgeLink_2_0: 38
+      Flags:
+      - Found
+    - Vertices: 24, 26, 27
+      EdgeLink_0_1: 24
+      EdgeLink_1_2: 26
+      EdgeLink_2_0: 41
+      Flags:
+      - Found
+    - Vertices: 27, 26, 28
+      EdgeLink_0_1: 25
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 27
+      Flags:
+      - Found
+    - Vertices: 29, 27, 28
+      EdgeLink_0_1: 28
+      EdgeLink_1_2: 26
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 30, 27, 29
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 27
+      EdgeLink_2_0: 29
+      Flags:
+      - Found
+    - Vertices: 30, 29, 31
+      EdgeLink_0_1: 28
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 30
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 32, 30, 31
+      EdgeLink_0_1: 31
+      EdgeLink_1_2: 29
+      EdgeLink_2_0: 40
+      Flags:
+      - Found
+    - Vertices: 32, 33, 30
+      EdgeLink_0_1: 35
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 30
+      Flags:
+      - Found
+    - Vertices: 20, 19, 21
+      EdgeLink_0_1: 18
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 20
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 15, 33, 34
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 35
+      EdgeLink_2_0: 34
+      Flags:
+      - Found
+    - Vertices: 34, 35, 15
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 45
+      EdgeLink_2_0: 33
+      Flags:
+      - Found
+    - Vertices: 33, 32, 34
+      EdgeLink_0_1: 31
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 33
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 17, 15, 36
+      EdgeLink_0_1: 15
+      EdgeLink_1_2: 45
+      EdgeLink_2_0: 37
+      Flags:
+      - Found
+    - Vertices: 36, 25, 17
+      EdgeLink_0_1: 38
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 36
+      Flags:
+      - Found
+    - Vertices: 25, 36, 26
+      EdgeLink_0_1: 37
+      EdgeLink_1_2: 39
+      EdgeLink_2_0: 24
+      Flags:
+      - Found
+    - Vertices: 26, 36, 32
+      EdgeLink_0_1: 38
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 40
+      Flags:
+      - Found
+    - Vertices: 26, 32, 31
+      EdgeLink_0_1: 39
+      EdgeLink_1_2: 30
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 27, 37, 24
+      EdgeLink_0_1: 42
+      EdgeLink_1_2: 187
+      EdgeLink_2_0: 25
+      Flags:
+      - Found
+    - Vertices: 27, 38, 37
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 43
+      EdgeLink_2_0: 41
+      Flags:
+      - Found
+    - Vertices: 39, 37, 38
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 42
+      EdgeLink_2_0: 44
+      Flags:
+      - Found
+    - Vertices: 40, 39, 38
+      EdgeLink_0_1: 47
+      EdgeLink_1_2: 43
+      EdgeLink_2_0: 46
+      Flags:
+      - Found
+    - Vertices: 15, 35, 36
+      EdgeLink_0_1: 34
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 36
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 38, 42, 40
+      EdgeLink_0_1: 50
+      EdgeLink_1_2: 184
+      EdgeLink_2_0: 44
+      Flags:
+      - Found
+    - Vertices: 40, 41, 39
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 44
+      Flags:
+      - Found
+      CoverFlags: 16640
+      IsCover: True
+    - Vertices: 44, 43, 38
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 50
+      EdgeLink_2_0: 49
+      Flags:
+      - Found
+    - Vertices: 38, 45, 44
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 64
+      EdgeLink_2_0: 48
+      Flags:
+      - Found
+    - Vertices: 38, 43, 42
+      EdgeLink_0_1: 48
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 46
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 46, 45, 47
+      EdgeLink_0_1: 64
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 52
+      Flags:
+      - Found
+    - Vertices: 46, 47, 48
+      EdgeLink_0_1: 51
+      EdgeLink_1_2: 53
+      EdgeLink_2_0: 186
+      Flags:
+      - Found
+    - Vertices: 47, 49, 48
+      EdgeLink_0_1: 54
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 52
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 47, 50, 49
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 55
+      EdgeLink_2_0: 53
+      Flags:
+      - Found
+    - Vertices: 51, 49, 50
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 54
+      EdgeLink_2_0: 56
+      Flags:
+      - Found
+    - Vertices: 50, 52, 51
+      EdgeLink_0_1: 57
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 55
+      Flags:
+      - Found
+    - Vertices: 52, 50, 53
+      EdgeLink_0_1: 56
+      EdgeLink_1_2: 58
+      EdgeLink_2_0: 169
+      Flags:
+      - Found
+    - Vertices: 50, 54, 53
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 59
+      EdgeLink_2_0: 57
+      Flags:
+      - Found
+    - Vertices: 55, 53, 54
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 58
+      EdgeLink_2_0: 60
+      Flags:
+      - Found
+    - Vertices: 56, 55, 54
+      EdgeLink_0_1: 61
+      EdgeLink_1_2: 59
+      EdgeLink_2_0: 82
+      Flags:
+      - Found
+    - Vertices: 55, 56, 57
+      EdgeLink_0_1: 60
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 62
+      Flags:
+      - Found
+    - Vertices: 58, 55, 57
+      EdgeLink_0_1: 63
+      EdgeLink_1_2: 61
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 59, 55, 58
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 62
+      EdgeLink_2_0: 78
+      Flags:
+      - Found
+    - Vertices: 45, 46, 44
+      EdgeLink_0_1: 51
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 49
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 61, 59, 60
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 78
+      EdgeLink_2_0: 66
+      Flags:
+      - Found
+    - Vertices: 60, 62, 61
+      EdgeLink_0_1: 67
+      EdgeLink_1_2: 168
+      EdgeLink_2_0: 65
+      Flags:
+      - Found
+    - Vertices: 63, 62, 60
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 66
+      EdgeLink_2_0: 68
+      Flags:
+      - Found
+    - Vertices: 64, 63, 60
+      EdgeLink_0_1: 69
+      EdgeLink_1_2: 67
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 65, 63, 64
+      EdgeLink_0_1: 70
+      EdgeLink_1_2: 68
+      EdgeLink_2_0: 84
+      Flags:
+      - Found
+    - Vertices: 63, 65, 66
+      EdgeLink_0_1: 69
+      EdgeLink_1_2: 71
+      EdgeLink_2_0: 87
+      Flags:
+      - Found
+    - Vertices: 66, 65, 67
+      EdgeLink_0_1: 70
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 72
+      Flags:
+      - Found
+    - Vertices: 67, 68, 66
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 73
+      EdgeLink_2_0: 71
+      Flags:
+      - Found
+    - Vertices: 69, 66, 68
+      EdgeLink_0_1: 74
+      EdgeLink_1_2: 72
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 70, 66, 69
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 73
+      EdgeLink_2_0: 75
+      Flags:
+      - Found
+    - Vertices: 70, 69, 71
+      EdgeLink_0_1: 74
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 76
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 72, 70, 71
+      EdgeLink_0_1: 77
+      EdgeLink_1_2: 75
+      EdgeLink_2_0: 86
+      Flags:
+      - Found
+    - Vertices: 72, 73, 70
+      EdgeLink_0_1: 81
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 76
+      Flags:
+      - Found
+    - Vertices: 59, 58, 60
+      EdgeLink_0_1: 63
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 65
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 54, 73, 74
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 81
+      EdgeLink_2_0: 80
+      Flags:
+      - Found
+    - Vertices: 74, 75, 54
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 94
+      EdgeLink_2_0: 79
+      Flags:
+      - Found
+    - Vertices: 73, 72, 74
+      EdgeLink_0_1: 77
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 79
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 56, 54, 76
+      EdgeLink_0_1: 60
+      EdgeLink_1_2: 94
+      EdgeLink_2_0: 83
+      Flags:
+      - Found
+    - Vertices: 76, 64, 56
+      EdgeLink_0_1: 84
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 82
+      Flags:
+      - Found
+    - Vertices: 64, 76, 65
+      EdgeLink_0_1: 83
+      EdgeLink_1_2: 85
+      EdgeLink_2_0: 69
+      Flags:
+      - Found
+    - Vertices: 65, 76, 72
+      EdgeLink_0_1: 84
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 86
+      Flags:
+      - Found
+    - Vertices: 65, 72, 71
+      EdgeLink_0_1: 85
+      EdgeLink_1_2: 76
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 66, 77, 63
+      EdgeLink_0_1: 88
+      EdgeLink_1_2: 165
+      EdgeLink_2_0: 70
+      Flags:
+      - Found
+    - Vertices: 66, 78, 77
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 89
+      EdgeLink_2_0: 87
+      Flags:
+      - Found
+    - Vertices: 79, 77, 78
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 88
+      EdgeLink_2_0: 90
+      Flags:
+      - Found
+    - Vertices: 80, 79, 78
+      EdgeLink_0_1: 91
+      EdgeLink_1_2: 89
+      EdgeLink_2_0: 113
+      Flags:
+      - Found
+    - Vertices: 79, 80, 81
+      EdgeLink_0_1: 90
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 92
+      Flags:
+      - Found
+    - Vertices: 82, 79, 81
+      EdgeLink_0_1: 93
+      EdgeLink_1_2: 91
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 83, 79, 82
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 92
+      EdgeLink_2_0: 109
+      Flags:
+      - Found
+    - Vertices: 54, 75, 76
+      EdgeLink_0_1: 80
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 82
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 85, 83, 84
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 109
+      EdgeLink_2_0: 96
+      Flags:
+      - Found
+    - Vertices: 84, 86, 85
+      EdgeLink_0_1: 97
+      EdgeLink_1_2: 164
+      EdgeLink_2_0: 95
+      Flags:
+      - Found
+    - Vertices: 87, 86, 84
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 96
+      EdgeLink_2_0: 98
+      Flags:
+      - Found
+    - Vertices: 88, 87, 84
+      EdgeLink_0_1: 99
+      EdgeLink_1_2: 97
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 87, 88, 89
+      EdgeLink_0_1: 98
+      EdgeLink_1_2: 100
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 89, 88, 90
+      EdgeLink_0_1: 99
+      EdgeLink_1_2: 101
+      EdgeLink_2_0: 161
+      Flags:
+      - Found
+    - Vertices: 91, 90, 88
+      EdgeLink_0_1: 102
+      EdgeLink_1_2: 100
+      EdgeLink_2_0: 115
+      Flags:
+      - Found
+    - Vertices: 91, 92, 90
+      EdgeLink_0_1: 103
+      EdgeLink_1_2: 118
+      EdgeLink_2_0: 101
+      Flags:
+      - Found
+    - Vertices: 92, 91, 93
+      EdgeLink_0_1: 102
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 104
+      Flags:
+      - Found
+    - Vertices: 93, 94, 92
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 105
+      EdgeLink_2_0: 103
+      Flags:
+      - Found
+    - Vertices: 95, 92, 94
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 104
+      EdgeLink_2_0: 106
+      Flags:
+      - Found
+    - Vertices: 95, 94, 96
+      EdgeLink_0_1: 105
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 107
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 97, 95, 96
+      EdgeLink_0_1: 108
+      EdgeLink_1_2: 106
+      EdgeLink_2_0: 117
+      Flags:
+      - Found
+    - Vertices: 97, 98, 95
+      EdgeLink_0_1: 112
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 107
+      Flags:
+      - Found
+    - Vertices: 83, 82, 84
+      EdgeLink_0_1: 93
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 95
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 78, 98, 99
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 112
+      EdgeLink_2_0: 111
+      Flags:
+      - Found
+    - Vertices: 99, 100, 78
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 121
+      EdgeLink_2_0: 110
+      Flags:
+      - Found
+    - Vertices: 98, 97, 99
+      EdgeLink_0_1: 108
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 110
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 78, 101, 80
+      EdgeLink_0_1: 121
+      EdgeLink_1_2: 114
+      EdgeLink_2_0: 90
+      Flags:
+      - Found
+    - Vertices: 101, 88, 80
+      EdgeLink_0_1: 115
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 113
+      Flags:
+      - Found
+    - Vertices: 88, 101, 91
+      EdgeLink_0_1: 114
+      EdgeLink_1_2: 116
+      EdgeLink_2_0: 101
+      Flags:
+      - Found
+    - Vertices: 91, 101, 97
+      EdgeLink_0_1: 115
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 117
+      Flags:
+      - Found
+    - Vertices: 91, 97, 96
+      EdgeLink_0_1: 116
+      EdgeLink_1_2: 107
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 92, 102, 90
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 119
+      EdgeLink_2_0: 102
+      Flags:
+      - Found
+    - Vertices: 103, 90, 102
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 118
+      EdgeLink_2_0: 120
+      Flags:
+      - Found
+    - Vertices: 104, 103, 102
+      EdgeLink_0_1: 123
+      EdgeLink_1_2: 119
+      EdgeLink_2_0: 122
+      Flags:
+      - Found
+    - Vertices: 78, 100, 101
+      EdgeLink_0_1: 111
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 113
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 104, 102, 106
+      EdgeLink_0_1: 120
+      EdgeLink_1_2: 126
+      EdgeLink_2_0: 158
+      Flags:
+      - Found
+    - Vertices: 104, 105, 103
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 120
+      Flags:
+      - Found
+      CoverFlags: 16640
+      IsCover: True
+    - Vertices: 108, 107, 102
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 126
+      EdgeLink_2_0: 125
+      Flags:
+      - Found
+    - Vertices: 102, 109, 108
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 148
+      EdgeLink_2_0: 124
+      Flags:
+      - Found
+    - Vertices: 102, 107, 106
+      EdgeLink_0_1: 124
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 122
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 110, 109, 111
+      EdgeLink_0_1: 148
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 128
+      Flags:
+      - Found
+    - Vertices: 110, 111, 112
+      EdgeLink_0_1: 127
+      EdgeLink_1_2: 129
+      EdgeLink_2_0: 160
+      Flags:
+      - Found
+    - Vertices: 111, 113, 112
+      EdgeLink_0_1: 130
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 128
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 111, 114, 113
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 131
+      EdgeLink_2_0: 129
+      Flags:
+      - Found
+    - Vertices: 114, 115, 113
+      EdgeLink_0_1: 132
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 130
+      Flags:
+      - Found
+    - Vertices: 114, 116, 115
+      EdgeLink_0_1: 133
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 131
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 117, 116, 114
+      EdgeLink_0_1: 134
+      EdgeLink_1_2: 132
+      EdgeLink_2_0: 142
+      Flags:
+      - Found
+    - Vertices: 116, 117, 118
+      EdgeLink_0_1: 133
+      EdgeLink_1_2: 135
+      EdgeLink_2_0: 157
+      Flags:
+      - Found
+    - Vertices: 118, 117, 119
+      EdgeLink_0_1: 134
+      EdgeLink_1_2: 136
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 117, 120, 119
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 137
+      EdgeLink_2_0: 135
+      Flags:
+      - Found
+    - Vertices: 119, 120, 121
+      EdgeLink_0_1: 136
+      EdgeLink_1_2: 138
+      EdgeLink_2_0: 153
+      Flags:
+      - Found
+    - Vertices: 120, 122, 121
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 139
+      EdgeLink_2_0: 137
+      Flags:
+      - Found
+      CoverFlags: 16447
+      IsCover: True
+    - Vertices: 123, 121, 122
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 138
+      EdgeLink_2_0: 140
+      Flags:
+      - Found
+    - Vertices: 123, 122, 124
+      EdgeLink_0_1: 139
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 141
+      Flags:
+      - Found
+    - Vertices: 123, 124, 117
+      EdgeLink_0_1: 140
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 142
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 114, 123, 117
+      EdgeLink_0_1: 143
+      EdgeLink_1_2: 141
+      EdgeLink_2_0: 133
+      Flags:
+      - Found
+    - Vertices: 114, 125, 123
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 144
+      EdgeLink_2_0: 142
+      Flags:
+      - Found
+    - Vertices: 126, 123, 125
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 143
+      EdgeLink_2_0: 145
+      Flags:
+      - Found
+    - Vertices: 125, 127, 126
+      EdgeLink_0_1: 146
+      EdgeLink_1_2: 151
+      EdgeLink_2_0: 144
+      Flags:
+      - Found
+    - Vertices: 127, 125, 128
+      EdgeLink_0_1: 145
+      EdgeLink_1_2: 147
+      EdgeLink_2_0: 197
+      Flags:
+      - Found
+    - Vertices: 125, 129, 128
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 196
+      EdgeLink_2_0: 146
+      Flags:
+      - Found
+    - Vertices: 109, 110, 108
+      EdgeLink_0_1: 127
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 125
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 161, 131, 127
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 150
+      EdgeLink_2_0: 197
+      Flags:
+      - Found
+      CoverFlags: 16394
+      IsCover: True
+    - Vertices: 162, 127, 131
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 149
+      EdgeLink_2_0: 154
+      Flags:
+      - Found
+      CoverFlags: 16408
+      IsCover: True
+    - Vertices: 133, 126, 127
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 145
+      EdgeLink_2_0: 152
+      Flags:
+      - Found
+    - Vertices: 134, 133, 127
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 151
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+      CoverFlags: 16399
+      IsCover: True
+    - Vertices: 121, 135, 119
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 180
+      EdgeLink_2_0: 137
+      Flags:
+      - Found
+    - Vertices: 131, 132, 162
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 150
+      Flags:
+      - Found
+      CoverFlags: 17032
+      IsCover: True
+    - Vertices: 135, 103, 136
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 156
+      EdgeLink_2_0: 180
+      Flags:
+      - Found
+    - Vertices: 137, 136, 103
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 155
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 118, 106, 116
+      EdgeLink_0_1: 158
+      EdgeLink_1_2: 159
+      EdgeLink_2_0: 134
+      Flags:
+      - Found
+    - Vertices: 106, 118, 104
+      EdgeLink_0_1: 157
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 122
+      Flags:
+      - Found
+    - Vertices: 106, 110, 116
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 160
+      EdgeLink_2_0: 157
+      Flags:
+      - Found
+    - Vertices: 116, 110, 112
+      EdgeLink_0_1: 159
+      EdgeLink_1_2: 128
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 90, 138, 89
+      EdgeLink_0_1: 162
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 100
+      Flags:
+      - Found
+    - Vertices: 90, 139, 138
+      EdgeLink_0_1: 163
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 161
+      Flags:
+      - Found
+    - Vertices: 90, 85, 139
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 164
+      EdgeLink_2_0: 162
+      Flags:
+      - Found
+    - Vertices: 86, 139, 85
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 163
+      EdgeLink_2_0: 96
+      Flags:
+      - Found
+      CoverFlags: 16447
+      IsCover: True
+    - Vertices: 77, 140, 63
+      EdgeLink_0_1: 166
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 87
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 77, 141, 140
+      EdgeLink_0_1: 167
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 165
+      Flags:
+      - Found
+    - Vertices: 77, 61, 141
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 168
+      EdgeLink_2_0: 166
+      Flags:
+      - Found
+    - Vertices: 62, 141, 61
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 167
+      EdgeLink_2_0: 66
+      Flags:
+      - Found
+      CoverFlags: 16447
+      IsCover: True
+    - Vertices: 52, 53, 142
+      EdgeLink_0_1: 57
+      EdgeLink_1_2: 170
+      EdgeLink_2_0: 183
+      Flags:
+      - Found
+    - Vertices: 143, 142, 53
+      EdgeLink_0_1: 171
+      EdgeLink_1_2: 169
+      EdgeLink_2_0: 178
+      Flags:
+      - Found
+    - Vertices: 144, 142, 143
+      EdgeLink_0_1: 172
+      EdgeLink_1_2: 170
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 142, 144, 145
+      EdgeLink_0_1: 171
+      EdgeLink_1_2: 173
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 144, 146, 145
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 174
+      EdgeLink_2_0: 172
+      Flags:
+      - Found
+    - Vertices: 145, 146, 147
+      EdgeLink_0_1: 173
+      EdgeLink_1_2: 175
+      EdgeLink_2_0: 179
+      Flags:
+      - Found
+    - Vertices: 146, 148, 147
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 176
+      EdgeLink_2_0: 174
+      Flags:
+      - Found
+      CoverFlags: 16447
+      IsCover: True
+    - Vertices: 53, 147, 148
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 175
+      EdgeLink_2_0: 177
+      Flags:
+      - Found
+    - Vertices: 53, 148, 149
+      EdgeLink_0_1: 176
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 178
+      Flags:
+      - Found
+    - Vertices: 53, 149, 143
+      EdgeLink_0_1: 177
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 170
+      Flags:
+      - Found
+    - Vertices: 147, 150, 145
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 198
+      EdgeLink_2_0: 174
+      Flags:
+      - Found
+    - Vertices: 135, 136, 119
+      EdgeLink_0_1: 155
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 153
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    - Vertices: 150, 39, 151
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 182
+      EdgeLink_2_0: 198
+      Flags:
+      - Found
+    - Vertices: 152, 151, 39
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 181
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 142, 42, 52
+      EdgeLink_0_1: 184
+      EdgeLink_1_2: 185
+      EdgeLink_2_0: 169
+      Flags:
+      - Found
+    - Vertices: 42, 142, 40
+      EdgeLink_0_1: 183
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 46
+      Flags:
+      - Found
+    - Vertices: 52, 42, 46
+      EdgeLink_0_1: 183
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 186
+      Flags:
+      - Found
+    - Vertices: 52, 46, 48
+      EdgeLink_0_1: 185
+      EdgeLink_1_2: 52
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 37, 153, 24
+      EdgeLink_0_1: 188
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 41
+      Flags:
+      - Found
+      CoverFlags: 19904
+      IsCover: True
+    - Vertices: 37, 154, 153
+      EdgeLink_0_1: 189
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 187
+      Flags:
+      - Found
+    - Vertices: 37, 22, 154
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 190
+      EdgeLink_2_0: 188
+      Flags:
+      - Found
+    - Vertices: 23, 154, 22
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 189
+      EdgeLink_2_0: 21
+      Flags:
+      - Found
+      CoverFlags: 16447
+      IsCover: True
+    - Vertices: 17, 155, 18
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 16
+      Flags:
+      - Found
+    - Vertices: 1, 0, 156
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 1
+      Flags:
+      - Found
+      CoverFlags: 16832
+      IsCover: True
+    - Vertices: 12, 2, 157
+      EdgeLink_0_1: 10
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 11
+      Flags:
+      - Found
+      CoverFlags: 16384
+    - Vertices: 157, 13, 158
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 11
+      Flags:
+      - Found
+      CoverFlags: 16386
+      IsCover: True
+    - Vertices: 12, 14, 159
+      EdgeLink_0_1: 13
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 12
+      Flags:
+      - Found
+      CoverFlags: 18880
+      IsCover: True
+    - Vertices: 128, 129, 130
+      EdgeLink_0_1: 147
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+      CoverFlags: 17344
+      IsCover: True
+    - Vertices: 127, 128, 161
+      EdgeLink_0_1: 146
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 149
+      Flags:
+      - Found
+      CoverFlags: 18944
+      IsCover: True
+    - Vertices: 150, 151, 145
+      EdgeLink_0_1: 181
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 179
+      Flags:
+      - Found
+      CoverFlags: 20416
+      IsCover: True
+    NavmeshGridDivisor: 5
+    MaxDistanceX: 200.58093
+    MaxDistanceY: 888.60333
+    Min: -495.88803, -352, -5.125306
+    Max: 507.01663, 4091.0166, 0.96850204
+    NavmeshGrid: 0x000000001A0000007A007E007F0080008100820083008400850086008E008F0090009100920093009400950096009A009D009E009F00A000C400C500130000007A00850086008B008C008D008E008F0090009100920095009600970098009A009D009E00C50010000000850086008700880089008A008B008C008D008E009700980099009D009E00B40000000000000000001D000000580059005A00650066006700680069006A006B006C006E006F0070007100720073007400750076007700780079007A007C007D007E007F00940017000000580059005A005B005C005D006400650066007100720073007600770078007A007B009B009C009E00A100A200A3001B0000005A005B005C005D005F006000610062006300640065006D0071007200730078007A007B0099009B009C009E00A100A200A300A400B40000000000000000002B0000002A002B002C002E0030003100320033003400350036003700380039003A003B003C004000450046004700480049004A004B004C004D004F005000510052005300540055005600570058005E00A900B700B800B900BA00200000002A002B002C002E002F0039003A003B003C003D003E003F0045004600520053005400570058005900A500A600A700A900AA00B000B100B200B500B600B700B800260000002C002E002F003C003D003E003F004100420043004400450046004E005200530054005700A500A600A700A800A900AA00AB00AC00AD00AE00AF00B000B100B200B300B500B600B700B800C600000000000000000020000000000002000300040006000A000B000D000E000F001300180019001A001B001C001D001E001F002100220023002400250026002700280029002A002D00C100C2001B0000000000020003000A000B000C000D000E000F0010001100120013001800190024002500260029002A002B00BB00BC00BD00C000C100C3001900000000000100020003000F0010001100120014001500160017001800190020002400250026002900BB00BC00BD00BE00BF00C000000000000500000004000500060007000800040000000300040005000600030000000300040005000400000002000300040005000500000002000300040005000900
+  MajorFlags:
+  - 0x40000
+Persistent:
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D0:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: 0, 1540, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D1:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: -10240, 1540, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D2:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: 10240, 1540, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D3:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: -10240, 11780, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D4:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: 0, 11780, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D5:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: 10240, 11780, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D6:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: -10240, -8700, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D7:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: 0, -8700, -900
+- MutagenObjectType: PlacedObject
+  FormKey: 0001D8:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  VersionControl: 13715
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 01EECB:Dragonborn.esm
+  Scale: 10
+  Placement:
+    Position: 10240, -8700, -900
+Temporary:
+- MutagenObjectType: PlacedObject
+  FormKey: 0001FF:Moth Priest - Main Quest.esp
+  Base: 019A82:Dragonborn.esm
+  Placement: {}
+- MutagenObjectType: PlacedObject
+  FormKey: 000200:Moth Priest - Main Quest.esp
+  Base: 019A82:Dragonborn.esm
+  Placement:
+    Position: 0, 512, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000201:Moth Priest - Main Quest.esp
+  Base: 019A82:Dragonborn.esm
+  Placement:
+    Position: 0, 1024, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000202:Moth Priest - Main Quest.esp
+  Base: 019A82:Dragonborn.esm
+  Placement:
+    Position: 0, 1536, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000203:Moth Priest - Main Quest.esp
+  Base: 019A82:Dragonborn.esm
+  Placement:
+    Position: 0, 2048, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000204:Moth Priest - Main Quest.esp
+  Base: 019A82:Dragonborn.esm
+  Placement:
+    Position: 0, 2560, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000205:Moth Priest - Main Quest.esp
+  Base: 01BF6C:Dragonborn.esm
+  Placement:
+    Position: 0, -512, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000206:Moth Priest - Main Quest.esp
+  Base: 019AAF:Dragonborn.esm
+  Placement:
+    Position: 0, 3072, 0
+    Rotation: 0, 0, 3.1415927
+- MutagenObjectType: PlacedObject
+  FormKey: 000207:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 02A753:Dragonborn.esm
+  Placement:
+    Position: 0, 3584, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000208:Moth Priest - Main Quest.esp
+  Base: 01D8FE:Dragonborn.esm
+  Placement:
+    Position: 0, 3030, -13
+- MutagenObjectType: PlacedObject
+  FormKey: 000209:Moth Priest - Main Quest.esp
+  Base: 039D67:Dragonborn.esm
+  Placement:
+    Position: 0, 3584, 0
+    Rotation: 0, 0, 2.3561945
+- MutagenObjectType: PlacedObject
+  FormKey: 00020A:Moth Priest - Main Quest.esp
+  Base: 039D67:Dragonborn.esm
+  Placement:
+    Position: 0, 3584, 0
+    Rotation: 0, 0, 3.9269907
+- MutagenObjectType: PlacedObject
+  FormKey: 00020B:Moth Priest - Main Quest.esp
+  Base: 039D67:Dragonborn.esm
+  Placement:
+    Position: 0, 3584, 0
+    Rotation: 0, 0, 5.497787
+- MutagenObjectType: PlacedObject
+  FormKey: 00020C:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 456, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00020D:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 456, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00020E:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 456, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00020F:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 568, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000210:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 968, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000211:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1080, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000212:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1480, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000213:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1592, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000214:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1992, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000215:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 2104, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000216:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 2504, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000217:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 2616, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000218:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 2616, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000219:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 2504, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00021A:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 2104, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00021B:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1992, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00021C:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1592, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00021D:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1480, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00021E:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1080, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00021F:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 968, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000220:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 568, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000221:Moth Priest - Main Quest.esp
+  Base: 0001FE:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 456, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000222:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 568, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000223:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 968, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000224:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1080, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000225:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1480, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000226:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1592, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000227:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 1992, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000228:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 2104, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000229:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 2504, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00022A:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -150, 2616, 93
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00022B:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 2616, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00022C:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 2504, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00022D:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 2104, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00022E:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1992, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00022F:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1592, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000230:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1480, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000231:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 1080, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000232:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 968, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000233:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 568, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000234:Moth Priest - Main Quest.esp
+  Base: 0001FD:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 150, 456, 93
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000235:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 568, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000236:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 968, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000237:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 1080, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000238:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 1480, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000239:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 1592, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00023A:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 1992, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00023B:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 2104, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00023C:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 2504, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00023D:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: -150, 2616, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00023E:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 2616, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00023F:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 2504, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000240:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 2104, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000241:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 1992, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000242:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 1592, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000243:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 1480, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000244:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 1080, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000245:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 968, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000246:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 568, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000247:Moth Priest - Main Quest.esp
+  Base: 026C98:Dragonborn.esm
+  Placement:
+    Position: 150, 456, 0
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000248:Moth Priest - Main Quest.esp
+  Base: 0327AF:Dragonborn.esm
+  Radius: 196
+  LightData:
+    FadeOffset: 1.2
+    ShadowDepthBias: 1
+  Placement:
+    Position: 0, 0, 230
+- MutagenObjectType: PlacedObject
+  FormKey: 000249:Moth Priest - Main Quest.esp
+  Base: 0327AF:Dragonborn.esm
+  Radius: 196
+  LightData:
+    FadeOffset: 1.2
+    ShadowDepthBias: 1
+  Placement:
+    Position: 0, 512, 230
+- MutagenObjectType: PlacedObject
+  FormKey: 00024A:Moth Priest - Main Quest.esp
+  Base: 0327AF:Dragonborn.esm
+  Radius: 196
+  LightData:
+    FadeOffset: 1.2
+    ShadowDepthBias: 1
+  Placement:
+    Position: 0, 1024, 230
+- MutagenObjectType: PlacedObject
+  FormKey: 00024B:Moth Priest - Main Quest.esp
+  Base: 0327AF:Dragonborn.esm
+  Radius: 196
+  LightData:
+    FadeOffset: 1.2
+    ShadowDepthBias: 1
+  Placement:
+    Position: 0, 1536, 230
+- MutagenObjectType: PlacedObject
+  FormKey: 00024C:Moth Priest - Main Quest.esp
+  Base: 0327AF:Dragonborn.esm
+  Radius: 196
+  LightData:
+    FadeOffset: 1.2
+    ShadowDepthBias: 1
+  Placement:
+    Position: 0, 2048, 230
+- MutagenObjectType: PlacedObject
+  FormKey: 00024D:Moth Priest - Main Quest.esp
+  Base: 0327AF:Dragonborn.esm
+  Radius: 196
+  LightData:
+    FadeOffset: 1.2
+    ShadowDepthBias: 1
+  Placement:
+    Position: 0, 2560, 230
+- MutagenObjectType: PlacedObject
+  FormKey: 00024E:Moth Priest - Main Quest.esp
+  Base: 0327AF:Dragonborn.esm
+  Radius: 196
+  LightData:
+    FadeOffset: 1.2
+    ShadowDepthBias: 1
+  Placement:
+    Position: 0, 3072, 230
+- MutagenObjectType: PlacedObject
+  FormKey: 00024F:Moth Priest - Main Quest.esp
+  Base: 0327AF:Dragonborn.esm
+  Radius: 376
+  LightData:
+    FadeOffset: 1.5
+    ShadowDepthBias: 1
+  Placement:
+    Position: 0, 3584, 230
+- MutagenObjectType: PlacedObject
+  FormKey: 000250:Moth Priest - Main Quest.esp
+  Base: 0327BF:Dragonborn.esm
+  Radius: -64
+  Placement:
+    Position: 130, 568, 160
+- MutagenObjectType: PlacedObject
+  FormKey: 000251:Moth Priest - Main Quest.esp
+  Base: 0327BF:Dragonborn.esm
+  Radius: -64
+  Placement:
+    Position: -130, 1080, 160
+- MutagenObjectType: PlacedObject
+  FormKey: 000252:Moth Priest - Main Quest.esp
+  Base: 0327BF:Dragonborn.esm
+  Radius: -64
+  Placement:
+    Position: 130, 1592, 160
+- MutagenObjectType: PlacedObject
+  FormKey: 000253:Moth Priest - Main Quest.esp
+  Base: 0327BF:Dragonborn.esm
+  Radius: -64
+  Placement:
+    Position: -130, 2104, 160
+- MutagenObjectType: PlacedObject
+  FormKey: 000254:Moth Priest - Main Quest.esp
+  Base: 0327BF:Dragonborn.esm
+  Radius: -64
+  Placement:
+    Position: 130, 2616, 160
+- MutagenObjectType: PlacedObject
+  FormKey: 000255:Moth Priest - Main Quest.esp
+  Base: 0278A1:Dragonborn.esm
+  Placement:
+    Position: -202, 280, 276
+    Rotation: 0, 0, 0.54105204
+- MutagenObjectType: PlacedObject
+  FormKey: 000256:Moth Priest - Main Quest.esp
+  Base: 0278A1:Dragonborn.esm
+  Placement:
+    Position: -202, 1304, 276
+    Rotation: 0, 0, 0.54105204
+- MutagenObjectType: PlacedObject
+  FormKey: 000257:Moth Priest - Main Quest.esp
+  Base: 0278A1:Dragonborn.esm
+  Placement:
+    Position: -202, 2328, 276
+    Rotation: 0, 0, 0.54105204
+- MutagenObjectType: PlacedObject
+  FormKey: 000258:Moth Priest - Main Quest.esp
+  Base: 0278A1:Dragonborn.esm
+  Placement:
+    Position: -202, 2840, 276
+    Rotation: 0, 0, 0.54105204
+- MutagenObjectType: PlacedObject
+  FormKey: 000259:Moth Priest - Main Quest.esp
+  Base: 0278A1:Dragonborn.esm
+  Placement:
+    Position: 203, 2854, 276
+    Rotation: 0, 0, 5.51524
+- MutagenObjectType: PlacedObject
+  FormKey: 00025A:Moth Priest - Main Quest.esp
+  Base: 0278A1:Dragonborn.esm
+  Placement:
+    Position: 203, 2342, 276
+    Rotation: 0, 0, 5.51524
+- MutagenObjectType: PlacedObject
+  FormKey: 00025B:Moth Priest - Main Quest.esp
+  Base: 0278A1:Dragonborn.esm
+  Placement:
+    Position: 203, 1318, 276
+    Rotation: 0, 0, 5.51524
+- MutagenObjectType: PlacedObject
+  FormKey: 00025C:Moth Priest - Main Quest.esp
+  Base: 0278A1:Dragonborn.esm
+  Placement:
+    Position: 203, 294, 276
+    Rotation: 0, 0, 5.51524
+- MutagenObjectType: PlacedObject
+  FormKey: 00025D:Moth Priest - Main Quest.esp
+  Base: 038B19:Dragonborn.esm
+  Placement:
+    Position: 7, 80, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 00025E:Moth Priest - Main Quest.esp
+  Base: 038B19:Dragonborn.esm
+  Placement:
+    Position: -10, 470, 0
+    Rotation: 0, 0, 0.6981317
+- MutagenObjectType: PlacedObject
+  FormKey: 00025F:Moth Priest - Main Quest.esp
+  Base: 038B19:Dragonborn.esm
+  Placement:
+    Position: 20, 980, 0
+    Rotation: 0, 0, 2.6179938
+- MutagenObjectType: PlacedObject
+  FormKey: 000260:Moth Priest - Main Quest.esp
+  Base: 038B19:Dragonborn.esm
+  Placement:
+    Position: -20, 1500, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000261:Moth Priest - Main Quest.esp
+  Base: 038B19:Dragonborn.esm
+  Placement:
+    Position: 15, 1990, 0
+    Rotation: 0, 0, 0.34906584
+- MutagenObjectType: PlacedObject
+  FormKey: 000262:Moth Priest - Main Quest.esp
+  Base: 038B19:Dragonborn.esm
+  Placement:
+    Position: -5, 2520, 0
+    Rotation: 0, 0, 3.4906585
+- MutagenObjectType: PlacedObject
+  FormKey: 000263:Moth Priest - Main Quest.esp
+  Base: 0DCA19:Skyrim.esm
+  Emittance: 0327AF:Dragonborn.esm
+  Scale: 1.53
+  Placement:
+    Position: 0, 300, 183
+    Rotation: 0, 0, 5.375614
+- MutagenObjectType: PlacedObject
+  FormKey: 000264:Moth Priest - Main Quest.esp
+  Base: 0DCA19:Skyrim.esm
+  Emittance: 0327AF:Dragonborn.esm
+  Scale: 1.53
+  Placement:
+    Position: 0, 1300, 183
+    Rotation: 0, 0, 5.375614
+- MutagenObjectType: PlacedObject
+  FormKey: 000265:Moth Priest - Main Quest.esp
+  Base: 0DCA19:Skyrim.esm
+  Emittance: 0327AF:Dragonborn.esm
+  Scale: 1.53
+  Placement:
+    Position: 0, 2300, 183
+    Rotation: 0, 0, 5.375614
+- MutagenObjectType: PlacedObject
+  FormKey: 000266:Moth Priest - Main Quest.esp
+  Base: 0DCA19:Skyrim.esm
+  Emittance: 0327AF:Dragonborn.esm
+  Scale: 1.53
+  Placement:
+    Position: 0, 3400, 183
+    Rotation: 0, 0, 5.375614
+- MutagenObjectType: PlacedObject
+  FormKey: 000267:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 01E19A:Dragonborn.esm
+  Placement:
+    Position: -520, 2700, -660
+    Rotation: 0, 0, 0.34906584
+- MutagenObjectType: PlacedObject
+  FormKey: 000268:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 01E19A:Dragonborn.esm
+  Placement:
+    Position: 530, 2650, -660
+    Rotation: 0, 0, 3.4906585
+- MutagenObjectType: PlacedObject
+  FormKey: 000269:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 01E19A:Dragonborn.esm
+  Placement:
+    Position: -900, 3850, -660
+    Rotation: 0, 0, 1.7453293
+- MutagenObjectType: PlacedObject
+  FormKey: 00026A:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 01E19A:Dragonborn.esm
+  Placement:
+    Position: 950, 4150, -660
+    Rotation: 0, 0, 5.2359877
+- MutagenObjectType: PlacedObject
+  FormKey: 00026B:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 0373ED:Dragonborn.esm
+  Placement:
+    Position: -1700, 4700, -1000
+    Rotation: 0, 0, 0.2617994
+- MutagenObjectType: PlacedObject
+  FormKey: 00026C:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 0373ED:Dragonborn.esm
+  Placement:
+    Position: 1800, 3500, -1000
+    Rotation: 0, 0, 2.268928
+- MutagenObjectType: PlacedObject
+  FormKey: 00026D:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 0373ED:Dragonborn.esm
+  Placement:
+    Position: -700, 6000, -1000
+    Rotation: 0, 0, 4.363323
+- MutagenObjectType: PlacedObject
+  FormKey: 00026E:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 0373ED:Dragonborn.esm
+  Placement:
+    Position: 1300, 5600, -1000
+    Rotation: 0, 0, 1.2217305
+- MutagenObjectType: PlacedObject
+  FormKey: 00026F:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 32768
+  SkyrimMajorRecordFlags:
+  - VisibleWhenDistant
+  Base: 0373ED:Dragonborn.esm
+  Placement:
+    Position: -1600, 2700, -1000
+    Rotation: 0, 0, 3.3161256
+- MutagenObjectType: PlacedObject
+  FormKey: 000270:Moth Priest - Main Quest.esp
+  Base: 000032:Skyrim.esm
+  Placement: {}
+- MutagenObjectType: PlacedObject
+  FormKey: 000271:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 0, 4054, 240
+- MutagenObjectType: PlacedObject
+  FormKey: 000272:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 332, 3916, 240
+    Rotation: 0, 0, 0.7853982
+- MutagenObjectType: PlacedObject
+  FormKey: 000273:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 470, 3584, 240
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000274:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 332, 3252, 240
+    Rotation: 0, 0, 2.3561945
+- MutagenObjectType: PlacedObject
+  FormKey: 000275:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: -332, 3252, 240
+    Rotation: 0, 0, 3.9269907
+- MutagenObjectType: PlacedObject
+  FormKey: 000276:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: -332, 3916, 240
+    Rotation: 0, 0, 5.497787
+- MutagenObjectType: PlacedObject
+  FormKey: 000277:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: -470, 3584, 240
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000278:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: -215, 2920, 240
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000279:Moth Priest - Main Quest.esp
+  Base: 000021:Skyrim.esm
+  Primitive:
+    Bounds: 400, 16, 512
+    Color: '#00FFFF00'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 215, 2920, 240
+    Rotation: 0, 0, 1.5707964
+MajorFlags:
+- 0x40000
