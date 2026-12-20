@@ -1,6 +1,6 @@
 # Main quest: stages
 
-The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 20 Dec 2026 (Parts A, B, C, E, F and G1). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 80 aren't built: the story's table has them, and each part adds its rows here when it is built.
+The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 20 Dec 2026 (Parts A, B, C, E, F, G1 and G2). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 82 aren't built: the story's table has them, and each part adds its rows here when it is built.
 
 Stage numbers leave gaps, so new stages can go in between later, as vanilla quests do. A **quiet** stage has no journal entry: it only marks that something has happened.
 
@@ -39,6 +39,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 73 (quiet) | The talk with Hermaeus Mora is over: the player has agreed | the end of his last line (`MPM_MQ_Mora`) | | 73 *Read your way out of Apocrypha* (no marker: the book is in the pack) | F5 |
 | 75 | Back from Apocrypha, the player has heard Luna's whisper: "Swamp-folk sing in the cold city." | the end of the whisper (`MPM_MQ_WakingScene`) | yes | 75 *Ask the Argonians of Windhelm about the Black Marsh* (Scouts-Many-Marshes) | F6 |
 | 80 | The Argonians on Windhelm's docks sing about a blind girl off a boat | the end of the song's first verse (`MPM_MQ_DockSongScene1`) | yes | 80 *Ask Scouts-Many-Marshes about the song* (Scouts-Many-Marshes) | G1 |
+| 82 | Scouts-Many-Marshes (or, if he is dead, another dockworker) tells Kota-Wasseek's story and where the speaking-thing went | his answer to *What happened to it?* (`MPM_MQ_ScoutsWhatHappened`). His story itself sets 80 first, if the player asks before hearing the song (`MPM_MQ_ScoutsMarsh`) | yes | 82 *Get the Dwemer lexicon from Calixto's House of Curiosities* (no marker yet: G3 adds the lexicon on display); 80 also points at the teller (alias `Teller`) | G2 |
 | 200 | The quest is complete. Nothing sets it yet | | | | |
 
 **20, 22, 25 and 27** can come in any order, and do nothing once the player has reached Morthal (30).

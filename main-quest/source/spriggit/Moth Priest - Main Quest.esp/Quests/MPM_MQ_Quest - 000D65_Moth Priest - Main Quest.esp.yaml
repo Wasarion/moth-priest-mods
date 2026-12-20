@@ -89,6 +89,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 5
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Teller
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 26
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Ulpius
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 14
@@ -267,6 +271,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_58
+  - Stage: 82
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_60
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -756,6 +764,12 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: "The Argonians on Windhelm's docks sing a work song while they haul: a blind girl came off a boat from the south, long ago, carrying something wrapped in reeds."
+- Index: 82
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Scouts-Many-Marshes told me the song is about Kota-Wasseek, a blind Argonian led north by moths long ago. Later she sent back a Dwarven "speaking-thing", to be kept until a reader came. The song says she went south, to where the water falls.
 - Index: 200
   LogEntries:
   - Flags:
@@ -896,7 +910,13 @@ Objectives:
     Value: Ask Scouts-Many-Marshes about the song
   Targets:
   - AliasID: 25
-NextAliasID: 26
+  - AliasID: 26
+- Index: 82
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Get the Dwemer lexicon from Calixto's House of Curiosities
+NextAliasID: 27
 Aliases:
 - Name: Luna
   Flags:
@@ -1078,4 +1098,10 @@ Aliases:
   - Optional
   - AllowReserved
   UniqueActor: 01412E:Skyrim.esm
+  VoiceTypes: Null
+- ID: 26
+  Name: Teller
+  Flags:
+  - Optional
+  - Protected
   VoiceTypes: Null
