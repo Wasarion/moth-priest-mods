@@ -1,6 +1,6 @@
 # Main quest: stages
 
-The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 20 Dec 2026 (Parts A, B, C and E, and Part F up to F5). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 73 aren't built: the story's table has them, and each part adds its rows here when it is built.
+The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 20 Dec 2026 (Parts A, B, C and E, and Part F up to F6). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 75 aren't built: the story's table has them, and each part adds its rows here when it is built.
 
 Stage numbers leave gaps, so new stages can go in between later, as vanilla quests do. A **quiet** stage has no journal entry: it only marks that something has happened.
 
@@ -37,6 +37,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 70 | Urag gives the player the black book, *Index of Lost Things* | the end of his answer | yes | 70 *Read Index of Lost Things* (no marker: it is in the pack) | F1 |
 | 72 | The player is in the Hall of Pinned Moths, in Apocrypha | the book's quest `MPM_MQ_Index`, as the player arrives | yes | 72 *Find the keeper of the index* (no marker: the Hall has one way to go) | F3 |
 | 73 (quiet) | The talk with Hermaeus Mora is over: the player has agreed | the end of his last line (`MPM_MQ_Mora`) | | 73 *Read your way out of Apocrypha* (no marker: the book is in the pack) | F5 |
+| 75 | Back from Apocrypha, the player has heard Luna's whisper: "Swamp-folk sing in the cold city." | the end of the whisper (`MPM_MQ_WakingScene`) | yes | 75 *Ask the Argonians of Windhelm about the Black Marsh* (Scouts-Many-Marshes) | F6 |
 | 200 | The quest is complete. Nothing sets it yet | | | | |
 
 **20, 22, 25 and 27** can come in any order, and do nothing once the player has reached Morthal (30).
@@ -54,7 +55,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 60 | Solvig is up from her bed again. The door by the lighthouse is unlocked, and stays so |
 | 62 | Luna lives in the library |
 | 65 to 70 | A copy of the black book lies on Urag's counter in the Arcanaeum, to look at only |
-| 70 to 74 | Reading the black book pulls the player into the Hall. Read in the Hall, it brings the player back |
+| 70 to 74 | Reading the black book pulls the player into the Hall. From 75 on it does nothing outside. Read in the Hall, it brings the player back, at any stage |
 
 How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md), [the black book](index.md), [the Hall](hall.md).
 

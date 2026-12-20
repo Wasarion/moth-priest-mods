@@ -73,6 +73,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 3
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_ScoutsManyMarshes
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 25
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_SolitudeMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 20
@@ -133,6 +137,9 @@ VirtualMachineAdapter:
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_LunaHintScene
       Object: 000D7C:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Waking
+      Object: 000299:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_WingDustScene
       Object: 0000E4:Moth Priest - Main Quest.esp
@@ -252,6 +259,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_52
+  - Stage: 75
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_55
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -729,6 +740,12 @@ Stages:
 - Index: 73
   LogEntries:
   - Flags: []
+- Index: 75
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "Hermaeus Mora has listened to the moths all along. He let Luna's call reach me, and wanted me to know it. He wants the Scroll of the Last Dusk to complete his index. His merchant stole it once and was lost with it in the Black Marsh. For the Scroll, he offers to make the Cult forget Luna, as it forgot Velenne. When I woke, a moth brought me Luna's whisper: \"Swamp-folk sing in the cold city.\""
 - Index: 200
   LogEntries:
   - Flags:
@@ -855,7 +872,14 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Read your way out of Apocrypha
-NextAliasID: 25
+- Index: 75
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask the Argonians of Windhelm about the Black Marsh
+  Targets:
+  - AliasID: 25
+NextAliasID: 26
 Aliases:
 - Name: Luna
   Flags:
@@ -1030,4 +1054,11 @@ Aliases:
   Flags:
   - Optional
   - QuestObject
+  VoiceTypes: Null
+- ID: 25
+  Name: ScoutsManyMarshes
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 01412E:Skyrim.esm
   VoiceTypes: Null

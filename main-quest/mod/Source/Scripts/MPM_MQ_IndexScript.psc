@@ -73,7 +73,7 @@ Bool bBusy = False
 
 ; The book calls this each time it is opened.
 Function BookRead()
-	If bBusy || !MPM_MQ_Quest.GetStageDone(BookStage) || MPM_MQ_Quest.GetStageDone(WokeStage)
+	If bBusy || !BookWorks()
 		Return
 	EndIf
 	bBusy = True
@@ -82,8 +82,9 @@ Function BookRead()
 	; opened from) is closed: there is time to read.
 	Utility.Wait(1.5)
 
+	; Asked again: stage 75 may have come while the book was open.
 	Actor player = Game.GetPlayer()
-	If MayGo(player)
+	If BookWorks() && MayGo(player)
 		If player.IsInLocation(MPM_MQ_PinnedHallLocation)
 			LeaveHall(player)
 		Else
@@ -92,6 +93,15 @@ Function BookRead()
 	EndIf
 
 	bBusy = False
+EndFunction
+
+
+; The book pulls from stage 70 until stage 75. In the Hall it always works, so there is always a way out.
+Bool Function BookWorks()
+	If Game.GetPlayer().IsInLocation(MPM_MQ_PinnedHallLocation)
+		Return True
+	EndIf
+	Return MPM_MQ_Quest.GetStageDone(BookStage) && !MPM_MQ_Quest.GetStageDone(WokeStage)
 EndFunction
 
 

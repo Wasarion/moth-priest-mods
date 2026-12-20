@@ -1,6 +1,6 @@
 # F0/F1/F3: *Index of Lost Things* (stages 70 to 75)
 
-Build sheet, 18 Dec 2026 (plan t47, Part F). F1 and F3 were built on 19 Dec (see "Built (F1" and "Built (F3"). The story (`quest.md`, "Stage 70 to 75: Index of Lost Things"): Urag gro-Shub gives the player a black book that keeps coming back to his shelf. Reading it pulls the player into Hermaeus Mora's Hall of Pinned Moths. The Hall itself is in [hall.md](hall.md).
+Build sheet, 18 Dec 2026 (plan t47, Part F). F1 and F3 were built on 19 Dec (see "Built (F1" and "Built (F3"), F6 on 20 Dec ("Luna's whisper on waking"). The story (`quest.md`, "Stage 70 to 75: Index of Lost Things"): Urag gro-Shub gives the player a black book that keeps coming back to his shelf. Reading it pulls the player into Hermaeus Mora's Hall of Pinned Moths. The Hall itself is in [hall.md](hall.md).
 
 ## The stages
 
@@ -110,6 +110,27 @@ It all lives in a small quest of our own, `MPM_MQ_Index`, with new scripts.
 
 **Followers stay behind**, as in Dragonborn, and are there when the player comes back. Nothing had to be built for that: the game doesn't bring them along. Dragonborn also plays a short scene with the follower; ours doesn't.
 
+## Luna's whisper on waking (F6, 20 Dec)
+
+The player has made the deal (73) and reads the way out. A few quiet seconds later a Duskwing Moth comes close, and Luna whispers in the player's head: "Swamp-folk sing in the cold city. The moths heard them." The end of the whisper sets stage 75: the journal, objective 73 completed, and objective 75 *Ask the Argonians of Windhelm about the Black Marsh*, with its marker on Scouts-Many-Marshes. The moth flies off.
+
+| What | Record |
+|---|---|
+| The quest `MPM_MQ_Waking`, with `MPM_MQ_WakingScript` | 0x299 |
+| The scene `MPM_MQ_WakingScene` (in `MPM_MQ_Quest`), its topic and line | 0x29A, 0x29C, 0x29B |
+| Stage 75, its journal text, objective 75, the alias `ScoutsManyMarshes` (25) | in `MPM_MQ_Quest` |
+
+**How it goes.** Stage 73 starts `MPM_MQ_Waking`. It looks at the player every 1.5 seconds, and whispers after three quiet looks in a row: out of the Hall, not fighting, in control, and in no talk (`MPM_MQ_TalkCheck`, as for the first whisper, A2). If something stops the whisper, it comes again at the next quiet moment. Stage 75 sends the moth away, and the quest stops.
+
+**The voice** is made as in A2: the XMarker in `WhisperMarker`, through `SOMDialogue2D`, with a forced subtitle.
+
+**Choices made while building:**
+- **A new quest and script**, not more code in the first whisper's. A running save keeps the old script's state.
+- **Scouts-Many-Marshes isn't changed.** A script property that points straight at him made the CK copy him and his cell (the Argonian Assemblage) into our plugin: he isn't persistent in the game, and the CK makes him so. Instead `MPM_MQ_Waking` has an alias, Unique Actor, which the game fills when the quest starts. Stage 75 passes him on to the Main Quest's own alias, which is empty in a game that was already running.
+- **If he is dead, the alias stays empty:** objective 75 shows without a marker. What happens then is for Part G.
+- **The book always works in the Hall** (`BookWorks` in `MPM_MQ_IndexScript`). Outside, it pulls at stages 70 to 74 only. A player who goes back in just as the whisper ends must still get out.
+- **The player can catch the moth** while Luna whispers, and gets its wings. Stage 75 comes all the same.
+
 ## What F0 found
 
 **USSEP and the Black Book scripts.** Both versions were decompiled and compared, function by function. The book's script, the controller, its player script and the Mora script of *At the Summit of Apocrypha* work **the same** with and without USSEP. One differs: `DLC2HermaeusMoraFaceFXScript` (Mora's faces). USSEP checks that each of its eight face slots is filled before switching it off. So F5 **fills all eight**, and the bug can't happen for players without USSEP either.
@@ -153,3 +174,15 @@ Four tests in `mod.json`, with (F3) in their names:
 The kit can't press keys in the pack. Test 1, 3 and 4 put the book on the floor with a script and read it there, which runs the book's own script. Where a test is in the Hall, it calls the quest's `BookRead`.
 
 Tried by hand as well (19 Dec), with the book **read from the pack**: the pull and the way back, sitting, in a fight, with a sword drawn, with a follower, and on Solstheim. There, Dragonborn's *The Winds of Change* took the player to its own Apocrypha and back, and our book refused in the middle of it.
+
+## Tests for F6
+
+Five tests in `mod.json`, with (F6) in their names, from `MPM_F-Hall` with stage 73 set by the console:
+
+1. **Back in the Arcanaeum:** nothing is heard while the player is still in the Hall. Outside, the whisper, stage 75 and its objectives, Scouts-Many-Marshes in the alias, and the quest has stopped. The book does nothing more.
+2. **Outdoors**, in Morthal.
+3. **In a fight** with a frost troll: no whisper until the troll is dead.
+4. **In a talk** with Urag: no whisper until the talk is over.
+5. **Stage 75 while the player is in the Hall:** the book still brings the player out.
+
+Catching the moth during the whisper was tried by hand.

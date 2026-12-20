@@ -1,0 +1,38 @@
+FormKey: 00029A:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_WakingScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_WakingScene_0600029A
+  ScriptFragments:
+    FileName: SF_MPM_MQ_WakingScene_0600029A
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: SF_MPM_MQ_WakingScene_0600029A
+      FragmentName: Fragment_0
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 4
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 4
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 00029C:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+Quest: 000D65:Moth Priest - Main Quest.esp
+LastActionIndex: 1
+VNAM: 0x03000000030000000300000003000000
