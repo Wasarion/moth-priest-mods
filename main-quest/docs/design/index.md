@@ -186,3 +186,7 @@ Five tests in `mod.json`, with (F6) in their names, from `MPM_F-Hall` with stage
 5. **Stage 75 while the player is in the Hall:** the book still brings the player out.
 
 Catching the moth during the whisper was tried by hand.
+
+## The whole of Part F (F7)
+
+One more test in `mod.json`, with (F7) in its name, plays Part F from `MPM_F-Arcanaeum` without a single `setstage`: Urag's talk (70), the pull (72), the run past the cases, Mora's talk (73), the way out, Luna's whisper (75). On 20 Dec it passed, with all the tests of F1 to F6 and E6, and a new test of the first whisper (A2), which had only been tried by hand before.
