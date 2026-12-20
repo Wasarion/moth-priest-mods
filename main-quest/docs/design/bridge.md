@@ -1,0 +1,71 @@
+# G4 to G6: the Cult on Windhelm's bridge (stage 87)
+
+Build sheet, 20 Dec 2026 (plan t48, Part G). Nothing here is built yet. The story is `quest.md`, "Stage 87, the bridge", and `books/elders-letter.md`, both in dusk-wing-writer. Ulpius's first meeting is in [Ulpius](ulpius.md), [ambush](ambush.md) and [yield](yield.md).
+
+## The place
+
+The bridge is a straight stone road with two gatehouses on it. Between them lies a court with low walls: the player comes out of an arch and sees the men across it.
+
+```
+ north   Windhelm's gate                          y 35000
+   |     two guards                               y 34100
+   |     north gatehouse (a narrow passage)       y 33000 to 31700
+   |     THE COURT: open, 500 units wide          y 31300 to 28700
+   |     the men wait at                          y 29400
+   |     south gatehouse, a guard walks here      y 28500 to 27700
+ south   stables, the road                        y 26000
+```
+
+The middle of the road is x 135020, at height −12565. Two guards walk on the gatehouses. The stables and their people are far enough away.
+
+**Fixed Windhelm Entrance**, which is in the Step list, changes only the gate's end (y 34000 and north). The court is free there.
+
+**The siege of Windhelm** is fought here: its soldiers stand switched off on the same stones. Nothing of ours starts while `CWSiege` runs.
+
+## Who waits
+
+| | Ulpius alive | Ulpius dead |
+|---|---|---|
+| The speaker | Brother Ulpius Cato (`MPM_MQ_Ulpius`, switched off since he was let go) | Brother Severan Tullo (`MPM_MQ_Severan`, new) |
+| With him | three Cult men (`MPM_MQ_CultMan`, new) | the same |
+| First words | "I told them you'd be easy to find. You were." | "Brother Ulpius yielded. I was sent because I don't." |
+| The end | he stops, reads the letter, gives it to the player and goes to Morthal | he dies; the letter is on him |
+
+**Alive or dead** is read from Ulpius himself, not from a stage. A player who never decided about him counts as having spared him.
+
+**G4 makes:**
+- **Ulpius's face files.** They have been missing since C5, so his face is dark in the game.
+- **Severan:** Imperial, older, grey hair, the same grey robes and mace as Ulpius. Voice type `MaleCondescending`.
+- **The Cult men:** lay brothers in grey robes with maces, weaker than Morthal's hired swords, a little different from each other.
+- **The letter** `MPM_MQ_EldersReply`, *The Elders' Reply*: made as the writ was, the story's text.
+
+All are created by the quest at markers and switched on, never placed by hand.
+
+## The quest (G5)
+
+`MPM_MQ_Bridge`, started by stage 85, **priority above 60** so that its packages win over those in `MPM_MQ_Quest`. From Part C Ulpius still has `MPM_MQ_UlpiusLeave`, which holds from stage 54 on and would walk him to Dragon Bridge. New scripts only; Part C's are in the players' saves.
+
+1. **At the start:** pick the version, create the men. They are switched on only while the court isn't in sight. After Calixto's house the player is in the city, another world, so that is at once. If Scouts gave the lexicon, the player is on the docks below.
+2. **They wait** in the court, calm, until the player comes out of either arch (a trigger across the court).
+3. **The line, then the fight.** `MPM_MQ_CultAmbushFaction` turns on the player, as at stage 50.
+4. **Ulpius:** essential in this quest. When his three men are down, or he is beaten, the fight stops as in `MPM_MQ_UlpiusYieldScript` (both sides neutral, the combat alarm off). His three lines:
+   - "Read this. I carried it all the way from Cyrodiil and didn't open it. First letter I never read."
+   - "The writ said alive. Quietly. I believed in quietly."
+   - "I'm done with them. I'll go to Morthal. Someone should stand at that door who knows what's coming."
+
+   The player has the letter, and 87 is set with its first journal text. He walks off south.
+5. **Severan:** fights to the death. Taking the letter from his body sets 87 with its second journal text.
+
+**Objective 85 stays** as it is: 87 has none of its own. Until the player has Severan's letter, an extra marker points at his body, as with the writ in C7.
+
+**If the player never crosses the bridge,** the men stay there. When the player comes to Kagr-Bthar, the same scene happens at the waterfall instead (Wasarion, 20 Dec; built in Part H). So the scene, the packages and the trigger must not know the bridge by name: the place is a set of marker aliases.
+
+## Ulpius in Morthal (G6)
+
+After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). One greeting: "Nothing for this house today. Nothing that arrived, anyway."
+
+He stays in `MPM_MQ_CultAmbushFaction`, so that faction must be neutral to Solvig and Luna as well as to the player. C7's tests run again after G5 and G6.
+
+## The test save
+
+`MPM_G-Bridge`: stage 85, made in G5. One save serves both versions: a test sets 54, or kills Ulpius, before it starts the quest.

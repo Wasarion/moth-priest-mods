@@ -517,6 +517,36 @@
      {"tool": "papyrus", "args": {"action": "call", "script": "Game", "function": "IsJournalControlsEnabled", "args": []}, "expect": {"returned": true}},
      {"tool": "wait", "args": {"ms": 5000}}
    ]
+  },
+  "MPM_G-Docks": {
+   "from": "MPM_F-Hall",
+   "note": "plan t48 G0, windhelm.md: from MPM_F-Hall, the deal set by the console (stage 73); the way out, Luna's whisper and stage 75 are the game's own. The player stands by the gate above Windhelm's docks in the morning, out of the song's reach: objective 75 shown, Scouts-Many-Marshes in his alias and at work below. For G1 to G3",
+   "steps": [
+     {"tool": "menu", "args": {"action": "autoDismiss", "names": ["Tutorial Menu"]}},
+     {"where": "0x14", "cell": "MPM_MQ_PinnedHallCell", "wait": 30},
+     {"listen": true},
+     {"tool": "wait", "args": {"ms": 1000}},
+     {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 73", "capture": true}},
+     {"stage": "MPM_MQ_Quest", "done": 73, "wait": 10},
+     {"tool": "wait", "args": {"ms": 10000}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "MPM_MQ_IndexScript", "function": "BookRead", "self": {"form": "MPM_MQ_Index"}, "args": [], "timeoutMs": 30000}},
+     {"where": "0x14", "cell": "WinterholdCollegeArcanaeum", "wait": 30},
+     {"heard": "Swamp-folk sing in the cold city.", "wait": 20},
+     {"stage": "MPM_MQ_Quest", "done": 75, "wait": 20},
+     {"tool": "wait", "args": {"ms": 12000}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsRunning", "self": {"form": "MPM_MQ_Waking"}, "args": []}, "expect": {"returned": false}},
+     {"time": "10:00"},
+     {"tool": "console", "args": {"command": "player.moveto 0xA17D2", "capture": true}},
+     {"tool": "wait", "args": {"ms": 18000}},
+     {"where": "0x14", "near": "0xA17D2", "within": 600, "wait": 30},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [75]}, "expect": {"returned": true}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [75]}, "expect": {"returned": false}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Game", "function": "IsMovementControlsEnabled", "args": []}, "expect": {"returned": true}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Game", "function": "IsFightingControlsEnabled", "args": []}, "expect": {"returned": true}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Game", "function": "IsActivateControlsEnabled", "args": []}, "expect": {"returned": true}},
+     {"tool": "papyrus", "args": {"action": "call", "script": "Game", "function": "IsMenuControlsEnabled", "args": []}, "expect": {"returned": true}},
+     {"tool": "wait", "args": {"ms": 5000}}
+   ]
   }},
  "dialogue": {"speakers": {"Luna": "MPM_MQ_LunaRef", "Solvig": "MPM_MQ_SolvigRef", "Aurelian": "MPM_MQ_AurelianRef"}},
  "tests": [
