@@ -58,17 +58,33 @@ Built 20 Dec. What is in the plugin:
 
 ## Scouts-Many-Marshes (G2)
 
-A topic in `MPM_MQ_Quest`, from stage 75 until 82 is done. His vanilla record, favour and training stay as they are.
+Built 20 Dec. His vanilla record, favour and training stay as they are. What is in the plugin:
 
-| Player says | He says | Then |
+**The talk**, in `MPM_MQ_Quest` (Player Dialogue tab), two Top-Level branches:
+
+| Player says (topic) | He says | Then |
 |---|---|---|
-| "What is that song about?" (80 done), or "What do your people know about the Black Marsh and a blind girl?" (80 not done) | "The song? Old as the docks. Older…", then "Later a trader of ours came up the road…" | sets 80 if it isn't |
-| "What happened to it?" | Calixto alive: "Someone was hungry…" / dead: "When the Butcher's things were sold off…", and he gives the lexicon | sets 82; dead: also 85 |
-| "Where did she go?" | "South. Where the water falls, to the stone-folk's door…" | |
+| "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "The song? Old as the docks…", "Kota-Wasseek. Blind from the egg…", "Later a trader of ours…", "'Keep it until a reader comes,'…" | offers the two questions below |
+| "What do your people know about the Black Marsh and a blind girl?" (`MPM_MQ_ScoutsMarsh`, branch `MPM_MQ_ScoutsMarshBranch`): stage 75 done, 80 not done | the same four responses | sets 80 (`TIF__060002D7`), offers the two questions |
+| "What happened to it?" (`MPM_MQ_ScoutsWhatHappened`) | Calixto dead (`GetDeadCount Calixto > 0`, the first answer): "When the Butcher's things were sold off…", "A reader came…" / alive: "Someone was hungry…", "and now it sits in the Imperial's house…" | sets 82 if it isn't (`TIF__060002D9`, `TIF__060002DA`); offers "Where did she go?" |
+| "Where did she go?" (`MPM_MQ_ScoutsWhereWent`) | "South. Where the water falls, to the stone-folk's door…" | offers "What happened to it?" |
 
-- Each answer is split, 150 characters at most.
-- **The teller** is an alias, Protected from stage 75: Scouts, or if he is dead Neetrenaza, or Stands-In-Shallows.
-- **At night** he is in the Assemblage. From 75 until 82 the quest keeps the cell public and unlocks the door when the player comes onto the docks (the same trigger). The unlocking is repeated, because the door locks itself again. At 82 the cell becomes private again; by then nobody needs to go in.
+- The follow-up questions are only offered after the story (links), as in the game's own talks. After stage 82 the story stays on offer ("What is that song about?") until 85, so the player can hear it and ask again.
+- Each answer has these conditions: `GetIsID` Scouts-Many-Marshes OR Neetrenaza OR Stands-In-Shallows (so the CK knows their voice type, `MaleArgonian` for all three), AND `GetIsAliasRef Teller`. One set of recordings serves whoever tells it.
+- **Calixto dead:** Scouts gives his other answer and stage 82 is set. **Not yet:** the lexicon he hands over and stage 85; they come with the item in G3 (add them to `TIF__060002D9`).
+
+**The teller**, the alias `Teller` (26) of `MPM_MQ_Quest`: Optional and **Protected** (only the player can kill him), empty at first. A new alias in a quest that is already running stays empty in old saves, so a script fills it, not the quest's start.
+
+**The box** `MPM_MQ_DocksTrigger` has a second script, `MPM_MQ_DocksTellerScript` (beside G1's `MPM_MQ_DocksTriggerScript`). Each time the player comes onto the docks, from stage 75 until 82:
+- it picks the teller from the song quest's aliases: Scouts-Many-Marshes, or if he is dead Neetrenaza, or else Stands-In-Shallows (a living teller is kept);
+- it makes the Argonian Assemblage public and unlocks its door (`0x0A17DE`), so the player can find Scouts there at night without trespassing. The door locks itself again later, so this is done each time.
+After stage 82 the next arrival on the docks makes the Assemblage private again. Objective 80 now also points at the teller, beside the old `ScoutsManyMarshes` alias.
+
+**Objective 82** *Get the Dwemer lexicon from Calixto's House of Curiosities*, with no marker yet: G3 points it at the lexicon on display. Journal entry 82: Scouts's story, and that the song says she went south, to where the water falls.
+
+**Voices:** stand-ins (Windows' voice, made lower) on the PC only, as `MaleArgonian`.
+
+**Tested in the game** (`mod.json`, from `MPM_G-Docks`): by day with the song (story, both questions, stage 82, objectives; the teller doesn't die from a deadly blow); at night in the Assemblage without the song (door unlocked, the question without the song, 80 then 82, no bounty); Calixto dead (the other answer, 82); Scouts dead (Neetrenaza tells it, and is Protected); leaving after the story and asking again. G1's five tests pass with the new script on the box. **Not tested:** Stands-In-Shallows as teller (Scouts and Neetrenaza both dead); the Assemblage becoming private again after 82.
 
 ## The lexicon (G3)
 

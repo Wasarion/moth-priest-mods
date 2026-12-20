@@ -1,0 +1,8 @@
+FormKey: 0002D4:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_ScoutsSong
+Name:
+  TargetLanguage: English
+  Value: What is that song about?
+Branch: 0002DD:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST
