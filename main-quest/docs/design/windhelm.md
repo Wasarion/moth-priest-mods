@@ -38,19 +38,23 @@ They can be 3,500 units apart. The game drops subtitles beyond about 1,200 units
 
 ## The song (G1)
 
-**The quest** `MPM_MQ_DockSong`: started by stage 75, stopped by stage 85. Its aliases are the four dockworkers, each *Unique Actor* and *Optional*, so a dead or missing singer never stops it. Never a script property that points at one of them: the CK would copy them into our plugin (F6).
+Built 20 Dec. What is in the plugin:
 
-**The trigger** `MPM_MQ_DocksTrigger`: one box over the quay and the pier, x 138500 to 142500, y 32800 to 36700. The gate above the docks and the bridge are outside it.
+**The quest** `MPM_MQ_DockSong` (priority 60, not start-game enabled): stopped by stage 85 (G3). Its aliases are the four dockworkers, each *Unique Actor*, *Optional* and *Allow Reserved*, so a dead or missing singer never stops it, plus three empty ones the script fills: `Leader`, `Answer1`, `Answer2`. No script property points at a dockworker (F6).
 
-**When they sing:** the player is in the trigger, it is between 9 and 19, at least two singers are loaded and alive, and nobody is fighting or talking to the player.
+**Started by the box, not by stage 75.** `MPM_MQ_DocksTrigger` starts the quest when the player walks in, from stage 75 until 85. This way a save already past stage 75 also gets the song. The box is a copy of the Hall's whisper trigger (a box placed by dragging `defaultBlankTrigger` has no size to set): centre 140500, 34750, size 4000 by 3900 by 800, so x 138500 to 142500 and y 32800 to 36700. The gate above the docks and the bridge are outside it. Script: `MPM_MQ_DocksTriggerScript`.
 
-**The scene** `MPM_MQ_DockSongScene`: dialogue actions only, no packages. **To check first in the CK and the game: do they keep hauling while they sing?**
-- The leader sings the lines, and the others answer "ho". The leader is the nearest living man of the three; Neetrenaza, Scouts and Stands-In-Shallows have the same voice type, so one set of recordings works.
-- The end of the first verse and chorus sets 80. The other two verses follow while the player stays.
-- Afterwards the song comes back now and then (a few game hours apart) until 85.
-- The lines are chanted stand-ins for now (Wasarion, 20 Dec). A sung recording can replace them later.
+**When they sing** (`MPM_MQ_DockSongScript`, it looks every 4 seconds): the player is in the box, it is between 9 and 19, the player isn't fighting or talking, and a leader can sing. The leader is the nearest of the three men within 1000 units who is alive, loaded, awake and not in a scene or a fight. The answerers are the nearest others, Shahvee too, within 4000. Shahvee never leads: she has another voice.
 
-**The sheet** `MPM_MQ_DockSongSheet`: a Book record with the story's full text, on the crates. Free to take.
+**The scenes** `MPM_MQ_DockSongScene1` to `3`, one per verse: dialogue actions only, no packages, so the men go on hauling while they sing (checked in the game). The leader's lines have a forced subtitle; the answers "Ho!" don't. The end of verse 1 sets stage 80 (its last line's end fragment). Then verses 2 and 3. If the player walks off, fights or stage 85 comes, the verse stops; next time the song begins again at verse 1. After the whole song it rests 3 game hours.
+
+**Stage 80:** journal entry, objective 75 completed, objective 80 *Ask Scouts-Many-Marshes about the song* on his alias.
+
+**The sheet** `MPM_MQ_DockSongSheet` (*The Blind One Who Walked*): a book with the story's full text, on a crate at 140795, 33690. Nobody owns it: free to take.
+
+**Voices:** chanted stand-ins (Windows' voice) on the PC only. A sung recording can replace them later.
+
+**Tested in the game** (`mod.json`, from `MPM_G-Docks`): the song by day with stage 80, no song at night, walking off and back, another leader when Neetrenaza is dead, no song when all three men are dead. By hand also: a talk with Scouts pauses the song; nothing more after the whole song (the rest); nothing at the gate. Not tested: stage 85 stopping the song (it comes in G3). Known: a "Ho!" from far away may show no subtitle.
 
 ## Scouts-Many-Marshes (G2)
 
