@@ -1,0 +1,28 @@
+FormKey: 000290:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 00028C:Moth Priest - Main Quest.esp
+- 00028D:Moth Priest - Main Quest.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: A complete index.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0001F7:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+AudioOutputOverride: 0B5183:Skyrim.esm

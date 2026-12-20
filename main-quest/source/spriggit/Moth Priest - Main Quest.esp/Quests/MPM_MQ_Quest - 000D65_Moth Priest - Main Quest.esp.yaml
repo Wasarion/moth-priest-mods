@@ -248,6 +248,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_50
+  - Stage: 73
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_52
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -722,6 +726,9 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: "The book pulled me into Apocrypha, into a hall of moths pinned under glass. Each one still whispers the message it carried. I heard Luna's among them: \"Who reads the Lamp?\""
+- Index: 73
+  LogEntries:
+  - Flags: []
 - Index: 200
   LogEntries:
   - Flags:
@@ -843,6 +850,11 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Find the keeper of the index
+- Index: 73
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read your way out of Apocrypha
 NextAliasID: 25
 Aliases:
 - Name: Luna

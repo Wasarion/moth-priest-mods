@@ -83,6 +83,38 @@ They are 512 units apart. Walking, a whisper has time to end before the next cas
 
 **Tests:** four in `mod.json`, with (F4) in their names, all from `MPM_F-Hall`: at a walk, at a run, turning back, and leaving in the middle.
 
+## Built (F5, 20 Dec)
+
+Hermaeus Mora, at the end of the Hall: the model is Dragonborn's *The Gardener of Men* (`DLC2MQ05`).
+
+| What | Record |
+|---|---|
+| The quest `MPM_MQ_Mora`, with `MPM_MQ_MoraScript`. Its own stages: 10 his first two lines are heard, 20 he has made his offer | 0x285 |
+| The scene `MPM_MQ_MoraScene`, his first two lines (one info) | 0x296, 0x297 |
+| The talk: branch `MPM_MQ_MoraBranch` (Blocking), seven topics, eight infos | 0x286; 0x287 to 28D; 0x28E to 295 |
+| His voice: the talking activator `MPM_MQ_MoraVoice`, placed as `MPM_MQ_MoraRef` | 0x1F7, 0x1F8 |
+| His eyes and tentacles, seven pieces, all Dragonborn's own (`MPM_MQ_MoraFace..Ref`) | 0x1F9, 0x1FA, 0x27B to 27F |
+| Three green lights on them, on only while he is there | 0x281, 0x282, 0x284 |
+| The trigger box where the hall meets the platform, `MPM_MQ_MoraTriggerRef`, with `MPM_MQ_MoraTriggerScript` and Dragonborn's own script for his face | 0x280 |
+| The invisible box at the railing to talk to, `MPM_MQ_MoraTalkRef` (Dragonborn's *Hermaeus Mora* activator with the game's `DA04HMActivatorShuntScript`, which passes the click on to his voice) | 0x283 |
+
+**How it goes.** The player steps onto the platform: the eyes open at once, but he waits until no case whispers (45 seconds at most). Then his two lines, and the talk opens by itself. *Agreed.* leads to his last line. Its end sets stage 73 of the main quest, and he fades.
+
+**How it behaves:**
+- **A player who leaves the talk** can look at his eyes from the railing and press E. He then starts at his offer, without the boast, once he has made it.
+- **A player who walks away from his first lines** gets the talk on coming back to the platform.
+- **Leaving the Hall with the book in the middle** is fine: he is there again on the next visit. His first two lines aren't said twice.
+- **After the deal** the platform stays empty.
+- **His face only fades.** The pieces stay enabled, unseen, also on the next visit (looked at in the game). The game's own script works that way.
+
+**The talk box must not stand at exactly 0 degrees.** With no rotation at all, the game doesn't see it: no name, no E. Turned 180 degrees, the same box works. It also has to stand in front of the invisible wall at the railing (y 4054), so it is at y 4036, 380 x 16 x 300.
+
+**For the voices:** he speaks with the game's own voice type `MaleUniqueHermaeusMora`. The lines are new, so they need recordings; until then there are stand-ins on the PC only.
+
+**For F6:** `MPM_MQ_Mora` keeps running after stage 73. Objective 73 has no marker: the way out is the book in the player's pack.
+
+**Tests:** five in `mod.json`, with (F5) in their names, all from `MPM_F-Hall`: at a run to *Agreed*, refusing first, leaving the talk and opening it again, leaving the Hall in the middle and after the deal, and walking away from his first lines.
+
 ## Light, sky and sound
 
 - **The light set:** `DLC2ApocryphaNewLightingTemplate` (034C19), the one `DLC2Book03Dungeon` uses, where the corridor we copied is. (The sheet first named 019A81.)
@@ -102,6 +134,7 @@ They are 512 units apart. Walking, a whisper has time to end before the next cas
 | The whispers start | five boxes across the walkway, y 504, 1016, 1528, 2040 and 2552, each 400 x 256 x 256 | F4 |
 | Mora's scene starts | where the hall meets the platform, y 3072 | F5 |
 | Mora's eyes | about (0, 4330, 250), past the edge | F5 |
+| The box to talk to | at the railing, (0, 4036, 200) | F5 |
 
 ## Names and place
 

@@ -1,0 +1,8 @@
+FormKey: 00028C:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraTopicRefuse
+Name:
+  TargetLanguage: English
+  Value: And if I refuse?
+Branch: 000286:Moth Priest - Main Quest.esp
+Quest: 000285:Moth Priest - Main Quest.esp
+SubtypeName: CUST

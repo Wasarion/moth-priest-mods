@@ -1,0 +1,30 @@
+FormKey: 000297:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: A reader. Do come in. Mind the cases. Some of them are still talking.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: My collection of things said in the dark. The little priests believe the moths are theirs. Every moth is mine, eventually.
+  ScriptNotes: ''
+  Edits: ''
+AudioOutputOverride: 0B5183:Skyrim.esm

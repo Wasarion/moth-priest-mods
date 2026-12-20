@@ -1,0 +1,7 @@
+FormKey: 000286:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraBranch
+Quest: 000285:Moth Priest - Main Quest.esp
+Category: Player
+Flags:
+- Blocking
+StartingTopic: 000287:Moth Priest - Main Quest.esp

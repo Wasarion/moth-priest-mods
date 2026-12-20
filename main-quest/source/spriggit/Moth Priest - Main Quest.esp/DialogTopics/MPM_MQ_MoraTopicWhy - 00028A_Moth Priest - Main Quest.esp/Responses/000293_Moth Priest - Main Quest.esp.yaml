@@ -1,0 +1,50 @@
+FormKey: 000293:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__06000293
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__06000293
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__06000293
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 00028B:Moth Priest - Main Quest.esp
+- 00028C:Moth Priest - Main Quest.esp
+- 00028D:Moth Priest - Main Quest.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Bring it to me, and I will do for the girl what the Cult did for her teacher.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Her name struck from every writ and every memory of the Cult. No one hunts what no one remembers.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0001F7:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+AudioOutputOverride: 0B5183:Skyrim.esm

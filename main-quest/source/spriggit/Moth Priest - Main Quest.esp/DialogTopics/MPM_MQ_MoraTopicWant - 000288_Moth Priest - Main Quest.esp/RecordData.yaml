@@ -1,0 +1,8 @@
+FormKey: 000288:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraTopicWant
+Name:
+  TargetLanguage: English
+  Value: What do you want from me?
+Branch: 000286:Moth Priest - Main Quest.esp
+Quest: 000285:Moth Priest - Main Quest.esp
+SubtypeName: CUST
