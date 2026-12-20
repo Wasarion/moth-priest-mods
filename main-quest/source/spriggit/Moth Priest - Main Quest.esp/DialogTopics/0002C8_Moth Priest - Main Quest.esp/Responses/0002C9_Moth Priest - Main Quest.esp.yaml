@@ -1,0 +1,18 @@
+FormKey: 0002C9:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - ForceSubtitle
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: She sent us a speaking-thing,
+  ScriptNotes: ''
+  Edits: ''

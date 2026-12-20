@@ -1,0 +1,75 @@
+FormKey: 00029D:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_DockSongSheet
+ObjectBounds:
+  First: -8, -5, 0
+  Second: 8, 5, 0
+Name:
+  TargetLanguage: English
+  Value: The Blind One Who Walked
+Model:
+  File: Clutter\Books\Note01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <p align="center">THE BLIND ONE WHO WALKED
+
+    a hauling song of the Windhelm docks</p>
+
+
+    Off the boat from the south, ho,
+
+    a girl who could not see, ho,
+
+    a bundle wrapped in reeds, ho,
+
+    held tighter than an egg.
+
+
+    Haul, and haul, and haul it in,
+
+    the blind one never came back.
+
+
+    She did not ask the way, ho,
+
+    the moths flew on before, ho,
+
+    south to where the water falls,
+
+    south to the stone-folk's door.
+
+
+    Haul, and haul, and haul it in,
+
+    the blind one never came back.
+
+
+    She sent us a speaking-thing, ho,
+
+    by a trader up the road, ho,
+
+    "Keep it till a reader comes,"
+
+    and we kept it. Then we sold it.
+
+
+    <font face='$HandwrittenFont'>(Scrawled beside this verse: "We were hungry.")</font>
+
+
+    Haul, and haul, and haul it in,
+
+    the blind one never came back.
+
+    Haul, and haul, and haul it in,
+
+    a reader never came.
+PickUpSound: 0C7A54:Skyrim.esm
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+InventoryArt: 097788:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''

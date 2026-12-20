@@ -1,0 +1,99 @@
+FormKey: 0002CE:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_DockSong
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_DockSongScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Answer1
+      Object: 0002CE:Moth Priest - Main Quest.esp
+      Alias: 6
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Answer2
+      Object: 0002CE:Moth Priest - Main Quest.esp
+      Alias: 7
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Leader
+      Object: 0002CE:Moth Priest - Main Quest.esp
+      Alias: 5
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_DockSongScene1
+      Object: 0002D0:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_DockSongScene2
+      Object: 0002CF:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_DockSongScene3
+      Object: 0002D1:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_TalkCheck
+      Object: 000011:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Neetrenaza
+      Object: 0002CE:Moth Priest - Main Quest.esp
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ScoutsManyMarshes
+      Object: 0002CE:Moth Priest - Main Quest.esp
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Shahvee
+      Object: 0002CE:Moth Priest - Main Quest.esp
+      Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StandsInShallows
+      Object: 0002CE:Moth Priest - Main Quest.esp
+      Alias: 3
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Priority: 60
+NextAliasID: 8
+Aliases:
+- ID: 1
+  Name: ScoutsManyMarshes
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 01412E:Skyrim.esm
+  VoiceTypes: Null
+- ID: 2
+  Name: Neetrenaza
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 01412F:Skyrim.esm
+  VoiceTypes: Null
+- ID: 3
+  Name: StandsInShallows
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 014130:Skyrim.esm
+  VoiceTypes: Null
+- ID: 4
+  Name: Shahvee
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 01411A:Skyrim.esm
+  VoiceTypes: Null
+- ID: 5
+  Name: Leader
+  Flags:
+  - Optional
+  VoiceTypes: Null
+- ID: 6
+  Name: Answer1
+  Flags:
+  - Optional
+  VoiceTypes: Null
+- ID: 7
+  Name: Answer2
+  Flags:
+  - Optional
+  VoiceTypes: Null
