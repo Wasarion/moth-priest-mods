@@ -9,8 +9,11 @@
 The dev kit (mpm-devkit) lives outside this repo. Where it is on your PC goes in
 .claude/settings.local.json, which isn't committed:
     {"env": {"MPM_KIT": "<the folder with mpm.py>"}}
-Without it, this only says how to set it. Python's standard library only.
+A worktree (a second copy of the repo, as Claude's sessions make) has no settings.local.json of its own:
+then the one in the main copy is read. Without any, this only says how to set it.
+Python's standard library only.
 """
+import json
 import os
 import subprocess
 import sys
@@ -18,10 +21,45 @@ import sys
 READY_SECONDS = 90
 
 
-def kit_dir(env=None):
+HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))     # the repo's folder
+
+
+def main_copy(repo):
+    """The main copy of the repo when `repo` is a worktree, else None. A worktree's .git is a file:
+    "gitdir: <main copy>/.git/worktrees/<name>"."""
+    try:
+        with open(os.path.join(repo, ".git"), encoding="utf-8") as f:
+            line = f.read().strip()
+    except OSError:
+        return None     # no .git file: a folder (the main copy itself) or no repo at all
+    if not line.startswith("gitdir:"):
+        return None
+    gitdir = os.path.normpath(os.path.join(repo, line[len("gitdir:"):].strip()))
+    parts = gitdir.replace("\\", "/").split("/")
+    if len(parts) < 3 or parts[-2] != "worktrees" or parts[-3] != ".git":
+        return None
+    return os.path.dirname(os.path.dirname(os.path.dirname(gitdir)))
+
+
+def settings_kit(repo):
+    """MPM_KIT from the repo's .claude/settings.local.json, or from the main copy's for a worktree."""
+    for folder in (repo, main_copy(repo)):
+        if not folder:
+            continue
+        try:
+            with open(os.path.join(folder, ".claude", "settings.local.json"), encoding="utf-8") as f:
+                found = (json.load(f).get("env") or {}).get("MPM_KIT", "")
+        except (OSError, ValueError, AttributeError):
+            continue
+        if found:
+            return found
+    return ""
+
+
+def kit_dir(env=None, repo=HERE):
     """The kit's folder (with mpm.py), or None."""
     env = os.environ if env is None else env
-    folder = env.get("MPM_KIT", "")
+    folder = env.get("MPM_KIT", "") or settings_kit(repo)
     return folder if folder and os.path.isfile(os.path.join(folder, "mpm.py")) else None
 
 
@@ -53,8 +91,8 @@ def open_corner(kit, popen=subprocess.Popen):
           stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, close_fds=True)
 
 
-def main(env=None, run=subprocess.run, popen=subprocess.Popen) -> str:
-    kit = kit_dir(env)
+def main(env=None, run=subprocess.run, popen=subprocess.Popen, repo=HERE) -> str:
+    kit = kit_dir(env, repo)
     if kit is None:
         return ("Moth Priest session start: the dev kit wasn't found. Put its folder in "
                 ".claude/settings.local.json as {\"env\": {\"MPM_KIT\": \"<the folder with mpm.py>\"}}, "
