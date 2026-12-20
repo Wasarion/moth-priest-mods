@@ -1,0 +1,21 @@
+FormKey: 00029B:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - ForceSubtitle
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Swamp-folk sing in the cold city. The moths heard them.
+  ScriptNotes: ''
+  Edits: ''
+Speaker: 000D63:Moth Priest - Main Quest.esp
+AudioOutputOverride: 0B5183:Skyrim.esm

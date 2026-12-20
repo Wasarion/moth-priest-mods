@@ -1,0 +1,43 @@
+FormKey: 000299:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_Waking
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_WakingScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_CritterMothDuskwing
+      Object: 000802:Moth Priest - Duskwing Moth.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_PinnedHallLocation
+      Object: 0001FB:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_TalkCheck
+      Object: 000011:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WakingScene
+      Object: 00029A:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ScoutsManyMarshes
+      Object: 000299:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WhisperMarker
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 4
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Flags:
+- RunOnce
+NextAliasID: 1
+Aliases:
+- Name: ScoutsManyMarshes
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 01412E:Skyrim.esm
+  VoiceTypes: Null
