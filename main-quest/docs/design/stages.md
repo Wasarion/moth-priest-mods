@@ -1,6 +1,6 @@
 # Main quest: stages
 
-The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 19 Dec 2026 (Parts A, B, C and E, and Part F up to F4). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 72 aren't built: the story's table has them, and each part adds its rows here when it is built.
+The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 20 Dec 2026 (Parts A, B, C and E, and Part F up to F5). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 73 aren't built: the story's table has them, and each part adds its rows here when it is built.
 
 Stage numbers leave gaps, so new stages can go in between later, as vanilla quests do. A **quiet** stage has no journal entry: it only marks that something has happened.
 
@@ -36,6 +36,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 65 | Jodanya tells the player what she won't send by moth: a black book in the Arcanaeum | the end of her last line | yes | 65 *Ask Urag gro-Shub about the black book* (Urag) | E6 |
 | 70 | Urag gives the player the black book, *Index of Lost Things* | the end of his answer | yes | 70 *Read Index of Lost Things* (no marker: it is in the pack) | F1 |
 | 72 | The player is in the Hall of Pinned Moths, in Apocrypha | the book's quest `MPM_MQ_Index`, as the player arrives | yes | 72 *Find the keeper of the index* (no marker: the Hall has one way to go) | F3 |
+| 73 (quiet) | The talk with Hermaeus Mora is over: the player has agreed | the end of his last line (`MPM_MQ_Mora`) | | 73 *Read your way out of Apocrypha* (no marker: the book is in the pack) | F5 |
 | 200 | The quest is complete. Nothing sets it yet | | | | |
 
 **20, 22, 25 and 27** can come in any order, and do nothing once the player has reached Morthal (30).

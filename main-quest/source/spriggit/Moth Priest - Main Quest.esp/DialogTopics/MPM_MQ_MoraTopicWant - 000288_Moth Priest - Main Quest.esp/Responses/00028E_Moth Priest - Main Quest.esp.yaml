@@ -1,0 +1,49 @@
+FormKey: 00028E:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 000289:Moth Priest - Main Quest.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: One entry in my index is incomplete. That offends me. The Scroll of the Last Dusk.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I had a merchant once. He took the Scroll from the tower and ran south and east, into the swamp.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: The swamp kept him. What the swamp keeps, those who come from the swamp remember. Ask them.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0001F7:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+AudioOutputOverride: 0B5183:Skyrim.esm

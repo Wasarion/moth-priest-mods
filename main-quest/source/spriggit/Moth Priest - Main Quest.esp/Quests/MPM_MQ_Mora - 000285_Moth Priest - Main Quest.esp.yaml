@@ -1,0 +1,56 @@
+FormKey: 000285:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_Mora
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_MoraScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_MoraRef
+      Object: 0001F8:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_MoraScene
+      Object: 000296:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_MoraTalkRef
+      Object: 000283:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_MoraTriggerRef
+      Object: 000280:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_PinnedHallLocation
+      Object: 0001FB:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WhisperScene1
+      Object: 0001E0:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WhisperScene2
+      Object: 0001E3:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WhisperScene3
+      Object: 0001E6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WhisperScene4
+      Object: 0001E9:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WhisperScene5
+      Object: 0001EC:Moth Priest - Main Quest.esp
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Flags:
+- RunOnce
+Priority: 60
+Stages:
+- Index: 10
+- Index: 20
+NextAliasID: 1
+Aliases:
+- Name: HermaeusMora
+  Flags:
+  - AllowDisabled
+  ForcedReference: 0001F8:Moth Priest - Main Quest.esp
+  VoiceTypes: 01FF3A:Dragonborn.esm

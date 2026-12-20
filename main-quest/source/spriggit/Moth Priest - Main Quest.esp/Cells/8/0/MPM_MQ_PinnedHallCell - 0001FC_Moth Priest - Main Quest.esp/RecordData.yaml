@@ -1609,6 +1609,41 @@ Persistent:
   Base: 000034:Skyrim.esm
   Placement: {}
 - MutagenObjectType: PlacedObject
+  FormKey: 0001F8:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 0001F7:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 0, 4120, 170
+    Rotation: 0, 0, 3.1415927
+- MutagenObjectType: PlacedObject
+  FormKey: 0001F9:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraFace06Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 037AE1:Dragonborn.esm
+  Scale: 0.86
+  Placement:
+    Position: 148.7154, 4663.969, 446.4942
+    Rotation: 1.5039501, 6.025983, 1.3797858
+- MutagenObjectType: PlacedObject
+  FormKey: 0001FA:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraFace01Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 037ADA:Dragonborn.esm
+  Scale: 1.08
+  Placement:
+    Position: 43.671, 4679.1025, 262.5566
+    Rotation: 1.4295189, 6.1306853, 3.3377275
+- MutagenObjectType: PlacedObject
   FormKey: 000211:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
   EditorID: MPM_MQ_WhisperCase2Ref
@@ -1658,6 +1693,130 @@ Persistent:
   Placement:
     Position: 150, 568, 93
     Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00027B:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraFace03Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 037AE0:Dragonborn.esm
+  Scale: 1.55
+  Placement:
+    Position: 565.8699, 4528.3467, 443.4541
+    Rotation: 1.0181029, 0.78897613, 4.148548
+- MutagenObjectType: PlacedObject
+  FormKey: 00027C:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraFace07Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 037AE1:Dragonborn.esm
+  Scale: 0.86
+  Placement:
+    Position: -366.8569, 4694.248, -1.4435
+    Rotation: 1.4295398, 0.13754417, 1.386233
+- MutagenObjectType: PlacedObject
+  FormKey: 00027D:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraFace05Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 037AE1:Dragonborn.esm
+  Scale: 0.86
+  Placement:
+    Position: 523.2246, 4236.028, 10.5567
+    Rotation: 1.2396166, 5.094541, 0.4874216
+- MutagenObjectType: PlacedObject
+  FormKey: 00027E:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraFace04Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 037AE0:Dragonborn.esm
+  Scale: 1.46
+  Placement:
+    Position: -563.956, 4676.281, 334.5566
+    Rotation: 0.7690985, 5.4103336, 2.2132344
+- MutagenObjectType: PlacedObject
+  FormKey: 00027F:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraFace02Ref
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 037ADA:Dragonborn.esm
+  Scale: 0.89
+  Placement:
+    Position: -274.0554, 4509.835, 718.5566
+    Rotation: 2.453275, 0.23895302, 2.7974956
+- MutagenObjectType: PlacedObject
+  FormKey: 000280:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_MoraTriggerRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: dlc2mq05hermaeusmorafxscript
+      Properties:
+      - MutagenObjectType: ScriptObjectListProperty
+        Name: myHMface
+        Objects:
+        - Name: ''
+          Object: 0001FA:Moth Priest - Main Quest.esp
+        - Name: ''
+          Object: 00027F:Moth Priest - Main Quest.esp
+        - Name: ''
+          Object: 00027B:Moth Priest - Main Quest.esp
+        - Name: ''
+          Object: 00027E:Moth Priest - Main Quest.esp
+        - Name: ''
+          Object: 00027D:Moth Priest - Main Quest.esp
+        - Name: ''
+          Object: 0001F9:Moth Priest - Main Quest.esp
+        - Name: ''
+          Object: 00027C:Moth Priest - Main Quest.esp
+    - Name: MPM_MQ_MoraTriggerScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Mora
+        Object: 000285:Moth Priest - Main Quest.esp
+  Base: 000F55:Skyrim.esm
+  Primitive:
+    Bounds: 300, 128, 128
+    Color: '#00CC4C33'
+    Unknown: 0.15
+    Type: Box
+  Placement:
+    Position: 0, 3072, 128
+- MutagenObjectType: PlacedObject
+  FormKey: 000283:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_MoraTalkRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: DA04HMActivatorShuntScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: RealActivator
+        Object: 0001F8:Moth Priest - Main Quest.esp
+  Base: 01CBE3:Dragonborn.esm
+  Primitive:
+    Bounds: 380, 16, 300
+    Color: '#00CC4C33'
+    Unknown: 0.15
+    Type: Box
+  CollisionLayer: 15
+  Placement:
+    Position: 0, 4036, 200
+    Rotation: 0, 0, 3.1415927
 Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 0001EF:Moth Priest - Main Quest.esp
@@ -2566,5 +2725,53 @@ Temporary:
   Placement:
     Position: 215, 2920, 240
     Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000281:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 2048
+  EditorID: MPM_MQ_MoraEyeLight2Ref
+  SkyrimMajorRecordFlags:
+  - InitiallyDisabled
+  Base: 0327AF:Dragonborn.esm
+  Radius: 376
+  LightData:
+    FadeOffset: 1.5
+    ShadowDepthBias: 1
+  EnableParent:
+    Reference: 0001F8:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: -380, 4430, 420
+- MutagenObjectType: PlacedObject
+  FormKey: 000282:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 2048
+  EditorID: MPM_MQ_MoraEyeLight3Ref
+  SkyrimMajorRecordFlags:
+  - InitiallyDisabled
+  Base: 0327AF:Dragonborn.esm
+  Radius: 376
+  LightData:
+    FadeOffset: 1.5
+    ShadowDepthBias: 1
+  EnableParent:
+    Reference: 0001F8:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 380, 4430, 420
+- MutagenObjectType: PlacedObject
+  FormKey: 000284:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 2048
+  EditorID: MPM_MQ_MoraEyeLight1Ref
+  SkyrimMajorRecordFlags:
+  - InitiallyDisabled
+  Base: 0327AF:Dragonborn.esm
+  Radius: 376
+  LightData:
+    FadeOffset: 1.5
+    ShadowDepthBias: 1
+  EnableParent:
+    Reference: 0001F8:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 0, 4430, 300
 MajorFlags:
 - 0x40000

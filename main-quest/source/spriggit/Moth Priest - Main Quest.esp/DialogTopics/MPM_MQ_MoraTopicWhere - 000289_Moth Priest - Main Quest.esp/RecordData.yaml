@@ -1,0 +1,8 @@
+FormKey: 000289:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraTopicWhere
+Name:
+  TargetLanguage: English
+  Value: Where is the Scroll now?
+Branch: 000286:Moth Priest - Main Quest.esp
+Quest: 000285:Moth Priest - Main Quest.esp
+SubtypeName: CUST

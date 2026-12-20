@@ -1,0 +1,8 @@
+FormKey: 00028D:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraTopicAgreed
+Name:
+  TargetLanguage: English
+  Value: Agreed.
+Branch: 000286:Moth Priest - Main Quest.esp
+Quest: 000285:Moth Priest - Main Quest.esp
+SubtypeName: CUST

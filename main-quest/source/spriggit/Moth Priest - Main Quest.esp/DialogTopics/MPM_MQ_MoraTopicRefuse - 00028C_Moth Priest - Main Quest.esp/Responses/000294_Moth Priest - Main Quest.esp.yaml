@@ -1,0 +1,47 @@
+FormKey: 000294:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__06000294
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__06000294
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__06000294
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - Goodbye
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Then you will look for it anyway. Everyone does.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Go. Read your way out.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0001F7:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+AudioOutputOverride: 0B5183:Skyrim.esm

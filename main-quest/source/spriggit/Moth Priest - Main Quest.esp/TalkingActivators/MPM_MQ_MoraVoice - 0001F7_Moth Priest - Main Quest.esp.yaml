@@ -1,0 +1,14 @@
+FormKey: 0001F7:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraVoice
+ObjectBounds:
+  First: -8, -47, 0
+  Second: 8, 47, 16
+Name:
+  TargetLanguage: English
+  Value: Hermaeus Mora
+Model:
+  File: Markers\Misc\InvisibleCollision01.nif
+  Data: 0x020000000000000000000000
+PNAM: 0
+FNAM: 0
+Voice: 035817:Skyrim.esm
