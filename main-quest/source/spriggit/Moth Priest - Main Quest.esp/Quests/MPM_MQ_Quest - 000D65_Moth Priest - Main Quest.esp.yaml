@@ -822,13 +822,6 @@ Stages:
   - Flags:
     - CompleteQuest
 Objectives:
-- Index: 85
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Find the Dwemer door where the water falls, south of Windhelm
-  Targets:
-  - AliasID: 28
 - Index: 10
   Flags: []
   DisplayText:
@@ -972,6 +965,13 @@ Objectives:
     Value: Get the Dwemer lexicon from Calixto's House of Curiosities
   Targets:
   - AliasID: 27
+- Index: 85
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the Dwemer door where the water falls, south of Windhelm
+  Targets:
+  - AliasID: 28
 NextAliasID: 29
 Aliases:
 - Name: Luna
