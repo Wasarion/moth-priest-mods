@@ -53,7 +53,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0002E1:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1073744896
-  VersionControl: 13717
   EditorID: MPM_MQ_LexiconDisplayRef
   SkyrimMajorRecordFlags:
   - 0x400
@@ -67,7 +66,6 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 0002E2:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1073744896
-  VersionControl: 13717
   EditorID: MPM_MQ_LexiconCardRef
   SkyrimMajorRecordFlags:
   - 0x400

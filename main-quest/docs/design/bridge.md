@@ -41,6 +41,17 @@ The middle of the road is x 135020, at height −12565. Two guards walk on the g
 
 All are created by the quest at markers and switched on, never placed by hand.
 
+**Made in G4 (21 Dec):**
+
+| Record | ID | What it is |
+|---|---|---|
+| `MPM_MQ_Severan` "Brother Severan" | 0x2F2 | a copy of Ulpius: Imperial, `MaleCondescending`, hair `HairMaleElder2` in `HairColor13BrightGrey`, beard `HumanBeard13`, complexion `SkinHeadMaleImperialComplexion_Age50`, lighter skin (`HumanSkinBaseWhite02`); Ulpius's outfit and mace; Unique, Protected. Face files 0x2F2 |
+| `MPM_MQ_CultMan` "Lay Brother" | 0x2F3 | a copy of Ulpius without Unique and Protected. Template `MPM_MQ_CultManList` for Traits, Stats, Spell List, Attack Data and Keywords; his own inventory (mace), outfit (grey robes), faction and AI data. One record for all three men |
+| `MPM_MQ_CultManList` | 0x2F4 | a copy of the game's `LCharBanditMeleeAny`, with the game's `LCharBanditMeleeCommonerM` (Imperial), `LCharBanditMeleeEvenTonedM` (Redguard) and `LCharBanditMeleeNordM` (Nord), all at level 1, "from all levels <= the player's". So the men differ and grow with the player |
+| `MPM_MQ_EldersReply` "The Elders' Reply" | 0x2F1 | a copy of the writ with the story's text, its stage-55 script taken off |
+
+Placed by the console in the test, all five stood calm in daylight on the bridge.
+
 ## The quest (G5)
 
 `MPM_MQ_Bridge`, started by stage 85, **priority above 60** so that its packages win over those in `MPM_MQ_Quest`. From Part C Ulpius still has `MPM_MQ_UlpiusLeave`, which holds from stage 54 on and would walk him to Dragon Bridge. New scripts only; Part C's are in the players' saves.

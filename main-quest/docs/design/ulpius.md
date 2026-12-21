@@ -28,7 +28,7 @@ Only one reference is new in Morthal's cell: the marker.
 | Flags | Unique, Protected | he yields in C7; Protected (kept from the copy of Aurelian) means only the player can kill him |
 | AI Data | Unaggressive, Brave; Helps Allies | he waits at the door until C6 starts the fight |
 | Faction | `MPM_MQ_CultAmbushFaction`, on the record | as vanilla's hired thugs (WIThug) have theirs |
-| Face | made in the CK from Aurelian's copy: black hair (HairMaleRedguard1), clean-shaven, grey eyes | CK only. **FaceGen not exported yet**: Ctrl+F4 wrote nothing (the C2 trouble), so in the game his face is dark. To do with the other FaceGen fixes |
+| Face | made in the CK from Aurelian's copy: black hair (HairMaleRedguard1), clean-shaven, grey eyes | CK only. FaceGen exported in G4 (21 Dec): `000000D9.nif` and `.dds` |
 
 **`MPM_MQ_CultSword`** (NPC, *Hired Sword*): made as vanilla's hired thug `WIThug` is, through **Template Data** on `LvlBanditBoss`. It inherits Traits, Stats, Inventory, Spells, Script, the default package list, Attack Data and Keywords, so the swords look different and scale with the player. It doesn't inherit Factions or AI Data: those are ours, `MPM_MQ_CultAmbushFaction` on the record and Unaggressive, Brave, Helps Allies, so they are calm until stage 50.
 

@@ -1,0 +1,41 @@
+FormKey: 0002F1:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_EldersReply
+Name:
+  TargetLanguage: English
+  Value: The Elders' Reply
+Model:
+  File: Clutter\Books\Note01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <p align="center">From the Elder Priests
+
+    of the Cult of the Ancestor Moth</p>
+
+
+    To the Moth Priest in Skyrim, and to the brother who carries this.
+
+
+    Your report is received. The matter is not nothing.
+
+
+    A heresy that travels by moth cannot be held in a cell. The standing writ does not apply. The girl is not to be brought to the Tower.
+
+
+    Let the house by the mill be burned, with what is in it. Let it be done quietly, and let it be recorded as a fire.
+
+
+    The name you wrote has been struck out again.
+
+
+    <p align="center">By order of the Elders.</p>
+PickUpSound: 0C7A54:Skyrim.esm
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+InventoryArt: 097788:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''
