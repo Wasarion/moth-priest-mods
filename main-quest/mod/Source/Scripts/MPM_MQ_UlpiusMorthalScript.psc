@@ -2,9 +2,9 @@ Scriptname MPM_MQ_UlpiusMorthalScript extends Quest
 {Brother Ulpius lives in Morthal after the bridge (The Last Dusk, piece G6, after stage 87), on the quest
 MPM_MQ_UlpiusMorthal. MPM_MQ_BridgeScript starts this quest and calls Begin() once Ulpius has given the
 player the Elders' reply; in the other version (Ulpius dead) it never starts.
-- Walking: he walks off toward Morthal. Once he is out of sight (his body no longer loaded), he is moved
-  there: outside Solvig's house by day, into Moorside Inn by night. A player who walks with him all the
-  way sees him arrive.
+- Walking: he walks off toward Morthal. Once he is out of sight (the player indoors, in another world,
+  or far off), he is moved there: outside Solvig's house by day, into Moorside Inn by night. A player
+  who walks with him all the way sees him arrive.
 - Home: he has left the Cult (out of its faction). The quest's packages keep him there:
   MPM_MQ_UlpiusMorthalDay8x12 outside Solvig's house from 8 to 20, MPM_MQ_UlpiusMorthalInn at the inn
   the rest of the time (a copy of the game's own dunFrostmereCrypt_EisaLeaves: Eisa lives at that inn).
@@ -32,6 +32,9 @@ Float Property DayEnd = 20.0 Auto
 Float Property HomeDistance = 2000.0 Auto
 {Nearer than this to either marker, he has arrived by himself.}
 
+Float Property OutOfSightDistance = 4000.0 Auto
+{Outdoors in the same world, farther than this from the player is out of sight (as in MPM_MQ_BridgeScript).}
+
 
 ; MPM_MQ_BridgeScript calls this, right after Start().
 Function Begin()
@@ -46,13 +49,14 @@ State Walking
 			GotoState("Home")
 			Return
 		EndIf
-		If man.Is3DLoaded() && man.GetDistance(DayMarker) > HomeDistance && man.GetDistance(InnMarker) > HomeDistance
+		Bool away = OutOfSight(man)
+		If !away && man.GetDistance(DayMarker) > HomeDistance && man.GetDistance(InnMarker) > HomeDistance
 			RegisterForSingleUpdate(5.0)
 			Return
 		EndIf
 		GotoState("Home")
 		man.RemoveFromFaction(MPM_MQ_CultAmbushFaction)
-		If !man.Is3DLoaded()
+		If away
 			If IsDay()
 				man.MoveTo(DayMarker)
 			Else
@@ -68,6 +72,20 @@ State Home
 	EndEvent
 EndState
 
+
+; Out of sight: the player is somewhere else (inside, or in another world such as Windhelm's city),
+; or far away. Is3DLoaded alone isn't enough: the game keeps him loaded for a while after the player
+; has gone indoors (seen in G6's test).
+Bool Function OutOfSight(Actor man)
+	Actor player = Game.GetPlayer()
+	If !man.Is3DLoaded()
+		Return True
+	EndIf
+	If player.IsInInterior() || man.IsInInterior()
+		Return player.GetParentCell() != man.GetParentCell()
+	EndIf
+	Return player.GetWorldSpace() != man.GetWorldSpace() || player.GetDistance(man) > OutOfSightDistance
+EndFunction
 
 Bool Function IsDay()
 	Float hour = GameHour.GetValue()
