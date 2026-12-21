@@ -1,0 +1,40 @@
+FormKey: 000300:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_UlpiusMorthal
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_UlpiusMorthalScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DayMarker
+      Object: 0000DA:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: GameHour
+      Object: 000038:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: InnMarker
+      Object: 01EB95:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CultAmbushFaction
+      Object: 0000D6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Ulpius
+      Object: 000300:Moth Priest - Main Quest.esp
+      Alias: 0
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Priority: 75
+NextAliasID: 1
+Aliases:
+- Name: Ulpius
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 14
+  PackageData:
+  - 000301:Moth Priest - Main Quest.esp
+  - 000302:Moth Priest - Main Quest.esp
+  VoiceTypes: Null

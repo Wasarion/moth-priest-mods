@@ -1,6 +1,6 @@
 # Main quest: stages
 
-The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 20 Dec 2026 (Parts A, B, C, E, F, G1 to G3). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 85 aren't built: the story's table has them, and each part adds its rows here when it is built.
+The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 21 Dec 2026 (Parts A, B, C, E, F and G). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. Stages after 87 aren't built: the story's table has them, and each part adds its rows here when it is built.
 
 Stage numbers leave gaps, so new stages can go in between later, as vanilla quests do. A **quiet** stage has no journal entry: it only marks that something has happened.
 
@@ -64,6 +64,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 75 to 84 | Between 9 and 19 the Argonian dockworkers sing on Windhelm's docks while the player is there (`MPM_MQ_DockSong`, started by the box over the docks; stage 85 stops it) |
 | 82 to 84 | If Calixto is alive, the lexicon and its card stand on his shelf in the House of Curiosities |
 | 85 to 87 | Once the bridge's court is out of sight, Ulpius (or Severan) and three Lay Brothers wait there (`MPM_MQ_Bridge`). Not while the civil war's siege of Windhelm runs |
+| 87 | If Ulpius gave the letter: he lives in Morthal, in front of Solvig's house from 8 to 20 and at Moorside Inn the rest of the time (`MPM_MQ_UlpiusMorthal`), until Part I |
 
 How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [bridge](bridge.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md), [the black book](index.md), [the Hall](hall.md), [Windhelm](windhelm.md).
 

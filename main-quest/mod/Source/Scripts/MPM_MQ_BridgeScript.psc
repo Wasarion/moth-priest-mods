@@ -9,7 +9,8 @@ Stage 85 of the Main Quest starts this quest and calls Begin(). Then, one step a
 - Meeting: his first line (the scene MPM_MQ_BridgeMeetScene), then the fight.
 - Ulpius: he is essential here (the alias Guard). When his men are down, or he is beaten, the fight
   stops as in MPM_MQ_UlpiusYieldScript; he says his three lines (MPM_MQ_BridgeTurnScene), gives the
-  player the letter, stage 87 is set, and he walks off toward Morthal (MPM_MQ_BridgeToMorthal).
+  player the letter, stage 87 is set, and he walks off toward Morthal (MPM_MQ_BridgeToMorthal; from G6
+  on the quest MPM_MQ_UlpiusMorthal takes him there and keeps him).
   His men, if alive, are taken out of the world once the place is out of sight.
 - Severan fights to the death. A marker points at his body until the player has the letter: then 87.
 The place is only the alias Marker, so the same quest can wait elsewhere later (Part H's waterfall).
@@ -171,6 +172,7 @@ State Turning
 			MPM_MQ_Quest.SetObjectiveCompleted(DecideObjective)
 		EndIf
 		MPM_MQ_Quest.SetStage(BridgeStage)
+		StartMorthal()
 		man.EvaluatePackage()
 		GotoState("Leaving")
 		RegisterForSingleUpdate(10.0)
@@ -278,6 +280,16 @@ Function Yield(Actor man)
 	Utility.Wait(2.0)
 	MPM_MQ_BridgeTurnScene.Start()
 	RegisterForSingleUpdate(2.0)
+EndFunction
+
+; G6: Ulpius goes to live in Morthal (the quest MPM_MQ_UlpiusMorthal, 0x300). Found by its form ID, not
+; by a property, so that saves in which this quest already runs (MPM_G-Bridge, stage 85) get it too.
+; A save already past stage 87 from before G6 doesn't: none was ever released.
+Function StartMorthal()
+	Quest home = Game.GetFormFromFile(0x300, "Moth Priest - Main Quest.esp") as Quest
+	If home && !home.IsRunning() && home.Start()
+		(home as MPM_MQ_UlpiusMorthalScript).Begin()
+	EndIf
 EndFunction
 
 Function Gone(ReferenceAlias who)

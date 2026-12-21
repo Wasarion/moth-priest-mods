@@ -92,7 +92,22 @@ Instead of a trigger box across the court, the script measures the player's dist
 
 After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). One greeting: "Nothing for this house today. Nothing that arrived, anyway."
 
-He stays in `MPM_MQ_CultAmbushFaction`, so that faction must be neutral to Solvig and Luna as well as to the player. C7's tests run again after G5 and G6.
+### What G6 built (21 Dec)
+
+| ID | Record | What it is |
+|---|---|---|
+| 300 | `MPM_MQ_UlpiusMorthal` | The quest, priority 75 (above the bridge's 70), script `MPM_MQ_UlpiusMorthalScript`. One alias, Ulpius: the main quest's alias 14 as an external alias, with the two packages |
+| 301 | `MPM_MQ_UlpiusMorthalDay8x12` | Package: sandbox within 300 of `MPM_MQ_AmbushMarker` (in front of Solvig's house), 8:00 for 12 hours: wander, sit, talk; no eating or sleeping |
+| 302 | `MPM_MQ_UlpiusMorthalInn` | Package: sandbox within 1024 of the inn's middle marker (the game's 01EB95), at all other hours. A copy of the game's `dunFrostmereCrypt_EisaLeaves`: Eisa lives at Moorside Inn the same way |
+| 303, 304 | `MPM_MQ_UlpiusMorthalHellos` | His greeting, in Morthal only (`GetInCurrentLoc MorthalLocation`) |
+
+How it runs: when Ulpius has handed over the letter (state Turning), the bridge script sets 87 and starts the quest (by its form ID, so saves where the bridge quest already ran get it too). State **Walking**: he walks off on the new packages. Once he is out of sight (the player indoors, in another world, or more than 4000 away) he is moved: to the marker by day, into the inn at night. If the player is looking at that place (in the inn, or within 4000 of the house), he is moved to the other one and walks over, so he never appears in front of the player. Then **Home**: he is out of `MPM_MQ_CultAmbushFaction` and his packages do the rest. A player who walks with him all the way sees him arrive by himself. In the version where Ulpius is dead the quest never starts.
+
+**He sleeps sitting up.** Moorside Inn has three beds, all taken: Jonna's, Lurbuk's, and the room the player rents. The game's own Eisa has no bed there either. A bed of his own would mean placing one in a vanilla cell that USSEP changes, so we leave it.
+
+**Still in the bridge quest:** his alias `Guard` there is essential and stays filled, so he stays essential. Part I (he leaves by ship) stops both quests.
+
+C7's tests and G5's run again after G6.
 
 ## The test save
 
