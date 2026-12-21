@@ -1,0 +1,28 @@
+FormKey: 0002F9:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_BridgeMeetScene
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 6
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - DialoguePause
+Actions:
+- Name: ''
+  ActorID: 6
+  Index: 1
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 0002FB:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+Quest: 0002F6:Moth Priest - Main Quest.esp
+LastActionIndex: 1
+VNAM: 0x03000000030000000300000003000000

@@ -1,0 +1,131 @@
+FormKey: 0002F6:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_Bridge
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_BridgeScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CWSiege
+      Object: 0954E1:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Guard
+      Object: 0002F6:Moth Priest - Main Quest.esp
+      Alias: 7
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Man1
+      Object: 0002F6:Moth Priest - Main Quest.esp
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Man2
+      Object: 0002F6:Moth Priest - Main Quest.esp
+      Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Man3
+      Object: 0002F6:Moth Priest - Main Quest.esp
+      Alias: 5
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Marker
+      Object: 0002F6:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_BridgeMeetScene
+      Object: 0002F9:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_BridgeTurnScene
+      Object: 0002FA:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CultAmbushFaction
+      Object: 0000D6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_EldersReply
+      Object: 0002F1:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PlayerFaction
+      Object: 000DB1:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Severan
+      Object: 0002F6:Moth Priest - Main Quest.esp
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SeveranBody
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 29
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Speaker
+      Object: 0002F6:Moth Priest - Main Quest.esp
+      Alias: 6
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Ulpius
+      Object: 0002F6:Moth Priest - Main Quest.esp
+      Alias: 1
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Priority: 70
+NextAliasID: 8
+Aliases:
+- Name: Marker
+  Flags: []
+  ForcedReference: 0002F5:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 1
+  Name: Ulpius
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 14
+  VoiceTypes: Null
+- ID: 2
+  Name: Severan
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0002F2:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 3
+  Name: Man1
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0002F3:Moth Priest - Main Quest.esp
+  PackageData:
+  - 0002F7:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 4
+  Name: Man2
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0002F3:Moth Priest - Main Quest.esp
+  PackageData:
+  - 0002F7:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 5
+  Name: Man3
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0002F3:Moth Priest - Main Quest.esp
+  PackageData:
+  - 0002F7:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 6
+  Name: Speaker
+  Flags:
+  - Optional
+  PackageData:
+  - 0002F7:Moth Priest - Main Quest.esp
+  - 0002F8:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 7
+  Name: Guard
+  Flags:
+  - Optional
+  - Essential
+  VoiceTypes: Null

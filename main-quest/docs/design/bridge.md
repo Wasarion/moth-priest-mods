@@ -71,6 +71,23 @@ Placed by the console in the test, all five stood calm in daylight on the bridge
 
 **If the player never crosses the bridge,** the men stay there. When the player comes to Kagr-Bthar, the same scene happens at the waterfall instead (Wasarion, 20 Dec; built in Part H). So the scene, the packages and the trigger must not know the bridge by name: the place is a set of marker aliases.
 
+### What G5 built (21 Dec)
+
+| ID | Record | What it is |
+|---|---|---|
+| 2F5 | `MPM_MQ_BridgeMarker` | An XMarkerHeading in the court on the bridge (135020, 29400, -12565), in Tamriel's persistent cell. The only place the quest knows |
+| 2F6 | `MPM_MQ_Bridge` | The quest, priority 70, script `MPM_MQ_BridgeScript`. Aliases: Marker (forced 2F5); Ulpius (the main quest's alias 14, as an external alias); Severan and Man1 to Man3 (created at the marker, initially disabled); Speaker (Ulpius or Severan); Guard (Ulpius only, essential) |
+| 2F7 | `MPM_MQ_BridgeWait` | Package: sandbox within 250 of the marker until 87 (a copy of the game's AmbushWait) |
+| 2F8 | `MPM_MQ_BridgeToMorthal` | Package: Ulpius walks to Morthal's map marker after 87 (a copy of `MPM_MQ_UlpiusLeave`) |
+| 2F9, 2FB to 2FD | `MPM_MQ_BridgeMeetScene` | The first line: Ulpius's or Severan's, one topic with two answers by speaker |
+| 2FA, 2FE, 2FF | `MPM_MQ_BridgeTurnScene` | Ulpius's three lines after he yields |
+
+The main quest has a new alias 29 `SeveranBody` (objective 85 points at it too), stage 87 with its two journal texts, and stage 85 starts the bridge quest.
+
+How it runs, in states of the script: **Setup** (waits while the civil war's siege `CWSiege` runs; picks the speaker; puts the letter in Severan's pack), **Arriving** (waits until the court is out of sight, then moves the four to the marker and switches them on), **Waiting** (calm; a fight started by the player, or the player within 700 of the marker on the same level, close enough to hear the priest, goes on), **Meeting** (the first line), **Fighting**, then for Ulpius **Turning** (the fight stops, his three lines, the letter, 87; objective 53 is completed if it still shows) and **Leaving** (his men, if alive, are switched off once the court is out of sight); for Severan **Letter** (87 when the player has the letter).
+
+Instead of a trigger box across the court, the script measures the player's distance from the marker: the same in any place Part H puts the marker. Stand-in voices on the PC only.
+
 ## Ulpius in Morthal (G6)
 
 After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). One greeting: "Nothing for this house today. Nothing that arrived, anyway."
