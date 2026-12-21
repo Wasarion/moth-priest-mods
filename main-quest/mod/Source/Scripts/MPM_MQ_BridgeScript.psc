@@ -53,7 +53,7 @@ Int Property BridgeStage = 87 Auto
 Int Property DecideObjective = 53 Auto
 {Decide what to do with Brother Ulpius: done here, for a player who never decided.}
 
-Float Property MeetDistance = 1500.0 Auto
+Float Property MeetDistance = 700.0 Auto
 {The player this near the marker (and on its level) starts the meeting.}
 
 Float Property LevelDistance = 500.0 Auto
