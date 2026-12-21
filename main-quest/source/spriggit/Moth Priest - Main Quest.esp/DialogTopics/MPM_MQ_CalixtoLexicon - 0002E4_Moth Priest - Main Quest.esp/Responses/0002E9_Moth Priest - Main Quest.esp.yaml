@@ -1,0 +1,39 @@
+FormKey: 0002E9:Moth Priest - Main Quest.esp
+VersionControl: 13717
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0002E5:Moth Priest - Main Quest.esp
+- 0002E6:Moth Priest - Main Quest.esp
+- 0002E7:Moth Priest - Main Quest.esp
+- 0002E8:Moth Priest - Main Quest.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Ah, the Dwarven piece. No one knows what it does. That's what makes it priceless. Well. It has a price.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 01414A:Skyrim.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 82
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 85

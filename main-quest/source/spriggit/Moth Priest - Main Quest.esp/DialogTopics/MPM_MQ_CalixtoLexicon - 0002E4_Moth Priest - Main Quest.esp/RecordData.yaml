@@ -1,0 +1,9 @@
+FormKey: 0002E4:Moth Priest - Main Quest.esp
+VersionControl: 13717
+EditorID: MPM_MQ_CalixtoLexicon
+Name:
+  TargetLanguage: English
+  Value: I'm looking for a Dwemer lexicon.
+Branch: 0002E3:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

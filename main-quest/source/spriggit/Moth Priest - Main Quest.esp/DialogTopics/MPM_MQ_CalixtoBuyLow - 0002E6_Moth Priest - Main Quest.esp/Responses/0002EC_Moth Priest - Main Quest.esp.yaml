@@ -1,0 +1,47 @@
+FormKey: 0002EC:Moth Priest - Main Quest.esp
+VersionControl: 13717
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060002EC
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060002EC
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060002EC
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: A pleasure. Do tell me if it ever says anything.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThanOrEqualTo
+  Data:
+    MutagenObjectType: GetItemCountConditionData
+    RunOnType: Reference
+    Reference: 000014:Skyrim.esm
+    ItemOrList: 00000F:Skyrim.esm
+  ComparisonValue: 200
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 01414A:Skyrim.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 83
+  ComparisonValue: 1

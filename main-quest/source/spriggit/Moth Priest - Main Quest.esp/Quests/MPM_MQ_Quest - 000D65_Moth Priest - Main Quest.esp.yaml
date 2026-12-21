@@ -45,6 +45,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 22
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Lexicon
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 27
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_Luna
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
@@ -104,6 +108,10 @@ VirtualMachineAdapter:
       Name: Alias_Urag
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 23
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Waterfall
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 28
     - MutagenObjectType: ScriptObjectProperty
       Name: Alias_WhisperMarker
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -275,6 +283,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_60
+  - Stage: 85
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_62
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -573,6 +585,34 @@ VirtualMachineAdapter:
         Name: UlpiusGuard
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 19
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 27
+    Scripts:
+    - Name: MPM_MQ_LexiconAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Calixto
+        Object: 01414A:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: DialogueFavorGeneric
+        Object: 05A6DC:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Gold001
+        Object: 00000F:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_DockSong
+        Object: 0002CE:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Lexicon
+        Object: 0002DF:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LexiconCardRef
+        Object: 0002E2:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LexiconDisplayRef
+        Object: 0002E1:Moth Priest - Main Quest.esp
 Name:
   TargetLanguage: English
   Value: The Last Dusk
@@ -770,11 +810,25 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: Scouts-Many-Marshes told me the song is about Kota-Wasseek, a blind Argonian led north by moths long ago. Later she sent back a Dwarven "speaking-thing", to be kept until a reader came. The song says she went south, to where the water falls.
+- Index: 83
+- Index: 85
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "I have the speaking-thing: a Dwemer lexicon. The song says Kota-Wasseek went south from Windhelm, to the stone-folk's door where the water falls."
 - Index: 200
   LogEntries:
   - Flags:
     - CompleteQuest
 Objectives:
+- Index: 85
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the Dwemer door where the water falls, south of Windhelm
+  Targets:
+  - AliasID: 28
 - Index: 10
   Flags: []
   DisplayText:
@@ -916,7 +970,9 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Get the Dwemer lexicon from Calixto's House of Curiosities
-NextAliasID: 27
+  Targets:
+  - AliasID: 27
+NextAliasID: 29
 Aliases:
 - Name: Luna
   Flags:
@@ -1104,4 +1160,15 @@ Aliases:
   Flags:
   - Optional
   - Protected
+  VoiceTypes: Null
+- ID: 27
+  Name: Lexicon
+  Flags:
+  - Optional
+  - QuestObject
+  VoiceTypes: Null
+- ID: 28
+  Name: Waterfall
+  Flags:
+  - Optional
   VoiceTypes: Null
