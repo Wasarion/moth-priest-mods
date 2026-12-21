@@ -1,0 +1,82 @@
+FormKey: 016787:Skyrim.esm
+IsCompressed: True
+MajorRecordFlagsRaw: 262144
+EditorID: WindhelmCalixtosHouseofCuriosities
+SkyrimMajorRecordFlags:
+- Compressed
+Name:
+  TargetLanguage: English
+  Value: Calixto's House of Curiosities
+Flags:
+- IsInteriorCell
+Lighting:
+  AmbientColor: '#00DF9857'
+  DirectionalColor: '#007AC6DE'
+  FogNearColor: '#00B38A6F'
+  FogNear: 340
+  FogFar: 5000
+  DirectionalRotationZ: 90
+  DirectionalFade: 1
+  FogPower: 1
+  AmbientColors:
+    DirectionalXPlus: '#00F5985B'
+    DirectionalXMinus: '#00C89852'
+    DirectionalYPlus: '#00DF9F57'
+    DirectionalYMinus: '#00DF9057'
+    DirectionalZPlus: '#006A4827'
+    DirectionalZMinus: '#008496B3'
+    Specular: '#0087795A'
+    Scale: 1
+  FogFarColor: '#0087795A'
+  FogMax: 1
+  Inherits:
+  - AmbientColor
+  - DirectionalColor
+  - FogColor
+  - FogNear
+  - FogFar
+  - DirectionalRotation
+  - DirectionalFade
+  - ClipDistance
+  - FogPower
+  - FogMax
+  - LightFadeDistances
+LightingTemplate: 0C0C75:Skyrim.esm
+WaterHeight: -2.1474836E+09
+Location: 0209E9:Skyrim.esm
+Owner: 01414A:Skyrim.esm
+LockList: 01414A:Skyrim.esm
+AcousticSpace: 0C5B6B:Skyrim.esm
+Music: 02C3CA:Skyrim.esm
+ImageSpace: 0A2687:Skyrim.esm
+Persistent:
+- MutagenObjectType: PlacedObject
+  FormKey: 0002E1:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1073744896
+  VersionControl: 13717
+  EditorID: MPM_MQ_LexiconDisplayRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  - 0x40000000
+  Base: 0002DF:Moth Priest - Main Quest.esp
+  Owner: 01414A:Skyrim.esm
+  Placement:
+    Position: 1612, -1478, 66
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 0002E2:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1073744896
+  VersionControl: 13717
+  EditorID: MPM_MQ_LexiconCardRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  - 0x40000000
+  Base: 0002E0:Moth Priest - Main Quest.esp
+  Owner: 01414A:Skyrim.esm
+  Placement:
+    Position: 1597, -1480, 63
+    Rotation: 0, 0, 1.5707964
+MajorFlags:
+- 0x40000

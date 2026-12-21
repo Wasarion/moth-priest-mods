@@ -9,6 +9,8 @@ Actor akSpeaker = akSpeakerRef as Actor
 If !GetOwningQuest().GetStageDone(82)
   GetOwningQuest().SetStage(82)
 EndIf
+; Calixto is gone: the Argonians have the lexicon, and the teller gives it (G3)
+((GetOwningQuest() as QF_MPM_MQ_Quest_00000D65).Alias_Lexicon as MPM_MQ_LexiconAliasScript).Give()
 ;END CODE
 EndFunction
 ;END FRAGMENT

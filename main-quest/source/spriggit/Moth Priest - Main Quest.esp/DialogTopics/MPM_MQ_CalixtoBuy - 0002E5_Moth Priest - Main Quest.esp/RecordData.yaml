@@ -1,0 +1,9 @@
+FormKey: 0002E5:Moth Priest - Main Quest.esp
+VersionControl: 13717
+EditorID: MPM_MQ_CalixtoBuy
+Name:
+  TargetLanguage: English
+  Value: I'll take it. (500 gold)
+Branch: 0002E3:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

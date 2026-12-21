@@ -49,10 +49,10 @@ MaxHeightData:
   - [2, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
 WaterHeight: 3.4028235E+38
 Regions:
-- 0C5859:Skyrim.esm
-- 0C5853:Skyrim.esm
-- 0412EA:Skyrim.esm
 - 092045:Skyrim.esm
+- 0412EA:Skyrim.esm
+- 0C5853:Skyrim.esm
+- 0C5859:Skyrim.esm
 Location: 018A57:Skyrim.esm
 Temporary:
 - MutagenObjectType: PlacedObject
