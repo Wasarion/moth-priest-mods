@@ -1,0 +1,75 @@
+Scriptname MPM_MQ_UlpiusMorthalScript extends Quest
+{Brother Ulpius lives in Morthal after the bridge (The Last Dusk, piece G6, after stage 87), on the quest
+MPM_MQ_UlpiusMorthal. MPM_MQ_BridgeScript starts this quest and calls Begin() once Ulpius has given the
+player the Elders' reply; in the other version (Ulpius dead) it never starts.
+- Walking: he walks off toward Morthal. Once he is out of sight (his body no longer loaded), he is moved
+  there: outside Solvig's house by day, into Moorside Inn by night. A player who walks with him all the
+  way sees him arrive.
+- Home: he has left the Cult (out of its faction). The quest's packages keep him there:
+  MPM_MQ_UlpiusMorthalDay8x12 outside Solvig's house from 8 to 20, MPM_MQ_UlpiusMorthalInn at the inn
+  the rest of the time (a copy of the game's own dunFrostmereCrypt_EisaLeaves: Eisa lives at that inn).
+  His one greeting is the topic MPM_MQ_UlpiusMorthalHellos.
+Part I (he leaves Skyrim by ship) stops this quest. Vanilla only (no SKSE).}
+
+ReferenceAlias Property Ulpius Auto
+{The Main Quest's alias 14, as an external alias: the packages sit on it.}
+
+ObjectReference Property DayMarker Auto
+{MPM_MQ_AmbushMarker, in front of Solvig's house: where he stands by day.}
+
+ObjectReference Property InnMarker Auto
+{The game's marker in the middle of Moorside Inn (the one its location and Eisa's package use).}
+
+Faction Property MPM_MQ_CultAmbushFaction Auto
+{The Cult's faction: he is done with them.}
+
+GlobalVariable Property GameHour Auto
+
+Float Property DayStart = 8.0 Auto
+Float Property DayEnd = 20.0 Auto
+{The same hours as MPM_MQ_UlpiusMorthalDay8x12.}
+
+Float Property HomeDistance = 2000.0 Auto
+{Nearer than this to either marker, he has arrived by himself.}
+
+
+; MPM_MQ_BridgeScript calls this, right after Start().
+Function Begin()
+	GotoState("Walking")
+	RegisterForSingleUpdate(5.0)
+EndFunction
+
+State Walking
+	Event OnUpdate()
+		Actor man = Ulpius.GetActorReference()
+		If !man || man.IsDead()
+			GotoState("Home")
+			Return
+		EndIf
+		If man.Is3DLoaded() && man.GetDistance(DayMarker) > HomeDistance && man.GetDistance(InnMarker) > HomeDistance
+			RegisterForSingleUpdate(5.0)
+			Return
+		EndIf
+		GotoState("Home")
+		man.RemoveFromFaction(MPM_MQ_CultAmbushFaction)
+		If !man.Is3DLoaded()
+			If IsDay()
+				man.MoveTo(DayMarker)
+			Else
+				man.MoveTo(InnMarker)
+			EndIf
+		EndIf
+		man.EvaluatePackage()
+	EndEvent
+EndState
+
+State Home
+	Event OnUpdate()
+	EndEvent
+EndState
+
+
+Bool Function IsDay()
+	Float hour = GameHour.GetValue()
+	Return hour >= DayStart && hour < DayEnd
+EndFunction
