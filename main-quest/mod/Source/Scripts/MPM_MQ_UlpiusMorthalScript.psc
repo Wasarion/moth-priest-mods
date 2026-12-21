@@ -3,8 +3,9 @@ Scriptname MPM_MQ_UlpiusMorthalScript extends Quest
 MPM_MQ_UlpiusMorthal. MPM_MQ_BridgeScript starts this quest and calls Begin() once Ulpius has given the
 player the Elders' reply; in the other version (Ulpius dead) it never starts.
 - Walking: he walks off toward Morthal. Once he is out of sight (the player indoors, in another world,
-  or far off), he is moved there: outside Solvig's house by day, into Moorside Inn by night. A player
-  who walks with him all the way sees him arrive.
+  or far off), he is moved there: outside Solvig's house by day, into Moorside Inn by night. If the
+  player is looking at that place, he is moved to the other one and walks over. A player who walks
+  with him all the way sees him arrive.
 - Home: he has left the Cult (out of its faction). The quest's packages keep him there:
   MPM_MQ_UlpiusMorthalDay8x12 outside Solvig's house from 8 to 20, MPM_MQ_UlpiusMorthalInn at the inn
   the rest of the time (a copy of the game's own dunFrostmereCrypt_EisaLeaves: Eisa lives at that inn).
@@ -54,14 +55,25 @@ State Walking
 			RegisterForSingleUpdate(5.0)
 			Return
 		EndIf
+		; where he should be at this hour, unless the player is looking at that place: then he
+		; appears at the other one and walks over, so the player sees him arrive
+		ObjectReference there = InnMarker
+		ObjectReference other = DayMarker
+		If IsDay()
+			there = DayMarker
+			other = InnMarker
+		EndIf
+		If away && PlayerSees(there)
+			there = other
+			If PlayerSees(there)
+				RegisterForSingleUpdate(5.0)
+				Return
+			EndIf
+		EndIf
 		GotoState("Home")
 		man.RemoveFromFaction(MPM_MQ_CultAmbushFaction)
 		If away
-			If IsDay()
-				man.MoveTo(DayMarker)
-			Else
-				man.MoveTo(InnMarker)
-			EndIf
+			man.MoveTo(there)
 		EndIf
 		man.EvaluatePackage()
 	EndEvent
@@ -85,6 +97,15 @@ Bool Function OutOfSight(Actor man)
 		Return player.GetParentCell() != man.GetParentCell()
 	EndIf
 	Return player.GetWorldSpace() != man.GetWorldSpace() || player.GetDistance(man) > OutOfSightDistance
+EndFunction
+
+; The player could see this place: in the same room, or outdoors in the same world and near it.
+Bool Function PlayerSees(ObjectReference place)
+	Actor player = Game.GetPlayer()
+	If player.IsInInterior() || place.IsInInterior()
+		Return player.GetParentCell() == place.GetParentCell()
+	EndIf
+	Return player.GetWorldSpace() == place.GetWorldSpace() && player.GetDistance(place) < OutOfSightDistance
 EndFunction
 
 Bool Function IsDay()

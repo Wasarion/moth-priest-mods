@@ -283,7 +283,8 @@ Function Yield(Actor man)
 EndFunction
 
 ; G6: Ulpius goes to live in Morthal (the quest MPM_MQ_UlpiusMorthal, 0x300). Found by its form ID, not
-; by a property, so that saves made while this quest already ran (MPM_G-Bridge) get it too.
+; by a property, so that saves in which this quest already runs (MPM_G-Bridge, stage 85) get it too.
+; A save already past stage 87 from before G6 doesn't: none was ever released.
 Function StartMorthal()
 	Quest home = Game.GetFormFromFile(0x300, "Moth Priest - Main Quest.esp") as Quest
 	If home && !home.IsRunning() && home.Start()
