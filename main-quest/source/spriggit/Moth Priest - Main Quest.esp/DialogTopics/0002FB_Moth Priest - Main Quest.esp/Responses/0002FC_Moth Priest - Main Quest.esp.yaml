@@ -1,0 +1,22 @@
+FormKey: 0002FC:Moth Priest - Main Quest.esp
+Flags: {}
+PreviousDialog: 0002FD:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I told them you'd be easy to find. You were.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000D9:Moth Priest - Main Quest.esp
+  ComparisonValue: 1

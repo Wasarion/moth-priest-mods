@@ -120,6 +120,9 @@ VirtualMachineAdapter:
       Name: MPM_MQ_AmbushScene
       Object: 0000E3:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Bridge
+      Object: 0002F6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_CultAmbushFaction
       Object: 0000D6:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
@@ -817,6 +820,28 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: "I have the speaking-thing: a Dwemer lexicon. The song says Kota-Wasseek went south from Windhelm, to the stone-folk's door where the water falls."
+- Index: 87
+  LogEntries:
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetDeadCountConditionData
+        Npc: 0000D9:Moth Priest - Main Quest.esp
+    Entry:
+      TargetLanguage: English
+      Value: "Brother Ulpius waited for me on Windhelm's bridge with three of the Cult's men. When they were down he stopped, and gave me the letter he had carried from Cyrodiil: the Elders' reply. He is done with them. He has gone to Morthal, to stand at Solvig's door."
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThanOrEqualTo
+      Data:
+        MutagenObjectType: GetDeadCountConditionData
+        Npc: 0000D9:Moth Priest - Main Quest.esp
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: "Another priest of the Cult waited for me on Windhelm's bridge: Brother Severan, who does not yield. He would not yield, and now he is dead. He carried the Elders' reply."
 - Index: 200
   LogEntries:
   - Flags:
@@ -972,7 +997,8 @@ Objectives:
     Value: Find the Dwemer door where the water falls, south of Windhelm
   Targets:
   - AliasID: 28
-NextAliasID: 29
+  - AliasID: 29
+NextAliasID: 30
 Aliases:
 - Name: Luna
   Flags:
@@ -1169,6 +1195,11 @@ Aliases:
   VoiceTypes: Null
 - ID: 28
   Name: Waterfall
+  Flags:
+  - Optional
+  VoiceTypes: Null
+- ID: 29
+  Name: SeveranBody
   Flags:
   - Optional
   VoiceTypes: Null

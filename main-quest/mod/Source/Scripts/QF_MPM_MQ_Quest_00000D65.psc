@@ -427,6 +427,9 @@ Alias_Waterfall.ForceRefTo(Game.GetFormFromFile(0x00016219, "Skyrim.esm") as Obj
 SetObjectiveDisplayed(85)
 Alias_Teller.Clear()
 (Alias_Lexicon as MPM_MQ_LexiconAliasScript).Finish()
+If MPM_MQ_Bridge.Start()
+	(MPM_MQ_Bridge as MPM_MQ_BridgeScript).Begin()
+EndIf
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -542,4 +545,6 @@ ObjectReference Property MPM_MQ_IndexDeskRef  Auto
 
 Book Property MPM_MQ_IndexOfLostThings  Auto  
 
-MPM_MQ_WakingScript Property MPM_MQ_Waking  Auto  
+MPM_MQ_WakingScript Property MPM_MQ_Waking  Auto
+
+Quest Property MPM_MQ_Bridge  Auto

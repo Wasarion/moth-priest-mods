@@ -42,6 +42,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 82 | Scouts-Many-Marshes (or, if he is dead, another dockworker) tells Kota-Wasseek's story and where the speaking-thing went | his answer to *What happened to it?* (`MPM_MQ_ScoutsWhatHappened`). His story itself sets 80 first, if the player asks before hearing the song (`MPM_MQ_ScoutsMarsh`) | yes | 82 *Get the Dwemer lexicon from Calixto's House of Curiosities* (marker: the lexicon on display, alias `Lexicon`, since G3); 80 also points at the teller (alias `Teller`) | G2 |
 | 83 | Quiet: Calixto was talked down to 200 gold | his answer to the Persuade line, if the player's Speech is at least 50 (`MPM_MQ_CalixtoPersuade`) | no | | G3 |
 | 85 | The player has the Dwemer lexicon | buying it from Calixto (500, or 200 after 83), taking it from his shelf, or Scouts giving it when Calixto is dead (`MPM_MQ_LexiconAliasScript`) | yes | 85 *Find the Dwemer door where the water falls, south of Windhelm* (alias `Waterfall`: for now Broken Helm Hollow's map marker). Stops the song (`MPM_MQ_DockSong`) and switches the shelf's copy off | G3 |
+| 87 | The player has the Elders' reply, from Ulpius on Windhelm's bridge, or from Severan's body | Ulpius gives it after he yields, or the player takes it from dead Severan (`MPM_MQ_BridgeScript`, quest `MPM_MQ_Bridge`, started at 85) | yes | none of its own: 85 stays. Two journal texts: one if Ulpius lives, one if he is dead | G5 |
 | 200 | The quest is complete. Nothing sets it yet | | | | |
 
 **20, 22, 25 and 27** can come in any order, and do nothing once the player has reached Morthal (30).
@@ -62,8 +63,9 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 70 to 74 | Reading the black book pulls the player into the Hall. From 75 on it does nothing outside. Read in the Hall, it brings the player back, at any stage |
 | 75 to 84 | Between 9 and 19 the Argonian dockworkers sing on Windhelm's docks while the player is there (`MPM_MQ_DockSong`, started by the box over the docks; stage 85 stops it) |
 | 82 to 84 | If Calixto is alive, the lexicon and its card stand on his shelf in the House of Curiosities |
+| 85 to 87 | Once the bridge's court is out of sight, Ulpius (or Severan) and three Lay Brothers wait there (`MPM_MQ_Bridge`). Not while the civil war's siege of Windhelm runs |
 
-How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md), [the black book](index.md), [the Hall](hall.md), [Windhelm](windhelm.md).
+How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [bridge](bridge.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md), [the black book](index.md), [the Hall](hall.md), [Windhelm](windhelm.md).
 
 ## Where Shelur fits
 
