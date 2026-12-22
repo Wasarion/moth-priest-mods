@@ -1,0 +1,68 @@
+# Kagr-Bthar: the ruin of stages 90 to 97 (plan t49, Part H)
+
+Build sheet, 22 Dec 2026 (H0). Checked in the game's files and in the running game. The story is `quest.md`, "The end dungeon: Kagr-Bthar" and "Stage 90 to 97". The casing and the Scroll have their own sheet, `casing.md`.
+
+**The plan from above:** [kagr-bthar-plan.svg](kagr-bthar-plan.svg). **The walls, piece by piece:** [`source/layouts/kagr-bthar.txt`](../../source/layouts/kagr-bthar.txt), the layout file the Creation Kit builds from (`py mpm.py layout check` / `picture` / `place`).
+
+## The shape
+
+- All of the author's sketch of 5 Dec, in the same places: 101 pieces of the game's Dwarven kit, on its own grid (halls and large rooms 768 units, small rooms 512).
+- Of the 150 pairs of pieces that stand next to each other, 140 stand together the same way somewhere in the game's own ruins. The other 10 are rooms back to back with whole walls between them, or a straight hall piece turned around.
+- **New, not on the sketch:** two ramps down (256 units each) on the way to the spheres' room, and two up on the way out. So the boss room is the deepest room, as the story says. Without them: three numbers change per room in the layout file.
+
+| Room | Kit | Size | Doors | Who and what |
+|---|---|---|---|---|
+| Entrance corridor (`en`) | big hall | 3072 long | outside door south; a door north | nobody |
+| Kota-Wasseek's room (`kw`) | small room | 1024 x 1024 | east to the corridor; hidden, north | her bones, desk, journal, dead lamp, moths. No enemies |
+| Loot room (`lo`) | small room | 1024 x 1024 | hidden, south; east to the corridor | `TreasDwarvenChestSmall`, shelves |
+| Trap corridor (`tr`) | big hall | 2304 long | both ends | the trap |
+| Small-mobs room (`sm`) | small room | 1536 x 1536 | south, west, north (the way out) | 3 spiders |
+| West corridor (`we`) | big hall, a crossing | 1536 long | four | nobody |
+| Side rooms (`nr`, `sr`) | small room | 1024 x 1024 | one each | 1 spider each |
+| West room (`wr`) | large room | 1536 x 2304 | east, north | 2 spiders |
+| North room (`no`), 256 down | small room | 1536 x 1536 | south, north | 2 spiders |
+| Spheres' room (`sp`), 512 down | large room | 2304 x 2304 | south, east | 6 spheres |
+| Boss room (`bo`), 512 down | large room | 2304 x 2304 | west, south | the Centurion; the casing on its plinth by the east wall |
+| Treasure room (`ts`), 512 down | small room | 1536 x 1536 | north, south | `TreasDwarvenChestBoss` |
+| The way out (`ou`) | big hall, two ramps up | 3840 long | a door locked from the other side | nobody |
+
+The large rooms are 1,341 high and their openings 1,024, so the Centurion fits. The doors (`DweDoorLarge01`, 261 wide) stand where two hall ends meet.
+
+## Record budget (1,200 for the ruin)
+
+| Part | About |
+|---|---|
+| Walls (the layout file) | 101 |
+| Doors, markers, triggers | 40 |
+| Lights and their fittings | 150 |
+| Pipes, gears, rubble, floor pieces | 300 |
+| Furniture, clutter, loot | 200 |
+| Enemies, their hiding places, triggers | 45 |
+| Navmesh, room bounds, sound | 30 |
+| **Together** | **about 870** |
+
+798 of the plugin's 4,096 records are used, and 638 new ones fit before *Compact Active File Form IDs*. Compact before H3 and before H4.
+
+## What the game does, and we copy
+
+- **The cell**, from Avanchnzel (the Rift's own ruin): lighting template `DwarvenLightingCloseWarm`, image space `DwarvenFoggyImagespace`, acoustics `IntDungeonDwemerMedium`, music `MUSDungeon`.
+- **The Location** *Kagr-Bthar*, as `AvanchnzelLocation`: parent `RiftHoldLocation`, keywords `LocSetDwarvenRuin`, `LocTypeDwarvenAutomatons`, `LocTypeDungeon`, `LocTypeClearable`. **The encounter zone**, as `AvanchnzelZone`: lowest level 16. Avanchnzel's never resets; ours doesn't either (the casing and the boss must not come back).
+- **Spiders and spheres that wake:** `LvlDwarvenSpiderAmbush` and `LvlDwarvenSphereAmbush`. Each has a linked reference to the thing it hides in (`DwePipeCapSpiderExVert` or `DwePipeCapSpiderExHorz`, `DweSphereCenturionPort01`) and a trigger as its activate parent. The script on them is the game's `masterAmbushScript`. Those that walk about are `LvlDwarvenSpider`.
+- **The Centurion:** `LvlDwarvenCenturionAmbush`, linked to a `DweCenturionAmbush01` 80 units behind him, `ambushOnTrigger` on, a trigger as activate parent, level modifier Very Hard, Location Ref Type `Boss`. From Mzinchaleft.
+- **The trap:** Avanchnzel's own, pressure plates (`TrapPressurePlateDwe01`) that push out pistons (`TrapDwePipePiston01`); the plate is the piston's activate parent.
+- **The hidden door:** the game has no secret Dwarven door. Its own way comes closest: `DwePtnDoor01NoName` (a panel door without a name) opened by a `DweButton01`, as in Fahlbtharz. Ours shuts flush in the wall of her room, with the button behind her shelf. From the loot room it opens by a button in plain sight, so nobody gets shut in.
+- **The one-way door:** a bar on the treasure room's side, `DoorDeadBolt01`, as Avanchnzel has on four of its doors.
+- **Her bones:** the game has no Argonian bones and no blanket. So: `BoneHuman…` pieces laid on a `DweFurnitureBedSingle01`, `PeltFloor01` over them as the blanket, the skull on the pillow's place (question 5's pick).
+
+## The falls
+
+- **Ra'veni's body** `0C28B3` lies in the spray right under the falls. A few coins and a purse lie by him.
+- **The door's wall:** the sheer rock on the right when you look at the falls. The spot marked for it (192271, -106496) is about 500 units from the body; the exact place is chosen in the Creation Kit (H1).
+- **Nobody builds there in the Step Guide list** (its 304 plugins looked through, nothing changed): USSEP changes a few references; Aspens Ablaze, Butterflies, Lanterns of Skyrim, Realistic Water Two and Relighting Skyrim add or change trees, lights and water; Landscape Fixes For Grass Mods changes the ground of the neighbour cells, not of the falls' own two.
+- The falls stand on the border of two cells (46,-26 and 46,-27): the door and the books may land in either.
+- Vigilants and Dremora stood about 3,000 units away when the test save was tried: they come from another plugin than Skyrim.esm (probably a random encounter), so other visits may look different.
+- No record and no name in the game or in our mods is called Kagr-Bthar.
+
+## Test save
+
+`MPM_H-Waterfall`: stage 87, Ulpius spared, the lexicon in the pack, 10:00, about 500 units from the body.

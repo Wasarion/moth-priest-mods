@@ -1,0 +1,132 @@
+# Kagr-Bthar, the ruin of stages 90 to 97, from Wasarion's sketch of 5 Dec 2026 (north = +y).
+# Halls and large rooms stand on a grid of 768 units, small rooms on one of 512. The kit is vanilla's Dwarven one.
+# Check it: py mpm.py layout check <this file>. Look at it: py mpm.py layout picture <this file>.
+plugin Moth Priest - Main Quest.esp
+cell MPM_MQ_KagrBtharCell
+prefix MPM_KB_
+budget 1200
+
+# Entrance corridor, north from the outside door (the wall with the door is at y 0)
+en1      DweHallBgEndCapExBg01    at 0, 0, 0  turn 0
+en2      DweHallBg3way01          at 0, 768, 0  turn 270
+en3      DweHallBg1way01          at 0, 1536, 0  turn 0
+en4      DweHallBg3way01          at 0, 2304, 0  turn 270
+en5      DweHallBgEndCapExBg01    at 0, 3072, 0  turn 180
+
+# Kota-Wasseek's room: door east to the corridor, hidden door north to the loot room
+kwh      DweHallBgEndCapExBg01    at -768, 768, 0  turn 90
+kw1      DweRmSmCorIn01           at -1536, 768, 0  turn 180
+kw2      DweRmSmCorInExBgR01      at -1024, 768, 0  turn 0
+kw3      DweRmSmCorInExBgL01      at -1536, 1280, 0  turn 270
+kw4      DweRmSmCorIn01           at -1024, 1280, 0  turn 0
+
+# Loot room: hidden door south, its own door east to the corridor
+loh      DweHallBgEndCapExBg01    at -768, 2304, 0  turn 90
+lo1      DweRmSmCorInExBgR01      at -1536, 1792, 0  turn 90
+lo2      DweRmSmCorIn01           at -1024, 1792, 0  turn 90
+lo3      DweRmSmCorIn01           at -1536, 2304, 0  turn 270
+lo4      DweRmSmCorInExBgL01      at -1024, 2304, 0  turn 0
+
+# The trap corridor, after a door
+tr1      DweHallBgEndCapExBg01    at 0, 3072, 0  turn 0
+tr2      DweHallBg1way01          at 0, 3840, 0  turn 0
+tr3      DweHallBg1way01          at 0, 4608, 0  turn 0
+tr4      DweHallBgEndCapExBg01    at 0, 5376, 0  turn 180
+
+# Small-mobs room: doors south, west and north (north is the one-way door)
+sm1      DweRmSmCorIn01           at -512, 5632, 0  turn 180
+sm2      DweRmSmWallExBg01        at 0, 5632, 0  turn 90
+sm3      DweRmSmCorIn01           at 512, 5632, 0  turn 90
+sm4      DweRmSmWallExBg01        at -512, 6144, 0  turn 180
+sm5      DweRmSmMid01             at 0, 6144, 0  turn 0
+sm6      DweRmSmWall01            at 512, 6144, 0  turn 0
+sm7      DweRmSmCorIn01           at -512, 6656, 0  turn 270
+sm8      DweRmSmWallExBg01        at 0, 6656, 0  turn 270
+sm9      DweRmSmCorIn01           at 512, 6656, 0  turn 0
+
+# West corridor with a room on each side
+we1      DweHallBgEndCapExBg01    at -768, 6144, 0  turn 270
+we2      DweHallBg4way01          at -1536, 6144, 0  turn 0
+we3      DweHallBgEndCapExBg01    at -2304, 6144, 0  turn 90
+we4      DweHallBgEndCapExBg01    at -1536, 6912, 0  turn 180
+we5      DweHallBgEndCapExBg01    at -1536, 5376, 0  turn 0
+nr1      DweRmSmCorIn01           at -2048, 7168, 0  turn 180
+nr2      DweRmSmCorInExBgL01      at -1536, 7168, 0  turn 90
+nr3      DweRmSmCorIn01           at -2048, 7680, 0  turn 270
+nr4      DweRmSmCorIn01           at -1536, 7680, 0  turn 0
+sr1      DweRmSmCorIn01           at -2048, 4608, 0  turn 180
+sr2      DweRmSmCorIn01           at -1536, 4608, 0  turn 90
+sr3      DweRmSmCorIn01           at -2048, 5120, 0  turn 270
+sr4      DweRmSmCorInExBgR01      at -1536, 5120, 0  turn 270
+
+# The large west room
+wrh      DweHallLgEndCapExBg01    at -2304, 6144, 0  turn 90
+wr1      DweRmLgCorIn01           at -3840, 5376, 0  turn 90
+wr2      DweRmLgCorIn01           at -3072, 5376, 0  turn 0
+wr3      DweRmLgWall01            at -3840, 6144, 0  turn 180
+wr4      DweRmLgWalltoLgHall01    at -3072, 6144, 0  turn 0
+wr5      DweRmLgCorIn01           at -3840, 6912, 0  turn 180
+wr6      DweRmLgCorIntoLgHallL01  at -3072, 6912, 0  turn 270
+wrn      DweHallLgEndCapExBg01    at -3072, 7680, 0  turn 0
+
+# Down to the north room (one ramp: 256 deeper)
+dn1      DweHallBgEndCapExBg01    at -3072, 7680, 0  turn 0
+dn2      DweHallBg1wayRamp01      at -3072, 8448, 0  turn 180
+dn3      DweHallBgEndCapExBg01    at -3072, 9216, -256  turn 180
+no1      DweRmSmCorIn01           at -3584, 9472, -256  turn 180
+no2      DweRmSmWallExBg01        at -3072, 9472, -256  turn 90
+no3      DweRmSmCorIn01           at -2560, 9472, -256  turn 90
+no4      DweRmSmWall01            at -3584, 9984, -256  turn 180
+no5      DweRmSmMid01             at -3072, 9984, -256  turn 0
+no6      DweRmSmWall01            at -2560, 9984, -256  turn 0
+no7      DweRmSmCorIn01           at -3584, 10496, -256  turn 270
+no8      DweRmSmWallExBg01        at -3072, 10496, -256  turn 270
+no9      DweRmSmCorIn01           at -2560, 10496, -256  turn 0
+
+# Down to the spheres' room (another ramp: the deepest floor, -512)
+dn4      DweHallBgEndCapExBg01    at -3072, 10752, -256  turn 0
+dn5      DweHallBg1wayRamp01      at -3072, 11520, -256  turn 180
+dn6      DweHallBgEndCapExBg01    at -3072, 12288, -512  turn 180
+sph      DweHallLgEndCapExBg01    at -3072, 12288, -512  turn 180
+sp1      DweRmLgCorIn01           at -3840, 13056, -512  turn 90
+sp2      DweRmLgWalltoLgHall01    at -3072, 13056, -512  turn 90
+sp3      DweRmLgCorIn01           at -2304, 13056, -512  turn 0
+sp4      DweRmLgWall01            at -3840, 13824, -512  turn 180
+sp5      DweRmLgMid01             at -3072, 13824, -512  turn 0
+sp6      DweRmLgWalltoLgHall01    at -2304, 13824, -512  turn 0
+sp7      DweRmLgCorIn01           at -3840, 14592, -512  turn 180
+sp8      DweRmLgWall01            at -3072, 14592, -512  turn 270
+sp9      DweRmLgCorIn01           at -2304, 14592, -512  turn 270
+
+# The boss room: door west, door south; the casing's plinth by the east wall
+bh1      DweHallLgEndCapExBg01    at -1536, 13824, -512  turn 90
+bh2      DweHallLgEndCapExBg01    at -1536, 13824, -512  turn 270
+bo1      DweRmLgCorIn01           at -768, 13056, -512  turn 90
+bo2      DweRmLgWalltoLgHall01    at 0, 13056, -512  turn 90
+bo3      DweRmLgCorIn01           at 768, 13056, -512  turn 0
+bo4      DweRmLgWalltoLgHall01    at -768, 13824, -512  turn 180
+bo5      DweRmLgMid01             at 0, 13824, -512  turn 0
+bo6      DweRmLgWall01            at 768, 13824, -512  turn 0
+bo7      DweRmLgCorIn01           at -768, 14592, -512  turn 180
+bo8      DweRmLgWall01            at 0, 14592, -512  turn 270
+bo9      DweRmLgCorIn01           at 768, 14592, -512  turn 270
+bos      DweHallLgEndCapExBg01    at 0, 12288, -512  turn 180
+
+# Treasure room
+ts1      DweRmSmCorIn01           at -512, 11008, -512  turn 180
+ts2      DweRmSmWallExBg01        at 0, 11008, -512  turn 90
+ts3      DweRmSmCorIn01           at 512, 11008, -512  turn 90
+ts4      DweRmSmWall01            at -512, 11520, -512  turn 180
+ts5      DweRmSmMid01             at 0, 11520, -512  turn 0
+ts6      DweRmSmWall01            at 512, 11520, -512  turn 0
+ts7      DweRmSmCorIn01           at -512, 12032, -512  turn 270
+ts8      DweRmSmWallExBg01        at 0, 12032, -512  turn 270
+ts9      DweRmSmCorIn01           at 512, 12032, -512  turn 0
+
+# The way out: south and up again, to the small-mobs room
+ou1      DweHallBgEndCapExBg01    at 0, 10752, -512  turn 180
+ou2      DweHallBg1wayRamp01      at 0, 9984, -256  turn 180
+ou3      DweHallBg1way01          at 0, 9216, -256  turn 0
+ou4      DweHallBg1wayRamp01      at 0, 8448, 0  turn 180
+ou5      DweHallBg1way01          at 0, 7680, 0  turn 0
+ou6      DweHallBgEndCapExBg01    at 0, 6912, 0  turn 0
