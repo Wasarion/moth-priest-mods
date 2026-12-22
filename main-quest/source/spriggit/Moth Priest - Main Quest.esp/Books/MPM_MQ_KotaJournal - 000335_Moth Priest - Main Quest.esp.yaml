@@ -1,0 +1,96 @@
+FormKey: 000335:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_KotaJournal
+VirtualMachineAdapter:
+  Scripts:
+  - Name: DefaultOnReadSetQuestStageNotAlias
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: myQuest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptIntProperty
+      Name: myStage
+      Data: 93
+ObjectBounds:
+  First: -6, -9, 0
+  Second: 6, 8, 1
+Name:
+  TargetLanguage: English
+  Value: Kota-Wasseek's Journal
+Model:
+  File: Clutter\Books\JournalLowPoly01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <font face='$HandwrittenFont'>
+
+    I write this by feel. If the lines run uphill, the reader will forgive a blind lizard.
+
+
+    The boat to the cold city was long and everyone was sick but me. I do not see the waves, so they do not frighten me. The Nords at the docks were not kind. My own people there were. They fed me fish and asked no questions about the bundle.
+
+
+    [pagebreak]
+
+
+    The walk south took a whole moon. The sheeh flew ahead of me the entire way, every night, as if they were tired of waiting for me to understand. When I stopped, they stopped. When I slept, they sat on my hands.
+
+
+    Her voice came at night, mostly. She does not know the roads of this land. She knows older things. She knows brass.
+
+
+    [pagebreak]
+
+
+    The tah-ka falls beside the door. I hear it all night. The door is stone-folk work and it is dead, and so is everything behind it. Nothing moves in here but me and the sheeh.
+
+
+    She says the stone-folk built boxes that the ixi cannot look into. She says brass is blind to it, the way I am blind to faces. I laughed at that. She did not.
+
+
+    [pagebreak]
+
+
+    It is done. The Scroll is in the casing in the deepest room, and the casing is shut.
+
+
+    Then I did the thing she told me, with the speaking-thing, and the dead brass woke. Spiders. Round ones that roll. A great one that stands. They do not know me. They do not need to. They only need to know the door to the deepest room.
+
+
+    [pagebreak]
+
+
+    A trader of my people passed on the road today, going north. I gave him the speaking-thing for the docks in the cold city. "Keep it until a reader comes," I said. He did not ask what a reader was. My people are very good at not asking.
+
+
+    Now the door opens only from this side. At night I go out and fish the pool where the tah-ka falls, and then I come back in.
+
+
+    [pagebreak]
+
+
+    I am old now. The sheeh still come. I think they come for me now, not for the Scroll.
+
+
+    If you are reading this, you are the reader. Then you have the speaking-thing, and you will find the casing. Listen. These are her words, the way she taught them to me in the fever nights, and I keep them in the old tongue so the ixi does not read them over your shoulder:
+
+
+    Sheeh, tah-ka. Nak ixi.
+
+
+    Do it as she says. Then do what you think is right. I did.
+
+
+    Kota-Wasseek, of the Black Marsh watch
+
+    </font>
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+Value: 50
+Weight: 1
+InventoryArt: 0B7E3D:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''

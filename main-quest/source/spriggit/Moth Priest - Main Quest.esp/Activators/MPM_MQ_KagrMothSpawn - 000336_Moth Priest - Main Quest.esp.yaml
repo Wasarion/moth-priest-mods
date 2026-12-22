@@ -1,0 +1,50 @@
+FormKey: 000336:Moth Priest - Main Quest.esp
+MajorRecordFlagsRaw: 75497472
+EditorID: MPM_MQ_KagrMothSpawn
+SkyrimMajorRecordFlags:
+- 0x800000
+- 0x4000000
+VirtualMachineAdapter:
+  Scripts:
+  - Name: critterspawn
+    Properties:
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bSpawnInPrecipitation
+      Data: True
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CritterTypes
+      Object: 000803:Moth Priest - Duskwing Moth.esp
+    - MutagenObjectType: ScriptFloatProperty
+      Name: fEndSpawnTime
+      Data: 24
+    - MutagenObjectType: ScriptFloatProperty
+      Name: fFastSpawnInterval
+      Data: 0.1
+    - MutagenObjectType: ScriptFloatProperty
+      Name: fLeashLength
+      Data: 700
+    - MutagenObjectType: ScriptFloatProperty
+      Name: fMaxPlayerDistance
+      Data: 1500
+    - MutagenObjectType: ScriptFloatProperty
+      Name: fSlowSpawnInterval
+      Data: 5
+    - MutagenObjectType: ScriptFloatProperty
+      Name: fStartSpawnTime
+    - MutagenObjectType: ScriptObjectProperty
+      Name: GameHour
+      Object: 000038:Skyrim.esm
+    - MutagenObjectType: ScriptIntProperty
+      Name: iMaxCritterCount
+      Data: 4
+ObjectBounds:
+  First: -64, -64, -64
+  Second: 64, 64, 136
+Model:
+  File: Markers\CritterMarkers\CritterMarker01.nif
+  Data: 0x020000000000000000000000
+MarkerColor: '#00000000'
+Flags: []
+MajorFlags:
+- IsMarker
+- NavMeshGenerationFilter

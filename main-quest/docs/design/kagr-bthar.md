@@ -73,6 +73,16 @@ The large rooms are 1,341 high and their openings 1,024, so the Centurion fits. 
 - **The quest** `MPM_MQ_KagrBthar` starts at the first change of place (or load) after stage 85. It gives Ra'veni his name and points the marker of objectives 85 and 90 at the door.
 - **No navmesh was changed outside.** The inside has none yet (H4).
 
+## Kota-Wasseek's room and the loot room, as built (H2, 22 Dec)
+
+- **The bones** are the game's static bones, laid out on `DweFurnitureBedSingle01STATIC`: skull and ribs turned 270 round X (lying down), arms, feet, and `PeltFloor02` at scale 0.55 as the blanket. The feet stick out at the end.
+- **The journal** `MPM_MQ_KotaJournalRef` has the game's `defaultDisableHavokOnLoad`, so nothing pushes it off the desk. The book sets stage 93 by the game's `DefaultOnReadSetQuestStageNotAlias`. That fires when the book opens, so the stage's fragment starts with `Utility.Wait(0.1)`, which only goes on once the book is closed: then the objectives change.
+- **Stage 91** is set by the box `MPM_MQ_KotaRoomTrigger` just inside the doorway (a copy of the falls' trigger). Stage 93 sets 91 itself if it is missing, and 91 then shows no objective.
+- **The marker** of objectives 91 and 93 is the Main Quest's alias `Waterfall`, moved by `MPM_MQ_KagrBtharScript` (`AtHerRoom`, `ToTheScroll`), as in H1. `MPM_MQ_KagrDeepMarker` stands where the deepest room will be.
+- **The hidden door** `MPM_MQ_KotaHiddenDoor` is the see-through panel `DwePtnDoor01NoName`: the player can see there is a room behind it, but not how to open it. Its *Activate Parents* are the two buttons. `MPM_MQ_KotaButton` stands behind her shelf, and its foot shows under the shelf.
+- **The moths** come from `MPM_MQ_KagrMothSpawn`, a copy of the Duskwing Moth mod's spawner that works all day, with a leash of 700. Moths need places to land: six `CritterLandingMarker_Small`.
+- Loose things lie at the height where they come to rest (measured in the game): shelf boards of `DweShelfSolid02` and `DweShelf02` at 33, 60, 86 and 112 above the shelf, desk top 57.
+
 ## Test save
 
 `MPM_H-Waterfall`: stage 87, Ulpius spared, the lexicon in the pack, 10:00, about 500 units from the body.
