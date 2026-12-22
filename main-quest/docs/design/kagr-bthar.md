@@ -83,6 +83,26 @@ The large rooms are 1,341 high and their openings 1,024, so the Centurion fits. 
 - **The moths** come from `MPM_MQ_KagrMothSpawn`, a copy of the Duskwing Moth mod's spawner that works all day, with a leash of 700. Moths need places to land: six `CritterLandingMarker_Small`.
 - Loose things lie at the height where they come to rest (measured in the game): shelf boards of `DweShelfSolid02` and `DweShelf02` at 33, 60, 86 and 112 above the shelf, desk top 57.
 
+## The first halls, as built (H3, 22 Dec)
+
+From the trap corridor to the large west room: 36 more wall pieces from the layout file, and about 190 doors, lights and things.
+
+- **Copied from vanilla rooms.** For each room we looked for one in the game's own ruins made of the same pieces, and put its things in ours, in the same places:
+
+| Our room | From |
+|---|---|
+| Trap corridor (`tr`) | Mzulft (`Mzulft01`): the busts, sconces. Not its spear trap: ours comes in H5 |
+| Small-mobs room (`sm`) | a Dwarven entrance hall in Tamriel: columns, benches, barrels, rubble |
+| West corridor (`we`) | Mzulft (`Mzulft03`): four pillars with busts |
+| North side room (`nr`) | Mzinchaleft (`Mzinchaleft02`): a bedroom |
+| South side room (`sr`) | Nchuand-Zel (`NchuandZel05`): tables with scrap metal |
+| Large west room (`wr`) | Bthardamz (`Bthardamz01b`): the pipes, the wall with the arch |
+
+- **Left out** on purpose: their enemies, chests and bodies. Enemies come in H5. The spider pipes in the large west room (`DwePipeCapSpiderExVert`, `DwePipeCapSpiderExHorz`) stand ready for them.
+- **Doors:** eight `DweDoorLarge01`, one at each place where two hall ends meet. `MPM_KB_smDoorN`, the way out, has a lock no key opens (*Requires Key*); H4 gives it its bar on the other side. **Behind `MPM_KB_wrDoorN` there is nothing yet**: that is where H4 goes on.
+- **Lights** have their own radius and fade, as in the vanilla rooms. A `DwarvenOmniLight` left as it is (radius 256) hardly shows.
+- No navmesh yet (H4). Room markers and portals are not made yet either.
+
 ## Test save
 
 `MPM_H-Waterfall`: stage 87, Ulpius spared, the lexicon in the pack, 10:00, about 500 units from the body.
