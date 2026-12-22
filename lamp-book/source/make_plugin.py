@@ -55,7 +55,7 @@ def main(out):
     ])
     book = record('BOOK', 0, FORMID, body)
     tes4 = b''.join([
-        sub('HEDR', struct.pack('<fII', 1.71, 1, 0x801)),
+        sub('HEDR', struct.pack('<fII', 1.71, 2, 0x801)),
         sub('CNAM', zstr('SilentSilo45')),
         sub('SNAM', zstr('Moth Priest - What the Lamp Saw. A book by Sha\'veni of the Third Lamp.')),
         sub('MAST', zstr('Skyrim.esm')),

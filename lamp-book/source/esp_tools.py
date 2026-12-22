@@ -84,8 +84,12 @@ def load(path):
     return header, parse(d, 24 + head_size, len(d)), masters
 
 
+def count_groups(items):
+    return sum(1 + count_groups(it['children']) for it in items if 'grup' in it)
+
+
 def save(path, header, items):
-    count = sum(1 for _ in records(items))
+    count = sum(1 for _ in records(items)) + count_groups(items)    # the header counts the groups too
     own = [fid(r) & 0xFFFFFF for r in records(items)]
     next_id = max([0x800] + [f + 1 for f in own if f <= 0xFFF])
     for sig, o, n in subrecords(header):
@@ -93,7 +97,7 @@ def save(path, header, items):
             version = struct.unpack('<f', header[o:o + 4])[0]
             header[o:o + 12] = struct.pack('<fII', version, count, next_id)
     open(path, 'wb').write(bytes(header) + serialize(items))
-    print(f'wrote {path}: {count} records, next object id {next_id:#x}')
+    print(f'wrote {path}: {count} records and groups, next object id {next_id:#x}')
 
 
 def drop(items, formids):
