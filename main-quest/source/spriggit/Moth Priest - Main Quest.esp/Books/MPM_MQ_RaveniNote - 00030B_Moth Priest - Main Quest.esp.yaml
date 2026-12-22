@@ -1,0 +1,40 @@
+FormKey: 00030B:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_RaveniNote
+ObjectBounds:
+  First: -8, -5, 0
+  Second: 8, 5, 0
+Name:
+  TargetLanguage: English
+  Value: A Note by the Door
+Model:
+  File: Clutter\Books\Note01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <font face='$HandwrittenFont'>
+
+    This one is Ra'veni, of the silk road family. One of us carried lamps once, in a tower in the Imperial City. We kept her book. We kept it longer than we kept the silk.
+
+
+    I read it as a cub. I read it as an old cat. In between I followed it: to the shrines, to the libraries, to the quiet groves where the moths gather. Lamps still burn in all of them. She was right about that.
+
+
+    The moths brought me here, to a door with no handle. I have knocked. Dwarves do not answer. I think the door wants a key, and I think someone else has it.
+
+
+    So I will wait. Khajiit are good at waiting, when the sun is warm. The sun is not warm here.
+
+
+    If you are reading this, you found the key. Good. Light a lamp for an old cat.
+
+    </font>
+PickUpSound: 0C7A54:Skyrim.esm
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+InventoryArt: 097788:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''

@@ -1,0 +1,36 @@
+FormKey: 000319:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_KagrBthar
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_KagrBtharScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: OutsideDoor
+      Object: 000319:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Waterfall
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 28
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Priority: 75
+NextAliasID: 2
+Aliases:
+- Name: OutsideDoor
+  Flags: []
+  ForcedReference: 00030F:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 1
+  Name: Raveni
+  Flags:
+  - Optional
+  - AllowDead
+  - AllowDisabled
+  - AllowReserved
+  - UsesStoredText
+  ForcedReference: 0C28B3:Skyrim.esm
+  DisplayName: 000312:Moth Priest - Main Quest.esp
+  VoiceTypes: Null

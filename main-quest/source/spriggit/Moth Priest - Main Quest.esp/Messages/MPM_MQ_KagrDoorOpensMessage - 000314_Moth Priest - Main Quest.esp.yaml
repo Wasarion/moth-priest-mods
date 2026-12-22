@@ -1,0 +1,7 @@
+FormKey: 000314:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_KagrDoorOpensMessage
+Description:
+  TargetLanguage: English
+  Value: The lexicon hums in your pack. The door opens.
+INAM: 0x00000000
+DisplayTime: 2

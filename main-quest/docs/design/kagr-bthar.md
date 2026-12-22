@@ -63,6 +63,16 @@ The large rooms are 1,341 high and their openings 1,024, so the Centurion fits. 
 - Vigilants and Dremora stood about 3,000 units away when the test save was tried: they come from another plugin than Skyrim.esm (probably a random encounter), so other visits may look different.
 - No record and no name in the game or in our mods is called Kagr-Bthar.
 
+## The door, as built (H1, 22 Dec)
+
+- **The door** `MPM_MQ_KagrDoorOutside` (`DweDoorLarge01Load`) at 192071, -106583, 8204, turned 298, in the thin Dwarven wall `DwePtnWallExBgFrame01`, whose opening fits it. The rock behind is not cut: the wall stands against it, and the player can't get behind it.
+- **The lock** is one no key opens. `MPM_MQ_KagrDoorScript` answers the player instead of the game, and takes the lock off when somebody with the lexicon comes near. (With the lock still on, the game adds "This lock cannot be picked" to our message.) Once opened, it stays open.
+- **Going in** the player stands 110 units inside, looking north; **coming out** a step in front of the door, looking down the creek to the bridge.
+- **The book and the note** lie on the dry gravel at the door's foot, not beside the body: in the stream the book was washed away and the note fell through the ground. Both have the game's `defaultDisableHavokOnLoad`, so they stay put until somebody takes them.
+- **Stage 90:** the box `MPM_MQ_KagrDoorTrigger` (700 x 700 x 400 units) in front of the door, with the game's `defaultSetStageTrigSCRIPT`, after stage 85.
+- **The quest** `MPM_MQ_KagrBthar` starts at the first change of place (or load) after stage 85. It gives Ra'veni his name and points the marker of objectives 85 and 90 at the door.
+- **No navmesh was changed outside.** The inside has none yet (H4).
+
 ## Test save
 
 `MPM_H-Waterfall`: stage 87, Ulpius spared, the lexicon in the pack, 10:00, about 500 units from the body.

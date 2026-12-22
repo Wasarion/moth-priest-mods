@@ -14,7 +14,8 @@ the room: after a few seconds of dark the dream scene plays, Luna's lines, then 
 The scene's end sets stage 22, and stage 22 brings the light and the sound
 back, takes the rested bonus away (the dream was no rest) and leaves a
 Duskwing Moth Wing with the player.
-A6, Morthal: entering Morthal after the book is read sets stage 30.}
+A6, Morthal: entering Morthal after the book is read sets stage 30.
+H1, Kagr-Bthar: with the lexicon (stage 85), the next change of place starts the ruin's quest.}
 
 Scene Property MPM_MQ_DreamScene Auto
 {The dream: Luna's four lines, then Velenne's one, spoken by WhisperMarker.}
@@ -216,6 +217,7 @@ EndFunction
 ; lumber mill: the location itself, or IsChild of it.
 Event OnLocationChange(Location akOldLoc, Location akNewLoc)
 	CheckMorthal(akNewLoc)
+	StartKagrBthar()
 EndEvent
 
 
@@ -237,7 +239,22 @@ Event OnPlayerLoadGame()
 	If !MPM_MQ_DreamScene.IsPlaying()
 		Silence(False)
 	EndIf
+	StartKagrBthar()
 EndEvent
+
+
+; H1: the ruin's quest (MPM_MQ_KagrBthar) runs once the player has the lexicon, also in a save that was
+; past stage 85 before the ruin existed. Found by its form ID, not by a property, because a save keeps the
+; properties this script had when the quest began.
+Function StartKagrBthar()
+	If !GetOwningQuest().GetStageDone(85)
+		Return
+	EndIf
+	Quest ruin = Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as Quest
+	If ruin && !ruin.IsRunning() && !ruin.IsCompleted() && ruin.Start()
+		(ruin as MPM_MQ_KagrBtharScript).Begin()
+	EndIf
+EndFunction
 
 
 ; Stage 22 calls this: the light and the sound come back, and a wing lies with the player.

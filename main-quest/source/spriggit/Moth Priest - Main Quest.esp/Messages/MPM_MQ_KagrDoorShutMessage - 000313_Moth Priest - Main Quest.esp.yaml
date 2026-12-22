@@ -1,0 +1,7 @@
+FormKey: 000313:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_KagrDoorShutMessage
+Description:
+  TargetLanguage: English
+  Value: A Dwarven door with no handle. It wants a key.
+INAM: 0x00000000
+DisplayTime: 2

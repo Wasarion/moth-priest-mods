@@ -1,0 +1,11 @@
+FormKey: 000312:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_NameRaveni
+Description:
+  TargetLanguage: English
+  Value: ''
+Name:
+  TargetLanguage: English
+  Value: Ra'veni
+INAM: 0x00000000
+Flags:
+- MessageBox
