@@ -81,6 +81,10 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 25
     - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_SeveranBody
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 29
+    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_SolitudeMarker
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 20
@@ -290,6 +294,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_62
+  - Stage: 90
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_64
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -842,6 +850,12 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: "Another priest of the Cult waited for me on Windhelm's bridge: Brother Severan, who does not yield. He would not yield, and now he is dead. He carried the Elders' reply."
+- Index: 90
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Below the waterfall there is a Dwarven door, and beside it a dead Khajiit with a copy of What the Lamp Saw. His note says one of his family once carried lamps in a tower in the Imperial City, as Sha'veni did, and that he waited here for a key that never came. I have the key.
 - Index: 200
   LogEntries:
   - Flags:
@@ -998,6 +1012,13 @@ Objectives:
   Targets:
   - AliasID: 28
   - AliasID: 29
+- Index: 90
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Open the door with the lexicon
+  Targets:
+  - AliasID: 28
 NextAliasID: 30
 Aliases:
 - Name: Luna

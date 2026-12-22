@@ -1,0 +1,101 @@
+FormKey: 000305:Moth Priest - Main Quest.esp
+IsCompressed: True
+MajorRecordFlagsRaw: 262144
+EditorID: MPM_MQ_KagrBtharCell
+SkyrimMajorRecordFlags:
+- Compressed
+Name:
+  TargetLanguage: English
+  Value: Kagr-Bthar
+Flags:
+- IsInteriorCell
+Lighting:
+  AmbientColor: '#00000000'
+  DirectionalColor: '#00000000'
+  FogNearColor: '#00000000'
+  FogPower: 1
+  AmbientColors:
+    DirectionalXPlus: '#00FFFFFF'
+    DirectionalXMinus: '#00FFFFFF'
+    DirectionalYPlus: '#00FFFFFF'
+    DirectionalYMinus: '#00FFFFFF'
+    DirectionalZPlus: '#00FFFFFF'
+    DirectionalZMinus: '#00FFFFFF'
+    Specular: '#00000000'
+    Scale: 1
+  FogFarColor: '#00000000'
+  FogMax: 1
+  Inherits:
+  - AmbientColor
+  - DirectionalColor
+  - FogColor
+  - FogNear
+  - FogFar
+  - DirectionalRotation
+  - DirectionalFade
+  - ClipDistance
+  - FogPower
+  - FogMax
+  - LightFadeDistances
+LightingTemplate: 0C684A:Skyrim.esm
+WaterHeight: 0
+Location: 000311:Moth Priest - Main Quest.esp
+AcousticSpace: 0F993E:Skyrim.esm
+EncounterZone: 000310:Moth Priest - Main Quest.esp
+Music: 02D4C2:Skyrim.esm
+ImageSpace: 0C686A:Skyrim.esm
+Persistent:
+- MutagenObjectType: PlacedObject
+  FormKey: 00030C:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_KagrDoorInside
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 06597B:Skyrim.esm
+  TeleportDestination:
+    Door: 00030F:Moth Priest - Main Quest.esp
+    Position: 192172, -106637, 8216
+    Rotation: 0, 0, 0.7853982
+  Placement:
+    Rotation: 0, 0, 3.1415927
+Temporary:
+- MutagenObjectType: PlacedObject
+  FormKey: 000306:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_en4
+  Base: 04C565:Skyrim.esm
+  Placement:
+    Position: 0, 2304, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000307:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_en2
+  Base: 04C565:Skyrim.esm
+  Placement:
+    Position: 0, 768, 0
+    Rotation: 0, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000308:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_en5
+  Base: 04C568:Skyrim.esm
+  Placement:
+    Position: 0, 3072, 0
+    Rotation: 0, 0, 3.1415927
+- MutagenObjectType: PlacedObject
+  FormKey: 000309:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_en3
+  Base: 03B6AB:Skyrim.esm
+  Placement:
+    Position: 0, 1536, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 00030A:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_en1
+  Base: 04C568:Skyrim.esm
+  Placement: {}
+- MutagenObjectType: PlacedObject
+  FormKey: 00030D:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrCOC
+  Base: 000032:Skyrim.esm
+  Placement:
+    Position: 0, 200, 8
+MajorFlags:
+- 0x40000

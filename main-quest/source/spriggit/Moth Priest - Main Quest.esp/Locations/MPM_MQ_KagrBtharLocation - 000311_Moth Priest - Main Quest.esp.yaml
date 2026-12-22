@@ -1,0 +1,13 @@
+FormKey: 000311:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_KagrBtharLocation
+Name:
+  TargetLanguage: English
+  Value: Kagr-Bthar
+Keywords:
+- 0130F0:Skyrim.esm
+- 0130E3:Skyrim.esm
+- 0130DB:Skyrim.esm
+- 0F5E80:Skyrim.esm
+ParentLocation: 01676C:Skyrim.esm
+WorldLocationMarkerRef: 000317:Moth Priest - Main Quest.esp
+WorldLocationRadius: 0
