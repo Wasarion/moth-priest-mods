@@ -5,6 +5,14 @@ VirtualMachineAdapter:
   - Name: MPM_MQ_KagrBtharScript
     Properties:
     - MutagenObjectType: ScriptObjectProperty
+      Name: DeepRoom
+      Object: 000319:Moth Priest - Main Quest.esp
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Journal
+      Object: 000319:Moth Priest - Main Quest.esp
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
       Name: OutsideDoor
       Object: 000319:Moth Priest - Main Quest.esp
       Alias: 0
@@ -17,7 +25,7 @@ VirtualMachineAdapter:
   ExtraBindDataVersion: 0
   FileName: ''
 Priority: 75
-NextAliasID: 2
+NextAliasID: 4
 Aliases:
 - Name: OutsideDoor
   Flags: []
@@ -33,4 +41,14 @@ Aliases:
   - UsesStoredText
   ForcedReference: 0C28B3:Skyrim.esm
   DisplayName: 000312:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 2
+  Name: Journal
+  Flags: []
+  ForcedReference: 000343:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 3
+  Name: DeepRoom
+  Flags: []
+  ForcedReference: 000347:Moth Priest - Main Quest.esp
   VoiceTypes: Null
