@@ -144,12 +144,20 @@ Temporary:
   FormKey: 00031A:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_KotaLightShelf
   Base: 0897B4:Skyrim.esm
+  Radius: 76
+  LightData:
+    FadeOffset: 0.5
+    ShadowDepthBias: 1
   Placement:
     Position: -1540, 1290, 150
 - MutagenObjectType: PlacedObject
   FormKey: 00031B:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_KotaLightMid
   Base: 0897B4:Skyrim.esm
+  Radius: 76
+  LightData:
+    FadeOffset: 0.29999995
+    ShadowDepthBias: 1
   Placement:
     Position: -1250, 960, 110
 - MutagenObjectType: PlacedObject
@@ -254,6 +262,10 @@ Temporary:
   FormKey: 00032A:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_KotaLightBed
   Base: 0897B4:Skyrim.esm
+  Radius: 76
+  LightData:
+    FadeOffset: 0.6
+    ShadowDepthBias: 1
   Placement:
     Position: -1560, 780, 130
 - MutagenObjectType: PlacedObject
@@ -347,8 +359,8 @@ Temporary:
   Base: 0ECCE8:Skyrim.esm
   ActivateParents:
     Parents:
-    - Reference: 000340:Moth Priest - Main Quest.esp
     - Reference: 00033F:Moth Priest - Main Quest.esp
+    - Reference: 000340:Moth Priest - Main Quest.esp
   Placement:
     Position: -1536, 1536, 0
 - MutagenObjectType: PlacedObject
@@ -379,6 +391,10 @@ Temporary:
   FormKey: 00033E:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_KotaLightDesk
   Base: 0897B4:Skyrim.esm
+  Radius: 76
+  LightData:
+    FadeOffset: 0.79999995
+    ShadowDepthBias: 1
   Placement:
     Position: -1040, 1300, 140
 - MutagenObjectType: PlacedObject
@@ -405,12 +421,20 @@ Temporary:
   FormKey: 000345:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_KotaLight
   Base: 0897B4:Skyrim.esm
+  Radius: 226
+  LightData:
+    FadeOffset: 0.6
+    ShadowDepthBias: 1
   Placement:
     Position: -1280, 1024, 240
 - MutagenObjectType: PlacedObject
   FormKey: 000346:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LootLight
   Base: 0879AC:Skyrim.esm
+  Radius: 204
+  LightData:
+    FadeOffset: 1
+    ShadowDepthBias: 1
   Placement:
     Position: -1280, 2048, 260
 - MutagenObjectType: PlacedObject
@@ -527,6 +551,10 @@ Temporary:
   FormKey: 000359:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LootLight2
   Base: 0879AC:Skyrim.esm
+  Radius: 64
+  LightData:
+    FadeOffset: 0.79999995
+    ShadowDepthBias: 1
   Placement:
     Position: -1500, 2380, 150
 - MutagenObjectType: PlacedObject
@@ -539,6 +567,10 @@ Temporary:
   FormKey: 00035B:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_enLight1
   Base: 0879AC:Skyrim.esm
+  Radius: 304
+  LightData:
+    FadeOffset: 0.79999995
+    ShadowDepthBias: 1
   Placement:
     Position: 0, 768, 230
 - MutagenObjectType: PlacedObject
@@ -551,6 +583,10 @@ Temporary:
   FormKey: 00035D:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_enLight2
   Base: 0879AC:Skyrim.esm
+  Radius: 304
+  LightData:
+    FadeOffset: 0.79999995
+    ShadowDepthBias: 1
   Placement:
     Position: 0, 2304, 230
 - MutagenObjectType: PlacedObject
@@ -581,12 +617,20 @@ Temporary:
   FormKey: 00035F:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LootLight3
   Base: 0879AC:Skyrim.esm
+  Radius: 64
+  LightData:
+    FadeOffset: 0.79999995
+    ShadowDepthBias: 1
   Placement:
     Position: -1060, 2380, 150
 - MutagenObjectType: PlacedObject
   FormKey: 000360:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LootLight4
   Base: 0879AC:Skyrim.esm
+  Radius: 64
+  LightData:
+    FadeOffset: 0.79999995
+    ShadowDepthBias: 1
   Placement:
     Position: -1120, 1760, 150
 - MutagenObjectType: PlacedObject
@@ -2211,7 +2255,6 @@ Temporary:
     Position: -3250, 6950, 767
 - MutagenObjectType: PlacedObject
   FormKey: 000442:Moth Priest - Main Quest.esp
-  VersionControl: 13718
   EditorID: MPM_KB_srL
   Base: 0879AC:Skyrim.esm
   Radius: 204

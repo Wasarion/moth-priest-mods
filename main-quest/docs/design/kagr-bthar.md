@@ -81,6 +81,7 @@ The large rooms are 1,341 high and their openings 1,024, so the Centurion fits. 
 - **The marker** of objectives 91 and 93 is the Main Quest's alias `Waterfall`, moved by `MPM_MQ_KagrBtharScript` (`AtHerRoom`, `ToTheScroll`), as in H1. `MPM_MQ_KagrDeepMarker` stands where the deepest room will be.
 - **The hidden door** `MPM_MQ_KotaHiddenDoor` is the see-through panel `DwePtnDoor01NoName`: the player can see there is a room behind it, but not how to open it. Its *Activate Parents* are the two buttons. `MPM_MQ_KotaButton` stands behind her shelf, and its foot shows under the shelf.
 - **The moths** come from `MPM_MQ_KagrMothSpawn`, a copy of the Duskwing Moth mod's spawner that works all day, with a leash of 700. Moths need places to land: six `CritterLandingMarker_Small`.
+- **The lights** of these two rooms and of the entrance corridor got their own radius and fade with H3's lesson: about 300 for the small ones, 450 to 560 for the ones that light a whole room.
 - Loose things lie at the height where they come to rest (measured in the game): shelf boards of `DweShelfSolid02` and `DweShelf02` at 33, 60, 86 and 112 above the shelf, desk top 57.
 
 ## The first halls, as built (H3, 22 Dec)
