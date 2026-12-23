@@ -131,13 +131,13 @@ ou4      DweHallBg1wayRamp01      at 0, 8448, 0  turn 180
 ou5      DweHallBg1way01          at 0, 7680, 0  turn 0
 ou6      DweHallBgEndCapExBg01    at 0, 6912, 0  turn 0
 
-# The doors of the last halls: one where two hall ends meet, as in the first halls
+# The doors of the last halls: one where two hall ends meet. A door swings to its own north, so it is turned to open away from who comes in
 noDoorS  DweDoorLarge01           at -3072, 9216, -256  turn 0
 noDoorN  DweDoorLarge01           at -3072, 10752, -256  turn 0
 spDoorS  DweDoorLarge01           at -3072, 12288, -512  turn 0
 boDoorW  DweDoorLarge01           at -1536, 13824, -512  turn 90
-tsDoorN  DweDoorLarge01           at 0, 12288, -512  turn 0
-tsDoorS  DweDoorLarge01           at 0, 10752, -512  turn 0
+tsDoorN  DweDoorLarge01           at 0, 12288, -512  turn 180
+tsDoorS  DweDoorLarge01           at 0, 10752, -512  turn 180
 
 # The bar on the way out's side of smDoorN (its script and links are not in this file: see kagr-bthar.md)
 smBar    DoorDeadBolt01           at 0, 6954, 0  turn 0 scale 1.36

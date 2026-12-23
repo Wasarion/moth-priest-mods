@@ -23337,7 +23337,7 @@ Temporary:
   Base: 064090:Skyrim.esm
   Placement:
     Position: -768, 768, 0
-    Rotation: 0, 0, 1.5707964
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 000338:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_loDoor
@@ -23348,7 +23348,7 @@ Temporary:
     Unused2: 0x0000000000000000000000
   Placement:
     Position: -768, 2304, 0
-    Rotation: 0, 0, 1.5707964
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 000339:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_KotaHiddenDoor
@@ -23885,7 +23885,7 @@ Temporary:
   Base: 064090:Skyrim.esm
   Placement:
     Position: -768, 6144, 0
-    Rotation: 0, 0, 1.5707964
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 000388:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_nrDoor
@@ -23898,13 +23898,14 @@ Temporary:
   Base: 064090:Skyrim.esm
   Placement:
     Position: -1536, 5376, 0
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 00038A:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_wrDoorE
   Base: 064090:Skyrim.esm
   Placement:
     Position: -2304, 6144, 0
-    Rotation: 0, 0, 1.5707964
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 00038B:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_wrDoorN
@@ -25615,12 +25616,14 @@ Temporary:
   Base: 064090:Skyrim.esm
   Placement:
     Position: 0, 12288, -512
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 00047A:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_tsDoorS
   Base: 064090:Skyrim.esm
   Placement:
     Position: 0, 10752, -512
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 00047C:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_bo_01
