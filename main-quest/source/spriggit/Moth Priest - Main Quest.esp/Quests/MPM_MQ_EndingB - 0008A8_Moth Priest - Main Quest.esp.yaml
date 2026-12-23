@@ -35,6 +35,9 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
     - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_After
+      Object: 0008C6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_EyeTurned_Bool
       Object: 00083E:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty

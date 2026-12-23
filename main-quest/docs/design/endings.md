@@ -113,6 +113,20 @@ Luna and Jodanya can't die. They throw Wing Dust in turn, at the foe nearest to 
 
 The foes are Dragonborn's own (`DLC2LvlSeeker`, `DLC2LvlLurker`), which grow with the player.
 
+## I5: after every ending (stage 200)
+
+Each ending starts the quest `MPM_MQ_After`. Once every game hour it looks what can be put away, always out of the player's sight, and stops itself when all is done.
+
+| Quest | After an ending |
+|---|---|
+| `MPM_MQ_Quest`, `MPM_MQ_EndingA`, `B`, `C` | go on: their packages and greetings hold Luna's, Jodanya's and Solvig's days. The Main Quest is complete, but it keeps running, so Luna and Jodanya stay essential |
+| `MPM_MQ_KagrBthar`, `MPM_MQ_LookItUp`, `MPM_MQ_Index`, `MPM_MQ_DockSong` | go on |
+| `MPM_MQ_Bridge` | men who still wait for the player at the bridge or the falls go away, and the quest stops. Never in the middle of the meeting or the fight |
+| `MPM_MQ_Mora`, `MPM_MQ_Whispers` | stop, once the player is out of the Hall |
+| `MPM_MQ_UlpiusMorthal` | stops three days later: Ulpius is gone from Morthal, on a ship. No scene and no words |
+
+Stage 200 also lets go of the black book, the writ and the lexicon as quest items.
+
 ## The test saves
 
 | Save | |

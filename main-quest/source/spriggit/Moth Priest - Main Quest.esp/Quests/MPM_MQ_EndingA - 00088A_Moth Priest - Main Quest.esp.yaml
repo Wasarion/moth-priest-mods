@@ -13,6 +13,9 @@ VirtualMachineAdapter:
       Object: 00088A:Moth Priest - Main Quest.esp
       Alias: 0
     - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_After
+      Object: 0008C6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_IndexOfLostThings
       Object: 0001CA:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
