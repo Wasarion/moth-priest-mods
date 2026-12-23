@@ -130,3 +130,425 @@ ou3      DweHallBg1way01          at 0, 9216, -256  turn 0
 ou4      DweHallBg1wayRamp01      at 0, 8448, 0  turn 180
 ou5      DweHallBg1way01          at 0, 7680, 0  turn 0
 ou6      DweHallBgEndCapExBg01    at 0, 6912, 0  turn 0
+
+# The doors of the last halls: one where two hall ends meet, as in the first halls
+noDoorS  DweDoorLarge01           at -3072, 9216, -256  turn 0
+noDoorN  DweDoorLarge01           at -3072, 10752, -256  turn 0
+spDoorS  DweDoorLarge01           at -3072, 12288, -512  turn 0
+boDoorW  DweDoorLarge01           at -1536, 13824, -512  turn 90
+tsDoorN  DweDoorLarge01           at 0, 12288, -512  turn 0
+tsDoorS  DweDoorLarge01           at 0, 10752, -512  turn 0
+
+# The bar on the way out's side of smDoorN (its script and links are not in this file: see kagr-bthar.md)
+smBar    DoorDeadBolt01           at 0, 6954, 0  turn 0 scale 1.36
+
+# bo: furnished as Bthardamz03 (mpm layout furnish)
+bo_01    DwarvenOmni_Desat_NoFlickerLight at 7.5, 13814.8, -248.7  turn 270 light 1358.5, 0.98
+bo_02    DwarvenOmni_Desat_ShadLight at 2.3, 13821.8, 392.7  turn 270 light 1671.5, 2.478
+bo_03    DweChandelier02On        at 3.7, 13824, 385.7  turn 270
+bo_04    DweFloorRubbleFlat01     at -818.3, 14162.6, -544  turn 270
+bo_05    DweFloorRubbleFlat01     at -794.3, 13042.1, -544  turn 270
+bo_06    DweFloorRubbleFlat01     at -15.7, 14780.3, -257.5  turn 270
+bo_07    DweFloorRubbleFlat01     at 128.1, 13844.4, -544  turn 270
+bo_08    DweFloorRubbleFlat01     at 867.1, 13007.8, -256  turn 315.84
+bo_09    DweFloorRubbleFlat01     at 879.3, 14427.5, -256  turn 270
+bo_10    DweFloorRubbleFlat01     at 902.3, 13905, -256  turn 270
+bo_11    DweHitchPost01           at 493.5, 14374.8, -255.7  turn 185.78
+bo_12    DweHitchPost01           at 499.7, 13594.1, -255.7  turn 185.78
+bo_13    DweHitchPost01           at 502.7, 13286.3, -255.7  turn 270
+bo_14    DweHitchPost01           at 506.8, 14066.1, -255.7  turn 270
+bo_15    DwePipe1way01            at -928, 14217.2, -544  turn 270 tilt 90, 0
+bo_16    DwePipe1way01            at -928, 13408, -544  turn 270 tilt 90, 0
+bo_17    DwePipe1wayFan01         at -532.9, 14685.8, 24.2  turn 270 tilt 0, 314.16
+bo_18    DwePipe1wayFan01         at -262.1, 14685.8, 24.2  turn 270 tilt 0, 318.17
+bo_19    DwePipe1wayFan01         at -154.9, 13132.9, -150.8  turn 270 tilt 90, 0
+bo_20    DwePipe1wayHub01         at -917.4, 14216.5, -320  turn 180 tilt 180, 0
+bo_21    DwePipe1wayHub01         at -917.4, 13407.3, -320  turn 180 tilt 180, 0
+bo_22    DwePipe1wayVent01        at -1015.4, 14593.4, -419.5  turn 270 tilt 90, 0 scale 0.75
+bo_23    DwePipe1wayVent01        at -397, 14681.8, 193.9  turn 270
+bo_24    DwePipe1wayX2            at 864, 12992, 320  turn 270 tilt 90, 0
+bo_25    DwePipe1wayX2way         at -768, 13376, 192  turn 180.04 tilt 89.98, 0
+bo_26    DwePipe1wayX2way         at -768, 14272, 192  turn 180 tilt 89.98, 359.99
+bo_27    DwePipe1wayX2way         at -544, 14592, -587.5  turn 90 tilt 270, 0
+bo_28    DwePipe1wayX2way         at -288, 13376, -588.2  turn 0 tilt 180, 90
+bo_29    DwePipe1wayX2way         at -160, 14592, -203.5  turn 180 tilt 180, 0
+bo_30    DwePipe1wayX2way         at 96, 12992, -204.2  turn 0
+bo_31    DwePipe1wayX2way         at 351.9, 13695.6, -384  turn 359.93 tilt 90.01, 359.97
+bo_32    DwePipe1wayX2way         at 352.9, 13964.6, -384  turn 359.93 tilt 90.01, 359.97
+bo_33    DwePipe1wayX2way         at 480, 12992, 179.8  turn 0 tilt 180, 90
+bo_34    DwePipe1wayX3            at 768, 13376, 576  turn 180
+bo_35    DwePipe1wayX3            at 768, 14272, 576  turn 180
+bo_36    DwePipe2way01            at -832, 14057.2, -352  turn 270 tilt 90, 315
+bo_37    DwePipe2way01            at -832, 14377.2, -352  turn 270 tilt 90, 45
+bo_38    DwePipe2way01            at -832, 13568, -352  turn 270 tilt 90, 45
+bo_39    DwePipe2way01            at -832, 13248, -352  turn 270 tilt 90, 315
+bo_40    DwePipe2way01            at -384, 14272, 576  turn 0 tilt 90, 0
+bo_41    DwePipe2way01            at -384, 13376, 576  turn 0 tilt 90, 0
+bo_42    DwePipe2way01            at 480, 12992, -204.2  turn 270 tilt 270, 0
+bo_43    DwePipeCap01             at -1002.3, 14220.4, -320.4  turn 0 scale 2.01
+bo_44    DwePipeCap01             at -1002.3, 13411.3, -320.4  turn 0 scale 2.01
+bo_45    DwePipeEnd01             at -1014.9, 14594.9, -487.3  turn 270 tilt 90, 0 scale 1.25
+bo_46    DwePipeEnd01             at -948.1, 14274.6, 192  turn 180
+bo_47    DwePipeEnd01             at -948.1, 13377.7, 192  turn 180
+bo_48    DwePipeEnd01             at -928, 14217.2, -531.2  turn 270 tilt 90, 0
+bo_49    DwePipeEnd01             at -928, 13408, -531.2  turn 270 tilt 90, 0
+bo_50    DwePipeEnd01             at -832, 14057.2, -534.6  turn 270 tilt 90, 0
+bo_51    DwePipeEnd01             at -832, 14377.2, -534.6  turn 270 tilt 90, 0
+bo_52    DwePipeEnd01             at -832, 13568, -534.6  turn 270 tilt 90, 0
+bo_53    DwePipeEnd01             at -832, 13248, -534.6  turn 270 tilt 90, 0
+bo_54    DwePipeEnd01             at -672, 13408, -534.6  turn 270 tilt 90, 0
+bo_55    DwePipeEnd01             at -662.2, 14214.4, -531.8  turn 270 tilt 90, 0
+bo_56    DwePipeEnd01             at -544, 14592, -530.8  turn 270 tilt 90, 0
+bo_57    DwePipeEnd01             at -529.1, 14770.3, 25.8  turn 270 scale 1.44
+bo_58    DwePipeEnd01             at -393.2, 14766.3, 195.5  turn 270 scale 1.44
+bo_59    DwePipeEnd01             at -288, 13376, -531.4  turn 270 tilt 90, 0
+bo_60    DwePipeEnd01             at -258.3, 14770.3, 25.8  turn 270 scale 1.44
+bo_61    DwePipeEnd01             at -151.1, 13134.5, -235.3  turn 270 tilt 90, 0 scale 1.44
+bo_62    DwePipeEnd01             at -32, 13696, -533.6  turn 270 tilt 90, 0
+bo_63    DwePipeEnd01             at -31.1, 13964.6, -533.6  turn 270 tilt 90, 0
+bo_64    DwePipeEnd01             at 223.9, 14768.5, -203.5  turn 270
+bo_65    DwePipeEnd01             at 469.3, 13963.6, -384  turn 359.74 tilt 89.99, 0.03
+bo_66    DwePipeEnd01             at 469.4, 13696.5, -384  turn 359.74 tilt 89.99, 0.03
+bo_67    DwePipeEnd01             at 478.1, 12955.6, 537.7  turn 270 tilt 180, 0
+bo_68    DwePipeEnd01             at 864, 12992, -241.5  turn 270 tilt 90, 0
+bo_69    DwePipeEnd01             at 864, 12992, 433.8  turn 270 tilt 270, 0
+bo_70    DwePipeEnd01             at 869.4, 13376.5, 576  turn 0 tilt 180, 0
+bo_71    DwePipeEnd01             at 869.4, 14272.5, 576  turn 0 tilt 180, 0
+bo_72    DwePlatBgCorDblEnd01     at 27.4, 14367.3, -257.5  turn 270
+bo_73    DwePlatBgCorDblEnd01     at 32, 13312, -256  turn 90
+bo_74    DwePlatBgStairSingle01   at 498.1, 13468.4, -513.8  turn 180 scale 1.08
+bo_75    DwePlatBgStairSingle01   at 503.1, 14211.8, -513.8  turn 180 scale 1.08
+bo_76    DwePlatBgWall01          at 480, 13056, -256  turn 90
+bo_77    DwePlatBgWall01          at 480, 14080, -256  turn 90
+bo_78    DwePtnWall01             at -1129.3, 14014, -32.2  turn 90
+bo_79    DwePtnWallCap01          at -1129.4, 13633, -32.2  turn 90
+bo_80    DwePtnWallCap01          at -1129.3, 14014, -32.2  turn 90
+bo_81    DweRmLgColumn01          at 384, 13824, -512  turn 180
+bo_82    DweRubblePile04          at 977.2, 14613.6, -256  turn 270 scale 0.68
+bo_83    DweRubblePile04          at 1001.4, 12926.5, -263.8  turn 129.63 scale 0.85
+bo_84    DweRubblePile05          at 953.3, 13891.2, -256  turn 259.69 scale 0.85
+bo_85    DweSphereCenturionPort01 at -308.3, 14371, -539.7  turn 180
+bo_86    DweSphereCenturionPort01 at 961.3, 14349.2, -255.2  turn 270
+bo_87    DweSphereCenturionPort01 at 961.3, 13308.7, -255.2  turn 270
+bo_88    DweSphereCenturionPort01 at 961.3, 13569.7, -255.2  turn 270
+bo_89    DweSphereCenturionPort01 at 961.3, 14088.1, -255.2  turn 270
+bo_90    FXAmbBeamDust02          at 9.9, 13825.1, 349.6  turn 270
+bo_91    FXMistLow01              at -37.1, 13740.5, -292.1  turn 270 scale 1.28
+bo_92    FXMistLow01              at -37.1, 13740.5, -77.1  turn 304.38 scale 1.28
+bo_93    FXMistLow01HalfVis       at -37.1, 13740.5, -165.2  turn 304.38 scale 2.12
+bo_94    FXMistLow01HalfVis       at -37.1, 13740.5, 67.4  turn 304.38 scale 1.28
+bo_95    FXMistLow01HalfVis       at -37.1, 13740.5, 195.4  turn 304.38 scale 1.66
+
+# sp: furnished as Mzulft03 (mpm layout furnish)
+sp_01    DwarvenBowl03            at -3775.4, 14331.2, -295.7  turn 89.99 tilt 0.3, 0.01
+sp_02    DwarvenBowl03            at -3203.1, 13198, -444.3  turn 90
+sp_03    DwarvenGear              at -2480.2, 14320.9, -295.3  turn 90 tilt 0.1, 0.23
+sp_04    DwarvenGear              at -2365.2, 14371.2, -295.3  turn 90 tilt 359.84, 359.93
+sp_05    DwarvenGyro              at -3775.4, 14331.5, -282  turn 77.15 tilt 64.27, 343.98
+sp_06    DwarvenGyro              at -3203.5, 13198.3, -430.9  turn 103.12 tilt 62.32, 32.57
+sp_07    DwarvenGyro              at -2391.2, 14331.5, -284.8  turn 242.61 tilt 209.18, 34.81
+sp_08    DwarvenLargeScrap        at -3293.5, 14026.5, -444.7  turn 90 tilt 359.86, 0.07
+sp_09    DwarvenLargeScrap        at -3021.7, 13407.3, -449.7  turn 279.55
+sp_10    DwarvenLargeScrap        at -2436.3, 14353.9, -292.5  turn 90.26 tilt 359.41, 359.48
+sp_11    DwarvenLargeScrap2       at -3127.9, 13406.3, -446  turn 187.4
+sp_12    DwarvenLargeScrap2       at -3099.5, 13405.1, -446  turn 173.08
+sp_13    DwarvenLargeScrap2       at -2524.8, 14327.5, -289.4  turn 30 tilt 0.27, 0.33
+sp_14    DwarvenLargeScrap3       at -2404.8, 13974.5, -445.2  turn 90
+sp_15    DwarvenOmniLight         at -3106.4, 12706, -192  turn 0 light 578.7, 2.245
+sp_16    DwarvenOmniLight         at -2944, 13824, -192  turn 0 light 1035.5, 1.938
+sp_17    DwarvenPlateMetalLarge   at -3681.5, 14339.5, -287.7  turn 90.02 tilt 359.55, 359.97
+sp_18    DwarvenPlateMetalSmall   at -3644.6, 14310.2, -292.4  turn 90 tilt 0.18, 359.72
+sp_19    DwarvenPot01             at -2939.5, 13200.5, -444.4  turn 90 tilt 359.84, 0.13
+sp_20    DwarvenScrapBent         at -3051.4, 13402.3, -447.1  turn 135.84
+sp_21    DweBanner01              at -4003.1, 14211.1, 128  turn 180 scale 1.9
+sp_22    DweBanner01              at -4003.1, 13440.4, 128  turn 180 scale 1.9
+sp_23    DweBanner01              at -2135.5, 13440, 128  turn 0 scale 1.9
+sp_24    DweBanner01              at -2135.5, 14210.8, 128  turn 0 scale 1.9
+sp_25    DweCenturionBust01       at -3565.4, 12969.7, -229.1  turn 180
+sp_26    DweCenturionBust01       at -3552, 14800, 112  turn 0 tilt 330, 0
+sp_27    DweCenturionBust01       at -2592, 14800, 112  turn 0 tilt 330, 0
+sp_28    DweCenturionBust01       at -2575, 12969.7, -229.1  turn 180
+sp_29    DweChandelier01SimpleOnSputter at -3072, 13824, 288  turn 90
+sp_30    DweClutterBowlShape01    at -3552, 14801, 104.4  turn 90 tilt 270, 0 scale 1.53
+sp_31    DweClutterBowlShape01    at -2592, 14801, 104.4  turn 90 tilt 270, 0 scale 1.53
+sp_32    DweClutterBowlShape02    at -3564.9, 12989.1, -213  turn 90 tilt 90, 0
+sp_33    DweClutterBowlShape02    at -2576, 12989.1, -213  turn 90 tilt 90, 0
+sp_34    DweClutterColmLarge01    at -4112, 13824, -352  turn 90
+sp_35    DweClutterColmLarge01    at -3568, 12928, -554.6  turn 90 scale 1.12
+sp_36    DweClutterColmLarge01    at -2576, 12928, -554.6  turn 90 scale 1.12
+sp_37    DweClutterColmLarge01    at -2032, 13824, -352  turn 90
+sp_38    DweClutterIncenseBrnr01  at -3571, 12926.2, -48.2  turn 90 scale 2.44
+sp_39    DweClutterIncenseBrnr01  at -3204.4, 13201.5, -481.5  turn 45 scale 0.81
+sp_40    DweClutterIncenseBrnr01  at -2938.7, 13201.5, -481.5  turn 45 scale 0.81
+sp_41    DweClutterIncenseBrnr01  at -2578.8, 12926.2, -48.2  turn 90 scale 2.44
+sp_42    DweClutterPedestal01     at -4026.5, 14112.8, 101  turn 180.05 tilt 270, 0.03 scale 0.63
+sp_43    DweClutterPedestal01     at -4026.5, 13342.1, 101  turn 180.05 tilt 270, 0.03 scale 0.63
+sp_44    DweClutterPedestal01     at -4026.5, 13538.3, 101  turn 0 tilt 90, 359.94 scale 0.63
+sp_45    DweClutterPedestal01     at -4026.5, 14309, 101  turn 0 tilt 90, 359.94 scale 0.63
+sp_46    DweClutterPedestal01     at -2112, 13342.1, 101  turn 180 tilt 270, 0 scale 0.63
+sp_47    DweClutterPedestal01     at -2112, 13538.3, 101  turn 0.05 tilt 90, 359.97 scale 0.63
+sp_48    DweClutterPedestal01     at -2112, 14112.8, 101  turn 180 tilt 270, 0 scale 0.63
+sp_49    DweClutterPedestal01     at -2112, 14309, 101  turn 0.05 tilt 90, 359.97 scale 0.63
+sp_50    DweClutterPedestal02     at -3072, 13408, -538.8  turn 270 scale 1.04
+sp_51    DweClutterPedestal02     at -3072, 13408, -512  turn 270
+sp_52    DweFloorRaised02         at -3227.7, 12893, -543.9  turn 90 scale 0.98
+sp_53    DweFloorRaised02         at -3176, 13343.1, -539.1  turn 180 scale 0.65
+sp_54    DweFloorRaised02         at -3090.2, 13460.1, -543.9  turn 135 scale 0.72
+sp_55    DweFloorRaised02         at -2593.5, 13389.1, -539.1  turn 60 scale 0.65
+sp_56    DweFloorRubbleFlat01     at -3084.1, 14123.9, -448  turn 335.71 scale 0.98
+sp_57    DweFloorRubbleFlat01     at -2718.5, 13529.5, -540  turn 155.54 scale 1.05
+sp_58    DweFurnitureBench01      at -3680, 14496, -352  turn 180
+sp_59    DweFurnitureBench01      at -3680, 14752, -256  turn 180
+sp_60    DweFurnitureBench01      at -3456, 14496, -352  turn 180
+sp_61    DweFurnitureBench01      at -3392, 14176, -448  turn 180
+sp_62    DweFurnitureBench01      at -3392, 14752, -256  turn 180
+sp_63    DweFurnitureBench01      at -2752, 14176, -448  turn 180
+sp_64    DweFurnitureBench01      at -2752, 14752, -256  turn 180
+sp_65    DweFurnitureBench01      at -2688, 14496, -352  turn 180
+sp_66    DweFurnitureBench01      at -2464, 14496, -352  turn 180
+sp_67    DweFurnitureBench01      at -2464, 14752, -256  turn 180
+sp_68    DweFurnitureChair02      at -4032, 13312, -352  turn 90
+sp_69    DweFurnitureChair02      at -4032, 13440, -352  turn 90
+sp_70    DweFurnitureChair02      at -3808, 13312, -448  turn 90
+sp_71    DweFurnitureChair02      at -3808, 13440, -448  turn 90
+sp_72    DweFurnitureChair02      at -3428.2, 12896, -544  turn 0
+sp_73    DweFurnitureChair02      at -2713.7, 12896, -544  turn 0
+sp_74    DweFurnitureChair02      at -2336, 13312, -448  turn 270
+sp_75    DweFurnitureChair02      at -2336, 13440, -448  turn 270
+sp_76    DweFurnitureChair02      at -2112, 13312, -352  turn 270
+sp_77    DweFurnitureChair02      at -2112, 13440, -352  turn 270
+sp_78    DweFurnitureTableA01     at -3712, 14336, -352  turn 180
+sp_79    DweFurnitureTableA02     at -2432, 14336, -352  turn 180
+sp_80    DwePlatBgCorIn01         at -4096, 14560, -256  turn 270
+sp_81    DwePlatBgCorIn01         at -3840, 14208, -352  turn 270
+sp_82    DwePlatBgCorIn01         at -3584, 13888, -448  turn 270
+sp_83    DwePlatBgCorIn01         at -2560, 13888, -448  turn 0
+sp_84    DwePlatBgCorIn01         at -2304, 14208, -352  turn 0
+sp_85    DwePlatBgCorIn01         at -2048, 14560, -256  turn 0
+sp_86    DwePlatBgCorOut01        at -3840, 13184, -352  turn 270
+sp_87    DwePlatBgCorOut01        at -2304, 13184, -352  turn 0
+sp_88    DwePlatBgStairSingle01   at -4096, 13696, -608  turn 0
+sp_89    DwePlatBgStairSingle01   at -3072, 14432, -608  turn 90
+sp_90    DwePlatBgStairSingle01   at -3072, 14752, -512  turn 90
+sp_91    DwePlatBgStairSingle01   at -2048, 13696, -608  turn 180
+sp_92    DwePlatBgWall01          at -3584, 12864, -448  turn 270
+sp_93    DwePlatBgWall01          at -3072, 14560, -256  turn 0
+sp_94    DwePlatBgWall01          at -2560, 12864, -448  turn 90
+sp_95    DwePlatBgWall02          at -3072, 14208, -352  turn 0
+sp_96    DwePlatCorIn02           at -3968, 12896, -448  turn 180
+sp_97    DwePlatCorIn02           at -3456, 13728, -576  turn 270
+sp_98    DwePlatCorIn02           at -2688, 13728, -576  turn 0
+sp_99    DwePlatCorIn02           at -2144, 12896, -448  turn 90
+sp_100   DwePlatCorOut01          at -3328, 13056, -544  turn 0
+sp_101   DwePlatCorOut01          at -3328, 13568, -544  turn 90
+sp_102   DwePlatCorOut01          at -2816, 13056, -544  turn 270
+sp_103   DwePlatCorOut01          at -2816, 13568, -544  turn 180
+sp_104   DwePlatCorOut01          at -2016, 13792, -256  turn 90
+sp_105   DwePlatMid01             at -3712, 12960, -576  turn 270
+sp_106   DwePlatMid01             at -3712, 13216, -576  turn 180
+sp_107   DwePlatMid01             at -3712, 13472, -576  turn 270
+sp_108   DwePlatMid01             at -3680, 13728, -576  turn 270
+sp_109   DwePlatMid01             at -3456, 13984, -576  turn 270
+sp_110   DwePlatMid01             at -3200, 13984, -576  turn 270
+sp_111   DwePlatMid01             at -3072, 13312, -544  turn 270
+sp_112   DwePlatMid01             at -2944, 13984, -576  turn 270
+sp_113   DwePlatMid01             at -2688, 13984, -576  turn 270
+sp_114   DwePlatMid01             at -2432, 13216, -576  turn 0
+sp_115   DwePlatMid01             at -2432, 13472, -576  turn 0
+sp_116   DwePlatWall01            at -3968, 13152, -448  turn 270
+sp_117   DwePlatWall01            at -3712, 12896, -448  turn 180
+sp_118   DwePlatWall01            at -3456, 12960, -576  turn 270
+sp_119   DwePlatWall01            at -3456, 13216, -576  turn 270
+sp_120   DwePlatWall01            at -3456, 13472, -576  turn 270
+sp_121   DwePlatWall01            at -3328, 13312, -544  turn 90
+sp_122   DwePlatWall01            at -3200, 13728, -576  turn 0
+sp_123   DwePlatWall01            at -3072, 13568, -544  turn 180
+sp_124   DwePlatWall01            at -2944, 13728, -576  turn 0
+sp_125   DwePlatWall01            at -2816, 13312, -544  turn 270
+sp_126   DwePlatWall01            at -2688, 12960, -576  turn 90
+sp_127   DwePlatWall01            at -2688, 13216, -576  turn 90
+sp_128   DwePlatWall01            at -2688, 13472, -576  turn 90
+sp_129   DwePlatWall01            at -2400, 12896, -448  turn 180
+sp_130   DwePlatWall01            at -2144, 13152, -448  turn 90
+sp_131   DwePlatWall01            at -2016, 13536, -256  turn 90
+sp_132   DwePlatWallStair01       at -3072, 13056, -544  turn 0
+sp_133   DweRmLgColumnCap01       at -3456, 13824, -512  turn 180
+sp_134   DweRmLgColumnCap01       at -3072, 13440, -512  turn 90
+sp_135   DweRmLgColumnCap01       at -3072, 14208, -512  turn 90
+sp_136   DweRmLgColumnCap01       at -2688, 13824, -512  turn 180
+sp_137   DweRunner01              at -3424, 14032, -448  turn 90
+sp_138   DweRunner01              at -2728.2, 14364, -350.7  turn 90
+sp_139   DweRunner02              at -3408, 14361.4, -350.7  turn 270
+sp_140   DweRunner04              at -3711, 13361.3, -448  turn 180
+sp_141   DweRunner04              at -2736.3, 14036.7, -448  turn 270
+sp_142   DweRunner04              at -2444.4, 13361.3, -448  turn 180
+sp_143   DweRunnerEnd01           at -3711, 13617.3, -448  turn 180
+sp_144   DweRunnerEnd01           at -3680, 14032, -448  turn 90
+sp_145   DweRunnerEnd01           at -3152, 14361.4, -350.7  turn 270
+sp_146   DweRunnerEnd01           at -2984.2, 14364, -350.7  turn 90
+sp_147   DweRunnerEnd01           at -2480.3, 14036.7, -448  turn 270
+sp_148   DweRunnerEnd01           at -2444.4, 13617.3, -448  turn 180
+sp_149   DweRunnerEnd02           at -3711, 13105.3, -448  turn 180
+sp_150   DweRunnerEnd02           at -3664, 14361.4, -350.7  turn 270
+sp_151   DweRunnerEnd02           at -3168, 14032, -448  turn 90
+sp_152   DweRunnerEnd02           at -2992.3, 14036.7, -448  turn 270
+sp_153   DweRunnerEnd02           at -2472.2, 14364, -350.7  turn 90
+sp_154   DweRunnerEnd02           at -2444.4, 13105.3, -448  turn 180
+sp_155   DweWallSconce01          at -2880, 12672, 32  turn 180
+sp_156   DweWallSconce01On        at -3264, 12672, 32  turn 0
+sp_157   DweWallSconceCover01     at -3264, 12672, 32  turn 0
+sp_158   DweWallSconceCover01     at -2880, 12672, 32  turn 180
+sp_159   FXMistLow01Adjust        at -3124.4, 13689, -417.8  turn 148.44
+sp_160   FXSmokeWispsLgVol01      at -3450.4, 13959, 202  turn 183.39 scale 1.92
+sp_161   RuinedBook               at -3607.2, 14349.3, -294.5  turn 145.86
+sp_162   RuinedBook               at -3607.2, 14349.3, -290.5  turn 145.86
+sp_163   RuinedBook               at -2352.3, 14300.8, -294.5  turn 69.95
+sp_164   RuinedBook02             at -3202.8, 13370.8, -478  turn 352.6
+
+# no: furnished as Mzulft02 (mpm layout furnish)
+no_01    DwarvenBowl02            at -3227, 10046.9, -191.7  turn 225 tilt 359.91, 359.89 scale 0.92
+no_02    DwarvenBowl03            at -3397, 9891.4, -191.7  turn 270 tilt 359.88, 359.97
+no_03    DwarvenBowl03            at -3251.8, 10079.7, -191.7  turn 269.99 tilt 0.04, 359.72
+no_04    DwarvenCog               at -3779.8, 9848.2, -191.7  turn 270
+no_05    DwarvenCog               at -3778.3, 9858.2, -189.9  turn 270
+no_06    DwarvenGear              at -3697.3, 9525, -199.3  turn 270 tilt 0.13, 0.06
+no_07    DwarvenGear              at -3664.6, 9562, -199.3  turn 270 tilt 0.13, 0.06
+no_08    DwarvenGyro              at -2588.8, 9499.1, -104.5  turn 99.36 tilt 141.86, 17.46
+no_09    DwarvenLargeScrap        at -2776.9, 9590.9, -252.8  turn 270 tilt 359.82, 0.01
+no_10    DwarvenLargeScrap        at -2561.4, 9510.2, -110.7  turn 342.21 tilt 357.71, 0.51
+no_11    DwarvenLargeScrap2       at -2667.7, 9437.8, -189.7  turn 345.1 tilt 0.07, 359.56
+no_12    DwarvenLargeScrap2       at -2505.3, 9853.1, -249.6  turn 269.94 tilt 358.87, 359.91
+no_13    DwarvenOmni_WarmShad     at -3697.5, 9989.4, 24.1  turn 270 light 747, 1.848
+no_14    DwarvenOmniLight         at -3072, 10720, 0  turn 360 light 337.2, 1.689
+no_15    DwarvenOmniLight         at -2795.7, 10247.3, -76.6  turn 360 light 543.5, 1.689
+no_16    DwarvenPlateMetalLarge   at -3670.1, 9538.4, -191  turn 136.32 tilt 162.77, 10.41
+no_17    DwarvenPlateMetalLarge   at -2544.9, 9665.4, -246.8  turn 136.35 tilt 162.56, 10.12
+no_18    DwarvenPlateMetalSmall   at -3690.5, 9397.1, -196  turn 148.89 tilt 179.63, 17.6
+no_19    DwarvenPlateMetalSmall   at -2623.8, 9551.6, -188.4  turn 270
+no_20    DwarvenPlateMetalSmall   at -2611.8, 9386.6, -192.4  turn 270
+no_21    DwarvenPlateMetalSmall   at -2488.1, 9577.9, -192.5  turn 270 tilt 0.18, 0.3
+no_22    DwarvenScrapMetal        at -3664.9, 9375.9, -198.5  turn 225 tilt 0.17, 0.13 scale 1.52
+no_23    DweBanner01              at -3160.5, 9982.7, 115.8  turn 180 scale 1.44
+no_24    DweCenturionBust01       at -3329.4, 9840.8, 53.7  turn 359.97 tilt 315, 0.03 scale 0.72
+no_25    DweCenturionBust01       at -3329.4, 10127.7, 53.7  turn 179.97 tilt 45, 359.97 scale 0.72
+no_26    DweCenturionBust01       at -2614.6, 9488.6, -224.1  turn 90 scale 0.72
+no_27    DweCenturionBust01       at -2561.8, 9436.1, -224.1  turn 0 scale 0.72
+no_28    DweCenturionBust01       at -2561.8, 9544, -224.1  turn 180 scale 0.72
+no_29    DweCenturionBust01       at -2510.5, 9488.6, -224.1  turn 270 scale 0.72
+no_30    DweChandelier01OnSputter at -2815.4, 10243.1, 29.4  turn 270 scale 0.54
+no_31    DweCivWarWallEndpost01   at -2561.8, 9488.6, -208.1  turn 270
+no_32    DweClutterBowlShape02    at -2561.8, 9488.6, -128.1  turn 270
+no_33    DweFloorRaised02         at -3301.6, 10027.3, -256  turn 225
+no_34    DweFloorRaised02         at -2669.7, 9418.1, -256  turn 120
+no_35    DweFloorRaised02         at -2650.6, 10642.6, -256  turn 345
+no_36    DweFloorRaised02         at -2322.5, 10343.6, -256  turn 345
+no_37    DweFloorRubbleFlat01     at -2575.5, 9506.4, -256  turn 270
+no_38    DweFurnitureChair01LR    at -3528.6, 9490, -256  turn 270
+no_39    DweFurnitureTableA02     at -3688.6, 9458, -256  turn 270
+no_40    DweRmSmColumnFixed01     at -3328, 9984, -256  turn 270
+no_41    DweRmSmCounter01         at -2562.5, 9489.6, -258.1  turn 270
+no_42    DweRubblePile05          at -2426.7, 10561, -260  turn 270
+no_43    DweRubblePile07          at -2509.9, 10645.7, -256  turn 103.49
+no_44    DweRubblePile08          at -2661.3, 10652.9, -262.4  turn 247.08
+no_45    DweWallSconceSmall02On   at -3797.6, 9984, 32  turn 180
+no_46    FXMistLow01Adjust        at -2791.6, 10298, -170.6  turn 270
+
+# ts: furnished as NchuandZel05 (mpm layout furnish)
+ts_01    DwarvenHighBowl01        at -460.9, 12203.5, -457.7  turn 0 tilt 0.37, 359.85
+ts_02    DwarvenHighBowl01        at 670.7, 11938.4, -455.9  turn 0.1 tilt 0.18, 0.14
+ts_03    DwarvenHighBowl02        at -646.9, 11909.2, -457.8  turn 0.11 tilt 359.98, 0.12 scale 1.17
+ts_04    DwarvenHighBowl02        at 682.3, 12097.9, -454.9  turn 359.39 tilt 0.17, 359.88
+ts_05    DwarvenHighCup01         at 356.4, 11781.3, -456.5  turn 0 tilt 0, 359.87 scale 1.18
+ts_06    DwarvenHighCup01         at 681.3, 12077.6, -481.2  turn 0.03 tilt 359.62, 0.17 scale 1.08
+ts_07    DwarvenLargeScrap        at -414.7, 12191.7, -453.2  turn 0 tilt 0.01, 0.1
+ts_08    DwarvenLargeScrap2       at -501.4, 12187.6, -449.8  turn 300 tilt 359.91, 0.06
+ts_09    DwarvenLargeScrap3       at -302.4, 11909.5, -509.2  turn 44.55 tilt 0.09, 0.03
+ts_10    DwarvenLargeScrap3       at 328.2, 11807.6, -453.2  turn 345 tilt 359.99, 359.99
+ts_11    DwarvenOmni_NoFlickerLight at -157.4, 11179.7, -480.6  turn 42.4 light 566.1, 0.688
+ts_12    DwarvenOmni_ShadLight    at -148.8, 11178.9, -235.3  turn 42.4 light 936.7, 3
+ts_13    DwarvenOmniLight         at -494.8, 12065.6, -321.2  turn 8.74 light 459.8, 3
+ts_14    DwarvenOmniLight         at 501.2, 12058.3, -321.2  turn 114.17 light 459.8, 3
+ts_15    DwarvenPlateMetalLarge   at -304.9, 11836.7, -490.5  turn 106.43 tilt 174.1, 67.37
+ts_16    DwarvenPlateMetalLarge   at 409.9, 11794.4, -447.4  turn 349
+ts_17    DwarvenPlateMetalSmall   at -674.6, 11944.1, -452.7  turn 359.99 tilt 359.85, 0.23
+ts_18    DwarvenScrapBent         at 426.4, 11834.6, -451.2  turn 230.98 tilt 172.89, 333.79
+ts_19    DwarvenScrapLever        at -621.8, 11960.7, -453.4  turn 0.07 tilt 3.48, 359.77
+ts_20    DwarvenScrapLever02      at -389.3, 12183.7, -453.3  turn 45 tilt 4.29, 355.74
+ts_21    DweCenturionBust01       at -191.6, 11575.4, -257.4  turn 180 tilt 30, 0
+ts_22    DweCenturionBust01       at 192.8, 11575.4, -257.4  turn 180 tilt 30, 0
+ts_23    DweChandelier02          at -148.1, 11176.3, -242.4  turn 42.4 scale 0.62
+ts_24    DweFloorRaised01         at -491.8, 12063.1, -521.9  turn 0
+ts_25    DweFloorRaised02         at -425.3, 11269.3, -511.5  turn 256.87
+ts_26    DweFloorRaised02         at -178.6, 10856, -511.5  turn 298.41
+ts_27    DweFloorRaised02         at 163.4, 11298.3, -521.6  turn 192.65
+ts_28    DweFloorRubbleFlat01     at -489.8, 11377.9, -512  turn 143.95
+ts_29    DweFloorRubbleFlat01     at -480.1, 12028.5, -512  turn 270
+ts_30    DweFloorRubbleFlat01     at -159.4, 11137, -512  turn 270
+ts_31    DweFloorRubbleFlat01     at -66, 11967.3, -512  turn 270
+ts_32    DweFloorRubbleFlat01     at 178.8, 11273.6, -512  turn 270
+ts_33    DweFurnitureChair01      at -512, 11584, -512  turn 0
+ts_34    DweFurnitureChair01      at -416, 11584, -512  turn 0
+ts_35    DweFurnitureChair01      at -320, 11584, -512  turn 0
+ts_36    DweFurnitureChair01      at 416, 12192, -512  turn 180
+ts_37    DweFurnitureChair01      at 576, 12192, -512  turn 180
+ts_38    DweFurnitureChair02      at 320, 11712, -512  turn 0
+ts_39    DweFurnitureChair02      at 320, 11904, -512  turn 180
+ts_40    DweFurnitureChair02      at 448, 11712, -512.1  turn 0
+ts_41    DweFurnitureChair02      at 448, 11904, -512  turn 180
+ts_42    DweFurnitureHighBench01  at -608, 11776, -512  turn 90
+ts_43    DweFurnitureHighBench01  at -416, 11456, -512  turn 180
+ts_44    DweFurnitureHighBench01  at 416, 11456, -512  turn 180
+ts_45    DweFurnitureTableA02     at 384, 11808, -512  turn 0
+ts_46    DweFurnitureTableAThin01 at -469.3, 12190.6, -512  turn 0
+ts_47    DweFurnitureTableAThin01 at -434.6, 11280.3, -498.5  turn 21.99 tilt 9.32, 335.03
+ts_48    DweFurnitureTableSqA01   at -655.3, 11930.9, -512  turn 90
+ts_49    DwePipe1way01            at -592.2, 11032.8, -452.5  turn 43.84 tilt 90.57, 13.65
+ts_50    DwePipe1way01            at -64, 10848, -544  turn 0 tilt 0, 90
+ts_51    DwePipe1way01            at -64, 10848, -32  turn 0 tilt 180, 90
+ts_52    DwePipe1way01            at 64, 10848, -480  turn 0 tilt 0, 90
+ts_53    DwePipe1way01            at 64, 10848, -96  turn 0 tilt 180, 90
+ts_54    DwePipe1wayFan01         at -64, 10848, -288  turn 90 tilt 90, 0
+ts_55    DwePipe1wayPiston01      at 435.5, 10877.1, -307  turn 0 tilt 0, 90 scale 1.07
+ts_56    DwePipeBroken01          at -577.6, 11301.2, -457.3  turn 309.66 tilt 156.2, 73.72 scale 0.67
+ts_57    DwePipeBroken01          at -457.7, 11066.8, -319.9  turn 223.84 tilt 90.57, 13.65
+ts_58    DwePipeCap02             at -64, 10848, -512  turn 0 tilt 0, 90
+ts_59    DwePipeCap02             at -64, 10848, -96  turn 0 tilt 0, 90
+ts_60    DwePipeCap02             at 64, 10848, -512  turn 0 tilt 0, 90
+ts_61    DwePipeCap02             at 64, 10848, -96  turn 0 tilt 0, 90
+ts_62    DwePlatBgMid01           at 186, 12016, -513  turn 180
+ts_63    DweRmSmCounter01         at -192, 11520, -520.9  turn 0 scale 0.72
+ts_64    DweRmSmCounter01         at 192, 11520, -521  turn 0 scale 0.72
+ts_65    DweRubblePile01          at -447.5, 10917.6, -461.8  turn 301.49 tilt 24.18, 344.95
+ts_66    DweRubblePile02          at -613.8, 11057.9, -523.4  turn 95.2 tilt 10.68, 0.94
+ts_67    DweRubblePile04          at -697.8, 10995, -260  turn 318.19 tilt 41.36, 321.67
+ts_68    DweRubblePile06          at -511.9, 11348.6, -522.1  turn 11.93
+ts_69    DweRubblePile06          at -136.8, 10860.5, -523.7  turn 334.69
+ts_70    DweRubblePileCeiling01   at -480.3, 10978.7, -94  turn 284.2 tilt 351.33, 13.68
+ts_71    DweRunner01              at 8.9, 11877.8, -511.6  turn 178.76
+ts_72    DweRunner02              at 3.4, 12133.8, -511.6  turn 178.76
+ts_73    DweRunner02              at 623.7, 11017, -511  turn 89.38
+ts_74    DweRunner03              at -343.9, 11006, -511  turn 269.29
+ts_75    DweRunner03              at 367.7, 11014.2, -511  turn 89.38
+ts_76    DweRunner05              at -599.8, 11002.9, -511  turn 269.29
+ts_77    DweRunnerEnd01           at 111.8, 11011.4, -511  turn 89.38
+ts_78    DweRunnerEnd02           at 14.4, 11621.9, -511.6  turn 178.76
+ts_79    DweShelfSolid02          at 681.2, 12088.8, -512  turn 269.71
+ts_80    DweShelfSolid03          at 671.4, 11946.8, -512  turn 267.42
+ts_81    DweWallCap02             at -704, 11520, -512  turn 90 scale 0.8
+ts_82    DweWallCap02             at -192, 11520, -512  turn 90 scale 0.8
+ts_83    DweWallCap02             at 192, 11520, -512  turn 90 scale 0.8
+ts_84    DweWallCap02             at 704, 11520, -512  turn 90 scale 0.8
+ts_85    DweWallSconce02          at -695.1, 12208.9, -235.2  turn 39.74 scale 0.6
+ts_86    DweWallSconce02          at 692.6, 12213.4, -235.2  turn 145.17 scale 0.6
+ts_87    FXAmbBeamDust02          at -151.5, 11171, -278.5  turn 42.4 scale 0.62
+ts_88    FXGlowFillRoundDim       at -663.5, 12181.1, -302.7  turn 74.74 scale 0.46
+ts_89    FXGlowFillRoundDim       at -663.5, 12181.1, -158.3  turn 74.74 scale 0.46
+ts_90    FXGlowFillRoundDim       at 657.4, 12190.3, -302.7  turn 180.17 scale 0.46
+ts_91    FXGlowFillRoundDim       at 657.4, 12190.3, -158.3  turn 180.17 scale 0.46
+ts_92    FXMistLow01HalfVisAdjust at -447.6, 11931.3, -427.6  turn 0
+ts_93    FXMistLow01HalfVisAdjust at -5.2, 11132.3, -427.6  turn 0
+ts_94    FXMistLow01HalfVisAdjust at 372.6, 12003.6, -427.6  turn 0
+ts_95    MineCDirtMound01         at -430, 11365.3, -492  turn 339.33 tilt 15.16, 347.95
+ts_96    MineCDirtMound03         at -626.1, 10980.1, -159.4  turn 318.87 tilt 31.05, 311.85
+ts_97    MineCDirtMound03         at -333.2, 11094.8, -465.3  turn 334.28 tilt 28.39, 331.42
+ts_98    MrkMillGearAssembly01    at -394.6, 11809.8, -526.8  turn 180 tilt 270, 0.03 scale 1.03
