@@ -324,6 +324,16 @@ TopCell:
     Placement:
       Position: 101771, -66190, 10630
   - MutagenObjectType: PlacedObject
+    FormKey: 0008C7:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_LunaSeatRef
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 0C4827:Skyrim.esm
+    Placement:
+      Position: -38612, 70710, -13848
+      Rotation: 0, 0, 4.363323
+  - MutagenObjectType: PlacedObject
     FormKey: 0177B4:Skyrim.esm
     MajorRecordFlagsRaw: 1024
     Version2: 10
