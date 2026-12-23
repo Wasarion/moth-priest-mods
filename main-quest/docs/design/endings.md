@@ -42,6 +42,10 @@ Plan t51, 23 Dec 2026. The story is `quest.md`, "Stage 100 to 135: the endings".
 | The casing can be closed on the Scroll: *Close the casing on the Scroll?* with *Moth, then water* and *Leave it open* | using the *Dwarven Casing* in the pack: `MPM_MQ_CasingItemScript` tells `MPM_MQ_ChoiceScript.UseCasing()` on `MPM_MQ_KagrBthar`, whose own stage 30 means "closed". For good: the Scroll is inside |
 | The Cult's writ loses its words (endings A and C) | `MPM_MQ_ChoiceScript.BlankWrit()` changes a writ in the pack for `MPM_MQ_CultWritBlank` |
 
+| The casing on its plinth is put right when a game is loaded | `MPM_MQ_PlayerChoiceScript.PutCasingRight()`. The game has a fault with new rooms in light plugins: what a script switched off there stays off when an older save is loaded in the same session. The quest would be stuck without its casing. SSE Engine Fixes repairs it for the whole game |
+
+`MPM_MQ_Quest`'s alias `CultWrit` is *Optional* now: `Clear()` does nothing on an alias that isn't, so the writ stayed a quest item.
+
 New records: `MPM_MQ_CloseCasingMessage` (0x86D), `MPM_MQ_CultWritBlank` (0x86E).
 
 Until I2 and I3 are built, Hermaeus Mora comes at 100 but there is nothing to say to him.
