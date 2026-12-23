@@ -121,7 +121,15 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 - **A copied room must be walked through.** Its doors are often elsewhere than ours, and then something stands in our doorway. Left out for that reason: the south arm of the boss room's stage, and the pipes in the treasure room's south doorway. Mzulft's lecture hall (`Mzulft03`), first choice for the spheres' room, had its seats across the way to the boss.
 - **The casing's place** is on the stage, by the east wall. `MPM_MQ_KagrDeepMarker` stands there now (900, 13824, -250). The heap of rubble at that spot is left out.
 - **The way out** is the game's own barred door, as in Avanchnzel: `MPM_KB_smDoorN` has the game's script `barredDoor`, the bar `MPM_KB_smBar` (`DoorDeadBolt01`, scale 1.36 to fit the large door) has `doorBar`, and each is the other's linked reference. The box `MPM_KB_smBarNavCut` closes the navmesh there while the bar is down, so nobody tries to walk through the shut door. From the small-mobs room the game says *This door is barred from the other side.* These links stand only in the plugin, not in the layout file.
-- No navmesh yet (H4b), and no enemies, chests or trap (H5).
+- No enemies, chests or trap yet (H5).
+
+## The navmesh and the rooms, as built (H4b, 23 Dec)
+
+- **One navmesh** (`000822`), 2,774 triangles in one piece, from the door at the falls to the bar. At least 208 units of room everywhere, so the Centurion fits too. It covers both stairs of the boss room's stage.
+- **How it was made:** the Creation Kit's Havok generation (*Remove Thin Areas* off, *Step Collapse Height* 30) covered every room, but in 125 loose pieces with cracks between them. A script joined them and drew one clean mesh from the result; the Creation Kit then did *Find Cover*, *Finalize* and *Check*. **If a wall or a big thing moves, the navmesh there must be made again.** Small things may move freely.
+- **The door outside** is linked to one triangle of the game's own navmesh at the falls (`106E71`). Nothing else about it is changed, and no neighbour cell is touched.
+- **Doors swing to their own north.** Each one is turned so that it opens away from who comes in: a follower stood stuck in the swing of the ones that opened towards her.
+- **16 rooms and 17 portals** (`MPM_KB_Room...`, `MPM_KB_Portal...`): one box per room, one portal per doorway. A new thing outside every box would not be drawn, so keep things inside them.
 
 ## Test save
 
