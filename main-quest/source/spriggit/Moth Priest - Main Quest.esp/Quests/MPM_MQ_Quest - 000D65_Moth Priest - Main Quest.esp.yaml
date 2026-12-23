@@ -857,9 +857,14 @@ Stages:
       Data:
         MutagenObjectType: GetDeadCountConditionData
         Npc: 0000D9:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000319:Moth Priest - Main Quest.esp
+        Stage: 20
     Entry:
       TargetLanguage: English
-      Value: "Brother Ulpius waited for me on Windhelm's bridge with three of the Cult's men. When they were down he stopped, and gave me the letter he had carried from Cyrodiil: the Elders' reply. He is done with them. He has gone to Morthal, to stand at Solvig's door."
+      Value: "Brother Ulpius was waiting on the bridge with new men. In the middle of the fight he stopped, and gave me the Elders' answer to the Moth Priest's report: the girl is not to be brought to the Tower, and the house by the mill is to burn, with what is in it. He said he believed in \"quietly\". He is going to Morthal, to stand at Solvig's door."
   - Flags: []
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -870,7 +875,22 @@ Stages:
       ComparisonValue: 1
     Entry:
       TargetLanguage: English
-      Value: "Another priest of the Cult waited for me on Windhelm's bridge: Brother Severan, who does not yield. He would not yield, and now he is dead. He carried the Elders' reply."
+      Value: "The Cult sent someone who does not yield, as Ulpius promised. On Brother Severan's body was the Elders' answer: the girl is not to be brought to the Tower, and the house by the mill is to burn, with what is in it."
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetDeadCountConditionData
+        Npc: 0000D9:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000319:Moth Priest - Main Quest.esp
+        Stage: 20
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: "Brother Ulpius was waiting below the waterfall with new men. In the middle of the fight he stopped, and gave me the Elders' answer to the Moth Priest's report: the girl is not to be brought to the Tower, and the house by the mill is to burn, with what is in it. He said he believed in \"quietly\". He is going to Morthal, to stand at Solvig's door."
 - Index: 90
   LogEntries:
   - Flags: []
