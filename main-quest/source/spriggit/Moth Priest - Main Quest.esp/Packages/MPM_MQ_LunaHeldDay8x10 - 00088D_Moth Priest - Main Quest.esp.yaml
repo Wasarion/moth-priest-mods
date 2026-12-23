@@ -57,6 +57,7 @@ Data:
 - Key: 7
   Value:
     MutagenObjectType: PackageDataBool
+    Data: True
 - Key: 14
   Value:
     MutagenObjectType: PackageDataBool
@@ -74,7 +75,6 @@ Data:
 - Key: 31
   Value:
     MutagenObjectType: PackageDataBool
-    Data: True
 XnamMarker: 0x1A
 OnBegin:
   Topics:

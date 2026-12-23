@@ -17,6 +17,15 @@ VirtualMachineAdapter:
       Name: DLC2ApocryphaBookEnter
       Object: 0366AA:Dragonborn.esm
     - MutagenObjectType: ScriptObjectProperty
+      Name: FadeToBlackBackImod
+      Object: 0F756F:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FadeToBlackHoldImod
+      Object: 0F756E:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FadeToBlackImod
+      Object: 0F756D:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
       Name: GameHour
       Object: 000038:Skyrim.esm
     - MutagenObjectType: ScriptObjectProperty

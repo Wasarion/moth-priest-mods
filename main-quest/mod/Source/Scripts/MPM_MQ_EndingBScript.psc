@@ -9,7 +9,11 @@ One look every two seconds drives it all; this quest's own stages say how far it
 40  the last of them is dead
 50  the farewell is over (MPM_MQ_FarewellScene): the rewards, the end of the quest
 Luna and Jodanya can't die (essential in the Main Quest's aliases). They throw Wing Dust in turn.
-Packages keep both inside until 50, and standing still for the two scenes. Vanilla only (no SKSE).}
+Packages keep both inside until 50, and standing still for the two scenes.
+A fight in a small room can throw somebody through the floor or onto a shelf, and there they never get up.
+Then the farewell would never come. So if one of them is still down, or stands where no floor is, a while
+after the fight, the screen goes dark for a moment and both stand in the library again (PutRight).
+Vanilla only (no SKSE).}
 
 Quest Property MPM_MQ_Quest Auto
 {The Main Quest.}
@@ -58,6 +62,11 @@ ImageSpaceModifier Property DLC2ApocryphaBookEnter Auto
 Sound Property OBJApocryphaBookTentaclesTamriel Auto
 {The game's Black Books: the screen and the sound.}
 
+ImageSpaceModifier Property FadeToBlackImod Auto
+ImageSpaceModifier Property FadeToBlackHoldImod Auto
+ImageSpaceModifier Property FadeToBlackBackImod Auto
+{The game's own, for PutRight.}
+
 SPELL Property MPM_MQ_MothSight Auto
 {Luna teaches it.}
 
@@ -74,6 +83,8 @@ Bool bStarted = False
 ; 0 before the first wave, then 1 to 3.
 Int iWave = 0
 Actor[] foes
+; Looks at the farewell in which one of the two couldn't come.
+Int iStuck = 0
 ; Looks since the last Wing Dust, and whose turn it is.
 Int iLooks = 0
 Bool bLunasTurn = True
@@ -133,6 +144,17 @@ Function LookScene(Scene what)
 		Return
 	EndIf
 	BringJodanya()
+	If what == MPM_MQ_FarewellScene && Here(Game.GetPlayer()) && (Lost(Luna.GetActorReference()) || Lost(Jodanya.GetActorReference()))
+		iStuck += 1
+		GetUp(Luna.GetActorReference())
+		GetUp(Jodanya.GetActorReference())
+		If iStuck >= 6
+			iStuck = 0
+			PutRight()
+		EndIf
+		Return
+	EndIf
+	iStuck = 0
 	If Ready(Luna.GetActorReference()) && Ready(Jodanya.GetActorReference()) && !Utility.IsInMenuMode() && !Game.GetPlayer().IsInCombat()
 		bStarted = True
 		; Before the scene: a voice that is far away gets no subtitle.
@@ -140,6 +162,54 @@ Function LookScene(Scene what)
 		what.Start()
 	Else
 		Nudge()
+	EndIf
+EndFunction
+
+
+; Down, or standing where no floor is. The library has an upper floor (288 high), a lower one (0) that ends
+; under the landing, and the stair between them in the west.
+Bool Function Lost(Actor who)
+	If who.IsBleedingOut()
+		Return True
+	EndIf
+	If who.Z > 250.0 || (who.Z > -30.0 && who.Z < 40.0 && who.Y < 820.0)
+		Return False
+	EndIf
+	; The stair.
+	Return who.X > 1120.0 || who.Y < 480.0 || who.Y > 800.0
+EndFunction
+
+
+; In the dark, so nobody sees it: both on their feet on the lower floor.
+Function PutRight()
+	FadeToBlackImod.Apply()
+	Utility.Wait(1.5)
+	FadeToBlackImod.PopTo(FadeToBlackHoldImod)
+	StandUp(Luna.GetActorReference(), 1)
+	StandUp(Jodanya.GetActorReference(), 0)
+	Utility.Wait(1.5)
+	Nudge()
+	FadeToBlackHoldImod.PopTo(FadeToBlackBackImod)
+	FadeToBlackHoldImod.Remove()
+EndFunction
+
+
+Function StandUp(Actor who, Int place)
+	who.StopCombat()
+	; Off and on again: this ends a fall that never came to its end.
+	who.Disable()
+	who.MoveTo(BookMarkers[place])
+	who.Enable()
+	GetUp(who)
+EndFunction
+
+
+; Somebody essential who is down stays down, even with full health, until their health changes once more
+; (seen in the game). So a scratch, and its healing.
+Function GetUp(Actor who)
+	If who.IsBleedingOut()
+		who.DamageActorValue("Health", 1.0)
+		who.RestoreActorValue("Health", 1000.0)
 	EndIf
 EndFunction
 
@@ -309,6 +379,8 @@ Function FightOver()
 	MPM_MQ_Quest.SetObjectiveCompleted(120)
 	Luna.GetActorReference().StopCombat()
 	Jodanya.GetActorReference().StopCombat()
+	GetUp(Luna.GetActorReference())
+	GetUp(Jodanya.GetActorReference())
 	bStarted = False
 	SetStage(40)
 	Nudge()
