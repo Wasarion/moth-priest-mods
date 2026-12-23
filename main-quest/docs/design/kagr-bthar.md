@@ -100,9 +100,28 @@ From the trap corridor to the large west room: 36 more wall pieces from the layo
 | Large west room (`wr`) | Bthardamz (`Bthardamz01b`): the pipes, the wall with the arch |
 
 - **Left out** on purpose: their enemies, chests and bodies. Enemies come in H5. The spider pipes in the large west room (`DwePipeCapSpiderExVert`, `DwePipeCapSpiderExHorz`) stand ready for them.
-- **Doors:** eight `DweDoorLarge01`, one at each place where two hall ends meet. `MPM_KB_smDoorN`, the way out, has a lock no key opens (*Requires Key*); H4 gives it its bar on the other side. **Behind `MPM_KB_wrDoorN` there is nothing yet**: that is where H4 goes on.
+- **Doors:** eight `DweDoorLarge01`, one at each place where two hall ends meet. `MPM_KB_smDoorN`, the way out, got its bar in H4a. `MPM_KB_wrDoorN` leads down to the last halls (H4a).
 - **Lights** have their own radius and fade, as in the vanilla rooms. A `DwarvenOmniLight` left as it is (radius 256) hardly shows.
 - No navmesh yet (H4). Room markers and portals are not made yet either.
+
+## The last halls, as built (H4a, 23 Dec)
+
+From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and about 440 things. All of it stands in the layout file, and `mpm layout write` put it into the plugin.
+
+- **Copied from vanilla rooms**, as in H3:
+
+| Our room | From |
+|---|---|
+| North room (`no`) | Mzulft (`Mzulft02`) |
+| Spheres' room (`sp`) | Raldbthar (`Raldbthar01`): a machine hall with a level floor, and barred niches along its sides |
+| Boss room (`bo`) | Bthardamz (`Bthardamz03`): a raised stage in the east, 256 up, with two stairs |
+| Treasure room (`ts`) | Nchuand-Zel (`NchuandZel05`) |
+| The ramps (`dn`), the way out (`ou`), the hall between spheres and boss (`bh`) | Raldbthar (`Raldbthar01`), Mzulft (`Mzulft02`), Avanchnzel (`Avanchnzel02`) |
+
+- **A copied room must be walked through.** Its doors are often elsewhere than ours, and then something stands in our doorway. Left out for that reason: the south arm of the boss room's stage, and the pipes in the treasure room's south doorway. Mzulft's lecture hall (`Mzulft03`), first choice for the spheres' room, had its seats across the way to the boss.
+- **The casing's place** is on the stage, by the east wall. `MPM_MQ_KagrDeepMarker` stands there now (900, 13824, -250). The heap of rubble at that spot is left out.
+- **The way out** is the game's own barred door, as in Avanchnzel: `MPM_KB_smDoorN` has the game's script `barredDoor`, the bar `MPM_KB_smBar` (`DoorDeadBolt01`, scale 1.36 to fit the large door) has `doorBar`, and each is the other's linked reference. The box `MPM_KB_smBarNavCut` closes the navmesh there while the bar is down, so nobody tries to walk through the shut door. From the small-mobs room the game says *This door is barred from the other side.* These links stand only in the plugin, not in the layout file.
+- No navmesh yet (H4b), and no enemies, chests or trap (H5).
 
 ## Test save
 
