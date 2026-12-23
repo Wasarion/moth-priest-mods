@@ -118,6 +118,14 @@ EndFunction
 
 ; Duskwing Moths all around her, from her knees to her hair.
 Function CoverWithMoths(Actor luna)
+	If moths
+		; A scene that broke off and starts again: its moths may still be on their way.
+		If GetState() == "MothsLeaving"
+			UnregisterForUpdate()
+			GotoState("")
+		EndIf
+		ClearMoths()
+	EndIf
 	moths = new ObjectReference[10]
 	Int i = 0
 	While i < MothCount && i < moths.Length
@@ -150,17 +158,22 @@ Function MothsFlyOff()
 EndFunction
 
 
+Function ClearMoths()
+	Int i = 0
+	While i < moths.Length
+		If moths[i]
+			moths[i].Disable(True)
+			moths[i].Delete()
+			moths[i] = None
+		EndIf
+		i += 1
+	EndWhile
+EndFunction
+
+
 State MothsLeaving
 	Event OnUpdate()
-		Int i = 0
-		While i < moths.Length
-			If moths[i]
-				moths[i].Disable(True)
-				moths[i].Delete()
-				moths[i] = None
-			EndIf
-			i += 1
-		EndWhile
+		ClearMoths()
 		GotoState("")
 	EndEvent
 EndState
