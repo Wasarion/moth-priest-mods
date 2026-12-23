@@ -2,6 +2,49 @@ FormKey: 012FB4:Skyrim.esm
 Version2: 10
 NavMeshVersion: 12
 MapInfos:
+- NavigationMesh: 106E71:Skyrim.esm
+  Unknown: 32
+  Point: 192218.95, -106737.266, 8200.066
+  MergedTo:
+  - 106E73:Skyrim.esm
+  - 1075C2:Skyrim.esm
+  LinkedDoors:
+  - Unknown: -460622861
+    Door: 00030F:Moth Priest - Main Quest.esp
+  Island:
+    Min: 191936, -107024, 8143.285
+    Max: 192512, -106496, 8238.127
+    Triangles:
+    - 6, 7, 8
+    - 1, 11, 9
+    - 12, 1, 9
+    - 5, 11, 1
+    - 2, 6, 3
+    - 7, 6, 0
+    - 3, 6, 4
+    - 6, 2, 0
+    - 11, 6, 8
+    - 10, 6, 11
+    - 10, 11, 5
+    Vertices:
+    - 192253.95, -106496, 8165.2886
+    - 192253.95, -106950.08, 8214.606
+    - 192318.47, -106496, 8151.252
+    - 192378.38, -106496, 8187.292
+    - 192512, -106496, 8159.9775
+    - 192318.47, -106880.38, 8208.916
+    - 192512, -106624.83, 8164.909
+    - 192127.23, -106496, 8173.635
+    - 192060.42, -106561.47, 8220.297
+    - 191936, -107024, 8204.363
+    - 192445.19, -106755.77, 8194.5
+    - 191936, -106880.38, 8213.848
+    - 192127.23, -107013.44, 8238.127
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: -27, 46
 - NavigationMesh: 0A3F44:Skyrim.esm
   Unknown: 64
   Point: -87820.7, 9849.496, -3442.701
