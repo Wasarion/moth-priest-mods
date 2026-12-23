@@ -242,6 +242,88 @@ TopCell:
     Placement:
       Position: 192330, -106200, 8168
   - MutagenObjectType: PlacedObject
+    FormKey: 000888:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 3072
+    EditorID: MPM_MQ_StewBowlRef
+    SkyrimMajorRecordFlags:
+    - 0x400
+    - InitiallyDisabled
+    Base: 000886:Moth Priest - Main Quest.esp
+    Placement:
+      Position: -38625, 70650, -13884
+  - MutagenObjectType: PlacedObject
+    FormKey: 000892:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_Treasure01
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 00003B:Skyrim.esm
+    Placement:
+      Position: 152450, -60617, 12022
+  - MutagenObjectType: PlacedObject
+    FormKey: 000893:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_Treasure02
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 00003B:Skyrim.esm
+    Placement:
+      Position: -122477, -9632, -7700
+  - MutagenObjectType: PlacedObject
+    FormKey: 000894:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_Treasure03
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 00003B:Skyrim.esm
+    Placement:
+      Position: 79645, 78703, -4645
+  - MutagenObjectType: PlacedObject
+    FormKey: 000895:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_Treasure04
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 00003B:Skyrim.esm
+    Placement:
+      Position: 31408, -99505, 14947
+  - MutagenObjectType: PlacedObject
+    FormKey: 000896:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_Treasure05
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 00003B:Skyrim.esm
+    Placement:
+      Position: 72130, 110814, -12646
+  - MutagenObjectType: PlacedObject
+    FormKey: 000897:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_Treasure06
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 00003B:Skyrim.esm
+    Placement:
+      Position: 135179, 87681, -13600
+  - MutagenObjectType: PlacedObject
+    FormKey: 000898:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_Treasure07
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 00003B:Skyrim.esm
+    Placement:
+      Position: 170178, 38149, -8982
+  - MutagenObjectType: PlacedObject
+    FormKey: 000899:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_Treasure08
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 00003B:Skyrim.esm
+    Placement:
+      Position: 101771, -66190, 10630
+  - MutagenObjectType: PlacedObject
     FormKey: 0177B4:Skyrim.esm
     MajorRecordFlagsRaw: 1024
     Version2: 10

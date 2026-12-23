@@ -509,6 +509,16 @@ Persistent:
     Position: 760, -200, 272
   MajorFlags:
   - Persistent
+- MutagenObjectType: PlacedObject
+  FormKey: 000889:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_SecondBowlRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 000887:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 1031, 68, 334.5
 - MutagenObjectType: PlacedNpc
   FormKey: 000D64:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024

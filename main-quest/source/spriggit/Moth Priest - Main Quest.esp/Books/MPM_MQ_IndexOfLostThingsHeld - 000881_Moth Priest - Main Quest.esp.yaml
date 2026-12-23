@@ -1,0 +1,101 @@
+FormKey: 000881:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_IndexOfLostThingsHeld
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_IndexBookScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Index
+      Object: 0001DB:Moth Priest - Main Quest.esp
+Name:
+  TargetLanguage: English
+  Value: Index of Lost Things
+Model:
+  File: DLC02\Clutter\DLC2BlackBook01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <p align="center">INDEX
+
+    of
+
+    LOST THINGS</p>
+
+
+    <p align="center">Being a partial list.
+
+    The list is always partial.</p>
+
+
+    [pagebreak]
+
+
+    <p align="center">I. Things Taken</p>
+
+
+    Luna, of Morthal. Blind. Sixteen. A truth-sayer, and the keeper of a watch no one remembers. Taken from every memory but one, by agreement. Not lost. Held here.
+
+
+    A key to a sealed door in the tower of the Moth Priests, Imperial City. Taken in Evening Star, 2E 575, by a priestess who held it for one night. Returned. Copied.
+
+
+    The name of a priestess. Struck from every record of the Cult of the Ancestor Moth, and from the stone above her door. Not lost. Held here.
+
+
+    The patience of a Khajiit cub, mislaid under a silk cart on the road from Elsweyr. Not recoverable.
+
+
+    [pagebreak]
+
+
+    <p align="center">II. Things Mislaid</p>
+
+
+    The last verse of a song the Nords sang before the Dragon War. Still sung, wrongly.
+
+
+    Six hours of a Breton wizard's life, spent looking for his spectacles. They were on his head. The hours are here.
+
+
+    The colour of the sky, as remembered by every Moth Priest after the last reading. Each one slightly different. Each one kept.
+
+
+    [pagebreak]
+
+
+    <p align="center">III. Things Whispered</p>
+
+
+    See the Hall. Mind the cases.
+
+
+    [pagebreak]
+
+
+    <p align="center">IV. Things Not Yet Acquired</p>
+
+
+    The Scroll of the Last Dusk. One of the Elder Scrolls. Unsealed and read once, 2E 575. Removed from the tower by a merchant of this collection's acquaintance, who travelled south and east.
+
+
+    Location: here.
+
+
+    [pagebreak]
+
+
+    <p align="center">The reader is reminded that
+
+    this index is incomplete.
+
+
+    The reader may help.</p>
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+Value: 2000
+Weight: 1
+InventoryArt: 025A36:Dragonborn.esm
+Description:
+  TargetLanguage: English
+  Value: ''

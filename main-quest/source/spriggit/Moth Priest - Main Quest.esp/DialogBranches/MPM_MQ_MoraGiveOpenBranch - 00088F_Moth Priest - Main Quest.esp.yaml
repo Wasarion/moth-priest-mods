@@ -1,0 +1,7 @@
+FormKey: 00088F:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraGiveOpenBranch
+Quest: 000285:Moth Priest - Main Quest.esp
+Category: Player
+Flags:
+- TopLevel
+StartingTopic: 000890:Moth Priest - Main Quest.esp

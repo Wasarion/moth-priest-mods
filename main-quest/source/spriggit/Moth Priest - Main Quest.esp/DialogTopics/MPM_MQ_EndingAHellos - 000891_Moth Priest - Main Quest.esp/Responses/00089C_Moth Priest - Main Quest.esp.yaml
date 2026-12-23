@@ -1,0 +1,28 @@
+FormKey: 00089C:Moth Priest - Main Quest.esp
+Flags: {}
+PreviousDialog: 00089B:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Mother brings me soup. She doesn't know why. Neither do I, anymore. It's good soup.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000D63:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 00088A:Moth Priest - Main Quest.esp
+    Stage: 10
+  ComparisonValue: 1
