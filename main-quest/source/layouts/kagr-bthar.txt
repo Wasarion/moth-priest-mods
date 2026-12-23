@@ -552,3 +552,93 @@ ts_95    MineCDirtMound01         at -430, 11365.3, -492  turn 339.33 tilt 15.16
 ts_96    MineCDirtMound03         at -626.1, 10980.1, -159.4  turn 318.87 tilt 31.05, 311.85
 ts_97    MineCDirtMound03         at -333.2, 11094.8, -465.3  turn 334.28 tilt 28.39, 331.42
 ts_98    MrkMillGearAssembly01    at -394.6, 11809.8, -526.8  turn 180 tilt 270, 0.03 scale 1.03
+
+# dn: the two ramps down, furnished as Raldbthar01 (its chandelier twice)
+dn_01    DwarvenCog               at -2879.1, 11274.2, -469  turn 192.7 tilt 345.53, 11.69
+dn_02    DwarvenGear              at -2885.5, 11270.1, -508.2  turn 182.68 tilt 359.89, 359.92
+dn_03    DwarvenOmniLight         at -3071.7, 11199.6, -256  turn 180 light 1126.9, 1.632
+dn_04    DwarvenPlateMetalSmall   at -2901.5, 11268.7, -503.6  turn 159.02 tilt 5.61, 36.69
+dn_05    DwarvenScrapBent         at -2858, 11298.7, -455.6  turn 130.01 tilt 342.7, 9.78
+dn_06    DweChandelier02On        at -3094.5, 11206.1, -180.6  turn 180 scale 0.68
+dn_07    DwePipe1way01            at -3328.6, 11881, -314.8  turn 90 scale 1.33
+dn_08    DwePipe1way01            at -2810.8, 12000.2, -374.8  turn 90 tilt 270, 67.92
+dn_09    DwePipe1way01            at -2802, 11766.5, -374.8  turn 90 tilt 270, 67.92
+dn_10    DwePipe1wayFan01         at -2802, 11766.5, -395.7  turn 90 tilt 270, 67.92
+dn_11    DwePipe1wayPiston01      at -3356.1, 11901, -440.3  turn 90 scale 1.21
+dn_12    DwePipe1wayVent01        at -2810.8, 12000.2, -395.7  turn 90 tilt 270, 67.92
+dn_13    DwePipeBroken01          at -2813.2, 11879.8, -220.1  turn 0 tilt 180, 280.27
+dn_14    DwePipeBroken01          at -2797.2, 11885.7, -512.9  turn 39.71 tilt 218.81, 57.59
+dn_15    DwePtnWallCap01          at -3248.1, 12072.3, -512  turn 90 tilt 270, 0 scale 0.97
+dn_16    DwePtnWallCap01          at -3248, 12112, -512  turn 90
+dn_17    DwePtnWallCap01          at -3248, 11680, -512  turn 90
+dn_18    DwePtnWallCap01          at -2896, 12112, -512  turn 90
+dn_19    DwePtnWallCap01          at -2896, 11680, -512  turn 90
+dn_20    DwePtnWallCap01          at -2894.7, 11728.2, -512  turn 90 tilt 90, 0
+dn_21    DweRubblePile04          at -3378.7, 11272.5, -505.5  turn 249.23 tilt 6.99, 349.76
+dn_22    DweRunner01              at -3079.3, 12117, -511.9  turn 177.14 scale 0.75
+dn_23    DweRunner03              at -3072.1, 11332.4, -511.9  turn 357.14 scale 0.75
+dn_24    DweRunner03              at -3069.7, 11925.2, -511.9  turn 177.14 scale 0.75
+dn_25    DweRunnerEnd01           at -3062.5, 11140.6, -511.9  turn 357.14 scale 0.75
+dn_26    DweRunnerEnd02           at -3081.7, 11524.1, -511.9  turn 357.14 scale 0.75
+dn_27    DweRunnerEnd02           at -3062, 12275.6, -511.9  turn 177.14 scale 0.75
+dn_28    DweRunnerEnd02           at -3060.1, 11733.5, -511.9  turn 177.14 scale 0.75
+dn_29    FXAmbBeamXbDust_Dim02    at -3071.9, 11203.6, -155.8  turn 180 scale 0.48
+dn_30    FXDweSteam01Erratic      at -2853.5, 11971.5, -397.1  turn 29.02 tilt 175.17, 351.23
+dn_31    FXGlowFillRoundMid       at -3069.1, 11203.8, -171.6  turn 180 scale 0.5
+dn_32    HandCart01Wheel          at -2867.9, 11292.6, -480  turn 210.94
+dn_33    DwarvenOmniLight         at -3071.7, 8127.6, 0  turn 180 light 1126.9, 1.632
+dn_34    DweChandelier02On        at -3094.5, 8134.1, 75.4  turn 180 scale 0.68
+dn_35    FXAmbBeamXbDust_Dim02    at -3071.9, 8131.6, 100.2  turn 180 scale 0.48
+dn_36    FXGlowFillRoundMid       at -3069.1, 8131.8, 84.4  turn 180 scale 0.5
+dn_37    DwarvenGyro              at -2744, 9127.3, -210.6  turn 317.23 tilt 321.53, 316.76
+dn_38    DwarvenLargeScrap2       at -2742.3, 9150.4, -196  turn 156.59 tilt 1.86, 17.47
+dn_39    DwarvenLargeScrap3       at -3143.6, 8795.3, -239.2  turn 272.27 tilt 198.97, 358.54
+dn_40    DwarvenLargeScrap3       at -3133.7, 8366.4, -96.8  turn 180.37 tilt 18.37, 359.96
+dn_41    DwarvenScrapBent         at -3039.8, 8450.2, -122.1  turn 180.13 tilt 18.3, 359.97
+dn_42    DwarvenScrapLever        at -2971.8, 8697.7, -207.3  turn 268.78 tilt 288.8, 281.6
+dn_43    DwarvenScrapLever        at -2755.8, 9138.1, -252.7  turn 200.91 tilt 356.96, 1.1
+
+# ou: the way out, furnished as Mzulft02, its south end as Raldbthar01
+ou_01    DwarvenBowl03            at -161.7, 7138, 87.2  turn 180.88 tilt 0.12, 359.99
+ou_02    DwarvenOmni_ShadLight    at 16, 7403.9, 184.4  turn 275.73 light 650.4, 2.934
+ou_03    DwarvenOmniLight         at -43.8, 9195.4, 0  turn 180 light 569.4, 1.689
+ou_04    DwarvenPot01             at -200, 7112.5, 87.2  turn 181.27 tilt 0.14, 0.14
+ou_05    DwarvenUrn01             at 132.1, 7145.5, 17.4  turn 258.84 tilt 78.76, 73.01
+ou_06    DweCenturionBust01       at -189.3, 7075.8, 203.3  turn 180 tilt 15, 0 scale 0.84
+ou_07    DweCenturionBust01       at 189.9, 7075.8, 203.3  turn 180 tilt 15, 0 scale 0.84
+ou_08    DweChandelier01SimpleOn  at -27.3, 9190, 67.2  turn 180 scale 0.56
+ou_09    DweChandelier01SimpleOn  at 7, 7446.7, 331.2  turn 180 scale 0.7
+ou_10    DweClutterPedestal01     at -189.3, 7119.8, -0.6  turn 0
+ou_11    DweClutterPedestal01     at 189.9, 7119.8, -0.6  turn 0
+ou_12    DweFloorRaised01         at -133.9, 7695.2, 0  turn 270
+ou_13    DweFloorRaised01         at 137.7, 7647.4, 0  turn 90
+ou_14    DweFloorRaised02         at -303.9, 8889, -256  turn 90
+ou_15    DweFloorRaised02         at 133.5, 9451.2, -256  turn 90
+ou_16    DweFloorRubbleFlat01     at 35.2, 7548.1, 0.6  turn 180
+ou_17    DweFloorRubbleFlat01     at 55, 7818.8, 0.6  turn 180
+ou_18    DweRubblePile04          at -295.8, 8772.5, -262.2  turn 120 scale 0.84
+ou_19    DweRubblePile04          at -245.8, 7607.6, -16.7  turn 88.33 scale 0.81
+ou_20    DweRubblePile04          at 325.6, 9433.7, -262.2  turn 180 scale 0.84
+ou_21    DweRubblePile06          at -291.8, 7783.1, -7.7  turn 95.49
+ou_22    DweRubblePile08          at -262.7, 7667.1, -6.6  turn 109.81
+ou_23    DweRubblePile08          at 346, 7667.1, -10.2  turn 32.46
+ou_24    FXMistLow01Adjust        at -224.1, 7417.9, 34.1  turn 224.69
+ou_25    FXMistLow01Adjust        at -110.5, 9261.6, -224.8  turn 224.69
+ou_26    DwarvenCog               at 192.9, 10506.2, -469  turn 192.7 tilt 345.53, 11.69
+ou_27    DwarvenGear              at 186.5, 10502.1, -508.2  turn 182.68 tilt 359.89, 359.92
+ou_28    DwarvenOmniLight         at 0.3, 10431.6, -256  turn 180 light 1126.9, 1.632
+ou_29    DwarvenPlateMetalSmall   at 170.5, 10500.7, -503.6  turn 159.02 tilt 5.61, 36.69
+ou_30    DwarvenScrapBent         at 214, 10530.7, -455.6  turn 130.01 tilt 342.7, 9.78
+ou_31    DweChandelier02On        at -22.5, 10438.1, -180.6  turn 180 scale 0.68
+ou_32    DweRunner03              at -0.1, 10564.4, -511.9  turn 357.14 scale 0.75
+ou_33    DweRunnerEnd01           at 9.5, 10372.6, -511.9  turn 357.14 scale 0.75
+ou_34    FXAmbBeamXbDust_Dim02    at 0.1, 10435.6, -155.8  turn 180 scale 0.48
+ou_35    FXGlowFillRoundMid       at 2.9, 10435.8, -171.6  turn 180 scale 0.5
+
+# bh: between the spheres and the boss, furnished as Avanchnzel02
+bh_01    DwarvenOmniLight         at -1700.3, 13817.3, -432  turn 0 light 256, 2.305
+bh_02    DweCenturionBust01       at -1752.9, 13624.1, -403  turn 180.24
+bh_03    DweCenturionBust01       at -1751.3, 14026.7, -403  turn 0.24
+bh_04    DweClutterPedestal01     at -1754.4, 14034.5, -511.8  turn 179.24
+bh_05    DweClutterPedestal01     at -1749.9, 13616.3, -511.8  turn 359.24
+bh_06    DweWallSconceSmall01OnSputter at -1617.8, 13684.1, -401.1  turn 90 scale 0.69
