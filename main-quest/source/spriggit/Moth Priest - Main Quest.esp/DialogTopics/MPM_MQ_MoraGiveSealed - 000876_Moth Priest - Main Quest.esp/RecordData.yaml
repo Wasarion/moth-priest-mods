@@ -1,0 +1,8 @@
+FormKey: 000876:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraGiveSealed
+Name:
+  TargetLanguage: English
+  Value: The Scroll is in here. Take it.
+Branch: 000875:Moth Priest - Main Quest.esp
+Quest: 000285:Moth Priest - Main Quest.esp
+SubtypeName: CUST

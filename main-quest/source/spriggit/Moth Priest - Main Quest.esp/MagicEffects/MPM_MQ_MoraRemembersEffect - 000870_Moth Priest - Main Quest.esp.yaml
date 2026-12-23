@@ -1,0 +1,20 @@
+FormKey: 000870:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraRemembersEffect
+Name:
+  TargetLanguage: English
+  Value: I Will Remember You
+MenuDisplayObject: 0435A5:Skyrim.esm
+Flags:
+- Recover
+- NoDuration
+- NoArea
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  ActorValue: Health
+SkillUsageMultiplier: 1
+DualCastScale: 1
+PerkToApply: 00086F:Moth Priest - Main Quest.esp
+Sounds: []
+Description:
+  TargetLanguage: English
+  Value: 10% better prices with fences, book sellers and court wizards.

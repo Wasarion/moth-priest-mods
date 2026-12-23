@@ -1,0 +1,13 @@
+FormKey: 000871:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraRemembers
+Name:
+  TargetLanguage: English
+  Value: I Will Remember You
+EquipmentType: 013F44:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''
+Type: Ability
+Effects:
+- BaseEffect: 000870:Moth Priest - Main Quest.esp
+  Data: {}

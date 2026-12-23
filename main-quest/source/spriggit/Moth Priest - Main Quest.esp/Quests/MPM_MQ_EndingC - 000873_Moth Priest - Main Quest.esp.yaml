@@ -1,0 +1,83 @@
+FormKey: 000873:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_EndingC
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_EndingCScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Jodanya
+      Object: 000873:Moth Priest - Main Quest.esp
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Luna
+      Object: 000873:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MainLuna
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_EndingCScene
+      Object: 000879:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_JodanyaBed
+      Object: 000168:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_KagrBthar
+      Object: 000319:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryCell
+      Object: 000118:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Mora
+      Object: 000285:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_MoraRemembers
+      Object: 000871:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WingDustItem
+      Object: 000872:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: VoiceMarker
+      Object: 000873:Moth Priest - Main Quest.esp
+      Alias: 2
+  FileName: ''
+Priority: 80
+Stages:
+- Index: 10
+- Index: 20
+NextAliasID: 3
+Aliases:
+- Name: Luna
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 0
+  PackageData:
+  - 000874:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 1
+  Name: Jodanya
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 21
+  PackageData:
+  - 000874:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 2
+  Name: VoiceMarker
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 4
+  VoiceTypes: Null

@@ -48,7 +48,25 @@ Plan t51, 23 Dec 2026. The story is `quest.md`, "Stage 100 to 135: the endings".
 
 New records: `MPM_MQ_CloseCasingMessage` (0x86D), `MPM_MQ_CultWritBlank` (0x86E).
 
-Until I2 and I3 are built, Hermaeus Mora comes at 100 but there is nothing to say to him.
+## I2: ending C, the sealed casing (stages 130 and 135)
+
+| Step | What happens |
+|---|---|
+| 1 | In the Hall, with the casing closed, the player can say *The Scroll is in here. Take it.* (`MPM_MQ_MoraGiveSealed`, in `MPM_MQ_Mora`). Five lines; a sixth if the eye was ever turned (`MPM_MQ_EyeTurned_Bool`) |
+| 2 | The end of his last line starts `MPM_MQ_EndingC` and calls `Begin()`: the casing is gone, stage 130, the writ is blank, the player has his gift, he leaves |
+| 3 | Luna's two lines by themselves, when the player talks to her in the library (`MPM_MQ_LunaForgotten`, blocking). They set the quest's own stage 10 |
+| 4 | Luna and Jodanya stand (`MPM_MQ_EndingCStand`), near the player. If Jodanya is at her door outside, she is put in the library, unseen. Then `MPM_MQ_EndingCScene`: Jodanya's two lines, the moths come to Luna, Velenne's line |
+| 5 | Own stage 20: five *Wing Dust*, stage 135, the quest is complete (200) |
+
+While Luna and Jodanya stand for it, their package lets them neither greet nor chat: Luna's greeting broke into Velenne's line in the first try.
+
+If the scene breaks off (the player leaves, a fight), the script sends the moths away and starts it again.
+
+| Record | ID | What it is |
+|---|---|---|
+| `MPM_MQ_MoraRemembers` *I Will Remember You* | 0x871 | an ability with one effect (0x870) that gives the perk 0x86F: 10% better prices with fences (`JobFenceFaction`), court wizards (`JobCourtWizardFaction`) and Urag gro-Shub, the one book seller of the game. Built like the game's *Allure* and the Blades' *Dragon Infusion* |
+| `MPM_MQ_WingDustItem` *Wing Dust* | 0x872 | a scroll item in a small pouch, to throw at somebody: the same Calm as Luna's own Wing Dust (magnitude 100, 8 seconds). Made after USSEP's version of the *Scroll of Calm* |
+| `MPM_MQ_EndingC` | 0x873 | the quest, priority 80, own stages 10 and 20; Luna, Jodanya and the whisper's marker come from the Main Quest's aliases |
 
 ## The test saves
 
