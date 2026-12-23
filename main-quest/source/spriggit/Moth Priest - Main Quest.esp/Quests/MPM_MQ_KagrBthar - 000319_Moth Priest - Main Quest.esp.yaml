@@ -20,12 +20,20 @@ VirtualMachineAdapter:
       Name: Waterfall
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 28
-  Versioning:
-  - Break0
-  ExtraBindDataVersion: 0
   FileName: ''
+  Aliases:
+  - Property:
+      Name: ''
+      Object: 000319:Moth Priest - Main Quest.esp
+      Alias: 4
+    Scripts:
+    - Name: MPM_MQ_CenturionAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Quest
+        Object: 000D65:Moth Priest - Main Quest.esp
 Priority: 75
-NextAliasID: 4
+NextAliasID: 5
 Aliases:
 - Name: OutsideDoor
   Flags: []
@@ -51,4 +59,11 @@ Aliases:
   Name: DeepRoom
   Flags: []
   ForcedReference: 000347:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 4
+  Name: Centurion
+  Flags:
+  - Optional
+  - AllowDead
+  ForcedReference: 00083C:Moth Priest - Main Quest.esp
   VoiceTypes: Null
