@@ -153,6 +153,8 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 - **Followers and calm spells** need nothing from us. *Harmony* does nothing to them without the perk *Master of the Mind*, and calms them with it.
 - The navmesh goes round the frame, the ports and the chests. The Centurion climbs both stairs of the stage; coming down again he may take his time.
 
-## Test save
+## Test saves
+
+`MPM_H-Casing`: see `casing.md`.
 
 `MPM_H-Waterfall`: stage 87, Ulpius spared, the lexicon in the pack, 10:00, about 500 units from the body.
