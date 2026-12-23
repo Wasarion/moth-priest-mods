@@ -105,6 +105,10 @@ Everybody but the player has forgotten Luna. Four older lines about her stop (co
 
 Luna and Jodanya can't die. They throw Wing Dust in turn, at the foe nearest to them.
 
+**After the fight they must get up again,** or the farewell never comes (it hung in the first tests):
+- Somebody essential who is down stays down, even with full health, until their health changes once more. So the script takes one point and gives it back (`GetUp`).
+- A blow can throw somebody through the floor or onto a shelf of this small room. If one of them still isn't on a floor about twelve seconds later, the screen goes dark for a moment and both stand on the lower floor (`PutRight`).
+
 | Record | ID | What it is |
 |---|---|---|
 | `MPM_MQ_EndingB` | 0x8A8 | the quest, priority 80. Packages keep Luna and Jodanya inside from the handing over to the end, and standing for the two scenes |
