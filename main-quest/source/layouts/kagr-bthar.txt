@@ -142,7 +142,7 @@ tsDoorS  DweDoorLarge01           at 0, 10752, -512  turn 0
 # The bar on the way out's side of smDoorN (its script and links are not in this file: see kagr-bthar.md)
 smBar    DoorDeadBolt01           at 0, 6954, 0  turn 0 scale 1.36
 
-# bo: furnished as Bthardamz03 (mpm layout furnish)
+# bo: furnished as Bthardamz03 (mpm layout furnish), without the south arm of the stage: it covered the door
 bo_01    DwarvenOmni_Desat_NoFlickerLight at 7.5, 13814.8, -248.7  turn 270 light 1358.5, 0.98
 bo_02    DwarvenOmni_Desat_ShadLight at 2.3, 13821.8, 392.7  turn 270 light 1671.5, 2.478
 bo_03    DweChandelier02On        at 3.7, 13824, 385.7  turn 270
@@ -161,7 +161,6 @@ bo_15    DwePipe1way01            at -928, 14217.2, -544  turn 270 tilt 90, 0
 bo_16    DwePipe1way01            at -928, 13408, -544  turn 270 tilt 90, 0
 bo_17    DwePipe1wayFan01         at -532.9, 14685.8, 24.2  turn 270 tilt 0, 314.16
 bo_18    DwePipe1wayFan01         at -262.1, 14685.8, 24.2  turn 270 tilt 0, 318.17
-bo_19    DwePipe1wayFan01         at -154.9, 13132.9, -150.8  turn 270 tilt 90, 0
 bo_20    DwePipe1wayHub01         at -917.4, 14216.5, -320  turn 180 tilt 180, 0
 bo_21    DwePipe1wayHub01         at -917.4, 13407.3, -320  turn 180 tilt 180, 0
 bo_22    DwePipe1wayVent01        at -1015.4, 14593.4, -419.5  turn 270 tilt 90, 0 scale 0.75
@@ -170,12 +169,9 @@ bo_24    DwePipe1wayX2            at 864, 12992, 320  turn 270 tilt 90, 0
 bo_25    DwePipe1wayX2way         at -768, 13376, 192  turn 180.04 tilt 89.98, 0
 bo_26    DwePipe1wayX2way         at -768, 14272, 192  turn 180 tilt 89.98, 359.99
 bo_27    DwePipe1wayX2way         at -544, 14592, -587.5  turn 90 tilt 270, 0
-bo_28    DwePipe1wayX2way         at -288, 13376, -588.2  turn 0 tilt 180, 90
 bo_29    DwePipe1wayX2way         at -160, 14592, -203.5  turn 180 tilt 180, 0
-bo_30    DwePipe1wayX2way         at 96, 12992, -204.2  turn 0
 bo_31    DwePipe1wayX2way         at 351.9, 13695.6, -384  turn 359.93 tilt 90.01, 359.97
 bo_32    DwePipe1wayX2way         at 352.9, 13964.6, -384  turn 359.93 tilt 90.01, 359.97
-bo_33    DwePipe1wayX2way         at 480, 12992, 179.8  turn 0 tilt 180, 90
 bo_34    DwePipe1wayX3            at 768, 13376, 576  turn 180
 bo_35    DwePipe1wayX3            at 768, 14272, 576  turn 180
 bo_36    DwePipe2way01            at -832, 14057.2, -352  turn 270 tilt 90, 315
@@ -184,7 +180,6 @@ bo_38    DwePipe2way01            at -832, 13568, -352  turn 270 tilt 90, 45
 bo_39    DwePipe2way01            at -832, 13248, -352  turn 270 tilt 90, 315
 bo_40    DwePipe2way01            at -384, 14272, 576  turn 0 tilt 90, 0
 bo_41    DwePipe2way01            at -384, 13376, 576  turn 0 tilt 90, 0
-bo_42    DwePipe2way01            at 480, 12992, -204.2  turn 270 tilt 270, 0
 bo_43    DwePipeCap01             at -1002.3, 14220.4, -320.4  turn 0 scale 2.01
 bo_44    DwePipeCap01             at -1002.3, 13411.3, -320.4  turn 0 scale 2.01
 bo_45    DwePipeEnd01             at -1014.9, 14594.9, -487.3  turn 270 tilt 90, 0 scale 1.25
@@ -201,21 +196,17 @@ bo_55    DwePipeEnd01             at -662.2, 14214.4, -531.8  turn 270 tilt 90, 
 bo_56    DwePipeEnd01             at -544, 14592, -530.8  turn 270 tilt 90, 0
 bo_57    DwePipeEnd01             at -529.1, 14770.3, 25.8  turn 270 scale 1.44
 bo_58    DwePipeEnd01             at -393.2, 14766.3, 195.5  turn 270 scale 1.44
-bo_59    DwePipeEnd01             at -288, 13376, -531.4  turn 270 tilt 90, 0
 bo_60    DwePipeEnd01             at -258.3, 14770.3, 25.8  turn 270 scale 1.44
-bo_61    DwePipeEnd01             at -151.1, 13134.5, -235.3  turn 270 tilt 90, 0 scale 1.44
 bo_62    DwePipeEnd01             at -32, 13696, -533.6  turn 270 tilt 90, 0
 bo_63    DwePipeEnd01             at -31.1, 13964.6, -533.6  turn 270 tilt 90, 0
 bo_64    DwePipeEnd01             at 223.9, 14768.5, -203.5  turn 270
 bo_65    DwePipeEnd01             at 469.3, 13963.6, -384  turn 359.74 tilt 89.99, 0.03
 bo_66    DwePipeEnd01             at 469.4, 13696.5, -384  turn 359.74 tilt 89.99, 0.03
-bo_67    DwePipeEnd01             at 478.1, 12955.6, 537.7  turn 270 tilt 180, 0
 bo_68    DwePipeEnd01             at 864, 12992, -241.5  turn 270 tilt 90, 0
 bo_69    DwePipeEnd01             at 864, 12992, 433.8  turn 270 tilt 270, 0
 bo_70    DwePipeEnd01             at 869.4, 13376.5, 576  turn 0 tilt 180, 0
 bo_71    DwePipeEnd01             at 869.4, 14272.5, 576  turn 0 tilt 180, 0
 bo_72    DwePlatBgCorDblEnd01     at 27.4, 14367.3, -257.5  turn 270
-bo_73    DwePlatBgCorDblEnd01     at 32, 13312, -256  turn 90
 bo_74    DwePlatBgStairSingle01   at 498.1, 13468.4, -513.8  turn 180 scale 1.08
 bo_75    DwePlatBgStairSingle01   at 503.1, 14211.8, -513.8  turn 180 scale 1.08
 bo_76    DwePlatBgWall01          at 480, 13056, -256  turn 90
@@ -226,7 +217,6 @@ bo_80    DwePtnWallCap01          at -1129.3, 14014, -32.2  turn 90
 bo_81    DweRmLgColumn01          at 384, 13824, -512  turn 180
 bo_82    DweRubblePile04          at 977.2, 14613.6, -256  turn 270 scale 0.68
 bo_83    DweRubblePile04          at 1001.4, 12926.5, -263.8  turn 129.63 scale 0.85
-bo_84    DweRubblePile05          at 953.3, 13891.2, -256  turn 259.69 scale 0.85
 bo_85    DweSphereCenturionPort01 at -308.3, 14371, -539.7  turn 180
 bo_86    DweSphereCenturionPort01 at 961.3, 14349.2, -255.2  turn 270
 bo_87    DweSphereCenturionPort01 at 961.3, 13308.7, -255.2  turn 270
@@ -288,7 +278,7 @@ no_44    DweRubblePile08          at -2661.3, 10652.9, -262.4  turn 247.08
 no_45    DweWallSconceSmall02On   at -3797.6, 9984, 32  turn 180
 no_46    FXMistLow01Adjust        at -2791.6, 10298, -170.6  turn 270
 
-# ts: furnished as NchuandZel05 (mpm layout furnish)
+# ts: furnished as NchuandZel05 (mpm layout furnish), without the pipes that stood in our south doorway
 ts_01    DwarvenHighBowl01        at -460.9, 12203.5, -457.7  turn 0 tilt 0.37, 359.85
 ts_02    DwarvenHighBowl01        at 670.7, 11938.4, -455.9  turn 0.1 tilt 0.18, 0.14
 ts_03    DwarvenHighBowl02        at -646.9, 11909.2, -457.8  turn 0.11 tilt 359.98, 0.12 scale 1.17
@@ -314,7 +304,6 @@ ts_22    DweCenturionBust01       at 192.8, 11575.4, -257.4  turn 180 tilt 30, 0
 ts_23    DweChandelier02          at -148.1, 11176.3, -242.4  turn 42.4 scale 0.62
 ts_24    DweFloorRaised01         at -491.8, 12063.1, -521.9  turn 0
 ts_25    DweFloorRaised02         at -425.3, 11269.3, -511.5  turn 256.87
-ts_26    DweFloorRaised02         at -178.6, 10856, -511.5  turn 298.41
 ts_27    DweFloorRaised02         at 163.4, 11298.3, -521.6  turn 192.65
 ts_28    DweFloorRubbleFlat01     at -489.8, 11377.9, -512  turn 143.95
 ts_29    DweFloorRubbleFlat01     at -480.1, 12028.5, -512  turn 270
@@ -338,18 +327,9 @@ ts_46    DweFurnitureTableAThin01 at -469.3, 12190.6, -512  turn 0
 ts_47    DweFurnitureTableAThin01 at -434.6, 11280.3, -498.5  turn 21.99 tilt 9.32, 335.03
 ts_48    DweFurnitureTableSqA01   at -655.3, 11930.9, -512  turn 90
 ts_49    DwePipe1way01            at -592.2, 11032.8, -452.5  turn 43.84 tilt 90.57, 13.65
-ts_50    DwePipe1way01            at -64, 10848, -544  turn 0 tilt 0, 90
-ts_51    DwePipe1way01            at -64, 10848, -32  turn 0 tilt 180, 90
-ts_52    DwePipe1way01            at 64, 10848, -480  turn 0 tilt 0, 90
-ts_53    DwePipe1way01            at 64, 10848, -96  turn 0 tilt 180, 90
-ts_54    DwePipe1wayFan01         at -64, 10848, -288  turn 90 tilt 90, 0
 ts_55    DwePipe1wayPiston01      at 435.5, 10877.1, -307  turn 0 tilt 0, 90 scale 1.07
 ts_56    DwePipeBroken01          at -577.6, 11301.2, -457.3  turn 309.66 tilt 156.2, 73.72 scale 0.67
 ts_57    DwePipeBroken01          at -457.7, 11066.8, -319.9  turn 223.84 tilt 90.57, 13.65
-ts_58    DwePipeCap02             at -64, 10848, -512  turn 0 tilt 0, 90
-ts_59    DwePipeCap02             at -64, 10848, -96  turn 0 tilt 0, 90
-ts_60    DwePipeCap02             at 64, 10848, -512  turn 0 tilt 0, 90
-ts_61    DwePipeCap02             at 64, 10848, -96  turn 0 tilt 0, 90
 ts_62    DwePlatBgMid01           at 186, 12016, -513  turn 180
 ts_63    DweRmSmCounter01         at -192, 11520, -520.9  turn 0 scale 0.72
 ts_64    DweRmSmCounter01         at 192, 11520, -521  turn 0 scale 0.72
@@ -357,7 +337,6 @@ ts_65    DweRubblePile01          at -447.5, 10917.6, -461.8  turn 301.49 tilt 2
 ts_66    DweRubblePile02          at -613.8, 11057.9, -523.4  turn 95.2 tilt 10.68, 0.94
 ts_67    DweRubblePile04          at -697.8, 10995, -260  turn 318.19 tilt 41.36, 321.67
 ts_68    DweRubblePile06          at -511.9, 11348.6, -522.1  turn 11.93
-ts_69    DweRubblePile06          at -136.8, 10860.5, -523.7  turn 334.69
 ts_70    DweRubblePileCeiling01   at -480.3, 10978.7, -94  turn 284.2 tilt 351.33, 13.68
 ts_71    DweRunner01              at 8.9, 11877.8, -511.6  turn 178.76
 ts_72    DweRunner02              at 3.4, 12133.8, -511.6  turn 178.76
