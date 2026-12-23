@@ -3369,984 +3369,981 @@ Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 0004DB:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_01
-  Base: 025C68:Skyrim.esm
+  Base: 0D8E7F:Skyrim.esm
   Placement:
-    Position: -3775.4, 14331.2, -295.7
-    Rotation: 0.0052359877, 0.00017453292, 1.5706218
+    Position: -2031.5, 13809, -496.2
+    Rotation: 6.277775, 6.276902, 0.0006981317
 - MutagenObjectType: PlacedObject
   FormKey: 0004DC:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_02
-  Base: 025C68:Skyrim.esm
+  Base: 0879AC:Skyrim.esm
+  Radius: 831.3
+  LightData:
+    FadeOffset: 1.281
+    ShadowDepthBias: 1
   Placement:
-    Position: -3203.1, 13198, -444.3
-    Rotation: 0, 0, 1.5707964
+    Position: -3072, 13872, -176
 - MutagenObjectType: PlacedObject
   FormKey: 0004DD:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_03
-  Base: 0C8861:Skyrim.esm
+  Base: 0E769A:Skyrim.esm
+  Scale: 0.8
   Placement:
-    Position: -2480.2, 14320.9, -295.3
-    Rotation: 0.0017453292, 0.0040142573, 1.5707964
+    Position: -3070.9, 13824.1, 42.9
 - MutagenObjectType: PlacedObject
   FormKey: 0004DE:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_04
-  Base: 0C8861:Skyrim.esm
+  Base: 08D28C:Skyrim.esm
   Placement:
-    Position: -2365.2, 14371.2, -295.3
-    Rotation: 6.2803926, 6.2819633, 1.5707964
+    Position: -3070.9, 13824.1, -37.1
 - MutagenObjectType: PlacedObject
   FormKey: 0004DF:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_05
-  Base: 0C8868:Skyrim.esm
+  Base: 055196:Skyrim.esm
+  Scale: 1.3
   Placement:
-    Position: -3775.4, 14331.5, -282
-    Rotation: 1.121723, 6.0035834, 1.3465215
+    Position: -3071, 12804, 80
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 0004E0:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_06
-  Base: 0C8868:Skyrim.esm
+  Base: 0B28B4:Skyrim.esm
   Placement:
-    Position: -3203.5, 13198.3, -430.9
-    Rotation: 1.0876892, 0.5684537, 1.7997835
+    Position: -3608.6, 14185.9, -539
 - MutagenObjectType: PlacedObject
   FormKey: 0004E1:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_07
-  Base: 0C8868:Skyrim.esm
+  Base: 0B28B4:Skyrim.esm
   Placement:
-    Position: -2391.2, 14331.5, -284.8
-    Rotation: 3.6508796, 0.60754913, 4.2343435
+    Position: -3078.8, 13147.4, -544.3
+    Rotation: 0, 0, 4.049164
 - MutagenObjectType: PlacedObject
   FormKey: 0004E2:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_08
-  Base: 0C8872:Skyrim.esm
+  Base: 0B28B4:Skyrim.esm
   Placement:
-    Position: -3293.5, 14026.5, -444.7
-    Rotation: 6.2807417, 0.0012217305, 1.5707964
+    Position: -2634.8, 14223, -540
 - MutagenObjectType: PlacedObject
   FormKey: 0004E3:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_09
-  Base: 0C8872:Skyrim.esm
+  Base: 0B28B4:Skyrim.esm
   Placement:
-    Position: -3021.7, 13407.3, -449.7
-    Rotation: 0, 0, 4.879068
+    Position: -2623.2, 14367.6, -543.5
 - MutagenObjectType: PlacedObject
   FormKey: 0004E4:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_10
-  Base: 0C8872:Skyrim.esm
+  Base: 0ACE9E:Skyrim.esm
+  Scale: 0.93
   Placement:
-    Position: -2436.3, 14353.9, -292.5
-    Rotation: 6.2728877, 6.2741094, 1.5753342
+    Position: -4001.5, 13245, -544
+    Rotation: 0, 0, 0.7199483
 - MutagenObjectType: PlacedObject
   FormKey: 0004E5:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_11
-  Base: 0C8874:Skyrim.esm
+  Base: 0ACE9E:Skyrim.esm
+  Scale: 0.86
   Placement:
-    Position: -3127.9, 13406.3, -446
-    Rotation: 0, 0, 3.270747
+    Position: -3927.3, 13245.3, -544
+    Rotation: 0, 0, 5.263215
 - MutagenObjectType: PlacedObject
   FormKey: 0004E6:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_12
-  Base: 0C8874:Skyrim.esm
+  Base: 0ACE9E:Skyrim.esm
   Placement:
-    Position: -3099.5, 13405.1, -446
-    Rotation: 0, 0, 3.0208158
+    Position: -2166.1, 13515.9, -544
 - MutagenObjectType: PlacedObject
   FormKey: 0004E7:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_13
-  Base: 0C8874:Skyrim.esm
+  Base: 0ACE9E:Skyrim.esm
   Placement:
-    Position: -2524.8, 14327.5, -289.4
-    Rotation: 0.004712389, 0.0057595866, 0.5235988
+    Position: -2162.9, 13604.6, -515.2
+    Rotation: 6.0131826, 0, 0
 - MutagenObjectType: PlacedObject
   FormKey: 0004E8:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_14
-  Base: 0C8878:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -2404.8, 13974.5, -445.2
-    Rotation: 0, 0, 1.5707964
+    Position: -3840, 14208, 32
+    Rotation: 3.1415927, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 0004E9:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_15
-  Base: 0879AC:Skyrim.esm
-  Radius: 322.7
-  LightData:
-    FadeOffset: 1.245
-    ShadowDepthBias: 1
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -3106.4, 12706, -192
+    Position: -3840, 14400, -352
+    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004EA:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_16
-  Base: 0879AC:Skyrim.esm
-  Radius: 779.5
-  LightData:
-    FadeOffset: 0.938
-    ShadowDepthBias: 1
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -2944, 13824, -192
+    Position: -3838.7, 13188.2, -157
+    Rotation: 1.3707815, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004EB:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_17
-  Base: 0C8864:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -3681.5, 14339.5, -287.7
-    Rotation: 6.2753315, 6.282662, 1.5711454
+    Position: -3838.7, 13264.5, -533.4
+    Rotation: 1.3707815, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004EC:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_18
-  Base: 0C8866:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -3644.6, 14310.2, -292.4
-    Rotation: 0.0031415927, 6.2782984, 1.5707964
+    Position: -3456, 14208, 416
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 0004ED:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_19
-  Base: 025CFE:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -2939.5, 13200.5, -444.4
-    Rotation: 6.2803926, 0.002268928, 1.5707964
+    Position: -3427.6, 13188.5, -157
+    Rotation: 1.3707815, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004EE:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_20
-  Base: 0C886C:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -3051.4, 13402.3, -447.1
-    Rotation: 0, 0, 2.3708553
+    Position: -3427.6, 13264.8, -533.4
+    Rotation: 1.3707815, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004EF:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_21
-  Base: 01ED69:Skyrim.esm
-  Scale: 1.9
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -4003.1, 14211.1, 128
+    Position: -3072, 14208, 416
     Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 0004F0:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_22
-  Base: 01ED69:Skyrim.esm
-  Scale: 1.9
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -4003.1, 13440.4, 128
-    Rotation: 0, 0, 3.1415927
+    Position: -3072, 14464, 416
+    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004F1:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_23
-  Base: 01ED69:Skyrim.esm
-  Scale: 1.9
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -2135.5, 13440, 128
+    Position: -3072, 14848, 416
+    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004F2:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_24
-  Base: 01ED69:Skyrim.esm
-  Scale: 1.9
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -2135.5, 14210.8, 128
+    Position: -2733.3, 13262.7, -527
+    Rotation: 1.3707815, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004F3:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_25
-  Base: 0B879D:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -3565.4, 12969.7, -229.1
+    Position: -2688, 14208, 416
     Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 0004F4:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_26
-  Base: 0B879D:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -3552, 14800, 112
-    Rotation: 5.7595863, 0, 0
+    Position: -2688, 14656, -192
+    Rotation: 3.1415927, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 0004F5:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_27
-  Base: 0B879D:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -2592, 14800, 112
-    Rotation: 5.7595863, 0, 0
+    Position: -2311.1, 13194.4, -150.7
+    Rotation: 1.3707815, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004F6:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_28
-  Base: 0B879D:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -2575, 12969.7, -229.1
-    Rotation: 0, 0, 3.1415927
+    Position: -2311.1, 13270.6, -527
+    Rotation: 1.3707815, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004F7:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_29
-  Base: 0E7C31:Skyrim.esm
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -3072, 13824, 288
-    Rotation: 0, 0, 1.5707964
+    Position: -2304, 14208, 32
+    Rotation: 3.1415927, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 0004F8:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_30
-  Base: 068796:Skyrim.esm
-  Scale: 1.53
+  Base: 05FBC0:Skyrim.esm
   Placement:
-    Position: -3552, 14801, 104.4
-    Rotation: 4.712389, 0, 1.5707964
+    Position: -2304, 14528, -160
+    Rotation: 1.5707964, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 0004F9:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_31
-  Base: 068796:Skyrim.esm
-  Scale: 1.53
+  Base: 05FBC3:Skyrim.esm
   Placement:
-    Position: -2592, 14801, 104.4
-    Rotation: 4.712389, 0, 1.5707964
+    Position: -3840, 14208, 192
+    Rotation: 1.5707964, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004FA:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_32
-  Base: 06DBE5:Skyrim.esm
+  Base: 05FBC3:Skyrim.esm
   Placement:
-    Position: -3564.9, 12989.1, -213
-    Rotation: 1.5707964, 0, 1.5707964
+    Position: -3072, 14208, 416
+    Rotation: 1.5707964, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 0004FB:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_33
-  Base: 06DBE5:Skyrim.esm
+  Base: 05FBC3:Skyrim.esm
+  Scale: 1.19
   Placement:
-    Position: -2576, 12989.1, -213
+    Position: -2688, 14656, -448
     Rotation: 1.5707964, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004FC:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_34
-  Base: 074EBC:Skyrim.esm
+  Base: 05FBC4:Skyrim.esm
+  Scale: 2
   Placement:
-    Position: -4112, 13824, -352
-    Rotation: 0, 0, 1.5707964
+    Position: -3840, 12960, 256
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 0004FD:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_35
-  Base: 074EBC:Skyrim.esm
-  Scale: 1.12
+  Base: 05FBC4:Skyrim.esm
+  Scale: 1.2
   Placement:
-    Position: -3568, 12928, -554.6
+    Position: -3840, 14368, 192
     Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 0004FE:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_36
-  Base: 074EBC:Skyrim.esm
-  Scale: 1.12
+  Base: 05FBC4:Skyrim.esm
+  Scale: 2
   Placement:
-    Position: -2576, 12928, -554.6
-    Rotation: 0, 0, 1.5707964
+    Position: -3424, 12928, 256
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 0004FF:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_37
-  Base: 074EBC:Skyrim.esm
+  Base: 05FBC4:Skyrim.esm
+  Scale: 2
   Placement:
-    Position: -2032, 13824, -352
-    Rotation: 0, 0, 1.5707964
+    Position: -3072, 12928, 256
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000500:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_38
-  Base: 08D5FB:Skyrim.esm
-  Scale: 2.44
+  Base: 05FBC4:Skyrim.esm
+  Scale: 2
   Placement:
-    Position: -3571, 12926.2, -48.2
-    Rotation: 0, 0, 1.5707964
+    Position: -2736, 12928, 256
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000501:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_39
-  Base: 08D5FB:Skyrim.esm
-  Scale: 0.81
+  Base: 05FBC4:Skyrim.esm
+  Scale: 1.25
   Placement:
-    Position: -3204.4, 13201.5, -481.5
-    Rotation: 0, 0, 0.7853982
+    Position: -2688, 14832, -448
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 000502:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_40
-  Base: 08D5FB:Skyrim.esm
-  Scale: 0.81
+  Base: 05FBC4:Skyrim.esm
+  Scale: 2
   Placement:
-    Position: -2938.7, 13201.5, -481.5
-    Rotation: 0, 0, 0.7853982
+    Position: -2304, 12928, 256
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000503:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_41
-  Base: 08D5FB:Skyrim.esm
-  Scale: 2.44
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -2578.8, 12926.2, -48.2
-    Rotation: 0, 0, 1.5707964
+    Position: -3840, 14208, 416
+    Rotation: 1.5707964, 0, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000504:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_42
-  Base: 068762:Skyrim.esm
-  Scale: 0.63
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -4026.5, 14112.8, 101
-    Rotation: 4.712389, 0.00052359875, 3.1424654
+    Position: -3840, 14624, 192
+    Rotation: 1.572018, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000505:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_43
-  Base: 068762:Skyrim.esm
-  Scale: 0.63
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -4026.5, 13342.1, 101
-    Rotation: 4.712389, 0.00052359875, 3.1424654
+    Position: -3838.7, 13111.9, 219.3
+    Rotation: 1.3727014, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000506:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_44
-  Base: 068762:Skyrim.esm
-  Scale: 0.63
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -4026.5, 13538.3, 101
-    Rotation: 1.5707964, 6.2821383, 0
+    Position: -3427.6, 13112.2, 219.3
+    Rotation: 1.3727014, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000507:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_45
-  Base: 068762:Skyrim.esm
-  Scale: 0.63
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -4026.5, 14309, 101
-    Rotation: 1.5707964, 6.2821383, 0
+    Position: -2733.3, 13110.2, 225.7
+    Rotation: 1.3727014, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000508:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_46
-  Base: 068762:Skyrim.esm
-  Scale: 0.63
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -2112, 13342.1, 101
-    Rotation: 4.712389, 0, 3.1415927
+    Position: -2688, 14656, 192
+    Rotation: 4.712389, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000509:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_47
-  Base: 068762:Skyrim.esm
-  Scale: 0.63
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -2112, 13538.3, 101
-    Rotation: 1.5707964, 6.282662, 0.0008726646
+    Position: -2311.1, 13118.1, 225.7
+    Rotation: 1.3727014, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00050A:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_48
-  Base: 068762:Skyrim.esm
-  Scale: 0.63
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -2112, 14112.8, 101
+    Position: -2304, 14208, 416
     Rotation: 4.712389, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 00050B:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_49
-  Base: 068762:Skyrim.esm
-  Scale: 0.63
+  Base: 05FBC5:Skyrim.esm
   Placement:
-    Position: -2112, 14309, 101
-    Rotation: 1.5707964, 6.282662, 0.0008726646
+    Position: -2304, 14656, 192
+    Rotation: 4.712389, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 00050C:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_50
-  Base: 068764:Skyrim.esm
-  Scale: 1.04
+  Base: 05FBC7:Skyrim.esm
   Placement:
-    Position: -3072, 13408, -538.8
-    Rotation: 0, 0, 4.712389
+    Position: -2733.3, 13148.3, 37.5
+    Rotation: 1.3707815, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 00050D:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_51
-  Base: 068764:Skyrim.esm
+  Base: 05FBC7:Skyrim.esm
   Placement:
-    Position: -3072, 13408, -512
-    Rotation: 0, 0, 4.712389
+    Position: -2733.3, 13224.6, -338.8
+    Rotation: 4.5123744, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 00050E:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_52
-  Base: 04EFCE:Skyrim.esm
-  Scale: 0.98
+  Base: 05FBC8:Skyrim.esm
   Placement:
-    Position: -3227.7, 12893, -543.9
-    Rotation: 0, 0, 1.5707964
+    Position: -3840, 14080, -288
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 00050F:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_53
-  Base: 04EFCE:Skyrim.esm
-  Scale: 0.65
+  Base: 05FBC8:Skyrim.esm
   Placement:
-    Position: -3176, 13343.1, -539.1
-    Rotation: 0, 0, 3.1415927
+    Position: -3712, 14208, -352
+    Rotation: 4.712389, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000510:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_54
-  Base: 04EFCE:Skyrim.esm
-  Scale: 0.72
+  Base: 05FBC8:Skyrim.esm
   Placement:
-    Position: -3090.2, 13460.1, -543.9
-    Rotation: 0, 0, 2.3561945
+    Position: -3712, 14208, -160
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000511:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_55
-  Base: 04EFCE:Skyrim.esm
-  Scale: 0.65
+  Base: 05FBC8:Skyrim.esm
   Placement:
-    Position: -2593.5, 13389.1, -539.1
-    Rotation: 0, 0, 1.0471976
+    Position: -2432, 14208, -256
 - MutagenObjectType: PlacedObject
   FormKey: 000512:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_56
-  Base: 0B28B4:Skyrim.esm
-  Scale: 0.98
+  Base: 05FBC8:Skyrim.esm
   Placement:
-    Position: -3084.1, 14123.9, -448
-    Rotation: 0, 0, 5.859245
+    Position: -2310, 14072, -130
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 000513:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_57
-  Base: 0B28B4:Skyrim.esm
-  Scale: 1.05
+  Base: 05FBC8:Skyrim.esm
   Placement:
-    Position: -2718.5, 13529.5, -540
-    Rotation: 0, 0, 2.7146852
+    Position: -2304, 14080, -352
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 000514:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_58
-  Base: 066015:Skyrim.esm
+  Base: 05FBC9:Skyrim.esm
   Placement:
-    Position: -3680, 14496, -352
-    Rotation: 0, 0, 3.1415927
+    Position: -3712, 14624, -352
 - MutagenObjectType: PlacedObject
   FormKey: 000515:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_59
-  Base: 066015:Skyrim.esm
+  Base: 05FBC9:Skyrim.esm
   Placement:
-    Position: -3680, 14752, -256
-    Rotation: 0, 0, 3.1415927
+    Position: -3712, 14624, -160
 - MutagenObjectType: PlacedObject
   FormKey: 000516:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_60
-  Base: 066015:Skyrim.esm
+  Base: 070386:Skyrim.esm
   Placement:
-    Position: -3456, 14496, -352
-    Rotation: 0, 0, 3.1415927
+    Position: -3962.7, 13486.9, -377.9
+    Rotation: 1.5817919, 4.712738, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000517:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_61
-  Base: 066015:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -3392, 14176, -448
-    Rotation: 0, 0, 3.1415927
+    Position: -4058.7, 13486.9, -377.9
+    Rotation: 3.1415927, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000518:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_62
-  Base: 066015:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -3392, 14752, -256
-    Rotation: 0, 0, 3.1415927
+    Position: -3840, 14208, 0
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000519:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_63
-  Base: 066015:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -2752, 14176, -448
-    Rotation: 0, 0, 3.1415927
+    Position: -3840, 14624, 0
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00051A:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_64
-  Base: 066015:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -2752, 14752, -256
-    Rotation: 0, 0, 3.1415927
+    Position: -3838.4, 13267.7, -544
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00051B:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_65
-  Base: 066015:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -2688, 14496, -352
-    Rotation: 0, 0, 3.1415927
+    Position: -3427.1, 13266.4, -544
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00051C:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_66
-  Base: 066015:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -2464, 14496, -352
-    Rotation: 0, 0, 3.1415927
+    Position: -2734.9, 13266.4, -544
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00051D:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_67
-  Base: 066015:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -2464, 14752, -256
-    Rotation: 0, 0, 3.1415927
+    Position: -2312.4, 13270, -544
+    Rotation: 0, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00051E:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_68
-  Base: 066024:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -4032, 13312, -352
-    Rotation: 0, 0, 1.5707964
+    Position: -2304, 14208, 0
+    Rotation: 3.1415927, 1.5707964, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00051F:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_69
-  Base: 066024:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
   Placement:
-    Position: -4032, 13440, -352
-    Rotation: 0, 0, 1.5707964
+    Position: -2304, 14656, 0
+    Rotation: 3.1415927, 1.5707964, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000520:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_70
-  Base: 066024:Skyrim.esm
+  Base: 05FBCA:Skyrim.esm
+  Scale: 0.94
   Placement:
-    Position: -3808, 13312, -448
-    Rotation: 0, 0, 1.5707964
+    Position: -2302.2, 14520.9, -160
+    Rotation: 4.712389, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000521:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_71
-  Base: 066024:Skyrim.esm
+  Base: 08E815:Skyrim.esm
+  Scale: 0.87
   Placement:
-    Position: -3808, 13440, -448
-    Rotation: 0, 0, 1.5707964
+    Position: -3729.6, 14349.4, -356.3
+    Rotation: 1.5707964, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000522:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_72
-  Base: 066024:Skyrim.esm
+  Base: 08E815:Skyrim.esm
   Placement:
-    Position: -3428.2, 12896, -544
+    Position: -3702.3, 14205.6, -258.5
+    Rotation: 1.5515977, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000523:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_73
-  Base: 066024:Skyrim.esm
+  Base: 08E815:Skyrim.esm
+  Scale: 0.88
   Placement:
-    Position: -2713.7, 12896, -544
+    Position: -3698.6, 14510.9, -356
+    Rotation: 3.1415927, 4.712389, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000524:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_74
-  Base: 066024:Skyrim.esm
+  Base: 08E815:Skyrim.esm
   Placement:
-    Position: -2336, 13312, -448
-    Rotation: 0, 0, 4.712389
+    Position: -3628.5, 13122.9, -115.8
+    Rotation: 1.3877113, 0.002268928, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000525:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_75
-  Base: 066024:Skyrim.esm
+  Base: 08E815:Skyrim.esm
+  Scale: 1.68
   Placement:
-    Position: -2336, 13440, -448
-    Rotation: 0, 0, 4.712389
+    Position: -2545.6, 13057.3, 96
 - MutagenObjectType: PlacedObject
   FormKey: 000526:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_76
-  Base: 066024:Skyrim.esm
+  Base: 08E815:Skyrim.esm
   Placement:
-    Position: -2112, 13312, -352
-    Rotation: 0, 0, 4.712389
+    Position: -2537.2, 13134.5, -173.8
+    Rotation: 1.3877113, 0, 4.72321
 - MutagenObjectType: PlacedObject
   FormKey: 000527:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_77
-  Base: 066024:Skyrim.esm
+  Base: 08E815:Skyrim.esm
   Placement:
-    Position: -2112, 13440, -352
-    Rotation: 0, 0, 4.712389
+    Position: -2438.9, 14209.7, -419.6
+    Rotation: 1.5899949, 1.5707964, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000528:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_78
-  Base: 063DEE:Skyrim.esm
+  Base: 08E82D:Skyrim.esm
   Placement:
-    Position: -3712, 14336, -352
-    Rotation: 0, 0, 3.1415927
+    Position: -3613.8, 13036.6, 96
 - MutagenObjectType: PlacedObject
   FormKey: 000529:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_79
-  Base: 063DEF:Skyrim.esm
+  Base: 08E82D:Skyrim.esm
+  Scale: 1.13
   Placement:
-    Position: -2432, 14336, -352
-    Rotation: 0, 0, 3.1415927
+    Position: -3247, 13028, 85
 - MutagenObjectType: PlacedObject
   FormKey: 00052A:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_80
-  Base: 05B093:Skyrim.esm
+  Base: 08E82D:Skyrim.esm
+  Scale: 0.82
   Placement:
-    Position: -4096, 14560, -256
-    Rotation: 0, 0, 4.712389
+    Position: -3072.8, 13277.6, 433.7
+    Rotation: 3.1415927, 0, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00052B:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_81
-  Base: 05B093:Skyrim.esm
+  Base: 08E82D:Skyrim.esm
+  Scale: 1.1
   Placement:
-    Position: -3840, 14208, -352
-    Rotation: 0, 0, 4.712389
+    Position: -2895, 13028, 85
+    Rotation: 0, 0, 3.1632347
 - MutagenObjectType: PlacedObject
   FormKey: 00052C:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_82
-  Base: 05B093:Skyrim.esm
+  Base: 08E814:Skyrim.esm
   Placement:
-    Position: -3584, 13888, -448
-    Rotation: 0, 0, 4.712389
+    Position: -3632.4, 13146.7, -247.7
+    Rotation: 1.386315, 0, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00052D:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_83
-  Base: 05B093:Skyrim.esm
+  Base: 08E814:Skyrim.esm
+  Scale: 0.71
   Placement:
-    Position: -2560, 13888, -448
+    Position: -2439.8, 14653.7, -283.3
+    Rotation: 0, 1.5707964, 0
 - MutagenObjectType: PlacedObject
   FormKey: 00052E:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_84
-  Base: 05B093:Skyrim.esm
+  Base: 08E814:Skyrim.esm
   Placement:
-    Position: -2304, 14208, -352
+    Position: -2298.2, 14429.8, -544
 - MutagenObjectType: PlacedObject
   FormKey: 00052F:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_85
-  Base: 05B093:Skyrim.esm
+  Base: 08E816:Skyrim.esm
   Placement:
-    Position: -2048, 14560, -256
+    Position: -3633.5, 13123.6, -119.5
+    Rotation: 1.386315, 0, 0
 - MutagenObjectType: PlacedObject
   FormKey: 000530:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_86
   Base: 05B094:Skyrim.esm
   Placement:
-    Position: -3840, 13184, -352
-    Rotation: 0, 0, 4.712389
+    Position: -3359, 13108, 96
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000531:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_87
   Base: 05B094:Skyrim.esm
   Placement:
-    Position: -2304, 13184, -352
+    Position: -2783, 13108, 96
+    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000532:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_88
-  Base: 05B09B:Skyrim.esm
+  Base: 05B09D:Skyrim.esm
   Placement:
-    Position: -4096, 13696, -608
+    Position: -4127, 13108, 96
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000533:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_89
-  Base: 05B09B:Skyrim.esm
+  Base: 05B09D:Skyrim.esm
   Placement:
-    Position: -3072, 14432, -608
-    Rotation: 0, 0, 1.5707964
+    Position: -2015, 13108, 96
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000534:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_90
-  Base: 05B09B:Skyrim.esm
+  Base: 059D5C:Skyrim.esm
   Placement:
-    Position: -3072, 14752, -512
-    Rotation: 0, 0, 1.5707964
+    Position: -3648, 14016, -544
+    Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000535:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_91
-  Base: 05B09B:Skyrim.esm
+  Base: 059D5C:Skyrim.esm
   Placement:
-    Position: -2048, 13696, -608
-    Rotation: 0, 0, 3.1415927
+    Position: -3648, 14400, -544
+    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000536:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_92
-  Base: 05B09C:Skyrim.esm
+  Base: 059D5C:Skyrim.esm
   Placement:
-    Position: -3584, 12864, -448
-    Rotation: 0, 0, 4.712389
+    Position: -3648, 14784, -544
+    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000537:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_93
-  Base: 05B09C:Skyrim.esm
+  Base: 059D5C:Skyrim.esm
   Placement:
-    Position: -3072, 14560, -256
+    Position: -2496, 13984, -544
 - MutagenObjectType: PlacedObject
   FormKey: 000538:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_94
-  Base: 05B09C:Skyrim.esm
+  Base: 059D5C:Skyrim.esm
   Placement:
-    Position: -2560, 12864, -448
+    Position: -2496, 14368, -544
     Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000539:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_95
-  Base: 05B09D:Skyrim.esm
+  Base: 059D5C:Skyrim.esm
   Placement:
-    Position: -3072, 14208, -352
+    Position: -2496, 14752, -544
+    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 00053A:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_96
-  Base: 052B4D:Skyrim.esm
+  Base: 059D5D:Skyrim.esm
+  Scale: 1.09
   Placement:
-    Position: -3968, 12896, -448
-    Rotation: 0, 0, 3.1415927
+    Position: -3279, 12836, 80
 - MutagenObjectType: PlacedObject
   FormKey: 00053B:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_97
-  Base: 052B4D:Skyrim.esm
+  Base: 052C24:Skyrim.esm
   Placement:
-    Position: -3456, 13728, -576
-    Rotation: 0, 0, 4.712389
+    Position: -4032, 14016, -544
 - MutagenObjectType: PlacedObject
   FormKey: 00053C:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_98
-  Base: 052B4D:Skyrim.esm
+  Base: 052C24:Skyrim.esm
   Placement:
-    Position: -2688, 13728, -576
+    Position: -3648, 14816, -544
+    Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 00053D:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_99
-  Base: 052B4D:Skyrim.esm
+  Base: 052C24:Skyrim.esm
   Placement:
-    Position: -2144, 12896, -448
-    Rotation: 0, 0, 1.5707964
+    Position: -3247, 12772, -528
+    Rotation: 4.712389, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 00053E:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_100
-  Base: 052B4E:Skyrim.esm
+  Base: 052C24:Skyrim.esm
   Placement:
-    Position: -3328, 13056, -544
+    Position: -2895, 12772, -528
+    Rotation: 4.712389, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 00053F:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_101
-  Base: 052B4E:Skyrim.esm
+  Base: 052C24:Skyrim.esm
   Placement:
-    Position: -3328, 13568, -544
+    Position: -2496, 14784, -544
     Rotation: 0, 0, 1.5707964
 - MutagenObjectType: PlacedObject
   FormKey: 000540:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_102
-  Base: 052B4E:Skyrim.esm
+  Base: 052C24:Skyrim.esm
   Placement:
-    Position: -2816, 13056, -544
-    Rotation: 0, 0, 4.712389
+    Position: -2112, 13984, -544
 - MutagenObjectType: PlacedObject
   FormKey: 000541:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_103
-  Base: 052B4E:Skyrim.esm
+  Base: 051544:Skyrim.esm
   Placement:
-    Position: -2816, 13568, -544
+    Position: -3725.4, 13825.7, -512
     Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 000542:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_104
-  Base: 052B4E:Skyrim.esm
-  Placement:
-    Position: -2016, 13792, -256
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 000543:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_105
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -3712, 12960, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000544:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_106
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -3712, 13216, -576
-    Rotation: 0, 0, 3.1415927
-- MutagenObjectType: PlacedObject
-  FormKey: 000545:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_107
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -3712, 13472, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000546:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_108
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -3680, 13728, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000547:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_109
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -3456, 13984, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000548:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_110
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -3200, 13984, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000549:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_111
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -3072, 13312, -544
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 00054A:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_112
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -2944, 13984, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 00054B:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_113
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -2688, 13984, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 00054C:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_114
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -2432, 13216, -576
-- MutagenObjectType: PlacedObject
-  FormKey: 00054D:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_115
-  Base: 052B4F:Skyrim.esm
-  Placement:
-    Position: -2432, 13472, -576
-- MutagenObjectType: PlacedObject
-  FormKey: 00054E:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_116
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -3968, 13152, -448
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 00054F:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_117
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -3712, 12896, -448
-    Rotation: 0, 0, 3.1415927
-- MutagenObjectType: PlacedObject
-  FormKey: 000550:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_118
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -3456, 12960, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000551:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_119
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -3456, 13216, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000552:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_120
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -3456, 13472, -576
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000553:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_121
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -3328, 13312, -544
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 000554:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_122
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -3200, 13728, -576
-- MutagenObjectType: PlacedObject
-  FormKey: 000555:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_123
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -3072, 13568, -544
-    Rotation: 0, 0, 3.1415927
-- MutagenObjectType: PlacedObject
-  FormKey: 000556:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_124
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -2944, 13728, -576
-- MutagenObjectType: PlacedObject
-  FormKey: 000557:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_125
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -2816, 13312, -544
-    Rotation: 0, 0, 4.712389
-- MutagenObjectType: PlacedObject
-  FormKey: 000558:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_126
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -2688, 12960, -576
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 000559:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_127
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -2688, 13216, -576
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 00055A:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_128
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -2688, 13472, -576
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 00055B:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_129
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -2400, 12896, -448
-    Rotation: 0, 0, 3.1415927
-- MutagenObjectType: PlacedObject
-  FormKey: 00055C:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_130
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -2144, 13152, -448
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 00055D:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_131
-  Base: 052B5B:Skyrim.esm
-  Placement:
-    Position: -2016, 13536, -256
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 00055E:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_132
-  Base: 052B5C:Skyrim.esm
-  Placement:
-    Position: -3072, 13056, -544
-- MutagenObjectType: PlacedObject
-  FormKey: 00055F:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_133
   Base: 051567:Skyrim.esm
   Placement:
     Position: -3456, 13824, -512
     Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
-  FormKey: 000560:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_134
+  FormKey: 000543:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_105
   Base: 051567:Skyrim.esm
   Placement:
     Position: -3072, 13440, -512
-    Rotation: 0, 0, 1.5707964
+    Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
-  FormKey: 000561:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_135
-  Base: 051567:Skyrim.esm
-  Placement:
-    Position: -3072, 14208, -512
-    Rotation: 0, 0, 1.5707964
-- MutagenObjectType: PlacedObject
-  FormKey: 000562:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_136
+  FormKey: 000544:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_106
   Base: 051567:Skyrim.esm
   Placement:
     Position: -2688, 13824, -512
     Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
+  FormKey: 000545:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_107
+  Base: 058FF9:Skyrim.esm
+  Placement:
+    Position: -2692.6, 13895.3, -532.9
+    Rotation: 5.13982, 5.40703, 0.7325147
+- MutagenObjectType: PlacedObject
+  FormKey: 000546:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_108
+  Base: 036ABF:Skyrim.esm
+  Placement:
+    Position: -2400, 13792, -544
+    Rotation: 0, 0, 3.2831388
+- MutagenObjectType: PlacedObject
+  FormKey: 000547:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_109
+  Base: 036AC2:Skyrim.esm
+  Placement:
+    Position: -3436.3, 14650.6, -580.6
+    Rotation: 0, 0, 3.1415927
+- MutagenObjectType: PlacedObject
+  FormKey: 000548:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_110
+  Base: 036AC2:Skyrim.esm
+  Placement:
+    Position: -2651.8, 13618.8, -544
+    Rotation: 0, 0, 1.7999581
+- MutagenObjectType: PlacedObject
+  FormKey: 000549:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_111
+  Base: 071E61:Skyrim.esm
+  Placement:
+    Position: -3645.8, 13181, -545.3
+- MutagenObjectType: PlacedObject
+  FormKey: 00054A:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_112
+  Base: 071E61:Skyrim.esm
+  Placement:
+    Position: -2541.8, 13181, -545.3
+- MutagenObjectType: PlacedObject
+  FormKey: 00054B:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_113
+  Base: 05CDF2:Skyrim.esm
+  Placement:
+    Position: -3840, 14208, -544
+    Rotation: 0, 0, 3.9269907
+- MutagenObjectType: PlacedObject
+  FormKey: 00054C:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_114
+  Base: 05CDF2:Skyrim.esm
+  Placement:
+    Position: -3840, 14624, -544
+    Rotation: 0, 0, 3.9269907
+- MutagenObjectType: PlacedObject
+  FormKey: 00054D:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_115
+  Base: 05CDF2:Skyrim.esm
+  Placement:
+    Position: -2304, 14208, -544
+    Rotation: 0, 0, 3.9269907
+- MutagenObjectType: PlacedObject
+  FormKey: 00054E:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_116
+  Base: 05CDF2:Skyrim.esm
+  Placement:
+    Position: -2304, 14656, -544
+    Rotation: 0, 0, 3.9269907
+- MutagenObjectType: PlacedObject
+  FormKey: 00054F:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_117
+  Base: 05ADDD:Skyrim.esm
+  Placement:
+    Position: -2107.6, 13442, 42.1
+    Rotation: 0, 0, 3.1632347
+- MutagenObjectType: PlacedObject
+  FormKey: 000550:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_118
+  Base: 0E72CA:Skyrim.esm
+  Placement:
+    Position: -3967, 13444, 16
+- MutagenObjectType: PlacedObject
+  FormKey: 000551:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_119
+  Base: 0A696D:Skyrim.esm
+  Scale: 0.81
+  Placement:
+    Position: -3072, 13827.5, 1.2
+- MutagenObjectType: PlacedObject
+  FormKey: 000552:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_120
+  Base: 02F5B2:Skyrim.esm
+  Scale: 1.93
+  Placement:
+    Position: -3209.8, 12950.7, -101.3
+    Rotation: 0, 0, 3.3000686
+- MutagenObjectType: PlacedObject
+  FormKey: 000553:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_121
+  Base: 02F5B1:Skyrim.esm
+  Placement:
+    Position: -3817.1, 14354, 142.4
+    Rotation: 0, 0, 4.8000045
+- MutagenObjectType: PlacedObject
+  FormKey: 000554:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_122
+  Base: 02F5B1:Skyrim.esm
+  Placement:
+    Position: -3030.5, 12720.2, -107
+    Rotation: 0, 0, 3.0499628
+- MutagenObjectType: PlacedObject
+  FormKey: 000555:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_123
+  Base: 02F5B1:Skyrim.esm
+  Placement:
+    Position: -2876, 14239.4, 385.2
+    Rotation: 0, 0, 2.9499555
+- MutagenObjectType: PlacedObject
+  FormKey: 000556:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_124
+  Base: 02F59A:Skyrim.esm
+  Scale: 1.98
+  Placement:
+    Position: -4013.8, 13042, 185.9
+    Rotation: 0, 0, 3.1499703
+- MutagenObjectType: PlacedObject
+  FormKey: 000557:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_125
+  Base: 02F59A:Skyrim.esm
+  Placement:
+    Position: -4012.3, 13278.9, -487.2
+    Rotation: 5.8332396, 0.64996064, 0.64996064
+- MutagenObjectType: PlacedObject
+  FormKey: 000558:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_126
+  Base: 02F59A:Skyrim.esm
+  Scale: 2.12
+  Placement:
+    Position: -3967.6, 13227.4, -375.5
+    Rotation: 3.1477013, 0.0057595866, 5.5332174
+- MutagenObjectType: PlacedObject
+  FormKey: 000559:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_127
+  Base: 02F59A:Skyrim.esm
+  Scale: 1.51
+  Placement:
+    Position: -3608.4, 14742.9, -461.4
+    Rotation: 0.60754913, 0.37227872, 5.8011255
+- MutagenObjectType: PlacedObject
+  FormKey: 00055A:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_128
+  Base: 02F59A:Skyrim.esm
+  Scale: 1.77
+  Placement:
+    Position: -3240.9, 12939.8, 287.8
+    Rotation: 5.9424973, 6.20098, 2.9141762
+- MutagenObjectType: PlacedObject
+  FormKey: 00055B:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_129
+  Base: 02F59A:Skyrim.esm
+  Placement:
+    Position: -3220.4, 12951.1, -524.7
+    Rotation: 1.5500269, 0.24993114, 5.8332396
+- MutagenObjectType: PlacedObject
+  FormKey: 00055C:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_130
+  Base: 02F59A:Skyrim.esm
+  Scale: 1.63
+  Placement:
+    Position: -2471.9, 14112.3, -516.3
+    Rotation: 0.40945426, 5.008222, 1.1447614
+- MutagenObjectType: PlacedObject
+  FormKey: 00055D:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_131
+  Base: 02F59A:Skyrim.esm
+  Scale: 1.78
+  Placement:
+    Position: -2144.1, 13238, -422.9
+    Rotation: 2.994985, 0.049741883, 1.0498155
+- MutagenObjectType: PlacedObject
+  FormKey: 00055E:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_132
+  Base: 0E4E22:Skyrim.esm
+  Scale: 1.2
+  Placement:
+    Position: -3073.8, 13084.1, 235.4
+    Rotation: 1.5707964, 4.8075094, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 00055F:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_133
+  Base: 0E4E24:Skyrim.esm
+  Placement:
+    Position: -3431.6, 13069.8, 226.9
+    Rotation: 1.5707964, 4.8075094, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000560:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_134
+  Base: 0E4E24:Skyrim.esm
+  Placement:
+    Position: -2743.7, 14607.3, -440.2
+    Rotation: 1.5707964, 0.9075712, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000561:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_135
+  Base: 016440:Skyrim.esm
+  Placement:
+    Position: -3011.5, 14336.9, -452.7
+    Rotation: 3.1415927, 0, 4.712389
+- MutagenObjectType: PlacedObject
+  FormKey: 000562:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_sp_136
+  Base: 016440:Skyrim.esm
+  Placement:
+    Position: -2973.2, 13454.4, -452.7
+    Rotation: 3.1415927, 0, 4.712389
+- MutagenObjectType: PlacedObject
   FormKey: 000563:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_137
-  Base: 01ED36:Skyrim.esm
+  Base: 00000F:Skyrim.esm
   Placement:
-    Position: -3424, 14032, -448
-    Rotation: 0, 0, 1.5707964
+    Position: -2540.1, 14762.3, -543.6
+    Rotation: 6.2772512, 6.2671285, 6.2432175
 - MutagenObjectType: PlacedObject
   FormKey: 000564:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_138
-  Base: 01ED36:Skyrim.esm
+  Base: 00000F:Skyrim.esm
   Placement:
-    Position: -2728.2, 14364, -350.7
-    Rotation: 0, 0, 1.5707964
+    Position: -2528.4, 14751.9, -543.5
+    Rotation: 0.004537856, 0.0010471975, 6.2419953
 - MutagenObjectType: PlacedObject
   FormKey: 000565:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_139
