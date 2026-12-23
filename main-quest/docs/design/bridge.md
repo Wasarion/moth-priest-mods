@@ -109,6 +109,16 @@ How it runs: when Ulpius has handed over the letter (state Turning), the bridge 
 
 C7's tests and G5's run again after G6.
 
+## The same men at the waterfall (H7)
+
+A player with the lexicon who goes to the falls without crossing the bridge would miss Ulpius. So the men wait below the waterfall instead.
+
+- `MPM_MQ_WaterfallCultScript` sits on `MPM_MQ_KagrBthar`, which runs from stage 85. It looks at how far the player is from `MPM_MQ_WaterfallMarker` (0x86C, on the path before the door): every 10 seconds far away, every 2 seconds within 30,000 units.
+- Within 8,000 units, but farther than 4,000 (or inside the ruin), and only while the men still wait: it points the bridge quest's alias `Marker` at the falls, moves the men there and sets its quest's own stage 20. The bridge's script does the rest and isn't changed.
+- Fast travel to Broken Helm Hollow lands about 1,100 units away. Then nobody comes until the player is inside the ruin, and they wait at the door when the player comes out.
+- It happens once, in one place or the other. Whoever crossed the bridge meets nobody at the falls.
+- Stage 87's journal text asks for stage 20: "on the bridge" or "below the waterfall".
+
 ## The test save
 
 `MPM_G-Bridge`: stage 85, made in G5. One save serves both versions: a test sets 54, or kills Ulpius, before it starts the quest.

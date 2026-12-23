@@ -69,6 +69,17 @@ VirtualMachineAdapter:
       Name: ScrollItem
       Object: 000319:Moth Priest - Main Quest.esp
       Alias: 5
+  - Name: MPM_MQ_WaterfallCultScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_KagrBtharLocation
+      Object: 000311:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WaterfallMarker
+      Object: 00086C:Moth Priest - Main Quest.esp
   FileName: ''
   Aliases:
   - Property:
@@ -84,6 +95,7 @@ VirtualMachineAdapter:
 Priority: 75
 Stages:
 - Index: 10
+- Index: 20
 NextAliasID: 8
 Aliases:
 - Name: OutsideDoor
