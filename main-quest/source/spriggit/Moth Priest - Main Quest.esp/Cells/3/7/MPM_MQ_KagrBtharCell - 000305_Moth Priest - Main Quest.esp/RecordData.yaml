@@ -3552,13 +3552,6 @@ Temporary:
     Position: -37.1, 13740.5, 195.4
     Rotation: 0, 0, 5.3124332
 - MutagenObjectType: PlacedObject
-  FormKey: 0004DB:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_01
-  Base: 0D8E7F:Skyrim.esm
-  Placement:
-    Position: -2031.5, 13809, -496.2
-    Rotation: 6.277775, 6.276902, 0.0006981317
-- MutagenObjectType: PlacedObject
   FormKey: 0004DC:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_02
   Base: 0879AC:Skyrim.esm
@@ -3636,13 +3629,6 @@ Temporary:
   Base: 0ACE9E:Skyrim.esm
   Placement:
     Position: -2166.1, 13515.9, -544
-- MutagenObjectType: PlacedObject
-  FormKey: 0004E7:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_13
-  Base: 0ACE9E:Skyrim.esm
-  Placement:
-    Position: -2162.9, 13604.6, -515.2
-    Rotation: 6.0131826, 0, 0
 - MutagenObjectType: PlacedObject
   FormKey: 0004E8:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_14
@@ -4301,33 +4287,12 @@ Temporary:
     Position: -2688, 13824, -512
     Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
-  FormKey: 000545:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_107
-  Base: 058FF9:Skyrim.esm
-  Placement:
-    Position: -2692.6, 13895.3, -532.9
-    Rotation: 5.13982, 5.40703, 0.7325147
-- MutagenObjectType: PlacedObject
-  FormKey: 000546:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_108
-  Base: 036ABF:Skyrim.esm
-  Placement:
-    Position: -2400, 13792, -544
-    Rotation: 0, 0, 3.2831388
-- MutagenObjectType: PlacedObject
   FormKey: 000547:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_109
   Base: 036AC2:Skyrim.esm
   Placement:
     Position: -3436.3, 14650.6, -580.6
     Rotation: 0, 0, 3.1415927
-- MutagenObjectType: PlacedObject
-  FormKey: 000548:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_110
-  Base: 036AC2:Skyrim.esm
-  Placement:
-    Position: -2651.8, 13618.8, -544
-    Rotation: 0, 0, 1.7999581
 - MutagenObjectType: PlacedObject
   FormKey: 000549:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_111
@@ -4463,14 +4428,6 @@ Temporary:
   Placement:
     Position: -3220.4, 12951.1, -524.7
     Rotation: 1.5500269, 0.24993114, 5.8332396
-- MutagenObjectType: PlacedObject
-  FormKey: 00055C:Moth Priest - Main Quest.esp
-  EditorID: MPM_KB_sp_130
-  Base: 02F59A:Skyrim.esm
-  Scale: 1.63
-  Placement:
-    Position: -2471.9, 14112.3, -516.3
-    Rotation: 0.40945426, 5.008222, 1.1447614
 - MutagenObjectType: PlacedObject
   FormKey: 00055D:Moth Priest - Main Quest.esp
   EditorID: MPM_KB_sp_131

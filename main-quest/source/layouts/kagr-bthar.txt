@@ -457,8 +457,7 @@ bh_04    DweClutterPedestal01     at -1754.4, 14034.5, -511.8  turn 179.24
 bh_05    DweClutterPedestal01     at -1749.9, 13616.3, -511.8  turn 359.24
 bh_06    DweWallSconceSmall01OnSputter at -1617.8, 13684.1, -401.1  turn 90 scale 0.69
 
-# sp: furnished as Raldbthar01 (mpm layout furnish)
-sp_01    CoinPurseMedium          at -2031.5, 13809, -496.2  turn 0.04 tilt 359.69, 359.64
+# sp: furnished as Raldbthar01 (mpm layout furnish), without the fallen column and its heap: they lay in our east doorway
 sp_02    DwarvenOmniLight         at -3072, 13872, -176  turn 0 light 1087.3, 2.281
 sp_03    DweChandelier01On        at -3070.9, 13824.1, 42.9  turn 0 scale 0.8
 sp_04    DweChandelierExtension   at -3070.9, 13824.1, -37.1  turn 0
@@ -470,7 +469,6 @@ sp_09    DweFloorRubbleFlat01     at -2623.2, 14367.6, -543.5  turn 0
 sp_10    DweIchorBarrel01         at -4001.5, 13245, -544  turn 41.25 scale 0.93
 sp_11    DweIchorBarrel01         at -3927.3, 13245.3, -544  turn 301.56 scale 0.86
 sp_12    DweIchorBarrel01         at -2166.1, 13515.9, -544  turn 0
-sp_13    DweIchorBarrel01         at -2162.9, 13604.6, -515.2  turn 0 tilt 344.53, 0
 sp_14    DwePipe1way01            at -3840, 14208, 32  turn 0 tilt 180, 270
 sp_15    DwePipe1way01            at -3840, 14400, -352  turn 90
 sp_16    DwePipe1way01            at -3838.7, 13188.2, -157  turn 90 tilt 78.54, 0
@@ -564,10 +562,7 @@ sp_103   DweRmLgColumn01          at -3725.4, 13825.7, -512  turn 180
 sp_104   DweRmLgColumnCap01       at -3456, 13824, -512  turn 180
 sp_105   DweRmLgColumnCap01       at -3072, 13440, -512  turn 270
 sp_106   DweRmLgColumnCap01       at -2688, 13824, -512  turn 180
-sp_107   DweRubbleColumn01        at -2692.6, 13895.3, -532.9  turn 41.97 tilt 294.49, 309.8
-sp_108   DweRubblePile01          at -2400, 13792, -544  turn 188.11
 sp_109   DweRubblePile04          at -3436.3, 14650.6, -580.6  turn 180
-sp_110   DweRubblePile04          at -2651.8, 13618.8, -544  turn 103.13
 sp_111   DweSphereCenturionPort01 at -3645.8, 13181, -545.3  turn 0
 sp_112   DweSphereCenturionPort01 at -2541.8, 13181, -545.3  turn 0
 sp_113   DweWallCap01             at -3840, 14208, -544  turn 225
@@ -587,7 +582,6 @@ sp_126   FXcobwebWall01           at -3967.6, 13227.4, -375.5  turn 317.03 tilt 
 sp_127   FXcobwebWall01           at -3608.4, 14742.9, -461.4  turn 332.38 tilt 34.81, 21.33 scale 1.51
 sp_128   FXcobwebWall01           at -3240.9, 12939.8, 287.8  turn 166.97 tilt 340.48, 355.29 scale 1.77
 sp_129   FXcobwebWall01           at -3220.4, 12951.1, -524.7  turn 334.22 tilt 88.81, 14.32
-sp_130   FXcobwebWall01           at -2471.9, 14112.3, -516.3  turn 65.59 tilt 23.46, 286.95 scale 1.63
 sp_131   FXcobwebWall01           at -2144.1, 13238, -422.9  turn 60.15 tilt 171.6, 2.85 scale 1.78
 sp_132   FXDweSteam01             at -3073.8, 13084.1, 235.4  turn 0 tilt 90, 275.45 scale 1.2
 sp_133   FXDweSteam01Short        at -3431.6, 13069.8, 226.9  turn 0 tilt 90, 275.45
