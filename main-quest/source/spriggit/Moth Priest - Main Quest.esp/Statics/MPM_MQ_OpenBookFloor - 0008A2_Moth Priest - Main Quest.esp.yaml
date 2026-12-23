@@ -1,0 +1,12 @@
+FormKey: 0008A2:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_OpenBookFloor
+ObjectBounds:
+  First: -47, -30, 0
+  Second: 47, 30, 6
+Model:
+  File: DLC02\Dungeons\Apocrypha\Clutter\ApoWarpBook01.nif
+  Data: 0x020000000000000000000000
+MaxAngle: 90
+Unused: '[]'
+DNAMDataTypeState:
+- Break0

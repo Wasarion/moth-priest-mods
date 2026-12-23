@@ -1,0 +1,122 @@
+FormKey: 0008A8:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_EndingB
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_EndingBScript
+    Properties:
+    - MutagenObjectType: ScriptObjectListProperty
+      Name: BookMarkers
+      Objects:
+      - Name: ''
+        Object: 0008A4:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 0008A5:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 0008A6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC2ApocryphaBookEnter
+      Object: 0366AA:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: GameHour
+      Object: 000038:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Jodanya
+      Object: 0008A8:Moth Priest - Main Quest.esp
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Luna
+      Object: 0008A8:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Lurker
+      Object: 02B0EA:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MainLuna
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_EyeTurned_Bool
+      Object: 00083E:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_FarewellScene
+      Object: 0008AC:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_HandOverScene
+      Object: 0008AB:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_JodanyaBed
+      Object: 000168:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_KagrBthar
+      Object: 000319:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryCell
+      Object: 000118:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryGuestBedRef
+      Object: 0008A7:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_MothSight
+      Object: 00089F:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_OpenBooks
+      Object: 0008A3:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WingDustApocrypha
+      Object: 0008A1:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: OBJApocryphaBookTentaclesTamriel
+      Object: 03C343:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Seeker
+      Object: 028E88:Dragonborn.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: VoiceMarker
+      Object: 0008A8:Moth Priest - Main Quest.esp
+      Alias: 2
+  FileName: ''
+Priority: 80
+Stages:
+- Index: 10
+- Index: 15
+- Index: 20
+- Index: 30
+- Index: 40
+- Index: 50
+NextAliasID: 3
+Aliases:
+- Name: Luna
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 0
+  PackageData:
+  - 0008A9:Moth Priest - Main Quest.esp
+  - 0008AA:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 1
+  Name: Jodanya
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 21
+  PackageData:
+  - 0008A9:Moth Priest - Main Quest.esp
+  - 0008AA:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 2
+  Name: VoiceMarker
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 4
+  VoiceTypes: Null

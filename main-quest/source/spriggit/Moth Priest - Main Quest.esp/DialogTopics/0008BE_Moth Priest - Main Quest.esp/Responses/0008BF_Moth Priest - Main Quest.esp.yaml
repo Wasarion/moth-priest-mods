@@ -1,0 +1,51 @@
+FormKey: 0008BF:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060008BF
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060008BF
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060008BF
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - ForceSubtitle
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Reader. You held the lamp steady.
+  ScriptNotes: through Luna, the moths on her
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I told a little lamp once that someone would need to find their way. It was you.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Keep the light. I will rest now. The moths will know where to find me.
+  ScriptNotes: ''
+  Edits: ''
+Speaker: 000005:Moth Priest - Main Quest.esp
