@@ -125,10 +125,11 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 
 ## The navmesh and the rooms, as built (H4b, 23 Dec)
 
-- **One navmesh** (`000822`), 2,774 triangles in one piece, from the door at the falls to the bar. At least 208 units of room everywhere, so the Centurion fits too. It covers both stairs of the boss room's stage.
-- **How it was made:** the Creation Kit's Havok generation (*Remove Thin Areas* off, *Step Collapse Height* 30) covered every room, but in 125 loose pieces with cracks between them. A script joined them and drew one clean mesh from the result; the Creation Kit then did *Find Cover*, *Finalize* and *Check*. **If a wall or a big thing moves, the navmesh there must be made again.** Small things may move freely.
+- **One navmesh** (`000822`), 1,638 triangles in one piece, from the door at the falls to the bar, with both stairs of the boss room's stage. The narrowest place is the way past the pillars of the west corridor, about 110 units.
+- **How it was made:** the Creation Kit's **Recast** generation with *Agent Max Climb* 40 and the rest as it stands (one minute). It leaves room for a body round every pillar, grille and barrel. Four gaps were left: the threshold of the spheres' room, the barred door (shut when it was made), a ridge of rubble on the way out, and the lowest step of the two stairs. A script bridged them and drew one clean mesh from the result; the Creation Kit then did *Find Cover*, *Finalize* and *Check*. (The Havok generation, tried first, left floor inside pillars and behind grilles.)
+- **If a wall or a big thing moves, the navmesh there must be made again.** Small things may move freely.
 - **The door outside** is linked to one triangle of the game's own navmesh at the falls (`106E71`). Nothing else about it is changed, and no neighbour cell is touched.
-- **Doors swing to their own north.** Each one is turned so that it opens away from who comes in: a follower stood stuck in the swing of the ones that opened towards her.
+- **Doors swing to their own north.** Each one is turned so that it opens away from who comes in: a follower stood stuck in the swing of the ones that opened towards her. Going back through a door that has been shut again she may still wait there; opened doors stay open, so it hardly happens.
 - **16 rooms and 17 portals** (`MPM_KB_Room...`, `MPM_KB_Portal...`): one box per room, one portal per doorway. A new thing outside every box would not be drawn, so keep things inside them.
 
 ## Test save
