@@ -1,0 +1,20 @@
+FormKey: 00085D:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_CasingBook
+ObjectBounds:
+  First: -27, -36, 0
+  Second: 27, 36, 41
+Name:
+  TargetLanguage: English
+  Value: Dwarven Casing
+Model:
+  File: Clutter\Dwemer\DweContainter02.nif
+  Data: 0x0200000008000000000000003AC8A28164647300C967DF879D183F2764647300C967DF8753E3C6CA646473006A02F2EB577ABC3F646473006A02F2EB6646A523646473006A02F2EBE506313B646473006A02F2EB87472BE5646473006A02F2EB5032530B646473006A02F2EB
+BookText:
+  TargetLanguage: English
+  Value: ''
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+InventoryArt: 00085B:Moth Priest - Main Quest.esp
+Description:
+  TargetLanguage: English
+  Value: ''

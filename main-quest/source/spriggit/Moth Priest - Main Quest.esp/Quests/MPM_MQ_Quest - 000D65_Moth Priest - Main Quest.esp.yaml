@@ -315,6 +315,10 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_72
+  - Stage: 97
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_74
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -908,6 +912,12 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: 'On a plinth by the east wall is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye.'
+- Index: 97
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: First the moth, then the water, never the eye. The casing opened, and I am holding the Scroll of the Last Dusk.
 - Index: 200
   LogEntries:
   - Flags:

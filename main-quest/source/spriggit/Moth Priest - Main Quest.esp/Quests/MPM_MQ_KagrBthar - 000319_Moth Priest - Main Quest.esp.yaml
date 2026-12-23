@@ -20,6 +20,55 @@ VirtualMachineAdapter:
       Name: Waterfall
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 28
+  - Name: MPM_MQ_ScrollQuestScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CasingItem
+      Object: 000319:Moth Priest - Main Quest.esp
+      Alias: 6
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ElderScrollHandAttachArmor
+      Object: 0F71DF:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FXReadElderScrollEffect
+      Object: 044F20:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FXReadScrollsBlindImod
+      Object: 044F3F:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IdleReadElderScroll
+      Object: 0EC9D0:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IdleStop
+      Object: 0E4242:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CasingBook
+      Object: 00085D:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CasingRef
+      Object: 000862:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Scroll
+      Object: 00085C:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_VisionMessage1
+      Object: 000858:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_VisionMessage2
+      Object: 000859:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_VisionMessage3
+      Object: 00085A:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: OBJElderScrollBlindIn2D
+      Object: 10A95A:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: OBJElderScrollBlindOut2D
+      Object: 10A95B:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ScrollItem
+      Object: 000319:Moth Priest - Main Quest.esp
+      Alias: 5
   FileName: ''
   Aliases:
   - Property:
@@ -33,7 +82,9 @@ VirtualMachineAdapter:
         Name: MPM_MQ_Quest
         Object: 000D65:Moth Priest - Main Quest.esp
 Priority: 75
-NextAliasID: 5
+Stages:
+- Index: 10
+NextAliasID: 8
 Aliases:
 - Name: OutsideDoor
   Flags: []
@@ -66,4 +117,23 @@ Aliases:
   - Optional
   - AllowDead
   ForcedReference: 00083C:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 5
+  Name: ScrollItem
+  Flags:
+  - Optional
+  - QuestObject
+  VoiceTypes: Null
+- ID: 6
+  Name: CasingItem
+  Flags:
+  - Optional
+  - QuestObject
+  VoiceTypes: Null
+- ID: 7
+  Name: EyeVoice
+  Flags:
+  - Optional
+  - AllowDisabled
+  ForcedReference: 000863:Moth Priest - Main Quest.esp
   VoiceTypes: Null

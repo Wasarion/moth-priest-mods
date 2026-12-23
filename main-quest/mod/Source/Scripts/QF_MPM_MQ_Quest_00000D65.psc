@@ -1,5 +1,5 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
-;NEXT FRAGMENT INDEX 73
+;NEXT FRAGMENT INDEX 75
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
 ;BEGIN ALIAS PROPERTY MothPriest
@@ -285,6 +285,18 @@ Alias_IndexBook.ForceRefTo(indexCopy)
 Game.GetPlayer().AddItem(indexCopy, 1)
 MPM_MQ_IndexDeskRef.Disable()
 SetObjectiveDisplayed(70)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_74
+Function Fragment_74()
+;BEGIN CODE
+If !GetStageDone(95)
+	SetStage(95)
+EndIf
+SetObjectiveCompleted(95)
+(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_ScrollQuestScript).GiveBoth()
 ;END CODE
 EndFunction
 ;END FRAGMENT
