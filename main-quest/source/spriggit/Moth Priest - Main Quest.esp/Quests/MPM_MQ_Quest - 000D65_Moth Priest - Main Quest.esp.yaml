@@ -319,6 +319,26 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_74
+  - Stage: 100
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_75
+  - Stage: 110
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_76
+  - Stage: 115
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_77
+  - Stage: 130
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_78
+  - Stage: 135
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_79
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -478,6 +498,14 @@ VirtualMachineAdapter:
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 4
+    - Name: MPM_MQ_PlayerChoiceScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_CasingRef
+        Object: 000862:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_KagrBtharLocation
+        Object: 000311:Moth Priest - Main Quest.esp
     - Name: MPM_MQ_PlayerSolitudeScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
@@ -938,6 +966,45 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: First the moth, then the water, never the eye. The casing opened, and I am holding the Scroll of the Last Dusk.
+- Index: 100
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Hermaeus Mora wants the Scroll, and has promised that the Cult will forget Luna. Luna and Jodanya are waiting in Solitude. The casing is in my pack too, and I know how it closes.
+- Index: 110
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'I gave Hermaeus Mora the Scroll of the Last Dusk, and he kept his word. No one hunts Luna now, because no one remembers her: not the Cult, not Jodanya, not even Solvig. Only I do. Her name is in the Index of Lost Things now. "Not lost. Held here."'
+- Index: 115
+  LogEntries:
+  - Flags: []
+- Index: 120
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: I brought the Scroll to Luna and Jodanya under the lighthouse. That night the books in the library opened by themselves, and things from Apocrypha came out of them.
+- Index: 125
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: When it was over, the moths covered Luna one last time, and Velenne thanked me. Then she was quiet, and I think she will stay quiet now. Luna and Jodanya have hidden the Scroll in the rock under the lighthouse. Luna keeps Skyrim's watch.
+- Index: 130
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'I gave Hermaeus Mora the Scroll, sealed in its Dwarven casing. Brass is blind to him, and he cannot turn the moth. He laughed, and kept his word: the Cult has forgotten Luna. No one else has.'
+- Index: 135
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Luna already knew. The moths told her that the Cult has stopped looking, "as if they've forgotten what they were looking for".
 - Index: 200
   LogEntries:
   - Flags:
@@ -1122,6 +1189,32 @@ Objectives:
     Value: Open the casing
   Targets:
   - AliasID: 28
+- Index: 100
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read Index of Lost Things to bring the Scroll to Hermaeus Mora
+- Index: 101
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Bring the Scroll to Luna in Solitude
+  Targets:
+  - {}
+- Index: 120
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Defend the library
+  Targets:
+  - {}
+- Index: 130
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Tell Luna in Solitude
+  Targets:
+  - {}
 NextAliasID: 30
 Aliases:
 - Name: Luna
@@ -1253,6 +1346,7 @@ Aliases:
 - ID: 18
   Name: CultWrit
   Flags:
+  - Optional
   - QuestObject
   CreateReferenceToObject:
     Object: 0000D7:Moth Priest - Main Quest.esp

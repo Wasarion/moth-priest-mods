@@ -47,7 +47,14 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 91 | The player is in Kota-Wasseek's room | the box in her doorway, or reading her journal | yes | 91 *Read Kota-Wasseek's journal* | H2 |
 | 93 | The player has read her journal | closing the journal | yes | 93 *Find the Scroll in the deepest room* (`Waterfall`, moved to the deepest room) | H2 |
 | 95 | The way to the casing is free | the Centurion's death (`MPM_MQ_CenturionAliasScript`), or touching a dial while he lives | yes, two texts: he is dead, or he isn't | 95 *Open the casing* | H5, H6 |
-| 97 | The casing is open and the player has the Scroll | the last right dial (`MPM_MQ_CasingScript`) | yes | none until Part I | H6 |
+| 97 | The casing is open and the player has the Scroll | the last right dial (`MPM_MQ_CasingScript`) | yes | none; 100 comes outside the ruin | H6 |
+| 100 | The player is out of the ruin with the Scroll, and chooses | `MPM_MQ_PlayerChoiceScript`, on a change of place or on loading | yes | 100 *Read Index of Lost Things to bring the Scroll to Hermaeus Mora* and 101 *Bring the Scroll to Luna in Solitude* (alias `Luna`), together | I1 |
+| 110 | Ending A: Hermaeus Mora has the open Scroll | the end of his last line | yes | 100 completed, 101 hidden | I1, I3 |
+| 115 | Quiet. Ending B: the Scroll is handed over in the library | the end of that talk | no | 101 completed, 100 hidden, 120 *Defend the library* | I1, I4 |
+| 120 | Ending B: the attack begins | the first night in the library after 115 | yes | 120 stays | I1, I4 |
+| 125 | Ending B: Velenne's farewell is over | the end of the scene | yes | | I1, I4 |
+| 130 | Ending C: Hermaeus Mora has the Scroll in its closed casing | the end of his last line | yes | 100 completed, 101 hidden, 130 *Tell Luna in Solitude* | I1, I2 |
+| 135 | Ending C: Luna and Jodanya know | the end of the scene | yes | 130 completed | I1, I2 |
 | 200 | The quest is complete. Nothing sets it yet | | | | |
 
 **20, 22, 25 and 27** can come in any order, and do nothing once the player has reached Morthal (30).
@@ -74,8 +81,9 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 90 | The door at the falls opens with the lexicon, and stays open |
 | 95 | The Centurion is down, or a dial was touched |
 | 97 | The Scroll and the casing are in the pack, as quest items. The Scroll can be read there |
+| 100 | Until an ending begins: reading the black book pulls the player into the Hall again, and the casing can be closed on the Scroll for good (`MPM_MQ_KagrBthar`, own stage 30) |
 
-How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [bridge](bridge.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md), [the black book](index.md), [the Hall](hall.md), [Windhelm](windhelm.md), [Kagr-Bthar](kagr-bthar.md), [the casing](casing.md).
+How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [bridge](bridge.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md), [the black book](index.md), [the Hall](hall.md), [Windhelm](windhelm.md), [Kagr-Bthar](kagr-bthar.md), [the casing](casing.md), [the endings](endings.md).
 
 ## Where Shelur fits
 

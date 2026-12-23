@@ -5,6 +5,7 @@ The same steps, effects and order as Dragonborn's Black Books, in our own code: 
 only works on Solstheim, and belongs to Dragonborn's quest.
 Outside the Hall the book pulls the player in, from stage 70 until stage 75. In the Hall it brings the
 player back to where it was read. After stage 75 it opens as a normal book.
+I1: from stage 100 (the player has the Scroll) until an ending begins it pulls again.
 Every path that takes the controls away gives them back at the end of the same function.
 Vanilla only (no SKSE).}
 
@@ -96,10 +97,15 @@ Function BookRead()
 EndFunction
 
 
-; The book pulls from stage 70 until stage 75. In the Hall it always works, so there is always a way out.
+; The book pulls from stage 70 until stage 75, and again from stage 100 until an ending begins (110, 115 or
+; 130). In the Hall it always works, so there is always a way out. The numbers from 100 on stand here, not in
+; properties: a save keeps the properties this script had when the quest began.
 Bool Function BookWorks()
 	If Game.GetPlayer().IsInLocation(MPM_MQ_PinnedHallLocation)
 		Return True
+	EndIf
+	If MPM_MQ_Quest.GetStageDone(100)
+		Return !MPM_MQ_Quest.GetStageDone(110) && !MPM_MQ_Quest.GetStageDone(115) && !MPM_MQ_Quest.GetStageDone(130)
 	EndIf
 	Return MPM_MQ_Quest.GetStageDone(BookStage) && !MPM_MQ_Quest.GetStageDone(WokeStage)
 EndFunction
@@ -166,7 +172,7 @@ Function EnterHall(Actor player)
 	FadeToBlackHoldImod.Remove()
 
 	GiveControls()
-	If arrived
+	If arrived && !MPM_MQ_Quest.GetStageDone(HallStage)
 		MPM_MQ_Quest.SetStage(HallStage)
 	EndIf
 EndFunction

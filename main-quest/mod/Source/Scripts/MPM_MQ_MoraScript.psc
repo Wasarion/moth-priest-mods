@@ -4,6 +4,8 @@ As the player reaches the platform, his eyes and tentacles appear. He waits unti
 are quiet, says his first two lines (MPM_MQ_MoraScene), and the talk opens. A player who leaves the talk
 can open it again at his eyes. His last line sets the Main Quest's stage 73, and he fades.
 A player who leaves the Hall in the middle meets him again on the next visit.
+I1: from stage 100 (the player has the Scroll) until an ending begins he comes again. He says nothing first:
+the player speaks (MPM_MQ_MoraGiveOpen or MPM_MQ_MoraGiveSealed), and the ending's script calls Leave().
 Built like Dragonborn's The Gardener of Men (DLC2MQ05, DLC2MQ05Script). He has no body: a talking
 activator speaks, and an invisible box in front of him passes the player's click on to it.
 This quest's own stages: 10 his first two lines are heard, 20 he has made his offer.
@@ -60,7 +62,7 @@ Bool bTalked = False
 
 ; The trigger box calls this: the player steps onto the platform.
 Function PlayerCame()
-	If !MPM_MQ_Quest.GetStageDone(HallStage) || MPM_MQ_Quest.GetStageDone(DealStage)
+	If !MPM_MQ_Quest.GetStageDone(HallStage) || (MPM_MQ_Quest.GetStageDone(DealStage) && !WaitsForScroll())
 		Return
 	EndIf
 	If bBusy
@@ -109,6 +111,13 @@ Function OpenTalk()
 EndFunction
 
 
+; I1: the player holds the Scroll and hasn't begun an ending. The stage numbers stand here, not in
+; properties: a save keeps the properties this script had when the quest began.
+Bool Function WaitsForScroll()
+	Return MPM_MQ_Quest.GetStageDone(100) && !MPM_MQ_Quest.GetStageDone(110) && !MPM_MQ_Quest.GetStageDone(115) && !MPM_MQ_Quest.GetStageDone(130)
+EndFunction
+
+
 ; The trigger box calls this: the Hall is left behind.
 Function PlayerLeft()
 	If !bShown
@@ -126,6 +135,12 @@ EndFunction
 ; The end of his last line calls this.
 Function TalkOver()
 	MPM_MQ_Quest.SetStage(DealStage)
+	Vanish()
+EndFunction
+
+
+; I2 and I3: the ending's script calls this after his last line.
+Function Leave()
 	Vanish()
 EndFunction
 
