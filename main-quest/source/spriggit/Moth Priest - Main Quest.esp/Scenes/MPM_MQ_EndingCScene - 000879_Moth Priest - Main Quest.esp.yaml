@@ -1,0 +1,65 @@
+FormKey: 000879:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_EndingCScene
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SF_MPM_MQ_EndingCScene_06000879
+  ScriptFragments:
+    FileName: SF_MPM_MQ_EndingCScene_06000879
+    PhaseFragments:
+    - Flags:
+      - OnStart
+      Index: 1
+      Unknown: 16777216
+      ScriptName: SF_MPM_MQ_EndingCScene_06000879
+      FragmentName: Fragment_0
+    - Flags:
+      - OnCompletion
+      Index: 1
+      Unknown: 16777216
+      ScriptName: SF_MPM_MQ_EndingCScene_06000879
+      FragmentName: Fragment_1
+Flags: []
+Phases:
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
+  Unused2: {}
+  EditorWidth: 200
+Actors:
+- ID: 1
+  Flags: []
+  BehaviorFlags:
+  - DeathEnd
+  - CombatEnd
+- ID: 2
+  Flags: []
+  BehaviorFlags: []
+Actions:
+- Name: ''
+  ActorID: 1
+  Index: 1
+  Flags:
+  - HeadtrackPlayer
+  StartPhase: 0
+  EndPhase: 0
+  Topic: 00087D:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+- Name: ''
+  ActorID: 2
+  Index: 2
+  StartPhase: 1
+  EndPhase: 1
+  Topic: 00087F:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
+Quest: 000873:Moth Priest - Main Quest.esp
+LastActionIndex: 2
+VNAM: 0x03000000030000000300000003000000

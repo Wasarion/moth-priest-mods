@@ -1,0 +1,29 @@
+FormKey: 000880:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__06000880
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__06000880
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__06000880
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - ForceSubtitle
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: You gave the eye a locked box. I did the same, once. It was called hiding.
+  ScriptNotes: through Luna, the moths on her
+  Edits: ''
+Speaker: 000005:Moth Priest - Main Quest.esp
