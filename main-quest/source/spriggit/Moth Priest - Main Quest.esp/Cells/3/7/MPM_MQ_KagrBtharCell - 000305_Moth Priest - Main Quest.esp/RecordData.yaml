@@ -154,6 +154,262 @@ Persistent:
   CollisionLayer: 49
   Placement:
     Position: 0, 6930, 8
+- MutagenObjectType: PlacedObject
+  FormKey: 000801:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomEn
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 684, 1786, 1350
+  Primitive:
+    Bounds: 1368, 3572, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -84, 1286, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000802:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomKota
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 666, 618, 1350
+  Primitive:
+    Bounds: 1332, 1236, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -1434, 918, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000803:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomLoot
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 666, 632, 1350
+  Primitive:
+    Bounds: 1332, 1264, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -1434, 2168, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000804:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomTrap
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 700, 1152, 1350
+  Primitive:
+    Bounds: 1400, 2304, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: 0, 4224, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000805:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomSmall
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 884, 768, 1350
+  Primitive:
+    Bounds: 1768, 1536, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: 116, 6144, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000806:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomWest
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 768, 768, 1350
+  Primitive:
+    Bounds: 1536, 1536, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -1536, 6144, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000807:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomNorthSide
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 577, 594, 1350
+  Primitive:
+    Bounds: 1154, 1188, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -1727, 7506, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000808:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomSouthSide
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 577, 613, 1350
+  Primitive:
+    Bounds: 1154, 1226, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -1727, 4763, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000809:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomWestRoom
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 1148, 1540, 1350
+  Primitive:
+    Bounds: 2296, 3080, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -3452, 6140, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 00080A:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomDown1
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 725, 768, 1350
+  Primitive:
+    Bounds: 1450, 1536, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -3075, 8448, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 00080B:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomNorth
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 1025, 768, 1350
+  Primitive:
+    Bounds: 2050, 1536, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -3075, 9984, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 00080C:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomDown2
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 725, 768, 1350
+  Primitive:
+    Bounds: 1450, 1536, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -3075, 11520, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 00080D:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomSpheres
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 1532, 1506, 1350
+  Primitive:
+    Bounds: 3064, 3012, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -3068, 13794, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 00080E:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomBoss
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 1518, 1506, 1350
+  Primitive:
+    Bounds: 3036, 3012, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: -18, 13794, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 00080F:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomTreasure
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 1000, 768, 1350
+  Primitive:
+    Bounds: 2000, 1536, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: 0, 11520, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 000810:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_KB_RoomWayOut
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 00001F:Skyrim.esm
+  BoundHalfExtents: 700, 1920, 1350
+  Primitive:
+    Bounds: 1400, 3840, 2700
+    Color: '#000080FF'
+    Unknown: 0.2
+    Type: Box
+  LightingTemplate: 0C684A:Skyrim.esm
+  Placement:
+    Position: 0, 8832, 150
 Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 000306:Moth Priest - Main Quest.esp
@@ -5884,5 +6140,248 @@ Temporary:
   Placement:
     Position: -1617.8, 13684.1, -401.1
     Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000811:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalEnKota
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000801:Moth Priest - Main Quest.esp
+    Destination: 000802:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -768, 768, 195
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000812:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalEnLoot
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000801:Moth Priest - Main Quest.esp
+    Destination: 000803:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -768, 2304, 195
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000813:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalKotaLoot
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000802:Moth Priest - Main Quest.esp
+    Destination: 000803:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -1536, 1536, 195
+- MutagenObjectType: PlacedObject
+  FormKey: 000814:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalEnTrap
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000801:Moth Priest - Main Quest.esp
+    Destination: 000804:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 0, 3072, 195
+- MutagenObjectType: PlacedObject
+  FormKey: 000815:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalTrapSmall
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000804:Moth Priest - Main Quest.esp
+    Destination: 000805:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 0, 5376, 195
+- MutagenObjectType: PlacedObject
+  FormKey: 000816:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalSmallWest
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000805:Moth Priest - Main Quest.esp
+    Destination: 000806:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -768, 6144, 195
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 000817:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalWestNorthSide
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000806:Moth Priest - Main Quest.esp
+    Destination: 000807:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -1536, 6912, 195
+- MutagenObjectType: PlacedObject
+  FormKey: 000818:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalWestSouthSide
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000806:Moth Priest - Main Quest.esp
+    Destination: 000808:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -1536, 5376, 195
+- MutagenObjectType: PlacedObject
+  FormKey: 000819:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalWestWestRoom
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000806:Moth Priest - Main Quest.esp
+    Destination: 000809:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -2304, 6144, 195
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00081A:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalWestRoomDown1
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000809:Moth Priest - Main Quest.esp
+    Destination: 00080A:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -3072, 7680, 195
+- MutagenObjectType: PlacedObject
+  FormKey: 00081B:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalDown1North
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 00080A:Moth Priest - Main Quest.esp
+    Destination: 00080B:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -3072, 9216, -61
+- MutagenObjectType: PlacedObject
+  FormKey: 00081C:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalNorthDown2
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 00080B:Moth Priest - Main Quest.esp
+    Destination: 00080C:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -3072, 10752, -61
+- MutagenObjectType: PlacedObject
+  FormKey: 00081D:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalDown2Spheres
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 00080C:Moth Priest - Main Quest.esp
+    Destination: 00080D:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -3072, 12288, -317
+- MutagenObjectType: PlacedObject
+  FormKey: 00081E:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalSpheresBoss
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 00080D:Moth Priest - Main Quest.esp
+    Destination: 00080E:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -1536, 13824, -317
+    Rotation: 0, 0, 1.5707964
+- MutagenObjectType: PlacedObject
+  FormKey: 00081F:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalBossTreasure
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 00080E:Moth Priest - Main Quest.esp
+    Destination: 00080F:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 0, 12288, -317
+- MutagenObjectType: PlacedObject
+  FormKey: 000820:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalTreasureWayOut
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 00080F:Moth Priest - Main Quest.esp
+    Destination: 000810:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 0, 10752, -317
+- MutagenObjectType: PlacedObject
+  FormKey: 000821:Moth Priest - Main Quest.esp
+  EditorID: MPM_KB_PortalWayOutSmall
+  Base: 000020:Skyrim.esm
+  Primitive:
+    Bounds: 340, 2, 400
+    Color: '#00000000'
+    Unknown: 0.25
+    Type: PortalBox
+  Portals:
+  - Origin: 000810:Moth Priest - Main Quest.esp
+    Destination: 000805:Moth Priest - Main Quest.esp
+  Placement:
+    Position: 0, 6912, 195
 MajorFlags:
 - 0x40000
