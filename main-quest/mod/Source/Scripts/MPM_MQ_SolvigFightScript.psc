@@ -37,6 +37,10 @@ EndFunction
 
 ; She falls early: if still standing, her health goes to 0 (essential, so bleedout, not death).
 Event OnUpdate()
+	If GetOwningQuest().GetStageDone(53)
+		; The fight is over already (a strong player): she stays on her feet.
+		Return
+	EndIf
 	Actor solvig = GetActorReference()
 	If solvig && !solvig.IsBleedingOut()
 		solvig.DamageActorValue("Health", solvig.GetActorValue("Health") + 1.0)

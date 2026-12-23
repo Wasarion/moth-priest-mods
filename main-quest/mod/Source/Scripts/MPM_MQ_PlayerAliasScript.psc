@@ -75,6 +75,8 @@ LocationAlias Property MorthalLoc Auto
 {The quest's alias for MorthalLocation.}
 
 ObjectReference moth
+; The dream has begun and hasn't ended yet.
+Bool bDreaming = False
 
 
 ; Stage 10 calls this.
@@ -91,8 +93,15 @@ EndFunction
 
 
 Event OnUpdateGameTime()
+	; Game time also passes in the Wait and Sleep menus, and a scene doesn't start there. Wait stands still
+	; while a menu is open, so this goes on once it is closed.
+	Utility.Wait(0.5)
 	Quest q = GetOwningQuest()
 	If q.GetStageDone(20) || q.GetStageDone(30)
+		Return
+	EndIf
+	If MPM_MQ_WhisperScene.IsPlaying()
+		RegisterForSingleUpdateGameTime(RetryHours)
 		Return
 	EndIf
 
@@ -112,6 +121,8 @@ Event OnUpdateGameTime()
 	ShowMoth(player)
 	WhisperMarker.GetReference().MoveTo(player, 0.0, 0.0, 120.0)
 	MPM_MQ_WhisperScene.Start()
+	; Look once more: if it didn't play to its end (stage 20), it comes again.
+	RegisterForSingleUpdateGameTime(RetryHours)
 EndEvent
 
 
@@ -129,6 +140,10 @@ EndFunction
 
 ; A Duskwing Moth just in front of the player's face.
 Function ShowMoth(Actor player)
+	If moth
+		moth.Disable()
+		moth.Delete()
+	EndIf
 	Float angle = player.GetAngleZ()
 	moth = player.PlaceAtMe(MPM_CritterMothDuskwing)
 	moth.MoveTo(player, 70.0 * Math.Sin(angle), 70.0 * Math.Cos(angle), 115.0)
@@ -151,6 +166,17 @@ Event OnUpdate()
 		moth.Disable(True)
 		moth.Delete()
 		moth = None
+	EndIf
+	; The dream holds the screen dark and the controls. If its scene didn't bring stage 22, end it here.
+	If bDreaming
+		If DreamDone()
+			bDreaming = False
+		ElseIf MPM_MQ_DreamScene.IsPlaying()
+			RegisterForSingleUpdate(10.0)
+		Else
+			bDreaming = False
+			GetOwningQuest().SetStage(22)
+		EndIf
 	EndIf
 EndEvent
 
@@ -196,6 +222,8 @@ Event OnSleepStop(Bool abInterrupted)
 	Utility.Wait(DarkBeforeDream)
 	WhisperMarker.GetReference().MoveTo(GetActorReference(), 0.0, 0.0, 120.0)
 	MPM_MQ_DreamScene.Start()
+	bDreaming = True
+	RegisterForSingleUpdate(20.0)
 EndEvent
 
 

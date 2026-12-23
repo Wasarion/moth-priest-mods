@@ -87,7 +87,12 @@ EndEvent
 
 Function TryStart()
 	Quest q = GetOwningQuest()
-	If !q.GetStageDone(32) || q.GetStageDone(35) || MPM_MQ_DuskScene.IsPlaying()
+	If !q.GetStageDone(32) || q.GetStageDone(35)
+		Return
+	EndIf
+	If MPM_MQ_DuskScene.IsPlaying()
+		; A fight can end it before its last line, which sets 35. So look again until that is done.
+		RegisterForSingleUpdateGameTime(RetryHours)
 		Return
 	EndIf
 	If Utility.IsInMenuMode()
@@ -98,6 +103,9 @@ Function TryStart()
 	EndIf
 	If !IsDark()
 		; Day came (the player waited or slept past the night): wait for the next dark.
+		If moths && GetState() == ""
+			ClearMoths()
+		EndIf
 		RegisterForSingleUpdateGameTime(DarkStarts - GameHour.GetValue())
 		Return
 	EndIf
@@ -113,6 +121,7 @@ Function TryStart()
 	CoverWithMoths(luna)
 	WhisperMarker.GetReference().MoveTo(luna, 0.0, 0.0, 110.0)
 	MPM_MQ_DuskScene.Start()
+	RegisterForSingleUpdateGameTime(RetryHours)
 EndFunction
 
 
