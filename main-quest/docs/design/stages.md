@@ -9,7 +9,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 0 | Not started | | | | |
 | 10 | The player reads *What the Lamp Saw* | the book's script (`DefaultOnReadSetQuestStageNotAlias`) | yes | 10 *Learn more about Velenne the Unlit and her followers* | A1 |
 | 20 | The first night after reading: a Duskwing Moth, and the whisper "Who reads the Lamp?" | the end of `MPM_MQ_WhisperScene` | yes | 20 *Sleep* | A2 |
-| 22 | The next whole sleep: the dream | the end of `MPM_MQ_DreamScene` | yes | 22 *Find the place from the dream* (Morthal) | A3 |
+| 22 | The next whole sleep: the dream | the end of `MPM_MQ_DreamScene`; the player alias script if the scene breaks off | yes | 22 *Find the place from the dream* (Morthal) | A3 |
 | 25 | A scholar (Urag, Farengar or Lami) names Solvig | the end of their answer | yes | 25 *Speak to Solvig in Morthal* | A4 |
 | 26 | Quiet: it was Urag who answered at 25, so he knows the player when the black book comes up (70) | the end of Urag's answer | | | F1 |
 | 27 | The courier brings Solvig's letter, if nothing else led the player to Morthal | picking up the letter | yes | 25 *Speak to Solvig in Morthal* | A5 |
@@ -22,7 +22,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 40 | The Moth Priest keeps Luna's letter and says no | the end of his talk | yes | 40 *Return to Luna in Morthal* | C3 |
 | 45 | Optional: the player reads his sealed letter to the Cult | the letter's script (as the book's) | yes | 45 *Warn Luna in Morthal* (in place of 40) | C4 |
 | 50 | The player comes in sight of the house: Brother Ulpius and his hired swords are at the door | the trigger `MPM_MQ_AmbushTrigger` | yes | 50 *Defend Luna and Solvig* | C5, C6 |
-| 51 | Quiet: the two lines are said, the fight starts | the end of `MPM_MQ_AmbushScene` | | | C6 |
+| 51 | Quiet: the two lines are said, the fight starts | the end of `MPM_MQ_AmbushScene`; at once if Ulpius was attacked from afar first | | | C6 |
 | 52 | Quiet: Solvig goes down (she lives), and Luna throws Wing Dust | `MPM_MQ_SolvigFightScript` | | | C6 |
 | 53 | Ulpius yields | `MPM_MQ_UlpiusYieldScript` | yes | 53 *Decide what to do with Brother Ulpius* | C7 |
 | 54 | Quiet: the player lets him go | the end of that answer | | | C7 |
