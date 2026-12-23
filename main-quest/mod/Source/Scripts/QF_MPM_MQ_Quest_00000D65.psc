@@ -1,5 +1,5 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
-;NEXT FRAGMENT INDEX 75
+;NEXT FRAGMENT INDEX 80
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
 ;BEGIN ALIAS PROPERTY MothPriest
@@ -285,6 +285,55 @@ Alias_IndexBook.ForceRefTo(indexCopy)
 Game.GetPlayer().AddItem(indexCopy, 1)
 MPM_MQ_IndexDeskRef.Disable()
 SetObjectiveDisplayed(70)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_75
+Function Fragment_75()
+;BEGIN CODE
+If IsObjectiveDisplayed(95) && !IsObjectiveCompleted(95)
+	SetObjectiveCompleted(95)
+EndIf
+SetObjectiveDisplayed(100)
+SetObjectiveDisplayed(101)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_76
+Function Fragment_76()
+;BEGIN CODE
+SetObjectiveCompleted(100)
+SetObjectiveDisplayed(101, False)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_77
+Function Fragment_77()
+;BEGIN CODE
+SetObjectiveCompleted(101)
+SetObjectiveDisplayed(100, False)
+SetObjectiveDisplayed(120)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_78
+Function Fragment_78()
+;BEGIN CODE
+SetObjectiveCompleted(100)
+SetObjectiveDisplayed(101, False)
+SetObjectiveDisplayed(130)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_79
+Function Fragment_79()
+;BEGIN CODE
+SetObjectiveCompleted(130)
 ;END CODE
 EndFunction
 ;END FRAGMENT

@@ -1,5 +1,12 @@
 FormKey: 00085D:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_CasingBook
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_CasingItemScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_KagrBthar
+      Object: 000319:Moth Priest - Main Quest.esp
 ObjectBounds:
   First: -27, -36, 0
   Second: 27, 36, 41

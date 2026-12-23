@@ -2,6 +2,36 @@ FormKey: 000319:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_KagrBthar
 VirtualMachineAdapter:
   Scripts:
+  - Name: MPM_MQ_ChoiceScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CultWrit
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 18
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LockSound
+      Object: 108D45:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CasingBook
+      Object: 00085D:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CasingLocksMessage
+      Object: 000857:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CloseCasingMessage
+      Object: 00086D:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CultWrit
+      Object: 0000D7:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CultWritBlank
+      Object: 00086E:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Scroll
+      Object: 00085C:Moth Priest - Main Quest.esp
   - Name: MPM_MQ_KagrBtharScript
     Properties:
     - MutagenObjectType: ScriptObjectProperty
@@ -96,6 +126,7 @@ Priority: 75
 Stages:
 - Index: 10
 - Index: 20
+- Index: 30
 NextAliasID: 8
 Aliases:
 - Name: OutsideDoor

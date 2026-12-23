@@ -1,0 +1,15 @@
+FormKey: 00086D:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_CloseCasingMessage
+Description:
+  TargetLanguage: English
+  Value: Close the casing on the Scroll?
+INAM: 0x00000000
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Moth, then water
+- Text:
+    TargetLanguage: English
+    Value: Leave it open

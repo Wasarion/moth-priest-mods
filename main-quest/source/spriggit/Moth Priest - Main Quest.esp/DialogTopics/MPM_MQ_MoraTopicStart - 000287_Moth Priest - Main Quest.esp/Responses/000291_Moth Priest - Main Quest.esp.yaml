@@ -32,4 +32,9 @@ Conditions:
     Quest: 000285:Moth Priest - Main Quest.esp
     Stage: 20
   ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 73
 AudioOutputOverride: 0B5183:Skyrim.esm
