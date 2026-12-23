@@ -86,6 +86,8 @@ Everybody but the player has forgotten Luna. Four older lines about her stop (co
 | `MPM_MQ_LookItUpPower` *Look It Up* | 0x885 | a power, once a day. Its effect tells the small quest `MPM_MQ_LookItUp` (0x883), which points a quest marker at the nearest hidden chest the player hasn't been led to |
 | `MPM_MQ_Treasure01` to `08` | 0x892 to 0x899 | markers beside eight chests that always stand outdoors: seven of the game's explorers' chests (`TreasExplorerLootChest`) and the treasure hunter's. The chests themselves aren't changed |
 
+**Luna sits.** In the evening she has a seat of her own on the log pile, `MPM_MQ_LunaSeatRef` (0x8C7, the game's `SitLedgeMarker`), and a *Sit* package that leads to it. By day and at night her packages allow no *special furniture*: with it, a sandbox package uses every work place near, so blind Luna chopped wood and scraped hides at the mill, and after a long Wait she stayed stuck at the tanning rack instead of going to the inn.
+
 **Not the treasure maps' chests.** The plan wanted those, but the game only makes them when the player reads the map: before that nothing is there.
 
 ## I4: ending B, the Scroll to Solitude (stages 115, 120 and 125)
