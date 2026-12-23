@@ -55,7 +55,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 125 | Ending B: Velenne's farewell is over | the end of the scene | yes | | I1, I4 |
 | 130 | Ending C: Hermaeus Mora has the Scroll in its closed casing | the end of his last line | yes | 100 completed, 101 hidden, 130 *Tell Luna in Solitude* | I1, I2 |
 | 135 | Ending C: Luna and Jodanya know | the end of the scene | yes | 130 completed | I1, I2 |
-| 200 | The quest is complete. Nothing sets it yet | | | | |
+| 200 | The quest is complete, and keeps running | the end of each ending | the log entry *Complete Quest*, no text | all that show are completed | I2 to I5 |
 
 **20, 22, 25 and 27** can come in any order, and do nothing once the player has reached Morthal (30).
 
@@ -82,6 +82,11 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 95 | The Centurion is down, or a dial was touched |
 | 97 | The Scroll and the casing are in the pack, as quest items. The Scroll can be read there |
 | 100 | Until an ending begins: reading the black book pulls the player into the Hall again, and the casing can be closed on the Scroll for good (`MPM_MQ_KagrBthar`, own stage 30) |
+| 110 | Luna lives in Morthal, and only the player knows her. Solvig brings her soup at 19:00. The black book has her entry, the Cult's writ is blank |
+| 115 | Luna and Jodanya have the Scroll and stay in the library. The attack comes at night, or at once if the eye was turned |
+| 125 | A bed for the player in the library |
+| 130 | The Cult's writ is blank |
+| 200 | Three days later Ulpius is gone from Morthal (`MPM_MQ_After`) |
 
 How each piece is made is in its build sheet in this folder: [refusal](refusal.md), [Aurelian](aurelian.md), [ambush](ambush.md), [yield](yield.md), [bridge](bridge.md), [Ulpius](ulpius.md), [night](night.md), [road](road.md), [library](library.md), [Jodanya](jodanya.md), [door](door.md), [library scene](library-scene.md), [warning](warning.md), [the black book](index.md), [the Hall](hall.md), [Windhelm](windhelm.md), [Kagr-Bthar](kagr-bthar.md), [the casing](casing.md), [the endings](endings.md).
 

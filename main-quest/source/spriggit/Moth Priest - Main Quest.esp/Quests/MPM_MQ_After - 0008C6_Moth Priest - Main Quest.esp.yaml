@@ -1,0 +1,47 @@
+FormKey: 0008C6:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_After
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_AfterScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MorthalLocation
+      Object: 018A53:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Bridge
+      Object: 0002F6:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Mora
+      Object: 000285:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_PinnedHallLocation
+      Object: 0001FB:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_UlpiusMorthal
+      Object: 000300:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Whispers
+      Object: 0001DF:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SeveranBody
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 29
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Ulpius
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 14
+  - Name: QF_MPM_MQ_After_060008C6
+  FileName: QF_MPM_MQ_After_060008C6
+  Fragments:
+  - Unknown2: 1
+    ScriptName: QF_MPM_MQ_After_060008C6
+    FragmentName: Fragment_0
+Flags:
+- RunOnce
+Priority: 50
+Stages:
+- Flags:
+  - StartUpStage
+  LogEntries:
+  - Flags: []
+NextAliasID: 0

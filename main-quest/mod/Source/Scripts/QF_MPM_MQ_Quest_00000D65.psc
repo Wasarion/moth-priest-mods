@@ -186,6 +186,10 @@ EndFunction
 Function Fragment_6()
 ;BEGIN CODE
 CompleteAllObjectives()
+; No longer quest items: the player may put them away.
+Alias_IndexBook.Clear()
+Alias_CultWrit.Clear()
+Alias_Lexicon.Clear()
 ;END CODE
 EndFunction
 ;END FRAGMENT
