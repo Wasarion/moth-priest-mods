@@ -10,7 +10,7 @@ Flags:
 - HandChanged
 Grid:
   Point: 46, -27
-  Flags: 1188792576
+  Flags: 1192823552
 OcclusionData: 0x0300000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002000000001000F003B0770000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000010000000008000F41580320000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000180000000000000000000004000001001500000417440000000000000000000010000004050000000000000EC0FE77FCFFBF1F3C0080FB79E039000000000000F05F00000080008018800F00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
 MaxHeightData:
   Offset: 8320
@@ -56,6 +56,392 @@ Regions:
 - 052052:Skyrim.esm
 - 0C64A0:Skyrim.esm
 Location: 01914E:Skyrim.esm
+NavigationMeshes:
+- FormKey: 106E71:Skyrim.esm
+  IsCompressed: True
+  MajorRecordFlagsRaw: 262144
+  SkyrimMajorRecordFlags:
+  - Compressed
+  Data:
+    Parent:
+      MutagenObjectType: WorldspaceNavmeshParent
+      Parent: 00003C:Skyrim.esm
+      Coordinates: -27, 46
+    Vertices:
+    - 192256, -106816, 8205.457
+    - 192192, -106816, 8225.566
+    - 192256, -106880, 8223.785
+    - 192192, -106752, 8201.994
+    - 192384, -106688, 8214.002
+    - 192192, -106624, 8226.801
+    - 192256, -106560, 8196.531
+    - 192128, -106496, 8176
+    - 192128, -106624, 8212.523
+    - 192128, -106752, 8224.4375
+    - 192128, -106880, 8213.963
+    - 192192, -106880, 8193.314
+    - 192192, -106944, 8214.602
+    - 192128, -106944, 8205.018
+    - 192064, -107008, 8205.133
+    - 192128, -107008, 8238.127
+    - 191936, -106880, 8214.395
+    - 191936, -107024, 8205.096
+    - 192000, -106816, 8213.586
+    - 192064, -106816, 8198.412
+    - 192000, -106752, 8215.92
+    - 192064, -106688, 8214.994
+    - 192064, -106624, 8204
+    - 192064, -106560, 8220.352
+    - 192256, -106944, 8214.912
+    - 192320, -106880, 8209.52
+    - 192320, -106816, 8223.291
+    - 192384, -106752, 8218.975
+    - 192448, -106752, 8195.234
+    - 192448, -106688, 8196.311
+    - 192384, -106624, 8159.26
+    - 192512, -106624, 8164.995
+    - 192384, -106560, 8147.092
+    - 192512, -106496, 8161.4062
+    - 192384, -106496, 8187.6875
+    - 192320, -106496, 8151.2637
+    - 192320, -106560, 8143.285
+    - 192256, -106496, 8165.3125
+    Triangles:
+    - Vertices: 0, 1, 2
+      EdgeLink_0_1: 1
+      EdgeLink_1_2: 47
+      EdgeLink_2_0: 33
+      Flags:
+      - Found
+    - Vertices: 1, 0, 3
+      EdgeLink_1_2: 2
+      EdgeLink_2_0: 9
+      Flags:
+      - Found
+    - Vertices: 4, 3, 0
+      EdgeLink_0_1: 3
+      EdgeLink_1_2: 1
+      EdgeLink_2_0: 35
+      Flags:
+      - Found
+    - Vertices: 3, 4, 5
+      EdgeLink_0_1: 2
+      EdgeLink_1_2: 4
+      EdgeLink_2_0: 8
+      Flags:
+      - Found
+    - Vertices: 4, 6, 5
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 5
+      EdgeLink_2_0: 3
+      Flags:
+      - Found
+    - Vertices: 7, 5, 6
+      EdgeLink_0_1: 6
+      EdgeLink_1_2: 4
+      EdgeLink_2_0: 48
+      Flags:
+      - Found
+    - Vertices: 8, 5, 7
+      EdgeLink_0_1: 7
+      EdgeLink_1_2: 5
+      EdgeLink_2_0: 28
+      Flags:
+      - Found
+    - Vertices: 9, 5, 8
+      EdgeLink_0_1: 8
+      EdgeLink_1_2: 6
+      EdgeLink_2_0: 25
+      Flags:
+      - Door
+      - Found
+    - Vertices: 9, 3, 5
+      EdgeLink_0_1: 9
+      EdgeLink_1_2: 3
+      EdgeLink_2_0: 7
+      Flags:
+      - Found
+    - Vertices: 9, 1, 3
+      EdgeLink_0_1: 10
+      EdgeLink_1_2: 1
+      EdgeLink_2_0: 8
+      Flags:
+      - Found
+    - Vertices: 10, 1, 9
+      EdgeLink_0_1: 11
+      EdgeLink_1_2: 9
+      EdgeLink_2_0: 22
+      Flags:
+      - Found
+    - Vertices: 1, 10, 11
+      EdgeLink_0_1: 10
+      EdgeLink_1_2: 12
+      EdgeLink_2_0: 47
+      Flags:
+      - Found
+    - Vertices: 10, 12, 11
+      EdgeLink_0_1: 13
+      EdgeLink_1_2: 29
+      EdgeLink_2_0: 11
+      Flags:
+      - Found
+    - Vertices: 12, 10, 13
+      EdgeLink_0_1: 12
+      EdgeLink_1_2: 14
+      EdgeLink_2_0: 16
+      Flags:
+      - Found
+    - Vertices: 14, 13, 10
+      EdgeLink_0_1: 15
+      EdgeLink_1_2: 13
+      EdgeLink_2_0: 17
+      Flags:
+      - Found
+    - Vertices: 13, 14, 15
+      EdgeLink_0_1: 14
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 16
+      Flags:
+      - Found
+      CoverFlags: 17216
+      IsCover: True
+    - Vertices: 13, 15, 12
+      EdgeLink_0_1: 15
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 13
+      Flags:
+      - Found
+    - Vertices: 16, 14, 10
+      EdgeLink_0_1: 18
+      EdgeLink_1_2: 14
+      EdgeLink_2_0: 19
+      Flags:
+      - Found
+    - Vertices: 14, 16, 17
+      EdgeLink_0_1: 17
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+      CoverFlags: 17344
+      IsCover: True
+    - Vertices: 18, 16, 10
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 17
+      EdgeLink_2_0: 20
+      Flags:
+      - Found
+      CoverFlags: 16399
+      IsCover: True
+    - Vertices: 19, 18, 10
+      EdgeLink_0_1: 21
+      EdgeLink_1_2: 19
+      EdgeLink_2_0: 22
+      Flags:
+      - Found
+    - Vertices: 19, 9, 18
+      EdgeLink_0_1: 22
+      EdgeLink_1_2: 23
+      EdgeLink_2_0: 20
+      Flags:
+      - Found
+    - Vertices: 19, 10, 9
+      EdgeLink_0_1: 20
+      EdgeLink_1_2: 10
+      EdgeLink_2_0: 21
+      Flags:
+      - Found
+    - Vertices: 20, 18, 9
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 21
+      EdgeLink_2_0: 24
+      Flags:
+      - Found
+      CoverFlags: 16399
+      IsCover: True
+    - Vertices: 21, 20, 9
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 23
+      EdgeLink_2_0: 25
+      Flags:
+      - Found
+      CoverFlags: 16396
+      IsCover: True
+    - Vertices: 21, 9, 8
+      EdgeLink_0_1: 24
+      EdgeLink_1_2: 7
+      EdgeLink_2_0: 26
+      Flags:
+      - Found
+    - Vertices: 8, 22, 21
+      EdgeLink_0_1: 27
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 25
+      Flags:
+      - Found
+      CoverFlags: 17152
+      IsCover: True
+    - Vertices: 8, 23, 22
+      EdgeLink_0_1: 28
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 26
+      Flags:
+      - Found
+      CoverFlags: 17344
+      IsCover: True
+    - Vertices: 8, 7, 23
+      EdgeLink_0_1: 6
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 27
+      Flags:
+      - Found
+      CoverFlags: 17344
+      IsCover: True
+    - Vertices: 11, 12, 2
+      EdgeLink_0_1: 12
+      EdgeLink_1_2: 30
+      EdgeLink_2_0: 47
+      Flags:
+      - Found
+    - Vertices: 2, 12, 24
+      EdgeLink_0_1: 29
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 31
+      Flags:
+      - Found
+      CoverFlags: 16640
+      IsCover: True
+    - Vertices: 25, 2, 24
+      EdgeLink_0_1: 32
+      EdgeLink_1_2: 30
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 26, 2, 25
+      EdgeLink_0_1: 33
+      EdgeLink_1_2: 31
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 26, 0, 2
+      EdgeLink_0_1: 34
+      EdgeLink_2_0: 32
+      Flags:
+      - Found
+    - Vertices: 26, 27, 0
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 35
+      EdgeLink_2_0: 33
+      Flags:
+      - Found
+    - Vertices: 27, 4, 0
+      EdgeLink_0_1: 36
+      EdgeLink_1_2: 2
+      EdgeLink_2_0: 34
+      Flags:
+      - Found
+    - Vertices: 28, 4, 27
+      EdgeLink_0_1: 37
+      EdgeLink_1_2: 35
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 4, 28, 29
+      EdgeLink_0_1: 36
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 38
+      Flags:
+      - Found
+    - Vertices: 30, 4, 29
+      EdgeLink_0_1: -1
+      EdgeLink_1_2: 37
+      EdgeLink_2_0: 39
+      Flags:
+      - Found
+    - Vertices: 31, 30, 29
+      EdgeLink_0_1: 40
+      EdgeLink_1_2: 38
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 31, 32, 30
+      EdgeLink_0_1: 41
+      EdgeLink_1_2: 46
+      EdgeLink_2_0: 39
+      Flags:
+      - Found
+    - Vertices: 32, 31, 33
+      EdgeLink_0_1: 40
+      EdgeLink_2_0: 42
+      Flags:
+      - EdgeLink_1_2
+      - Found
+    - Vertices: 34, 32, 33
+      EdgeLink_0_1: 43
+      EdgeLink_1_2: 41
+      EdgeLink_2_0: 1
+      Flags:
+      - EdgeLink_2_0
+      - Found
+    - Vertices: 35, 32, 34
+      EdgeLink_0_1: 44
+      EdgeLink_1_2: 42
+      EdgeLink_2_0: 2
+      Flags:
+      - EdgeLink_2_0
+      - Found
+    - Vertices: 32, 35, 36
+      EdgeLink_0_1: 43
+      EdgeLink_1_2: 45
+      EdgeLink_2_0: 46
+      Flags:
+      - Found
+    - Vertices: 35, 37, 36
+      EdgeLink_0_1: 3
+      EdgeLink_1_2: -1
+      EdgeLink_2_0: 44
+      Flags:
+      - EdgeLink_0_1
+      - Found
+    - Vertices: 30, 32, 36
+      EdgeLink_0_1: 40
+      EdgeLink_1_2: 44
+      EdgeLink_2_0: -1
+      Flags:
+      - Found
+    - Vertices: 1, 11, 2
+      EdgeLink_0_1: 11
+      EdgeLink_1_2: 29
+      Flags:
+      - Found
+    - Vertices: 37, 7, 6
+      EdgeLink_0_1: 4
+      EdgeLink_1_2: 5
+      EdgeLink_2_0: -1
+      Flags:
+      - EdgeLink_0_1
+      - Found
+    EdgeLinks:
+    - Mesh: 1075C2:Skyrim.esm
+    - Mesh: 106E73:Skyrim.esm
+      TriangleIndex: 5
+    - Mesh: 106E73:Skyrim.esm
+      TriangleIndex: 4
+    - Mesh: 106E73:Skyrim.esm
+      TriangleIndex: 1
+    - Mesh: 106E73:Skyrim.esm
+    DoorTriangles:
+    - TriangleBeforeDoor: 7
+      Unknown: -460622861
+      Door: 00030F:Moth Priest - Main Quest.esp
+    NavmeshGridDivisor: 2
+    MaxDistanceX: 288
+    MaxDistanceY: 264
+    Min: 191936, -107024, 8143.285
+    Max: 192512, -106496, 8238.127
+    NavmeshGrid: 0x1500000000000100020009000A000B000C000D000E000F00100011001200130014001500160017001D001E002F000B0000000000010002001D001E001F0020002100220023002F00130000000100020003000400050006000700080009000A00150016001700180019001A001B001C0030001300000001000200030004000500220023002400250026002700280029002A002B002C002D002E003000
+  MajorFlags:
+  - 0x40000
 Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 00030E:Moth Priest - Main Quest.esp

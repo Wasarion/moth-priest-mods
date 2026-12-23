@@ -34,6 +34,116 @@ MapInfos:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
     ParentWorldspaceCoord: 24, -18
+- NavigationMesh: 106E6F:Skyrim.esm
+  Unknown: 32
+  Point: 192192, -108184.83, 9893.13
+  MergedTo:
+  - 1075C1:Skyrim.esm
+  Island:
+    Min: 191744, -108800, 9712.422
+    Max: 192512, -107520, 10115.631
+    Triangles:
+    - 13, 17, 15
+    - 10, 8, 3
+    - 1, 8, 14
+    - 14, 17, 0
+    - 8, 12, 9
+    - 17, 13, 16
+    - 2, 7, 17
+    - 12, 8, 1
+    - 8, 9, 3
+    - 7, 4, 6
+    - 17, 7, 18
+    - 6, 4, 5
+    - 2, 8, 19
+    - 0, 17, 16
+    - 17, 8, 2
+    - 7, 11, 18
+    - 7, 2, 4
+    - 14, 8, 17
+    Vertices:
+    - 192512, -108016.64, 9836.61
+    - 192512, -107842.56, 9804.354
+    - 191805.44, -108160, 9907.575
+    - 192512, -107648, 9801.128
+    - 191744, -108544, 9938.219
+    - 191744, -108610.56, 9915.64
+    - 191805.44, -108672, 9938.219
+    - 192189.44, -108800, 10083.374
+    - 192128, -107586.56, 9781.773
+    - 192512, -107714.56, 9823.708
+    - 192189.44, -107520, 9768.871
+    - 192512, -108800, 10102.729
+    - 192512, -107776, 9809.192
+    - 192512, -108354.56, 9951.122
+    - 192512, -107904, 9799.515
+    - 192512, -108416, 10051.117
+    - 192512, -108093.44, 9862.416
+    - 192512, -108544, 10081.762
+    - 192512, -108672, 10070.472
+    - 191934.47, -107842.56, 9731.776
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: -27, 46
+- NavigationMesh: 000822:Moth Priest - Main Quest.esp
+  Point: -1347.3013, 8176.109, -171.31555
+  LinkedDoors:
+  - Unknown: -460622861
+    Door: 00030C:Moth Priest - Main Quest.esp
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoCellParent
+    ParentCell: 000305:Moth Priest - Main Quest.esp
+- NavigationMesh: 106E72:Skyrim.esm
+  Unknown: 32
+  Point: 188778.02, -110084.24, 16228.909
+  MergedTo:
+  - 106E79:Skyrim.esm
+  - 0E0BA0:Skyrim.esm
+  Island:
+    Min: 188416, -110592, 16067.678
+    Max: 189312, -109376, 16362.962
+    Triangles:
+    - 15, 14, 16
+    - 16, 6, 15
+    - 8, 5, 14
+    - 2, 0, 5
+    - 16, 14, 1
+    - 9, 14, 5
+    - 1, 14, 9
+    - 5, 0, 4
+    - 4, 9, 5
+    - 9, 4, 10
+    - 4, 11, 10
+    - 11, 4, 12
+    - 10, 11, 3
+    - 13, 3, 11
+    - 8, 7, 5
+    Vertices:
+    - 188416, -109954.81, 16342.883
+    - 188864, -110592, 16140.908
+    - 188416, -109439.234, 16360.6
+    - 188476.92, -110592, 16238.942
+    - 188416, -110295.3, 16270.833
+    - 188416, -109376, 16362.962
+    - 189312, -110592, 16067.678
+    - 189053.95, -109760.26, 16164.531
+    - 189118.47, -109828.35, 16197.603
+    - 188799.48, -110592, 16143.2705
+    - 188541.44, -110592, 16238.942
+    - 188416, -110465.54, 16255.479
+    - 188416, -110421.76, 16275.558
+    - 188416, -110592, 16238.942
+    - 189247.48, -110144.516, 16120.829
+    - 189312, -110402.305, 16092.481
+    - 189118.47, -110592, 16130.278
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: -27, 46
 - NavigationMesh: 1030CB:Skyrim.esm
   Unknown: 64
   Point: -161513.11, 5981.7256, -4981.5986
@@ -165,6 +275,49 @@ MapInfos:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
     ParentWorldspaceCoord: -22, 42
+- NavigationMesh: 106E71:Skyrim.esm
+  Unknown: 32
+  Point: 192218.95, -106737.266, 8200.066
+  MergedTo:
+  - 106E73:Skyrim.esm
+  - 1075C2:Skyrim.esm
+  LinkedDoors:
+  - Unknown: -460622861
+    Door: 00030F:Moth Priest - Main Quest.esp
+  Island:
+    Min: 191936, -107024, 8143.285
+    Max: 192512, -106496, 8238.127
+    Triangles:
+    - 6, 7, 8
+    - 1, 11, 9
+    - 12, 1, 9
+    - 5, 11, 1
+    - 2, 6, 3
+    - 7, 6, 0
+    - 3, 6, 4
+    - 6, 2, 0
+    - 11, 6, 8
+    - 10, 6, 11
+    - 10, 11, 5
+    Vertices:
+    - 192253.95, -106496, 8165.2886
+    - 192253.95, -106945.86, 8214.606
+    - 192318.47, -106496, 8151.252
+    - 192382.97, -106496, 8187.671
+    - 192512, -106496, 8161.115
+    - 192318.47, -106880.38, 8209.295
+    - 192512, -106624.83, 8164.909
+    - 192127.23, -106496, 8175.9106
+    - 192062.72, -106561.47, 8220.297
+    - 191936, -107024, 8204.742
+    - 192447.48, -106753.664, 8194.879
+    - 191936, -106880.38, 8214.227
+    - 192127.23, -107009.22, 8238.127
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: -27, 46
 - NavigationMesh: 0E88CC:Skyrim.esm
   Unknown: 64
   Point: -35382.9, 59296.02, -12536.658
@@ -263,6 +416,78 @@ MapInfos:
   Parent:
     MutagenObjectType: NavigationMapInfoCellParent
     ParentCell: 000118:Moth Priest - Main Quest.esp
+- NavigationMesh: 106E70:Skyrim.esm
+  Unknown: 32
+  Point: 192413.55, -109174.16, 10444.65
+  MergedTo:
+  - 1075C1:Skyrim.esm
+  Island:
+    Min: 192256, -109440, 10409.938
+    Max: 192512, -108864, 10474.584
+    Triangles:
+    - 2, 5, 6
+    - 5, 3, 1
+    - 1, 6, 5
+    - 1, 0, 4
+    - 6, 1, 4
+    Vertices:
+    - 192512, -108864, 10447.174
+    - 192512, -109184.26, 10430.625
+    - 192447.48, -109440, 10460.62
+    - 192512, -109248.766, 10470.705
+    - 192256, -108928.516, 10430.107
+    - 192512, -109377.79, 10474.584
+    - 192256, -109122.05, 10409.938
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: -27, 46
+- NavigationMesh: 106E6D:Skyrim.esm
+  Unknown: 32
+  Point: 191512.56, -108085.58, 9340.956
+  Island:
+    Min: 191232, -108608, 9294.273
+    Max: 191808, -107456, 9375.955
+    Triangles:
+    - 8, 12, 9
+    - 8, 13, 12
+    - 2, 14, 13
+    - 7, 0, 11
+    - 10, 11, 0
+    - 1, 3, 11
+    - 12, 13, 15
+    - 13, 14, 15
+    - 13, 8, 16
+    - 3, 4, 11
+    - 10, 16, 8
+    - 4, 5, 11
+    - 11, 6, 7
+    - 11, 5, 6
+    - 0, 16, 10
+    Vertices:
+    - 191423.23, -107714.05, 9340.995
+    - 191808, -107520.516, 9346.223
+    - 191232, -108419.07, 9365.826
+    - 191743.48, -107456, 9294.273
+    - 191678.97, -107456, 9308.977
+    - 191614.47, -107520.516, 9348.837
+    - 191549.95, -107585.02, 9346.223
+    - 191487.75, -107649.54, 9343.609
+    - 191678.97, -108354.56, 9351.777
+    - 191549.95, -108608, 9373.015
+    - 191808, -107843.07, 9343.936
+    - 191808, -107714.05, 9364.52
+    - 191423.23, -108608, 9341.976
+    - 191232, -108354.56, 9314.53
+    - 191294.2, -108483.586, 9375.955
+    - 191358.72, -108548.09, 9336.095
+    - 191232, -108161.02, 9330.213
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: -27, 46
 - NavigationMesh: 09BAAB:Skyrim.esm
   Point: -47471.01, 124708.18, -14078.887
   MergedTo:
@@ -306,6 +531,19 @@ MapInfos:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
     ParentWorldspaceCoord: 31, -11
+- NavigationMesh: 106E6E:Skyrim.esm
+  Point: 191921, -109642.23, 10696.173
+  PreferredMergesFlag: 1050704453
+  PreferredMerges:
+  - 1075C1:Skyrim.esm
+  LinkedDoors:
+  - Unknown: -460622861
+    Door: 015D6F:Skyrim.esm
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoWorldParent
+    ParentWorldspace: 00003C:Skyrim.esm
+    ParentWorldspaceCoord: -27, 46
 - NavigationMesh: 1085DF:Skyrim.esm
   Point: -48036.125, 132918.62, -14203.811
   MergedTo:
@@ -6778,22 +7016,22 @@ PreferredPathing:
   - Navmeshes:
     - 0A3F44:Skyrim.esm
   NavmeshTree:
-  - NavMesh: 103120:Skyrim.esm
-    NodeIndex: 2
-  - NavMesh: 1030CB:Skyrim.esm
-    NodeIndex: 8
-  - NavMesh: 0A3F44:Skyrim.esm
-    NodeIndex: 9
-  - NavMesh: 105E9A:Skyrim.esm
   - NavMesh: 0E88CC:Skyrim.esm
     NodeIndex: 7
-  - NavMesh: 098776:Skyrim.esm
-    NodeIndex: 5
-  - NavMesh: 10377B:Skyrim.esm
-    NodeIndex: 1
-  - NavMesh: 0B87DF:Skyrim.esm
-    NodeIndex: 4
+  - NavMesh: 105E9A:Skyrim.esm
+  - NavMesh: 1030CB:Skyrim.esm
+    NodeIndex: 8
   - NavMesh: 079BBF:Skyrim.esm
     NodeIndex: 6
+  - NavMesh: 103120:Skyrim.esm
+    NodeIndex: 2
+  - NavMesh: 0A3F44:Skyrim.esm
+    NodeIndex: 9
   - NavMesh: 100F4B:Skyrim.esm
     NodeIndex: 3
+  - NavMesh: 10377B:Skyrim.esm
+    NodeIndex: 1
+  - NavMesh: 098776:Skyrim.esm
+    NodeIndex: 5
+  - NavMesh: 0B87DF:Skyrim.esm
+    NodeIndex: 4

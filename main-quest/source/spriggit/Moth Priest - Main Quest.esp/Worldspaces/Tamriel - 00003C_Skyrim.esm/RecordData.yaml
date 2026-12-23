@@ -211,6 +211,9 @@ TopCell:
       Level: 255
       Unused: 0x000000
       Unused2: 0x0000000000000000000000
+    NavigationDoorLink:
+      NavMesh: 106E71:Skyrim.esm
+      TeleportMarkerTriangle: 7
     Placement:
       Position: 192071, -106583, 8204
       Rotation: 0, 0, 5.2010813

@@ -121,7 +121,16 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 - **A copied room must be walked through.** Its doors are often elsewhere than ours, and then something stands in our doorway. Left out for that reason: the south arm of the boss room's stage, and the pipes in the treasure room's south doorway. Mzulft's lecture hall (`Mzulft03`), first choice for the spheres' room, had its seats across the way to the boss.
 - **The casing's place** is on the stage, by the east wall. `MPM_MQ_KagrDeepMarker` stands there now (900, 13824, -250). The heap of rubble at that spot is left out.
 - **The way out** is the game's own barred door, as in Avanchnzel: `MPM_KB_smDoorN` has the game's script `barredDoor`, the bar `MPM_KB_smBar` (`DoorDeadBolt01`, scale 1.36 to fit the large door) has `doorBar`, and each is the other's linked reference. The box `MPM_KB_smBarNavCut` closes the navmesh there while the bar is down, so nobody tries to walk through the shut door. From the small-mobs room the game says *This door is barred from the other side.* These links stand only in the plugin, not in the layout file.
-- No navmesh yet (H4b), and no enemies, chests or trap (H5).
+- No enemies, chests or trap yet (H5).
+
+## The navmesh and the rooms, as built (H4b, 23 Dec)
+
+- **One navmesh** (`000822`), 1,638 triangles in one piece, from the door at the falls to the bar, with both stairs of the boss room's stage. The narrowest place is the way past the pillars of the west corridor, about 110 units.
+- **How it was made:** the Creation Kit's **Recast** generation with *Agent Max Climb* 40 and the rest as it stands (one minute). It leaves room for a body round every pillar, grille and barrel. Four gaps were left: the threshold of the spheres' room, the barred door (shut when it was made), a ridge of rubble on the way out, and the lowest step of the two stairs. A script bridged them and drew one clean mesh from the result; the Creation Kit then did *Find Cover*, *Finalize* and *Check*. (The Havok generation, tried first, left floor inside pillars and behind grilles.)
+- **If a wall or a big thing moves, the navmesh there must be made again.** Small things may move freely.
+- **The door outside** is linked to one triangle of the game's own navmesh at the falls (`106E71`). Nothing else about it is changed, and no neighbour cell is touched.
+- **Doors swing to their own north.** Each one is turned so that it opens away from who comes in: a follower stood stuck in the swing of the ones that opened towards her. Going back through a door that has been shut again she may still wait there; opened doors stay open, so it hardly happens.
+- **16 rooms and 17 portals** (`MPM_KB_Room...`, `MPM_KB_Portal...`): one box per room, one portal per doorway. A new thing outside every box would not be drawn, so keep things inside them.
 
 ## Test save
 
