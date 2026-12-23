@@ -1,0 +1,12 @@
+FormKey: 000886:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_StewBowl
+ObjectBounds:
+  First: -9, -9, 0
+  Second: 9, 9, 7
+Model:
+  File: Clutter\Ingredients\Stew.nif
+  Data: 0x0200000004000000000000008E5603C464647300604DDD5CC38821B064647300604DDD5C4D763A52646473008EAEA792BFBA986B646473008EAEA792
+MaxAngle: 90
+Unused: '[]'
+DNAMDataTypeState:
+- Break0

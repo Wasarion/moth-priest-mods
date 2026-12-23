@@ -1,0 +1,28 @@
+FormKey: 000884:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_LookItUpEffect
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_LookItUpEffectScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LookItUp
+      Object: 000883:Moth Priest - Main Quest.esp
+Name:
+  TargetLanguage: English
+  Value: Look It Up
+MenuDisplayObject: 0435A5:Skyrim.esm
+Flags:
+- NoHitEvent
+- NoDuration
+- NoMagnitude
+- NoArea
+- Painless
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  Type: Script
+CastType: FireAndForget
+DualCastScale: 1
+Sounds: []
+Description:
+  TargetLanguage: English
+  Value: ''

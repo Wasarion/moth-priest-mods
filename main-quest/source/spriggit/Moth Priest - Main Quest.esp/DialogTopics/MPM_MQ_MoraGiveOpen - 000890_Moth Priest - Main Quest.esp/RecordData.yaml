@@ -1,0 +1,8 @@
+FormKey: 000890:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MoraGiveOpen
+Name:
+  TargetLanguage: English
+  Value: I have the Scroll of the Last Dusk.
+Branch: 00088F:Moth Priest - Main Quest.esp
+Quest: 000285:Moth Priest - Main Quest.esp
+SubtypeName: CUST

@@ -1,0 +1,41 @@
+FormKey: 00089B:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__0600089B
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__0600089B
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__0600089B
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: You remember me. I can hear it in how you walk.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000D63:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 00088A:Moth Priest - Main Quest.esp
+    Stage: 10
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: IsInDialogueWithPlayerConditionData
+  ComparisonValue: 1

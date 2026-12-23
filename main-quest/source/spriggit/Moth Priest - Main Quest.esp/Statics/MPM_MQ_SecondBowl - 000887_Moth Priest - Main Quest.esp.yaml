@@ -1,0 +1,12 @@
+FormKey: 000887:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_SecondBowl
+ObjectBounds:
+  First: -9, -9, 0
+  Second: 9, 9, 7
+Model:
+  File: Clutter\Dining Set\BasicWoodenBowl01.nif
+  Data: 0x02000000040000000000000097486837646473000537D7C2D3EF2ED1646473000537D7C2B8EC307B64647300262C333BAF69FCCF646473000537D7C2
+MaxAngle: 90
+Unused: '[]'
+DNAMDataTypeState:
+- Break0

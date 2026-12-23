@@ -1,0 +1,74 @@
+FormKey: 00088A:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_EndingA
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_EndingAScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IndexBook
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 24
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Luna
+      Object: 00088A:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_IndexOfLostThings
+      Object: 0001CA:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_IndexOfLostThingsHeld
+      Object: 000881:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_KagrBthar
+      Object: 000319:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LookItUpPower
+      Object: 000885:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_MillMarker
+      Object: 000016:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Mora
+      Object: 000285:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_SecondBowlRef
+      Object: 000889:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_StewBowlRef
+      Object: 000888:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Solvig
+      Object: 00088A:Moth Priest - Main Quest.esp
+      Alias: 1
+  FileName: ''
+Priority: 80
+Stages:
+- Index: 10
+NextAliasID: 2
+Aliases:
+- Name: Luna
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 0
+  PackageData:
+  - 00088B:Moth Priest - Main Quest.esp
+  - 00088C:Moth Priest - Main Quest.esp
+  - 00088D:Moth Priest - Main Quest.esp
+  VoiceTypes: Null
+- ID: 1
+  Name: Solvig
+  Flags:
+  - Optional
+  - AllowReserved
+  External:
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    AliasID: 7
+  PackageData:
+  - 00088E:Moth Priest - Main Quest.esp
+  VoiceTypes: Null

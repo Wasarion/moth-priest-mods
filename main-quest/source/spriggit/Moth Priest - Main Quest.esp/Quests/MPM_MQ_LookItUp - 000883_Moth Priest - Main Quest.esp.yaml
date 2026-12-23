@@ -1,0 +1,55 @@
+FormKey: 000883:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_LookItUp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_LookItUpScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LookItUpNothingMessage
+      Object: 000882:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Tamriel
+      Object: 00003C:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Treasure
+      Object: 000883:Moth Priest - Main Quest.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectListProperty
+      Name: Treasures
+      Objects:
+      - Name: ''
+        Object: 000892:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 000893:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 000894:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 000895:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 000896:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 000897:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 000898:Moth Priest - Main Quest.esp
+      - Name: ''
+        Object: 000899:Moth Priest - Main Quest.esp
+  FileName: ''
+Name:
+  TargetLanguage: English
+  Value: Look It Up
+Priority: 50
+Type: Misc
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Look It Up
+  Targets:
+  - {}
+NextAliasID: 1
+Aliases:
+- Name: Treasure
+  Flags:
+  - Optional
+  VoiceTypes: Null

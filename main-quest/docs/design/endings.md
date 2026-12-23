@@ -68,6 +68,28 @@ If the scene breaks off (the player leaves, a fight), the script sends the moths
 | `MPM_MQ_WingDustItem` *Wing Dust* | 0x872 | a scroll item in a small pouch, to throw at somebody: the same Calm as Luna's own Wing Dust (magnitude 100, 8 seconds). Made after USSEP's version of the *Scroll of Calm* |
 | `MPM_MQ_EndingC` | 0x873 | the quest, priority 80, own stages 10 and 20; Luna, Jodanya and the whisper's marker come from the Main Quest's aliases |
 
+## I3: ending A, the open Scroll (stage 110)
+
+| Step | What happens |
+|---|---|
+| 1 | In the Hall, with the casing open, the player can say *I have the Scroll of the Last Dusk.* (`MPM_MQ_MoraGiveOpen`). Five lines |
+| 2 | The end of his last line starts `MPM_MQ_EndingA` and calls `Begin()`, while the player is still in the Hall, so nobody sees what changes: the Scroll is gone (the empty casing stays, and is no quest item any more), stage 110, the black book has Luna on its first page, the writ is blank, the power *Look It Up*, Luna is in Morthal, the quest is complete (200) |
+| 3 | The player reads the way out with the new book, which has the old one's script |
+
+Everybody but the player has forgotten Luna. Four older lines about her stop (condition "110 not done"): Jodanya's (0x1C9), the townspeople's (0x15), Lami's (0x10) and Ulpius's (0x304).
+
+| Record | ID | What it is |
+|---|---|---|
+| `MPM_MQ_EndingA` | 0x88A | the quest, priority 80. Luna: at the mill 18 to 24 and 8 to 18, at Moorside Inn 0 to 8. Solvig: beside her with soup from 19 to 20. Luna's two greetings |
+| `MPM_MQ_StewBowlRef`, `MPM_MQ_SecondBowlRef` | 0x888, 0x889 | a bowl of stew by the mill, and a second bowl on Solvig's table. Statics of our own from the game's meshes, switched on by the ending |
+| `MPM_MQ_IndexOfLostThingsHeld` | 0x881 | the black book with Luna's entry, and "Location: here." |
+| `MPM_MQ_LookItUpPower` *Look It Up* | 0x885 | a power, once a day. Its effect tells the small quest `MPM_MQ_LookItUp` (0x883), which points a quest marker at the nearest hidden chest the player hasn't been led to |
+| `MPM_MQ_Treasure01` to `08` | 0x892 to 0x899 | markers beside eight chests that always stand outdoors: seven of the game's explorers' chests (`TreasExplorerLootChest`) and the treasure hunter's. The chests themselves aren't changed |
+
+**Luna sits.** In the evening she has a seat of her own on the log pile, `MPM_MQ_LunaSeatRef` (0x8C7, the game's `SitLedgeMarker`), and a *Sit* package that leads to it. By day and at night her packages allow no *special furniture*: with it, a sandbox package uses every work place near, so blind Luna chopped wood and scraped hides at the mill, and after a long Wait she stayed stuck at the tanning rack instead of going to the inn.
+
+**Not the treasure maps' chests.** The plan wanted those, but the game only makes them when the player reads the map: before that nothing is there.
+
 ## The test saves
 
 | Save | |
