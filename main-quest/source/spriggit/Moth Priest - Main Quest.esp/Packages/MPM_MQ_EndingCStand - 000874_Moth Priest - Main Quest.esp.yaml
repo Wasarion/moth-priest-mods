@@ -3,14 +3,11 @@ EditorID: MPM_MQ_EndingCStand
 Type: Package
 PreferredSpeed: Run
 InterruptFlags:
-- HellosToPlayer
-- RandomConversations
 - ObserveCombatBehavior
 - GreetCorpseBehavior
 - ReactionToPlayerActions
 - FriendlyFireComments
 - AggroRadiusBehavior
-- AllowIdleChatter
 - WorldInteractions
 - 0x400
 - 0x800

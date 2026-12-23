@@ -58,6 +58,8 @@ New records: `MPM_MQ_CloseCasingMessage` (0x86D), `MPM_MQ_CultWritBlank` (0x86E)
 | 4 | Luna and Jodanya stand (`MPM_MQ_EndingCStand`), near the player. If Jodanya is at her door outside, she is put in the library, unseen. Then `MPM_MQ_EndingCScene`: Jodanya's two lines, the moths come to Luna, Velenne's line |
 | 5 | Own stage 20: five *Wing Dust*, stage 135, the quest is complete (200) |
 
+While Luna and Jodanya stand for it, their package lets them neither greet nor chat: Luna's greeting broke into Velenne's line in the first try.
+
 If the scene breaks off (the player leaves, a fight), the script sends the moths away and starts it again.
 
 | Record | ID | What it is |
