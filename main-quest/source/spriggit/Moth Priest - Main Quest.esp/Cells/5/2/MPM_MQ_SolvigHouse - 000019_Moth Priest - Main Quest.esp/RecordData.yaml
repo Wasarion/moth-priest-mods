@@ -518,7 +518,7 @@ Persistent:
   - InitiallyDisabled
   Base: 000887:Moth Priest - Main Quest.esp
   Placement:
-    Position: 1031, 68, 334.5
+    Position: 999, 38, 334.5
 - MutagenObjectType: PlacedNpc
   FormKey: 000D64:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
