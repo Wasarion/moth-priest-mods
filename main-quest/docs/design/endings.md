@@ -133,6 +133,17 @@ Each ending starts the quest `MPM_MQ_After`. Once every game hour it looks what 
 
 Stage 200 also lets go of the black book, the writ and the lexicon as quest items.
 
+## I7: what a second reading found
+
+All scripts of Parts H and I were read once more by somebody who hadn't written them. Fixed since:
+
+- **Ending B:** `OffTheFloor` also looks at the foes, every eight seconds. One that lies under the floor or on a shelf goes back to its book.
+- **Hermaeus Mora:** `MPM_MQ_MoraScript.PutRight()`, on loading and when the player comes back to him. The fault with new rooms in light plugins (see I1) could leave him switched off.
+- **Ending C:** while the scene waits, Jodanya is brought in and both are helped up, as in ending B.
+- **Both:** somebody hit by accident calms down before the scene. A scene that starts again clears its old moths first.
+
+Open (question Q10): by day, ending B shows *Defend the library* at once, but nothing tells the player that the attack comes at night.
+
 ## The test saves
 
 | Save | |
