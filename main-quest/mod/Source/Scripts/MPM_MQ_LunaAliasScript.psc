@@ -157,10 +157,10 @@ State MothsLeaving
 			If moths[i]
 				moths[i].Disable(True)
 				moths[i].Delete()
+				moths[i] = None
 			EndIf
 			i += 1
 		EndWhile
-		moths = None
 		GotoState("")
 	EndEvent
 EndState

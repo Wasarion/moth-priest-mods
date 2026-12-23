@@ -1,0 +1,23 @@
+FormKey: 00089F:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_MothSight
+Name:
+  TargetLanguage: English
+  Value: Moth Sight
+MenuDisplayObject: 0435A5:Skyrim.esm
+EquipmentType: 025BEE:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''
+Flags:
+- AreaEffectIgnoresLOS
+Type: LesserPower
+CastType: FireAndForget
+Effects:
+- BaseEffect: 00089D:Moth Priest - Main Quest.esp
+  Data:
+    Area: 500
+    Duration: 30
+- BaseEffect: 00089E:Moth Priest - Main Quest.esp
+  Data:
+    Area: 300
+    Duration: 30

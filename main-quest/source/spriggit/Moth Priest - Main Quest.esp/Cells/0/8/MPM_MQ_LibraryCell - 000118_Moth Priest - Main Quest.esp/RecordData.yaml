@@ -1861,6 +1861,58 @@ Persistent:
     Position: 946.5421, 813.083, 288.00012
   MajorFlags:
   - Persistent
+- MutagenObjectType: PlacedObject
+  FormKey: 0008A3:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_OpenBooks
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 00003B:Skyrim.esm
+  Placement:
+    Position: 1100, 100, 150
+- MutagenObjectType: PlacedObject
+  FormKey: 0008A4:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_BookMarker1
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 000034:Skyrim.esm
+  Placement:
+    Position: 1150, 60, 1
+    Rotation: 0, 0, 5.2359877
+- MutagenObjectType: PlacedObject
+  FormKey: 0008A5:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_BookMarker2
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 000034:Skyrim.esm
+  Placement:
+    Position: 960, 340, 1
+    Rotation: 0, 0, 2.6179938
+- MutagenObjectType: PlacedObject
+  FormKey: 0008A6:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_BookMarker3
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 000034:Skyrim.esm
+  Placement:
+    Position: 930, 130, 1
+    Rotation: 0, 0, 1.7453293
+- MutagenObjectType: PlacedObject
+  FormKey: 0008A7:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 3072
+  EditorID: MPM_MQ_LibraryGuestBedRef
+  SkyrimMajorRecordFlags:
+  - 0x400
+  - InitiallyDisabled
+  Base: 021377:Skyrim.esm
+  Owner: 000007:Skyrim.esm
+  Placement:
+    Position: 1250, 264, 288.5
+    Rotation: 0, 0, 1.5707963
 Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 000108:Moth Priest - Main Quest.esp
@@ -2744,5 +2796,120 @@ Temporary:
   Base: 03611F:Skyrim.esm
   Placement:
     Position: 1149, 320, 400
+- MutagenObjectType: PlacedObject
+  FormKey: 0008AF:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBook01
+  Base: 0008A2:Moth Priest - Main Quest.esp
+  Scale: 0.45
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 900, 12, 1
+    Rotation: 0, 0, 0.3490659
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B0:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBook02
+  Base: 0008A2:Moth Priest - Main Quest.esp
+  Scale: 0.45
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 1035, 6, 1
+    Rotation: 0, 0, 3.4906585
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B1:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBook03
+  Base: 0008A2:Moth Priest - Main Quest.esp
+  Scale: 0.5
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 1190, 8, 1
+    Rotation: 0, 0, 1.6580628
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B2:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBook04
+  Base: 0008A2:Moth Priest - Main Quest.esp
+  Scale: 0.45
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 1322, 20, 1
+    Rotation: 0, 0, 5.5850534
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B3:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBook05
+  Base: 0008A2:Moth Priest - Main Quest.esp
+  Scale: 0.5
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 905, 420, 1
+    Rotation: 0, 0, 4.886922
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B4:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBook06
+  Base: 0008A2:Moth Priest - Main Quest.esp
+  Scale: 0.4
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 1225, 138, 62.5
+    Rotation: 0, 0, 0.2617994
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B5:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBookAir1
+  Base: 026565:Dragonborn.esm
+  Scale: 0.4
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 1275, 140, 75
+    Rotation: 0, 0, 0.5235988
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B6:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBookAir2
+  Base: 026565:Dragonborn.esm
+  Scale: 0.4
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 960, 300, 95
+    Rotation: 0, 0, 3.4906585
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B7:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBookLight1
+  Base: 0327AF:Dragonborn.esm
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 1010, 70, 120
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B8:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBookLight2
+  Base: 0327AF:Dragonborn.esm
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 1230, 120, 130
+- MutagenObjectType: PlacedObject
+  FormKey: 0008B9:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_OpenBookLight3
+  Base: 0327AF:Dragonborn.esm
+  EnableParent:
+    Reference: 0008A3:Moth Priest - Main Quest.esp
+    Unknown: 0x000000
+  Placement:
+    Position: 960, 330, 130
 MajorFlags:
 - 0x40000

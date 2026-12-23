@@ -1,0 +1,8 @@
+FormKey: 0008AE:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_BroughtScroll
+Name:
+  TargetLanguage: English
+  Value: I brought you the Scroll.
+Branch: 0008AD:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST
