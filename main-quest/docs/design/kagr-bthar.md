@@ -49,7 +49,7 @@ The large rooms are 1,341 high and their openings 1,024, so the Centurion fits. 
 - **The Location** *Kagr-Bthar*, as `AvanchnzelLocation`: parent `RiftHoldLocation`, keywords `LocSetDwarvenRuin`, `LocTypeDwarvenAutomatons`, `LocTypeDungeon`, `LocTypeClearable`. **The encounter zone**, as `AvanchnzelZone`: lowest level 16. Avanchnzel's never resets; ours doesn't either (the casing and the boss must not come back).
 - **Spiders and spheres that wake:** `LvlDwarvenSpiderAmbush` and `LvlDwarvenSphereAmbush`. Each has a linked reference to the thing it hides in (`DwePipeCapSpiderExVert` or `DwePipeCapSpiderExHorz`, `DweSphereCenturionPort01`) and a trigger as its activate parent. The script on them is the game's `masterAmbushScript`. Those that walk about are `LvlDwarvenSpider`.
 - **The Centurion:** `LvlDwarvenCenturionAmbush`, linked to a `DweCenturionAmbush01` 80 units behind him, `ambushOnTrigger` on, a trigger as activate parent, level modifier Very Hard, Location Ref Type `Boss`. From Mzinchaleft.
-- **The trap:** Avanchnzel's own, pressure plates (`TrapPressurePlateDwe01`) that push out pistons (`TrapDwePipePiston01`); the plate is the piston's activate parent.
+- **The trap:** Mzulft's, a pressure plate (`TrapPressurePlateDwe01`) and spears; the plate is their activate parent. (First plan: Avanchnzel's pistons. They only shove.)
 - **The hidden door:** the game has no secret Dwarven door. Its own way comes closest: `DwePtnDoor01NoName` (a panel door without a name) opened by a `DweButton01`, as in Fahlbtharz. Ours shuts flush in the wall of her room, with the button behind her shelf. From the loot room it opens by a button in plain sight, so nobody gets shut in.
 - **The one-way door:** a bar on the treasure room's side, `DoorDeadBolt01`, as Avanchnzel has on four of its doors.
 - **Her bones:** the game has no Argonian bones and no blanket. So: `BoneHuman…` pieces laid on a `DweFurnitureBedSingle01`, `PeltFloor01` over them as the blanket, the skull on the pillow's place (question 5's pick).
@@ -121,7 +121,6 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 - **A copied room must be walked through.** Its doors are often elsewhere than ours, and then something stands in our doorway. Left out for that reason: the south arm of the boss room's stage, and the pipes in the treasure room's south doorway. Mzulft's lecture hall (`Mzulft03`), first choice for the spheres' room, had its seats across the way to the boss.
 - **The casing's place** is on the stage, by the east wall. `MPM_MQ_KagrDeepMarker` stands there now (900, 13824, -250). The heap of rubble at that spot is left out.
 - **The way out** is the game's own barred door, as in Avanchnzel: `MPM_KB_smDoorN` has the game's script `barredDoor`, the bar `MPM_KB_smBar` (`DoorDeadBolt01`, scale 1.36 to fit the large door) has `doorBar`, and each is the other's linked reference. The box `MPM_KB_smBarNavCut` closes the navmesh there while the bar is down, so nobody tries to walk through the shut door. From the small-mobs room the game says *This door is barred from the other side.* These links stand only in the plugin, not in the layout file.
-- No enemies, chests or trap yet (H5).
 
 ## The navmesh and the rooms, as built (H4b, 23 Dec)
 
@@ -131,6 +130,28 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 - **The door outside** is linked to one triangle of the game's own navmesh at the falls (`106E71`). Nothing else about it is changed, and no neighbour cell is touched.
 - **Doors swing to their own north.** Each one is turned so that it opens away from who comes in: a follower stood stuck in the swing of the ones that opened towards her. Going back through a door that has been shut again she may still wait there; opened doors stay open, so it hardly happens.
 - **16 rooms and 17 portals** (`MPM_KB_Room...`, `MPM_KB_Portal...`): one box per room, one portal per doorway. A new thing outside every box would not be drawn, so keep things inside them.
+
+## The guards, the trap and the loot, as built (H5, 23 Dec)
+
+| What | Where | How |
+|---|---|---|
+| `MPM_MQ_KagrSpider1` to `3` | small-mobs room | walk about |
+| `4`, `5` | north and south side room | walk about |
+| `6` | west room, the corner with the small chest | out of the pipe on the floor, box `MPM_MQ_KagrWakePipe` |
+| `7` | west room | out of the middle one of the three pipes, box `MPM_MQ_KagrWakeWest` |
+| `8`, `9` | north room | walk about |
+| `MPM_MQ_KagrSphere1` to `3` | spheres' room, south half | ports beside the south door and on the west wall, box `MPM_MQ_KagrWakeSpheres1` |
+| `4`, `5` | the same, east and north wall | ports, box `MPM_MQ_KagrWakeSpheres2` before the door to the boss |
+| `6` | the same | rolls about from the start |
+| `MPM_MQ_KagrCenturionRef` | boss room, before the two stairs | hangs in `DweCenturionAmbush01` until the player is about halfway into the room, box `MPM_MQ_KagrWakeBoss` |
+
+- **Places and links are vanilla's.** Bthardamz's pipes and Raldbthar's two ports came with the rooms we copied; the other ports follow the same measures: the sphere 120 before its port, the Centurion 80 before his frame.
+- **Levels:** the zone starts at 16. Seen in the game: at player level 16 or lower the spiders are 6, the spheres 16, the Centurion 30; at 45 the higher ones among them are 16 and 24.
+- **The trap** is Mzulft's: a plate and spears from the ceiling, here the Dwarven ones (`TrapSpearDwemer01`, 20 of them, 64 apart). The plate lies in the middle of the bay under the first row: it hits who stands or walks there, a runner gets through, and one can walk round it. Pistons alone, as first planned, do no harm; one of them is left in the last bay (`MPM_MQ_KagrPlate2`).
+- **Loot:** `MPM_MQ_KagrBossChest` (treasure room, Location Ref Type *BossContainer*), `MPM_MQ_KagrWestChest`.
+- **Stage 95** comes from `MPM_MQ_CenturionAliasScript` on the new alias `Centurion` of `MPM_MQ_KagrBthar`. It has two journal texts: one when he is dead, one when he lives (the casing touched, H6).
+- **Followers and calm spells** need nothing from us. *Harmony* does nothing to them without the perk *Master of the Mind*, and calms them with it.
+- The navmesh goes round the frame, the ports and the chests. The Centurion climbs both stairs of the stage; coming down again he may take his time.
 
 ## Test save
 

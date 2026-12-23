@@ -1,5 +1,63 @@
 FormKey: 000311:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_KagrBtharLocation
+PersistentActorReferencesStatic:
+- Actor: 000828:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000833:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000823:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 00083C:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000832:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000825:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000824:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 00083A:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000826:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000837:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 00082F:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000829:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000830:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000835:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000827:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- Actor: 000839:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+LocationRefTypeReferencesStatic:
+- LocationRefType: 0130F7:Skyrim.esm
+  Ref: 00083C:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
+- LocationRefType: 0130F8:Skyrim.esm
+  Ref: 000841:Moth Priest - Main Quest.esp
+  Location: 000305:Moth Priest - Main Quest.esp
+  Grid: 32767, 32767
 Name:
   TargetLanguage: English
   Value: Kagr-Bthar

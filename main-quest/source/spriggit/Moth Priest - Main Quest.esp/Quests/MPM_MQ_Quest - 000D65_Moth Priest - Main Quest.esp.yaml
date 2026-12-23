@@ -306,6 +306,15 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_68
+  - Stage: 95
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_70
+  - Stage: 95
+    StageIndex: 1
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_72
   - Stage: 200
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
@@ -876,6 +885,29 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: "Kota-Wasseek shut herself in here with the Scroll, as its last watcher, and sent the key away. Part of her journal is in Jel: Velenne's instructions for opening the casing. I think I can read enough of it."
+- Index: 95
+  LogEntries:
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetDeadConditionData
+        RunOnType: Reference
+        Reference: 00083C:Moth Priest - Main Quest.esp
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: 'The great Dwarven guardian is down. Behind it, on a plinth by the east wall, is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye.'
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetDeadConditionData
+        RunOnType: Reference
+        Reference: 00083C:Moth Priest - Main Quest.esp
+    Entry:
+      TargetLanguage: English
+      Value: 'On a plinth by the east wall is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye.'
 - Index: 200
   LogEntries:
   - Flags:
@@ -1051,6 +1083,13 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Find the Scroll in the deepest room
+  Targets:
+  - AliasID: 28
+- Index: 95
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Open the casing
   Targets:
   - AliasID: 28
 NextAliasID: 30

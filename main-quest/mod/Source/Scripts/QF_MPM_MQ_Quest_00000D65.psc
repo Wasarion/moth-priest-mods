@@ -1,5 +1,5 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
-;NEXT FRAGMENT INDEX 70
+;NEXT FRAGMENT INDEX 73
 Scriptname QF_MPM_MQ_Quest_00000D65 Extends Quest Hidden
 
 ;BEGIN ALIAS PROPERTY MothPriest
@@ -289,6 +289,48 @@ SetObjectiveDisplayed(70)
 EndFunction
 ;END FRAGMENT
 
+;BEGIN FRAGMENT Fragment_70
+Function Fragment_70()
+;BEGIN CODE
+If IsObjectiveDisplayed(85) && !IsObjectiveCompleted(85)
+	SetObjectiveCompleted(85)
+EndIf
+If IsObjectiveDisplayed(90) && !IsObjectiveCompleted(90)
+	SetObjectiveCompleted(90)
+EndIf
+If IsObjectiveDisplayed(91) && !IsObjectiveCompleted(91)
+	SetObjectiveDisplayed(91, False)
+EndIf
+If IsObjectiveDisplayed(93)
+	SetObjectiveCompleted(93)
+EndIf
+(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
+SetObjectiveDisplayed(95)
+;END CODE
+EndFunction
+;END FRAGMENT
+
+;BEGIN FRAGMENT Fragment_72
+Function Fragment_72()
+;BEGIN CODE
+If IsObjectiveDisplayed(85) && !IsObjectiveCompleted(85)
+	SetObjectiveCompleted(85)
+EndIf
+If IsObjectiveDisplayed(90) && !IsObjectiveCompleted(90)
+	SetObjectiveCompleted(90)
+EndIf
+If IsObjectiveDisplayed(91) && !IsObjectiveCompleted(91)
+	SetObjectiveDisplayed(91, False)
+EndIf
+If IsObjectiveDisplayed(93)
+	SetObjectiveCompleted(93)
+EndIf
+(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
+SetObjectiveDisplayed(95)
+;END CODE
+EndFunction
+;END FRAGMENT
+
 ;BEGIN FRAGMENT Fragment_68
 Function Fragment_68()
 ;BEGIN CODE
@@ -297,11 +339,13 @@ Utility.Wait(0.1)
 If !GetStageDone(91)
 	SetStage(91)
 EndIf
-If IsObjectiveDisplayed(91)
+If IsObjectiveDisplayed(91) && !IsObjectiveCompleted(91)
 	SetObjectiveCompleted(91)
 EndIf
-SetObjectiveDisplayed(93)
-(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
+If !GetStageDone(95)
+	SetObjectiveDisplayed(93)
+	(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
+EndIf
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -391,7 +435,7 @@ If IsObjectiveDisplayed(85) && !IsObjectiveCompleted(85)
 	SetObjectiveCompleted(85)
 EndIf
 SetObjectiveCompleted(90)
-If !GetStageDone(93)
+If !GetStageDone(93) && !GetStageDone(95)
 	SetObjectiveDisplayed(91)
 	(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).AtHerRoom()
 EndIf
