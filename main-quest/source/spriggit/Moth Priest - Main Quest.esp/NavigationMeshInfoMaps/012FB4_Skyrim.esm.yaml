@@ -34,6 +34,15 @@ MapInfos:
     MutagenObjectType: NavigationMapInfoWorldParent
     ParentWorldspace: 00003C:Skyrim.esm
     ParentWorldspaceCoord: 24, -18
+- NavigationMesh: 000822:Moth Priest - Main Quest.esp
+  Point: -1222.3286, 8788.666, -193.73302
+  LinkedDoors:
+  - Unknown: -460622861
+    Door: 00030C:Moth Priest - Main Quest.esp
+  Unknown2: -1511415748
+  Parent:
+    MutagenObjectType: NavigationMapInfoCellParent
+    ParentCell: 000305:Moth Priest - Main Quest.esp
 - NavigationMesh: 1030CB:Skyrim.esm
   Unknown: 64
   Point: -161513.11, 5981.7256, -4981.5986
