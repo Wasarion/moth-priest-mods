@@ -1,0 +1,7 @@
+FormKey: 000856:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_DialsBackMessage
+Description:
+  TargetLanguage: English
+  Value: The dials turn back with a click.
+INAM: 0x00000000
+DisplayTime: 2

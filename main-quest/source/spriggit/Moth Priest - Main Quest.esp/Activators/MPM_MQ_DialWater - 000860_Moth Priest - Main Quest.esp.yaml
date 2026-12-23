@@ -1,0 +1,13 @@
+FormKey: 000860:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_DialWater
+ObjectBounds:
+  First: -32, -55, -55
+  Second: 11, 55, 55
+Name:
+  TargetLanguage: English
+  Value: 'Dial: Wavy Lines'
+Model:
+  File: Dungeons\Dwemer\Pipes\DwePipeCap01.nif
+  Data: 0x020000000000000000000000
+MarkerColor: '#00CC4C33'
+Flags: []
