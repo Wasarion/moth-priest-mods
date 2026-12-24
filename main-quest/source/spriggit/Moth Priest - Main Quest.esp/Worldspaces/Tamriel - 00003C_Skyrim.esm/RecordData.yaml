@@ -339,7 +339,7 @@ TopCell:
     Version2: 10
     SkyrimMajorRecordFlags:
     - 0x400
-    Base: 012EB1:Skyrim.esm
+    Base: 029CB0:Skyrim.esm
     TeleportDestination:
       Door: 01737C:Skyrim.esm
       Position: 800.24414, -347.02658, 272

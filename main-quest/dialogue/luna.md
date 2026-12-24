@@ -28,4 +28,4 @@ Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is not closed to vis
 > Player: Is it safe for you, out here alone?
 
 Luna: Nothing in Morthal is safe. That's why I know every step of it. (a small smile)
-when: stage >= 40, global MPM_MQ_ActiveCompanion = 0
+when: stage >= 40, stage < 58, global MPM_MQ_ActiveCompanion = 0

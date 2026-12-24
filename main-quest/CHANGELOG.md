@@ -169,3 +169,9 @@ Not released yet.
   - I9 (24 Dec): the whole quest is also tested to endings A and B, with other choices on the way (Ulpius killed, the bridge never crossed). The casing is put right on entering the ruin too, not only on loading a save.
   - Stage 115 has a journal text (24 Dec, Q10): "Luna and Jodanya have the Scroll. Jodanya thinks he will come for it at night." It only comes when the player has to wait for the night: by day, with the eye never turned.
   - Luna and Jodanya no longer stand frozen in the middle of a step on the library's stairs when the player comes in (24 Dec): `MPM_MQ_GetUpScript` puts them on the upper floor while the loading screen still shows.
+  - A check before the first play-through by hand (24 Dec), no new words:
+    - The journal at stage 35 names Aurelian only when the quest sends the player to him, not to Dexion.
+    - *Return to Luna in Morthal* (objective 40) has a marker now, on Luna.
+    - Luna no longer says "Nothing in Morthal is safe" once she has left Morthal (58), and the townspeople no longer say that she sits at the mill.
+    - "You're the girl from my dream." is only there for a player who had the dream (22).
+    - One door in Morthal keeps the Unofficial Patch's correction, which our plugin undid.
