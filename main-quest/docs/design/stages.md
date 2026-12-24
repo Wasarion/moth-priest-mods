@@ -50,7 +50,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 97 | The casing is open and the player has the Scroll | the last right dial (`MPM_MQ_CasingScript`) | yes | none; 100 comes outside the ruin | H6 |
 | 100 | The player is out of the ruin with the Scroll, and chooses | `MPM_MQ_PlayerChoiceScript`, on a change of place or on loading | yes | 100 *Read Index of Lost Things to bring the Scroll to Hermaeus Mora* and 101 *Bring the Scroll to Luna in Solitude* (alias `Luna`), together | I1 |
 | 110 | Ending A: Hermaeus Mora has the open Scroll | the end of his last line | yes | 100 completed, 101 hidden | I1, I3 |
-| 115 | Quiet. Ending B: the Scroll is handed over in the library | the end of that talk | no | 101 completed, 100 hidden, 120 *Defend the library* | I1, I4 |
+| 115 | Ending B: the Scroll is handed over in the library | the end of that talk | only by day (5:00 to 20:00) with the eye never turned: then the attack waits for the night, and the text says so | 101 completed, 100 hidden, 120 *Defend the library* | I1, I4 |
 | 120 | Ending B: the attack begins | the first night in the library after 115 | yes | 120 stays | I1, I4 |
 | 125 | Ending B: Velenne's farewell is over | the end of the scene | yes | | I1, I4 |
 | 130 | Ending C: Hermaeus Mora has the Scroll in its closed casing | the end of his last line | yes | 100 completed, 101 hidden, 130 *Tell Luna in Solitude* | I1, I2 |

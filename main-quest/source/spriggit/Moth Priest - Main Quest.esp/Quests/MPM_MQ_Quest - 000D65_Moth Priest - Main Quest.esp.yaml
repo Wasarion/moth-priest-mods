@@ -988,6 +988,25 @@ Stages:
 - Index: 115
   LogEntries:
   - Flags: []
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetGlobalValueConditionData
+        Global: 00083E:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThanOrEqualTo
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 5
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 20
+    Entry:
+      TargetLanguage: English
+      Value: Luna and Jodanya have the Scroll. Jodanya thinks he will come for it at night.
 - Index: 120
   LogEntries:
   - Flags: []
