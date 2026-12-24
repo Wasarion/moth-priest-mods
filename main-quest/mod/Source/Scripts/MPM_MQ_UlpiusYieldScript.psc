@@ -144,6 +144,8 @@ EndFunction
 
 ; The player won't let him go: he fights to the death.
 Function FightToTheDeath()
+	; Said without "I yield" (his writ was gone from his pack already), he would still be essential.
+	UlpiusGuard.Clear()
 	MPM_MQ_CultAmbushFaction.SetEnemy(PlayerFaction)
 	GetActorReference().StartCombat(Game.GetPlayer())
 EndFunction

@@ -170,6 +170,10 @@ Not released yet.
   - Stage 115 has a journal text (24 Dec, Q10): "Luna and Jodanya have the Scroll. Jodanya thinks he will come for it at night." It only comes when the player has to wait for the night: by day, with the eye never turned.
   - Luna and Jodanya no longer stand frozen in the middle of a step on the library's stairs when the player comes in (24 Dec): `MPM_MQ_GetUpScript` puts them on the upper floor while the loading screen still shows.
   - A check before the first play-through by hand (24 Dec), no new words:
+    - Whoever comes to the lamp between 19:00 and 22:00 gets the talk in the library at once: Jodanya goes in with Luna (62), instead of standing at her door until 22:00.
+    - The player is Solvig's guest from stage 35 on. Going in for the supper in the evening was trespassing.
+    - A save made as the player goes to sleep for the dream can't load with a black screen.
+    - Brother Ulpius can be killed after "You don't walk away" also when his writ was stolen from him before.
     - The journal at stage 35 names Aurelian only when the quest sends the player to him, not to Dexion.
     - *Return to Luna in Morthal* (objective 40) has a marker now, on Luna.
     - Luna no longer says "Nothing in Morthal is safe" once she has left Morthal (58), and the townspeople no longer say that she sits at the mill.
