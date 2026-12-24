@@ -4,8 +4,8 @@ Scriptname MPM_MQ_GetUpScript extends ReferenceAlias
 ending B, 23 Dec 2026). The road to Solitude, the night at Solvig's and the scenes in the library would wait
 for them for good. This helps them up once the fight is over.
 It also takes them off the stairs of the library. Somebody who stands on those stairs when the room is loaded
-often freezes there in the middle of a step, for minutes, and can't be talked to (24 Dec 2026: Jodanya, 3 of 6
-tries, 89 seconds and more). Put on the floor they move and talk again.
+often freezes there in the middle of a step, for a minute and more, in full view of the door (24 Dec 2026). They
+still answer the player: this is only for the looks. Put on the floor they move again.
 On the Main Quest's aliases Luna and Jodanya, next to their other scripts. No properties, so it also works in
 saves from before. Vanilla only (no SKSE).}
 
