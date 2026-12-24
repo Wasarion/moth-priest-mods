@@ -22,6 +22,10 @@ Int Property ChoiceStage = 100 Auto
 
 
 Event OnLocationChange(Location akOldLoc, Location akNewLoc)
+	If akNewLoc == MPM_MQ_KagrBtharLocation
+		; Also here: a save from before the book was read has no quest yet that could look when it is loaded.
+		PutCasingRight()
+	EndIf
 	LookOutside()
 EndEvent
 
