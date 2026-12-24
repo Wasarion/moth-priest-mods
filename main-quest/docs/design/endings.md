@@ -11,7 +11,7 @@ Plan t51, 23 Dec 2026. The story is `quest.md`, "Stage 100 to 135: the endings".
   read the Index, open Scroll   close the casing,          bring it to Luna
             |                   read the Index             or Jodanya
            110 (A)                    |                           |
-            |                        130 (C)              115 handed over (quiet)
+            |                        130 (C)              115 handed over        
             |                          |                          |  night, or the eye
             |                   135 talk to Luna            120 the attack
             |                          |                          |
@@ -36,7 +36,7 @@ Plan t51, 23 Dec 2026. The story is `quest.md`, "Stage 100 to 135: the endings".
 |---|---|
 | Stage 100 comes when the player is outside the ruin with 97 done | `MPM_MQ_PlayerChoiceScript`, on the Main Quest's alias `Player`. It also looks when a game is loaded |
 | Two objectives, 100 and 101 | shown together; the ending that begins completes one and hides the other |
-| All later stages exist from now on: 110, 115 (quiet), 120, 125, 130, 135 | journal texts and objectives only |
+| All later stages exist from now on: 110, 115, 120, 125, 130, 135 | journal texts and objectives only |
 | The black book pulls again, from 100 until an ending begins | `MPM_MQ_IndexScript.BookWorks()` |
 | Hermaeus Mora comes again, and says nothing first | `MPM_MQ_MoraScript.WaitsForScroll()`; his old offer (0x291, 0x292) has the condition "73 not done" |
 | The casing can be closed on the Scroll: *Close the casing on the Scroll?* with *Moth, then water* and *Leave it open* | using the *Dwarven Casing* in the pack: `MPM_MQ_CasingItemScript` tells `MPM_MQ_ChoiceScript.UseCasing()` on `MPM_MQ_KagrBthar`, whose own stage 30 means "closed". For good: the Scroll is inside |
