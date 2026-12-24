@@ -71,6 +71,7 @@ Function PlayerCame()
 	EndIf
 	If bShown
 		; The player walked away from his first lines and is back.
+		PutRight()
 		OpenTalk()
 		Return
 	EndIf
@@ -115,6 +116,23 @@ EndFunction
 ; properties: a save keeps the properties this script had when the quest began.
 Bool Function WaitsForScroll()
 	Return MPM_MQ_Quest.GetStageDone(100) && !MPM_MQ_Quest.GetStageDone(110) && !MPM_MQ_Quest.GetStageDone(115) && !MPM_MQ_Quest.GetStageDone(130)
+EndFunction
+
+
+; A game is loaded (MPM_MQ_PlayerChoiceScript calls this), or the player comes back to him. The game has a fault
+; with new rooms in light plugins: what a script switched on or off there isn't undone when an older save is
+; loaded in the same session. So he would be missing in a save made in front of him.
+Function PutRight()
+	If bBusy || !InHall()
+		Return
+	EndIf
+	If bShown && MPM_MQ_MoraRef.IsDisabled()
+		MPM_MQ_MoraTriggerRef.ChangeState(True, Faces)
+		MPM_MQ_MoraRef.Enable()
+		MPM_MQ_MoraTalkRef.Enable()
+	ElseIf !bShown && !MPM_MQ_MoraRef.IsDisabled()
+		Vanish()
+	EndIf
 EndFunction
 
 

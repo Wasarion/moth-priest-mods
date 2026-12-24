@@ -3,7 +3,7 @@ Scriptname MPM_MQ_PlayerChoiceScript extends ReferenceAlias
 MPM_MQ_Quest, a script of its own next to the others, so those stay as saves know them.
 Also looks when a game is loaded:
 - a player who had the Scroll before this piece existed gets the stage too;
-- the casing on its plinth is put right. The game has a fault with new rooms in light plugins: things that a
+- the casing on its plinth is put right, and Hermaeus Mora in the Hall. The game has a fault with new rooms in light plugins: things that a
   script has switched off there stay off when an older save is loaded, until the game is closed. A player who
   opened the casing, died and loaded a save from before would find the plinth empty and the quest stuck.
   (SSE Engine Fixes repairs it for the whole game. This is for players without it.)
@@ -28,6 +28,11 @@ EndEvent
 
 Event OnPlayerLoadGame()
 	PutCasingRight()
+	; Found by its form ID: a save keeps the properties this script had when the quest began.
+	Quest mora = Game.GetFormFromFile(0x00000285, "Moth Priest - Main Quest.esp") as Quest
+	If mora && mora.IsRunning()
+		(mora as MPM_MQ_MoraScript).PutRight()
+	EndIf
 	LookOutside()
 EndEvent
 

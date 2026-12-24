@@ -155,6 +155,8 @@ Function LookScene(Scene what)
 		Return
 	EndIf
 	iStuck = 0
+	Calm(Luna.GetActorReference())
+	Calm(Jodanya.GetActorReference())
 	If Ready(Luna.GetActorReference()) && Ready(Jodanya.GetActorReference()) && !Utility.IsInMenuMode() && !Game.GetPlayer().IsInCombat()
 		bStarted = True
 		; Before the scene: a voice that is far away gets no subtitle.
@@ -169,9 +171,11 @@ EndFunction
 ; Down, or standing where no floor is. The library has an upper floor (288 high), a lower one (0) that ends
 ; under the landing, and the stair between them in the west.
 Bool Function Lost(Actor who)
-	If who.IsBleedingOut()
-		Return True
-	EndIf
+	Return who.IsBleedingOut() || OffTheFloor(who)
+EndFunction
+
+
+Bool Function OffTheFloor(Actor who)
 	If who.Z > 250.0 || (who.Z > -30.0 && who.Z < 40.0 && who.Y < 820.0)
 		Return False
 	EndIf
@@ -201,6 +205,15 @@ Function StandUp(Actor who, Int place)
 	who.MoveTo(BookMarkers[place])
 	who.Enable()
 	GetUp(who)
+EndFunction
+
+
+; Hit by accident, one of them may still be angry with the player.
+Function Calm(Actor who)
+	If who.IsInCombat() && who.GetCombatTarget() == Game.GetPlayer()
+		who.StopCombat()
+		who.StopCombatAlarm()
+	EndIf
 EndFunction
 
 
@@ -322,8 +335,8 @@ Function LookFight()
 		Actor foe = foes[i]
 		If foe && !foe.IsDead() && !foe.IsDisabled()
 			alive += 1
-			If !Here(foe)
-				; It followed the player out of the door.
+			If !Here(foe) || (iLooks == 3 && OffTheFloor(foe))
+				; It followed the player out of the door, or a blow threw it where nobody can reach it.
 				foe.MoveTo(BookMarkers[i])
 			EndIf
 			If !foe.IsInCombat()

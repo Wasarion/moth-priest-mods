@@ -70,13 +70,29 @@ Function LunaSpoke()
 		Return
 	EndIf
 	SetStage(10)
-	Actor keeper = Jodanya.GetActorReference()
-	If keeper && keeper.GetParentCell() != MPM_MQ_LibraryCell && Game.GetPlayer().GetParentCell() == MPM_MQ_LibraryCell
-		; In the evening she stands at her door outside. Nobody sees her come in.
-		keeper.MoveTo(MPM_MQ_JodanyaBed)
-	EndIf
+	BringJodanya()
 	Stand()
 	RegisterForSingleUpdate(2.0)
+EndFunction
+
+
+; In the evening she stands at her door outside, or she fled there from a fight. While the player is inside,
+; nobody sees her come in.
+Function BringJodanya()
+	Actor keeper = Jodanya.GetActorReference()
+	If keeper && keeper.GetParentCell() != MPM_MQ_LibraryCell && Game.GetPlayer().GetParentCell() == MPM_MQ_LibraryCell
+		keeper.MoveTo(MPM_MQ_JodanyaBed)
+	EndIf
+EndFunction
+
+
+; Somebody essential who is down stays down, even with full health, until their health changes once more
+; (seen in the game, I4). So a scratch, and its healing.
+Function GetUp(Actor who)
+	If who && who.IsBleedingOut() && !Game.GetPlayer().IsInCombat()
+		who.DamageActorValue("Health", 1.0)
+		who.RestoreActorValue("Health", 1000.0)
+	EndIf
 EndFunction
 
 
@@ -101,6 +117,9 @@ Event OnUpdate()
 			VoiceMarker.GetReference().MoveTo(Luna.GetActorReference(), 0.0, 0.0, 110.0)
 			MPM_MQ_EndingCScene.Start()
 		Else
+			BringJodanya()
+			GetUp(Luna.GetActorReference())
+			GetUp(Jodanya.GetActorReference())
 			Stand()
 		EndIf
 	EndIf
@@ -114,7 +133,7 @@ Bool Function Ready(Actor who)
 	If !who || who.GetParentCell() != MPM_MQ_LibraryCell || player.GetParentCell() != MPM_MQ_LibraryCell
 		Return False
 	EndIf
-	Return who.GetDistance(player) < Near && who.GetSitState() == 0 && who.GetSleepState() == 0 && !who.IsInCombat() && !who.IsInDialogueWithPlayer()
+	Return who.GetDistance(player) < Near && who.GetSitState() == 0 && who.GetSleepState() == 0 && !who.IsBleedingOut() && !who.IsInCombat() && !who.IsInDialogueWithPlayer()
 EndFunction
 
 
