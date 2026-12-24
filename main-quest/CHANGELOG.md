@@ -169,3 +169,4 @@ Not released yet.
   - I9 (24 Dec): the whole quest is also tested to endings A and B, with other choices on the way (Ulpius killed, the bridge never crossed). The casing is put right on entering the ruin too, not only on loading a save.
   - Stage 115 has a journal text (24 Dec, Q10): "Luna and Jodanya have the Scroll. Jodanya thinks he will come for it at night." It only comes when the player has to wait for the night: by day, with the eye never turned.
   - Luna and Jodanya no longer stand frozen in the middle of a step on the library's stairs when the player comes in (24 Dec): `MPM_MQ_GetUpScript` puts them on the upper floor while the loading screen still shows.
+  - Ending B's farewell always comes (24 Dec): when the last foe is dead, Luna and Jodanya also stop fighting each other, and if either isn't ready for half a minute, both are put on their feet in a moment of darkness.
