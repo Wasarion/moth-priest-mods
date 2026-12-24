@@ -33,7 +33,7 @@ CastingSoundLevel: Silent
 Sounds: []
 Description:
   TargetLanguage: English
-  Value: Living things nearby glow for 30 seconds.
+  Value: ''
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

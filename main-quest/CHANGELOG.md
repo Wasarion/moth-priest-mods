@@ -180,7 +180,7 @@ Not released yet.
     - "You're the girl from my dream." is only there for a player who had the dream (22).
     - One door in Morthal keeps the Unofficial Patch's correction, which our plugin undid.
   - Texts from the same check (24 Dec), approved by Wasarion:
-    - Two new objectives where the journal gave no hint: *Have supper at Solvig's house* (37), from stage 35 until Solvig has given the stew and the letter, and *Go back to Solvig's house after dark* (55), from reading the writ until the night's scene is over. Both point at Solvig. A save already past stage 35 or 55 doesn't show them.
+    - Two new objectives where the journal gave no hint: *Have supper at Solvig's house* (37), from stage 35 until Solvig has given the stew and the letter, and *Go back to Solvig's house after dark* (55), from reading the writ (once Ulpius has yielded) until the night's scene is over. Both point at Solvig. A save already past stage 35 or 55 doesn't show them.
     - The journal at stage 32 has the story's own words, with a version for a player who didn't have the dream. Stage 82 has them too: they say that the Argonians sold the speaking-thing and that Calixto Corrium has it.
     - The journal at stage 120 says "At once" instead of "That night" when the attack comes by day because the eye was turned.
     - *Moth Sight* and *Look It Up* say in the magic menu what they do.

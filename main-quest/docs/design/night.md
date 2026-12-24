@@ -18,9 +18,9 @@ Not in this piece: Luna following the player to Solitude, and the objective's ma
 
 | Stage | Set by | Fragment |
 |---|---|---|
-| 53 (already there) | Ulpius yields | new last line: `(Alias_Solvig as MPM_MQ_SolvigNightScript).GetUp()` |
-| 55 (already there) | reading the writ | new: `(Alias_Luna as MPM_MQ_LunaNightScript).StartNightWait()` |
-| 58 (new) | the end of `MPM_MQ_NightScene` | objectives 58 and 59 shown |
+| 53 (already there) | Ulpius yields | new: `(Alias_Solvig as MPM_MQ_SolvigNightScript).GetUp()`; since 24 Dec also objective 55, if the writ was read before he yielded |
+| 55 (already there) | reading the writ | new: `(Alias_Luna as MPM_MQ_LunaNightScript).StartNightWait()`; since 24 Dec also objective 55, once the writ is closed |
+| 58 (new) | the end of `MPM_MQ_NightScene` | objective 55 completed (since 24 Dec), objectives 58 and 59 shown |
 
 - **Journal 58** (the story's): "That night a moth came to Luna from Solitude, with a riddle: "Little moth of the marsh, come where the lamps never sleep. Find the one lit at noon." Solvig is hurt, but she sent Luna away with me."
 - **Objective 58:** "Bring Luna to Solitude" (target: the Luna alias for now; C9 puts the marker on Solitude).
@@ -71,9 +71,7 @@ Properties: `MPM_MQ_NightScene`, `WhisperMarker`, `Solvig`, `MPM_CritterMothDusk
 
 ## Question 7, and why inside only
 
-Question 7's answer was: stage 58 also starts if the player is near the house, not only inside. That doesn't work in the game: Luna and Solvig are inside, and while the player is outside the house's interior isn't loaded, so their lines can't play. So the scene waits for the player to come in. **Open for Wasarion:** if players don't think to go in, a short objective at 55 ("Go back to the house after dark" or your words) is the other way.
-
-**Answered on 24 Dec:** objective 55, *Go back to Solvig's house after dark*, shows from the reading of the writ (55) until the night's scene is over (58).
+Question 7's answer was: stage 58 also starts if the player is near the house, not only inside. That doesn't work in the game: Luna and Solvig are inside, and while the player is outside the house's interior isn't loaded, so their lines can't play. So the scene waits for the player to come in. Players may not think to go in, so since 24 Dec there is an objective: 55, *Go back to Solvig's house after dark*. It shows once the writ is read (55) and Ulpius has yielded (53), until the night's scene is over (58).
 
 ## The test save `MPM_C-Night`
 
