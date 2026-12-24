@@ -267,7 +267,8 @@ EndFunction
 Event OnPlayerLoadGame()
 	If !MPM_MQ_DreamScene.IsPlaying() && !bDreaming
 		Silence(False)
-		If GetOwningQuest().GetStageDone(20)
+		; Only while the dream is still to come: other scenes and mods use the same fade.
+		If GetOwningQuest().GetStageDone(20) && !DreamDone()
 			FadeToBlackHoldImod.Remove()
 		EndIf
 	EndIf

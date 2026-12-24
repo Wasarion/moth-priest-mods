@@ -66,7 +66,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | From stage | What |
 |---|---|
 | 30 | Luna, Solvig and their days in Morthal are part of the quest |
-| 37 | The player is welcome in Solvig's house at any hour |
+| 35 | The player is welcome in Solvig's house at any hour |
 | 40 | Ulpius and three hired swords stand at Solvig's door |
 | 58 to 62 | Luna follows the player |
 | 60 | Solvig is up from her bed again. The door by the lighthouse is unlocked, and stays so |
