@@ -16,7 +16,7 @@ Armor Property ClothesHeadBandages Auto
 {The game's own head bandages.}
 
 Faction Property MPM_MQ_SolvigHouseFaction Auto
-{Solvig's household (Luna and Solvig): it owns the house. The player joins it here, so staying the
+{Solvig's household (Luna and Solvig): it owns the house. The player joins it (Welcome), so staying the
 night isn't trespassing (no bounty, no fight with Luna, and the Wait isn't blocked).}
 
 
@@ -38,7 +38,14 @@ Function GetUp()
 	Bandage(solvig, ClothesArmBandages)
 	Bandage(solvig, ClothesHeadBandages)
 	solvig.EvaluatePackage()
-	; Solvig takes the player in for the night: welcome in the house after hours.
+	Welcome()
+EndFunction
+
+
+; Welcome in the house after hours. The supper (stage 37) calls this: whoever stayed on after it was
+; trespassing in the evening, with a bounty and a guard at the table. GetUp calls it too, for a game that
+; was past the supper before that was so.
+Function Welcome()
 	If MPM_MQ_SolvigHouseFaction
 		Game.GetPlayer().AddToFaction(MPM_MQ_SolvigHouseFaction)
 	EndIf

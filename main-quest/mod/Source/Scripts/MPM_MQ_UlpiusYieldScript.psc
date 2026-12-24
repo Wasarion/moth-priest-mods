@@ -61,7 +61,7 @@ Event OnEnterBleedout()
 	EndIf
 EndEvent
 
-; One update at a time, for whichever wait is on: the swords, his way out, or the writ on his body.
+; One update at a time, for whichever wait is on: the swords, his first words, his way out, or the writ on his body.
 Event OnUpdate()
 	Quest q = GetOwningQuest()
 	If !q.GetStageDone(YieldStage)
@@ -72,6 +72,18 @@ Event OnUpdate()
 		EndIf
 	ElseIf GetActorReference().IsDead()
 		CloseWhenDead()
+	ElseIf !q.GetStageDone(SparedStage) && UlpiusGuard.GetReference()
+		; He hasn't said yet that he yields. The quest waits for those words, so nothing may keep him from
+		; coming: not a wound he didn't get up from, not a fight that goes on.
+		Actor man = GetActorReference()
+		If man.IsBleedingOut()
+			man.DamageActorValue("Health", 1.0)
+			man.RestoreActorValue("Health", 1000.0)
+		ElseIf man.IsInCombat()
+			man.StopCombat()
+			man.EvaluatePackage()
+		EndIf
+		RegisterForSingleUpdate(5.0)
 	ElseIf q.GetStageDone(SparedStage)
 		ObjectReference man = GetReference()
 		If !man.Is3DLoaded() || man.GetDistance(Game.GetPlayer()) > GoneDistance
@@ -106,6 +118,7 @@ Function Yield()
 	man.DamageActorValue("Health", 1.0)
 	man.RestoreActorValue("Health", 1000.0)
 	man.EvaluatePackage()
+	RegisterForSingleUpdate(5.0)
 EndFunction
 
 ; The end of his first words ("I yield"): from here on the player can kill him.

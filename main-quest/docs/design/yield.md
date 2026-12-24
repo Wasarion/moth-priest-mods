@@ -58,6 +58,7 @@ Info 1 is for a player who walked off in the middle and is greeted again. The pl
 
 - Down in the fight, he stays down until each sword is dead or more than 4000 units away.
 - `Yield()` makes the Cult neutral to the player again, stops the fight, and gets him up.
+- Until he has said that he yields, the script looks every 5 seconds: down, he is helped up; still in a fight, it is stopped. The quest waits for those words.
 - Let go, he walks off and is disabled once he is out of sight (unloaded, or 6000 units away). He is not deleted: he comes back at stage 87.
 - Killed, objective 53 is done once the player has the writ. If it's still on his body, the marker stays there, so the writ can't be missed.
 
