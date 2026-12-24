@@ -34,4 +34,6 @@ Function GiveSupper()
 	ObjectReference letter = player.PlaceAtMe(MPM_MQ_LunaLetter)
 	LunaLetter.ForceRefTo(letter)
 	player.AddItem(letter, 1)
+	; Her guest may stay in the house after hours.
+	((Self as ReferenceAlias) as MPM_MQ_SolvigNightScript).Welcome()
 EndFunction
