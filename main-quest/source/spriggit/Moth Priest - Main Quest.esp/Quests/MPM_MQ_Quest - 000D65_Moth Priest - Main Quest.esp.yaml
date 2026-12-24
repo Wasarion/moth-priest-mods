@@ -988,6 +988,7 @@ Stages:
 - Index: 115
   LogEntries:
   - Flags: []
+  - Flags: []
     Conditions:
     - MutagenObjectType: ConditionFloat
       Data:
