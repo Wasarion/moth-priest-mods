@@ -29,7 +29,7 @@ Function Fight()
 	solvig.EquipItem(IronDagger, False, True)
 	solvig.SetNoBleedoutRecovery(True)
 	Actor zealot = Ulpius.GetActorReference()
-	If zealot
+	If zealot && !zealot.IsBleedingOut() && solvig.Is3DLoaded()
 		solvig.StartCombat(zealot)
 	EndIf
 	RegisterForSingleUpdate(FallAfter)
@@ -37,6 +37,10 @@ EndFunction
 
 ; She falls early: if still standing, her health goes to 0 (essential, so bleedout, not death).
 Event OnUpdate()
+	If GetOwningQuest().GetStageDone(53)
+		; The fight is over already (a strong player): she stays on her feet.
+		Return
+	EndIf
 	Actor solvig = GetActorReference()
 	If solvig && !solvig.IsBleedingOut()
 		solvig.DamageActorValue("Health", solvig.GetActorValue("Health") + 1.0)

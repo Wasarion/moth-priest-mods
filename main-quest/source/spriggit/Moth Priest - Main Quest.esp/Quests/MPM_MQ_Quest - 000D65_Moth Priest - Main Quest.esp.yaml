@@ -368,6 +368,7 @@ VirtualMachineAdapter:
         Name: WhisperMarker
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 4
+    - Name: MPM_MQ_GetUpScript
     - Name: MPM_MQ_LunaAliasScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
@@ -438,6 +439,12 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_LibraryScene
         Object: 0001B8:Moth Priest - Main Quest.esp
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - Main Quest.esp
+      Alias: 21
+    Scripts:
+    - Name: MPM_MQ_GetUpScript
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -1282,6 +1289,7 @@ Aliases:
   Name: Aurelian
   Flags:
   - Optional
+  - Essential
   ForcedReference: 0000BE:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 11

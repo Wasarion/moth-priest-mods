@@ -173,11 +173,14 @@ EndFunction
 Function Fragment_25()
 ;BEGIN CODE
 MPM_MQ_CultAmbushFaction.SetEnemy(PlayerFaction)
-Alias_Ulpius.GetActorReference().StartCombat(Game.GetPlayer())
+If !Alias_Ulpius.GetActorReference().IsBleedingOut()
+	Alias_Ulpius.GetActorReference().StartCombat(Game.GetPlayer())
+EndIf
 Alias_CultSword1.GetActorReference().StartCombat(Game.GetPlayer())
 Alias_CultSword2.GetActorReference().StartCombat(Game.GetPlayer())
 Alias_CultSword3.GetActorReference().StartCombat(Game.GetPlayer())
 (Alias_Solvig as MPM_MQ_SolvigFightScript).Fight()
+(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).FightBegins()
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -438,7 +441,13 @@ If IsObjectiveDisplayed(40)
 SetObjectiveCompleted(40)
 EndIf
 SetObjectiveDisplayed(50)
-MPM_MQ_AmbushScene.Start()
+Actor ulpius = Alias_Ulpius.GetActorReference()
+If ulpius.IsInCombat() || ulpius.IsBleedingOut()
+	; Attacked from afar before the player came near: no words, the fight is on.
+	SetStage(51)
+Else
+	MPM_MQ_AmbushScene.Start()
+EndIf
 ;END CODE
 EndFunction
 ;END FRAGMENT

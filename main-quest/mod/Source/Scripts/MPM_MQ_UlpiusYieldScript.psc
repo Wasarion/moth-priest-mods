@@ -44,6 +44,14 @@ Function Guard()
 	UlpiusGuard.ForceRefTo(GetReference())
 EndFunction
 
+; Stage 51's fragment calls this: shot from afar before the fight, he may be down already.
+Function FightBegins()
+	If GetActorReference().IsBleedingOut()
+		GetActorReference().SetNoBleedoutRecovery(True)
+		RegisterForSingleUpdate(1.0)
+	EndIf
+EndFunction
+
 ; Beaten down in the fight: he stays down until the swords are beaten.
 Event OnEnterBleedout()
 	Quest q = GetOwningQuest()
@@ -94,6 +102,8 @@ Function Yield()
 	man.StopCombat()
 	Solvig.GetActorReference().StopCombat()
 	man.SetNoBleedoutRecovery(False)
+	; Somebody who is down with full health only gets up when it changes once more.
+	man.DamageActorValue("Health", 1.0)
 	man.RestoreActorValue("Health", 1000.0)
 	man.EvaluatePackage()
 EndFunction

@@ -28,6 +28,8 @@ Function GetUp()
 	EndIf
 	solvig.StopCombat()
 	solvig.SetNoBleedoutRecovery(False)
+	; Somebody who is down with full health only gets up when it changes once more.
+	solvig.DamageActorValue("Health", 1.0)
 	solvig.RestoreActorValue("Health", 1000.0)
 	If solvig.GetItemCount(IronDagger)
 		solvig.UnequipItem(IronDagger, False, True)

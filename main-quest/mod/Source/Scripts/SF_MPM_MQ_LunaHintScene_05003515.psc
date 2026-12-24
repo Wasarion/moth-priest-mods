@@ -5,7 +5,9 @@ Scriptname SF_MPM_MQ_LunaHintScene_05003515 Extends Scene Hidden
 ;BEGIN FRAGMENT Fragment_0
 Function Fragment_0()
 ;BEGIN CODE
-GetOwningQuest().SetObjectiveDisplayed(59, True, True)
+If !GetOwningQuest().GetStageDone(60)
+	GetOwningQuest().SetObjectiveDisplayed(59, True, True)
+EndIf
 ;END CODE
 EndFunction
 ;END FRAGMENT
