@@ -73,6 +73,8 @@ Properties: `MPM_MQ_NightScene`, `WhisperMarker`, `Solvig`, `MPM_CritterMothDusk
 
 Question 7's answer was: stage 58 also starts if the player is near the house, not only inside. That doesn't work in the game: Luna and Solvig are inside, and while the player is outside the house's interior isn't loaded, so their lines can't play. So the scene waits for the player to come in. **Open for Wasarion:** if players don't think to go in, a short objective at 55 ("Go back to the house after dark" or your words) is the other way.
 
+**Answered on 24 Dec:** objective 55, *Go back to Solvig's house after dark*, shows from the reading of the writ (55) until the night's scene is over (58).
+
 ## The test save `MPM_C-Night`
 
 Made once with `mpm test-save` (question 1 allows it): from `MPM_C-Glade`, the quest run again as in C7's "let go" test to stage 54 (Ulpius gone), then the player in the house at 17:30, before dark (the steps and why are in the recipe's note in mod.json). The writ is in the pack; stage 55 is not set yet, so the test sets it.

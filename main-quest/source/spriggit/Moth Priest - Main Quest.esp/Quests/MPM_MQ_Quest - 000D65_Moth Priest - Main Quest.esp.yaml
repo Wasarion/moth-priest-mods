@@ -748,9 +748,27 @@ Stages:
 - Index: 32
   LogEntries:
   - Flags: []
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - Main Quest.esp
+        Stage: 22
+      ComparisonValue: 1
     Entry:
       TargetLanguage: English
-      Value: 'Luna was waiting at the lumber mill, as she said she would be. She knew the book, and she asked me what Velenne said in it. Now she wants me to sit with her and wait until dark: someone wants to talk to me.'
+      Value: Luna was waiting at the mill, as the dream promised. She asked me what Velenne said when the lamp was still burning. Then she told me to stand very still.
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - Main Quest.esp
+        Stage: 22
+    Entry:
+      TargetLanguage: English
+      Value: Luna was waiting at the mill. She asked me what Velenne said when the lamp was still burning. Then she told me to stand very still.
 - Index: 35
   LogEntries:
   - Flags: []
@@ -885,7 +903,7 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: Scouts-Many-Marshes told me the song is about Kota-Wasseek, a blind Argonian led north by moths long ago. Later she sent back a Dwarven "speaking-thing", to be kept until a reader came. The song says she went south, to where the water falls.
+      Value: The girl in the song was Kota-Wasseek, blind from birth. She went south to a Dwarven door where the water falls, and later sent the Argonians a "speaking-thing", by a trader of her people, to keep until a reader came. They sold it, long ago, and it ended up with Calixto Corrium.
 - Index: 83
 - Index: 85
   LogEntries:
@@ -1019,6 +1037,45 @@ Stages:
 - Index: 120
   LogEntries:
   - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetGlobalValueConditionData
+        Global: 00083E:Moth Priest - Main Quest.esp
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThanOrEqualTo
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 5
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 20
+    Entry:
+      TargetLanguage: English
+      Value: I brought the Scroll to Luna and Jodanya under the lighthouse. At once the books in the library opened by themselves, and things from Apocrypha came out of them.
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetGlobalValueConditionData
+        Global: 00083E:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 5
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThanOrEqualTo
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 20
     Entry:
       TargetLanguage: English
       Value: I brought the Scroll to Luna and Jodanya under the lighthouse. That night the books in the library opened by themselves, and things from Apocrypha came out of them.
@@ -1097,6 +1154,13 @@ Objectives:
     Value: Ask Aurelian Sevo at the Ancestor Glade
   Targets:
   - AliasID: 11
+- Index: 37
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Have supper at Solvig's house
+  Targets:
+  - AliasID: 7
 - Index: 40
   Flags: []
   DisplayText:
@@ -1125,6 +1189,13 @@ Objectives:
     Value: Decide what to do with Brother Ulpius
   Targets:
   - AliasID: 14
+- Index: 55
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Go back to Solvig's house after dark
+  Targets:
+  - AliasID: 7
 - Index: 58
   Flags: []
   DisplayText:

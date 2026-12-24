@@ -14,9 +14,9 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 26 | Quiet: it was Urag who answered at 25, so he knows the player when the black book comes up (70) | the end of Urag's answer | | | F1 |
 | 27 | The courier brings Solvig's letter, if nothing else led the player to Morthal | picking up the letter | yes | 25 *Speak to Solvig in Morthal* | A5 |
 | 30 | The player reaches Morthal | `MPM_MQ_PlayerAliasScript` (the player's location) | yes, two versions: with or without the dream (22) | 30 *Meet Luna at the lumber mill at dusk* | A6 |
-| 32 | Luna at the mill, and her question about the book | the end of her talk | yes | 32 *Wait with Luna until dark* | B4 |
-| 35 | Full dark: the moths cover Luna and Velenne speaks | the last line of `MPM_MQ_DuskScene` | yes, two versions: Dexion, or Aurelian before *Prophet* | 35 *Ask Dexion Evicus about the Scroll of the Last Dusk*, or 36 *Ask Aurelian Sevo at the Ancestor Glade* | B5 |
-| 37 | Quiet: Solvig has given the stew and *A Letter for the Moth Priest* | `MPM_MQ_SolvigAliasScript` | | | B6 |
+| 32 | Luna at the mill, and her question about the book | the end of her talk | yes, two versions: with or without the dream (22) | 32 *Wait with Luna until dark* | B4 |
+| 35 | Full dark: the moths cover Luna and Velenne speaks | the last line of `MPM_MQ_DuskScene` | yes, two versions: Dexion, or Aurelian before *Prophet* | 35 *Ask Dexion Evicus about the Scroll of the Last Dusk*, or 36 *Ask Aurelian Sevo at the Ancestor Glade*; with either, 37 *Have supper at Solvig's house* (Solvig) | B5 |
+| 37 | Quiet: Solvig has given the stew and *A Letter for the Moth Priest* | `MPM_MQ_SolvigAliasScript` | | 37 completed | B6 |
 | 38 | Quiet: Luna's line about the letter is said | the end of her line | | | B6 |
 | 39 | Quiet: Solvig's answer is said | the end of her line | | | B6 |
 | 40 | The Moth Priest keeps Luna's letter and says no | the end of his talk | yes | 40 *Return to Luna in Morthal* | C3 |
@@ -26,8 +26,8 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 52 | Quiet: Solvig goes down (she lives), and Luna throws Wing Dust | `MPM_MQ_SolvigFightScript` | | | C6 |
 | 53 | Ulpius yields | `MPM_MQ_UlpiusYieldScript` | yes | 53 *Decide what to do with Brother Ulpius* | C7 |
 | 54 | Quiet: the player lets him go | the end of that answer | | | C7 |
-| 55 | The player reads the Cult's writ | the writ's script (as the book's) | yes | | C7 |
-| 58 | That night: Jodanya's moth, and Solvig sends Luna away with the player | the end of `MPM_MQ_NightScene` | yes | 58 *Bring Luna to Solitude* and 59 *Find the lamp lit at noon* | C8, C9 |
+| 55 | The player reads the Cult's writ | the writ's script (as the book's) | yes | 55 *Go back to Solvig's house after dark* (Solvig; not before Ulpius has yielded, 53) | C7 |
+| 58 | That night: Jodanya's moth, and Solvig sends Luna away with the player | the end of `MPM_MQ_NightScene` | yes | 55 completed, 58 *Bring Luna to Solitude* and 59 *Find the lamp lit at noon* | C8, C9 |
 | 59 | Quiet: on reaching Solitude with the player, Luna gives a hint. Objective 59's marker now points at the lamp | `MPM_MQ_PlayerSolitudeScript` | | | E4 |
 | 60 | The player and Luna are at the lamp. Jodanya unlocks and opens the door, and the library is public from now on | the trigger `MPM_MQ_LampTrigger` | yes | 60 *Speak with Jodanya* | E4 |
 | 61 | Quiet: the talk at the door is over. It sets 62 at once | the end of either answer | | | E4 |
@@ -51,7 +51,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 100 | The player is out of the ruin with the Scroll, and chooses | `MPM_MQ_PlayerChoiceScript`, on a change of place or on loading | yes | 100 *Read Index of Lost Things to bring the Scroll to Hermaeus Mora* and 101 *Bring the Scroll to Luna in Solitude* (alias `Luna`), together | I1 |
 | 110 | Ending A: Hermaeus Mora has the open Scroll | the end of his last line | yes | 100 completed, 101 hidden | I1, I3 |
 | 115 | Ending B: the Scroll is handed over in the library | the end of that talk | only by day (5:00 to 20:00) with the eye never turned: then the attack waits for the night, and the text says so | 101 completed, 100 hidden, 120 *Defend the library* | I1, I4 |
-| 120 | Ending B: the attack begins | the first night in the library after 115 | yes | 120 stays | I1, I4 |
+| 120 | Ending B: the attack begins | the first night in the library after 115 | yes, two versions: "That night", or "At once" by day with the eye turned | 120 stays | I1, I4 |
 | 125 | Ending B: Velenne's farewell is over | the end of the scene | yes | | I1, I4 |
 | 130 | Ending C: Hermaeus Mora has the Scroll in its closed casing | the end of his last line | yes | 100 completed, 101 hidden, 130 *Tell Luna in Solitude* | I1, I2 |
 | 135 | Ending C: Luna and Jodanya know | the end of the scene | yes | 130 completed | I1, I2 |

@@ -169,7 +169,7 @@ Not released yet.
   - I9 (24 Dec): the whole quest is also tested to endings A and B, with other choices on the way (Ulpius killed, the bridge never crossed). The casing is put right on entering the ruin too, not only on loading a save.
   - Stage 115 has a journal text (24 Dec, Q10): "Luna and Jodanya have the Scroll. Jodanya thinks he will come for it at night." It only comes when the player has to wait for the night: by day, with the eye never turned.
   - Luna and Jodanya no longer stand frozen in the middle of a step on the library's stairs when the player comes in (24 Dec): `MPM_MQ_GetUpScript` puts them on the upper floor while the loading screen still shows.
-  - A check before the first play-through by hand (24 Dec), no new words:
+  - A check before the first play-through by hand (24 Dec):
     - Whoever comes to the lamp between 19:00 and 22:00 gets the talk in the library at once: Jodanya goes in with Luna (62) and stays in until she has given her warning (65), instead of standing at her door until 22:00.
     - The player is Solvig's guest from stage 35 on (in a save already past 35, from the supper on, as before). Going in for the supper in the evening was trespassing.
     - A save made as the player goes to sleep for the dream can't load with a black screen.
@@ -179,3 +179,8 @@ Not released yet.
     - Luna no longer says "Nothing in Morthal is safe" once she has left Morthal (58), and the townspeople no longer say that she sits at the mill.
     - "You're the girl from my dream." is only there for a player who had the dream (22).
     - One door in Morthal keeps the Unofficial Patch's correction, which our plugin undid.
+  - Texts from the same check (24 Dec), approved by Wasarion:
+    - Two new objectives where the journal gave no hint: *Have supper at Solvig's house* (37), from stage 35 until Solvig has given the stew and the letter, and *Go back to Solvig's house after dark* (55), from reading the writ until the night's scene is over. Both point at Solvig. A save already past stage 35 or 55 doesn't show them.
+    - The journal at stage 32 has the story's own words, with a version for a player who didn't have the dream. Stage 82 has them too: they say that the Argonians sold the speaking-thing and that Calixto Corrium has it.
+    - The journal at stage 120 says "At once" instead of "That night" when the attack comes by day because the eye was turned.
+    - *Moth Sight* and *Look It Up* say in the magic menu what they do.

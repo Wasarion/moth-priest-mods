@@ -211,4 +211,8 @@ Function ShowNextObjective()
 		MothPriest.ForceRefTo(Aurelian.GetReference())
 		q.SetObjectiveDisplayed(36)
 	EndIf
+	; Luna's letter for him waits at the supper.
+	If !q.GetStageDone(37)
+		q.SetObjectiveDisplayed(37)
+	EndIf
 EndFunction

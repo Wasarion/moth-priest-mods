@@ -731,7 +731,9 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [32]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [36]}, "expect": {"returned": true}},
-    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": false}}
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": false}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [37]}, "expect": {"returned": true}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [37]}, "expect": {"returned": false}}
    ]},
   {"name": "Velenne speaks through Luna at dusk, after Prophet (B5)",
    "note": "the same, with the Dawnguard quest Prophet completed in this game session only (completequest; nothing is saved), so Luna names Dexion Evicus (objective 35). After stage 32 the Luna alias script waits for dark (20:00), covers her with moths and starts MPM_MQ_DuskScene: Velenne, then Luna, whose last line sets stage 35. The steps are the other B5 test's, talk and all: the player is at the mill from 16:00 and Waits there until dark, so Luna walks out of her house to the mill with the player nearby. Before (16 Dec) the test Waited from 22:48 to 20:49 with the player far from Morthal, then set stage 32 and moved to the mill: Luna had left her house during the Wait and stood frozen outside its door (no 3D, not moving), 2700 units from the mill, so the scene never started. Leaving Morthal and coming back didn't wake her. Prophet had nothing to do with it: without completequest the same happened. The wait steps give the scene time to play",
@@ -1003,6 +1005,8 @@
     {"stage": "MPM_MQ_Quest", "done": 55, "wait": 30},
     {"tool": "wait", "args": {"ms": 8000}},
     {"stage": "MPM_MQ_Quest", "done": 58, "is": false},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [55]}, "expect": {"returned": true}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [55]}, "expect": {"returned": false}},
     {"time": "21:00"},
     {"heard": "Little moth of the marsh. Come where the lamps never sleep.", "wait": 90},
     {"screenshot": "c8-moth"},
@@ -1012,6 +1016,7 @@
     {"heard": "Mother...", "wait": 30},
     {"heard": "And take the stranger.", "wait": 30},
     {"stage": "MPM_MQ_Quest", "done": 58, "wait": 30},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [55]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [58]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [59]}, "expect": {"returned": true}}
    ]},
@@ -1093,6 +1098,7 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "0x14"}, "args": [{"form": "MPM_MQ_LunaLetter"}]}, "expect": {"returned": 1}},
     {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "0x14"}, "args": [{"form": "0x0F431D"}]}, "expect": {"returned": ">=1"}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [37]}, "expect": {"returned": true}},
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [37]}, "expect": {"returned": true}},
     {"greet": "MPM_MQ_SolvigRef", "says": "Eat. Whatever she told you", "said": false},
     {"time": "19:00"},
     {"tool": "console", "args": {"command": "player.moveto MPM_MQ_LunaRef", "capture": true}},

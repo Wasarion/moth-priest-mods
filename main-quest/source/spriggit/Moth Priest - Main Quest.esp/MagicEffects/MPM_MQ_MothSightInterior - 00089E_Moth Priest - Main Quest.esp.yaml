@@ -33,7 +33,7 @@ CastingSoundLevel: Silent
 Sounds: []
 Description:
   TargetLanguage: English
-  Value: See through a moth's eyes to scout ahead.
+  Value: Living things nearby glow for 30 seconds.
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:
