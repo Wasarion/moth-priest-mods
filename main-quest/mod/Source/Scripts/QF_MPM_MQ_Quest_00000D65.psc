@@ -173,7 +173,9 @@ EndFunction
 Function Fragment_25()
 ;BEGIN CODE
 MPM_MQ_CultAmbushFaction.SetEnemy(PlayerFaction)
-Alias_Ulpius.GetActorReference().StartCombat(Game.GetPlayer())
+If !Alias_Ulpius.GetActorReference().IsBleedingOut()
+	Alias_Ulpius.GetActorReference().StartCombat(Game.GetPlayer())
+EndIf
 Alias_CultSword1.GetActorReference().StartCombat(Game.GetPlayer())
 Alias_CultSword2.GetActorReference().StartCombat(Game.GetPlayer())
 Alias_CultSword3.GetActorReference().StartCombat(Game.GetPlayer())

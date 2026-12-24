@@ -29,7 +29,7 @@ Function Fight()
 	solvig.EquipItem(IronDagger, False, True)
 	solvig.SetNoBleedoutRecovery(True)
 	Actor zealot = Ulpius.GetActorReference()
-	If zealot && solvig.Is3DLoaded()
+	If zealot && !zealot.IsBleedingOut() && solvig.Is3DLoaded()
 		solvig.StartCombat(zealot)
 	EndIf
 	RegisterForSingleUpdate(FallAfter)
