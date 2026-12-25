@@ -3,7 +3,6 @@ EditorID: MPM_MQ_JodanyaDoorForceGreet
 Type: Package
 PreferredSpeed: Run
 InterruptFlags:
-- HellosToPlayer
 - RandomConversations
 - ObserveCombatBehavior
 - GreetCorpseBehavior

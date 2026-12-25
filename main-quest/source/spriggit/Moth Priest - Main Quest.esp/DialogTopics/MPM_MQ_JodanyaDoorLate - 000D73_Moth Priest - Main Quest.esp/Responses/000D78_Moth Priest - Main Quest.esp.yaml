@@ -20,6 +20,10 @@ Responses:
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:
+    MutagenObjectType: IsInDialogueWithPlayerConditionData
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
     MutagenObjectType: GetIsIDConditionData
     Object: 0000F8:Moth Priest - Main Quest.esp
   ComparisonValue: 1

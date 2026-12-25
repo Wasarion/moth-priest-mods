@@ -2,5 +2,6 @@ FormKey: 0000DE:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_UlpiusBranch
 Quest: 000D65:Moth Priest - Main Quest.esp
 Category: Player
-Flags: []
+Flags:
+- Blocking
 StartingTopic: 0000E9:Moth Priest - Main Quest.esp
