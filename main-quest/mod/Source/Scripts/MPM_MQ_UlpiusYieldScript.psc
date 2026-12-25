@@ -38,6 +38,9 @@ Float Property SwordRange = 4000.0 Auto
 Float Property GoneDistance = 6000.0 Auto
 {Let go, he is taken out of the world once he is this far from the player.}
 
+Int quietLooks = 0
+; how often he was seen near the player and silent, before he has said that he yields
+
 
 ; Stage 40's fragment calls this: he can't die before he yields.
 Function Guard()
@@ -74,14 +77,18 @@ Event OnUpdate()
 		CloseWhenDead()
 	ElseIf !q.GetStageDone(SparedStage) && UlpiusGuard.GetReference()
 		; He hasn't said yet that he yields. The quest waits for those words, so nothing may keep him from
-		; coming: not a wound he didn't get up from, not a fight that goes on.
+		; coming: not a wound he didn't get up from, not a fight that goes on. While he talks, he is left alone.
 		Actor man = GetActorReference()
-		If man.IsBleedingOut()
+		If man.IsInDialogueWithPlayer()
+			quietLooks = 0
+		ElseIf man.IsBleedingOut()
 			man.DamageActorValue("Health", 1.0)
 			man.RestoreActorValue("Health", 1000.0)
 		ElseIf man.IsInCombat()
 			man.StopCombat()
 			man.EvaluatePackage()
+		Else
+			SpeakIfQuiet(man)
 		EndIf
 		RegisterForSingleUpdate(5.0)
 	ElseIf q.GetStageDone(SparedStage)
@@ -93,6 +100,21 @@ Event OnUpdate()
 		EndIf
 	EndIf
 EndEvent
+
+; Now and then (about 1 time in 20) he walks up and then just stands there: his package doesn't begin the talk.
+; The third time he is seen near the player and silent, he opens it himself, as if the player had pressed E on him.
+Function SpeakIfQuiet(Actor man)
+	Actor player = Game.GetPlayer()
+	If man.GetDistance(player) > 500.0 || player.IsInCombat()
+		quietLooks = 0
+		Return
+	EndIf
+	quietLooks += 1
+	If quietLooks >= 3
+		quietLooks = 0
+		man.Activate(player)
+	EndIf
+EndFunction
 
 Bool Function SwordsBeaten()
 	Return Beaten(CultSword1) && Beaten(CultSword2) && Beaten(CultSword3)

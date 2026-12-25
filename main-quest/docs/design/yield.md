@@ -60,7 +60,8 @@ Info 1 is for a player who walked off in the middle and is greeted again. The pl
 
 - Down in the fight, he stays down until each sword is dead or more than 4000 units away.
 - `Yield()` makes the Cult neutral to the player again, stops the fight, and gets him up.
-- Until he has said that he yields, the script looks every 5 seconds: down, he is helped up; still in a fight, it is stopped. The quest waits for those words.
+- Until he has said that he yields, the script looks every 5 seconds: down, he is helped up; still in a fight, it is stopped. If he stands within 500 units of the player and says nothing three looks in a row, he opens the talk himself (`Activate`, as if the player had pressed E on him). While he talks, the script leaves him alone. The quest waits for those words.
+  - Why (25 Dec 2026): about 1 time in 20 he walked up and then only stood there. Once caught with his state written down every second: the right package, no fight, 303 units from the player, while his package greets within 300. Why it doesn't begin is not known for every case (once he stood at 86). The radius of 300 is what vanilla uses most (237 of its 395 greeting packages), so it stays.
 - Let go, he walks off and is disabled once he is out of sight (unloaded, or 6000 units away). He is not deleted: he comes back at stage 87.
 - Killed, objective 53 is done once the player has the writ. If it's still on his body, the marker stays there, so the writ can't be missed.
 
