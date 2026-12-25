@@ -60,6 +60,8 @@ Luna's bed and night (sleep in her bed, never walk to Morthal) are E5's, with th
 
 `MPM_MQ_JodanyaActorScript` on her NPC record (`MPM_MQ_Jodanya`): `OnLoad` calls `EvaluatePackage()`. On her NPC, not on her alias: the alias is empty until stage 60. After a long Wait the game sometimes kept her dusk package at 02:00 (E3, 1 run in 3). Tested by rerunning E3's night test.
 
+**She begins the talk herself when her package doesn't** (25 Dec 2026, seen in the game). From 19:00 to 22:00 she stands at her door already when the player and Luna arrive. She gets the greeting package at once, but sometimes it doesn't begin the talk (1 of 8 rounds; by day 0 of 16). E on her always opened it. The cause isn't known: a new `EvaluatePackage` didn't help, nor did taking RandomConversations, AllowIdleChatter and GreetCorpseBehavior out of the package. So from stage 60 to 61 the same script looks every 5 seconds. If she stands within 500 units of the player and says nothing three looks in a row, she opens the talk herself (`Activate`, as if the player had pressed E on her). Not in a fight, and not while the player talks to Luna. `OnPackageStart` starts the looks, because in the evening no `OnLoad` comes after stage 60.
+
 ## Stand-in voices
 
 Six lines: Luna's hint, Jodanya's four, and the door scene's line (`mpm stand-in`, PC only).
