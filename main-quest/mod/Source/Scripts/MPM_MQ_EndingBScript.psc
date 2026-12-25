@@ -12,7 +12,8 @@ Luna and Jodanya can't die (essential in the Main Quest's aliases). They throw W
 Packages keep both inside until 50, and standing still for the two scenes.
 A fight in a small room can throw somebody through the floor or onto a shelf, and there they never get up.
 Then the farewell would never come. So if one of them is still down, or stands where no floor is, a while
-after the fight, the screen goes dark for a moment and both stand in the library again (PutRight).
+after the fight, the screen goes dark for a moment and both stand in the library again (PutRight). The same
+happens when the farewell can't begin for half a minute for any other reason.
 Vanilla only (no SKSE).}
 
 Quest Property MPM_MQ_Quest Auto
@@ -85,6 +86,8 @@ Int iWave = 0
 Actor[] foes
 ; Looks at the farewell in which one of the two couldn't come.
 Int iStuck = 0
+; Looks at a farewell that could have begun, but for Luna or Jodanya.
+Int iWaits = 0
 ; Looks since the last Wing Dust, and whose turn it is.
 Int iLooks = 0
 Bool bLunasTurn = True
@@ -140,6 +143,8 @@ Function LookScene(Scene what)
 		bStarted = False
 		If what == MPM_MQ_FarewellScene
 			VelenneGoes()
+			; It broke off, or never got going: three times is enough.
+			iWaits += 5
 		EndIf
 		Return
 	EndIf
@@ -155,8 +160,8 @@ Function LookScene(Scene what)
 		Return
 	EndIf
 	iStuck = 0
-	Calm(Luna.GetActorReference())
-	Calm(Jodanya.GetActorReference())
+	Calm(Luna.GetActorReference(), what == MPM_MQ_FarewellScene)
+	Calm(Jodanya.GetActorReference(), what == MPM_MQ_FarewellScene)
 	If Ready(Luna.GetActorReference()) && Ready(Jodanya.GetActorReference()) && !Utility.IsInMenuMode() && !Game.GetPlayer().IsInCombat()
 		bStarted = True
 		; Before the scene: a voice that is far away gets no subtitle.
@@ -164,6 +169,27 @@ Function LookScene(Scene what)
 		what.Start()
 	Else
 		Nudge()
+		If what == MPM_MQ_FarewellScene
+			NotYet()
+		EndIf
+	EndIf
+EndFunction
+
+
+; The fight is over and the player is here, but one of the two isn't ready: sitting, too far away, whatever it
+; is. After half a minute (15 looks) they are put right, so that the quest always comes to its end.
+Function NotYet()
+	Actor player = Game.GetPlayer()
+	If !Here(player) || player.IsInCombat() || Utility.IsInMenuMode()
+		Return
+	EndIf
+	If Luna.GetActorReference().IsInDialogueWithPlayer() || Jodanya.GetActorReference().IsInDialogueWithPlayer()
+		Return
+	EndIf
+	iWaits += 1
+	If iWaits >= 15
+		iWaits = 0
+		PutRight()
 	EndIf
 EndFunction
 
@@ -208,9 +234,10 @@ Function StandUp(Actor who, Int place)
 EndFunction
 
 
-; Hit by accident, one of them may still be angry with the player.
-Function Calm(Actor who)
-	If who.IsInCombat() && who.GetCombatTarget() == Game.GetPlayer()
+; Hit by accident, one of them may still be angry with the player; or, once every foe is dead (any), with the
+; other one. In that small room their fight went on for as long as half a minute, and the farewell waited.
+Function Calm(Actor who, Bool any)
+	If who.IsInCombat() && (any || who.GetCombatTarget() == Game.GetPlayer())
 		who.StopCombat()
 		who.StopCombatAlarm()
 	EndIf
