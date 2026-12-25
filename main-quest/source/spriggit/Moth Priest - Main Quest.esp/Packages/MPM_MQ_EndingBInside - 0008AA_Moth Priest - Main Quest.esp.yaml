@@ -46,7 +46,7 @@ Data:
     Location:
       Target:
         MutagenObjectType: LocationTarget
-        Link: 000168:Moth Priest - Main Quest.esp
+        Link: 000D82:Moth Priest - Main Quest.esp
       Radius: 1200
 - Key: 1
   Value:

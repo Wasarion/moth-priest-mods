@@ -56,14 +56,14 @@ VirtualMachineAdapter:
       Name: MPM_MQ_HandOverScene
       Object: 0008AB:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
-      Name: MPM_MQ_JodanyaBed
-      Object: 000168:Moth Priest - Main Quest.esp
-    - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_KagrBthar
       Object: 000319:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_LibraryCell
       Object: 000118:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryFloorMarker
+      Object: 000D82:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_LibraryGuestBedRef
       Object: 0008A7:Moth Priest - Main Quest.esp

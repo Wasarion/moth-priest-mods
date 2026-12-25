@@ -39,7 +39,7 @@ ReferenceAlias Property MainLuna Auto
 
 Cell Property MPM_MQ_LibraryCell Auto
 
-ObjectReference Property MPM_MQ_JodanyaBed Auto
+ObjectReference Property MPM_MQ_LibraryFloorMarker Auto
 {Where Jodanya is put if she stands at her door outside.}
 
 Float Property Near = 1000.0 Auto
@@ -81,7 +81,7 @@ EndFunction
 Function BringJodanya()
 	Actor keeper = Jodanya.GetActorReference()
 	If keeper && keeper.GetParentCell() != MPM_MQ_LibraryCell && Game.GetPlayer().GetParentCell() == MPM_MQ_LibraryCell
-		keeper.MoveTo(MPM_MQ_JodanyaBed)
+		keeper.MoveTo(MPM_MQ_LibraryFloorMarker)
 	EndIf
 EndFunction
 

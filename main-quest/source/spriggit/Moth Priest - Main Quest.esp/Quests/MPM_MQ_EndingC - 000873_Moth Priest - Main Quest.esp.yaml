@@ -23,14 +23,14 @@ VirtualMachineAdapter:
       Name: MPM_MQ_EndingCScene
       Object: 000879:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
-      Name: MPM_MQ_JodanyaBed
-      Object: 000168:Moth Priest - Main Quest.esp
-    - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_KagrBthar
       Object: 000319:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_LibraryCell
       Object: 000118:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryFloorMarker
+      Object: 000D82:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_Mora
       Object: 000285:Moth Priest - Main Quest.esp

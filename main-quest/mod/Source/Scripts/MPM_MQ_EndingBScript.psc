@@ -43,7 +43,7 @@ Scene Property MPM_MQ_FarewellScene Auto
 
 Cell Property MPM_MQ_LibraryCell Auto
 
-ObjectReference Property MPM_MQ_JodanyaBed Auto
+ObjectReference Property MPM_MQ_LibraryFloorMarker Auto
 {Where Jodanya is put if she is outside at her door.}
 
 ObjectReference Property MPM_MQ_OpenBooks Auto
@@ -273,7 +273,7 @@ EndFunction
 Function BringJodanya()
 	Actor keeper = Jodanya.GetActorReference()
 	If !Here(keeper) && Here(Game.GetPlayer())
-		keeper.MoveTo(MPM_MQ_JodanyaBed)
+		keeper.MoveTo(MPM_MQ_LibraryFloorMarker)
 	EndIf
 EndFunction
 
