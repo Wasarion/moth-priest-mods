@@ -77,6 +77,7 @@ Coordinates are the copy's own (the room is a new interior, so they mean nothing
 **5. The library (lower level, z 0; four bays 960/1248 × 64/352).** The heart of the room, under the groin vaults:
 - **Bookshelves** along the south and west walls, filled with vanilla books (common books only, no quest books, at most 18 per shelf; the vanilla bookshelf containers with their activators, as the Arcanaeum and the Bards College use them).
 - A **reading table** in the middle with two chairs, open books, candles in holders, an inkwell.
+  - **Changed on 25 Dec:** the long table (212 units) stood right across the archway to Luna's bed. Nobody could walk through, the player neither. Now it is vanilla's square table of the same wood (`CommonTableSquare01`, 90 by 90) at 1290, 55, with one chair on its north side; the second chair stands by the east wall under the gallery (1335, 330). A person needs 50 units of free width; the archway now has about 95.
 - The **hearth** by the west wall (the copy's own fire, kept).
 - **A hanging lantern** under the central vault (the concept picture's), and reading lamps (candles on the tables and in wall sconces).
 - **The moths' niche** in the north wall: candles in a row on a ledge, a vanilla Luna Moth wing and a few dried herbs hanging, as the concept picture's niche with the moth.
@@ -136,7 +137,7 @@ All new references in `SolitudeLighthouseExterior01` (cell -12,31); no vanilla r
 
 **Teleport markers and navmesh.** No navmesh was patched: both arrival points sit on existing triangles.
 - Outside (where the player comes out): -48069, 127996, facing 290°, on **vanilla triangle 27** of the lighthouse navmesh 10588F. The outside door links to it.
-- Inside: 1420, 640, 288 facing west, on **our triangle 291** of navmesh 0x112 (its door triangle lists door 0x167).
+- Inside: 1420, 640, 288 facing west, on **our triangle 23** (291 until 25 Dec) of navmesh 0x112 (its door triangle lists door 0x167).
 - Then **Finalize** in the lighthouse cell, and again in the library cell. Finalize also re-saved the vanilla keeper's-house door 03BE8A (its link to triangle 121, unchanged in the game), overrode both lighthouse navmeshes (10588F, 105893), stitched the neighbouring cells 0091AF, 0091B1, 0091D1 and 003DA6, and changed the navmesh info map NAVI 012FB4. Those are the normal Finalize records; `record_conflicts` shows no new conflict.
 
 ## E2's test (17 Dec, from `MPM_E-Lamp`, never saved)
@@ -145,3 +146,14 @@ All new references in `SolitudeLighthouseExterior01` (cell -12,31); no vanilla r
 - The door: locked, lock level 255, no key; pressing E does not open it.
 - After `Lock(false)`: through the door into "Lamplighter's Cellar", landing on the floor at 1364, 640, 288, with Luna beside the player; back out, landing in front of the door, with Luna at the outside marker.
 - `release --check`: 0 errors. `record_conflicts`: the same groups as before E2.
+
+## The new navmesh (25 Dec)
+
+E1's navmesh (Havok, 334 triangles) ran right up to the walls: 30 units into the foot of the gallery's arch, 50 units past the edge of the stair, and between Jodanya's chair and her table. With the player in the room people walked into the stone and stood there. Out of 18 evenings Luna reached her bed 2 times, Jodanya never.
+
+- **The new one** has 90 triangles, one piece, both floors and the stair. It is Bethesda's own navmesh of this room (`SolitudeCastleDourTower`, 077289; ours is a copy of it), joined with what the CK's Recast generation found (body width 20), minus our furniture with room around it. Find Cover, Finalize and Check in the CK: no faults. The door links to it (triangle 23).
+- **Not in it, on purpose:** the space north of Luna's end table on the lower floor. Nobody can get past the end table, and nothing is there.
+- **Move furniture here? Then look at the navmesh too**, and leave 50 units for a person, better 80.
+- **Jodanya's chair** at her writing table is now `UpperChair01R`: she sits down and gets up on the open side. With the plain chair she got up forwards, into the table; there is no room for a person south of the chair either, so the navmesh stops before it.
+- **`MPM_MQ_LibraryFloorMarker`** (000D82, at 1000, 790, on the upper floor) is the middle of Luna's stay in the library and of ending B's `MPM_MQ_EndingBInside`, and the place where endings B and C bring Jodanya in. It was Jodanya's bed: the game puts somebody who arrives unseen exactly there, so Luna stood on top of the bed. The two ending scripts find the marker by its form ID and keep their old property, because a save keeps the properties a script had. In older saves `MPM_MQ_GetUpScript` takes her off the bed when the room loads.
+- Ending C's marker `MPM_MQ_BookMarker2` and `MPM_MQ_OpenBook05` stood inside the stair (at floor height); they are on the steps now.

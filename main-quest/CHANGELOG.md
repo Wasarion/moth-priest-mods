@@ -185,3 +185,5 @@ Not released yet.
     - The journal at stage 32 has the story's own words, with a version for a player who didn't have the dream. Stage 82 has them too: they say that the Argonians sold the speaking-thing and that Calixto Corrium has it.
     - The journal at stage 120 says "At once" instead of "That night" when the attack comes by day because the eye was turned.
     - *Moth Sight* and *Look It Up* say in the magic menu what they do.
+  - The library (25 Dec): the way to Luna's bed is open (the long reading table stood right across it; now a square one), and Luna and Jodanya walk to their beds by themselves while the player is in the room. The room has a new navmesh that stays off the walls and the furniture, Jodanya gets up from her writing table on the open side, and Luna no longer stands on top of Jodanya's bed.
+- Fixed (25 Dec): a player who left Jodanya's talk at the lamp, or Brother Ulpius's after his yield, without an answer couldn't always speak to them again, and the quest stood still. Now E on them opens the same talk again. Two new tests.

@@ -35,6 +35,8 @@ Jodanya force-greets the player (B4/C7's way: a ForceGreet package on her alias,
 
 All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `GetIsID MPM_MQ_Jodanya`, stage 60 done, stage 61 not done.
 
+**A talk that was left** (25 Dec 2026, seen in the game). The branch is **Blocking**: E on Jodanya opens the same talk again. It was Normal at first, so only the force-greet could open it, and a player who left it with Tab for the second time couldn't speak to her any more: the quest stood still at stage 60 until they went away and came back. A fight closes the talk too: the horkers on the beach attack now and then, and Jodanya, who isn't brave, may run into her library. Once the fight is over she starts the talk again by herself (17 of 17 tries, 3 of them after she had run inside). The first line has `IsInDialogueWithPlayer == 1`, because a Blocking branch's first line is also the hello: without it she sometimes said "You're late" to a player she hadn't begun to talk to. The force-greet still works with that condition. *Hellos to player* is off in the package for the same reason.
+
 **Stage 61** (quiet, no journal): the door talk is over (set by both answers' end fragment). Its fragment sets stage 62 at once.
 
 **Stage 62** (quiet, no journal): both go in. Its fragment re-evaluates Luna and Jodanya, so they go in now. Luna's `MPM_MQ_LunaFollowRoad` runs until 62 and `MPM_MQ_LunaLibrary` waits for 62. Luna's packages wait for 62 rather than 61 because of the first E4 design (a scene between 61 and 62, below). E5's library scene ends on stage **63** (t46 said 61; E4 took 61 and 62; stages only go up).
@@ -46,7 +48,7 @@ All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `Get
 | Package | On | What | Conditions |
 |---|---|---|---|
 | `MPM_MQ_LunaFollowRoad` (0x107, C9) | Luna alias | **changed:** `GetStage < 60` becomes `GetStage < 62` | she keeps following through the door talk and the door scene |
-| `MPM_MQ_LunaLibrary` (new) | Luna alias, **above** StayHome (0x0E0) | Sandbox in the library (near Jodanya's bed `MPM_MQ_JodanyaBed`, radius 1200, both floors), sleeping off. Through the door by herself (she travels into the cell) | `GetStageDone 62 == 1` (after the door scene) |
+| `MPM_MQ_LunaLibrary` (new) | Luna alias, **above** StayHome (0x0E0) | Sandbox in the library (near `MPM_MQ_LibraryFloorMarker`, until 25 Dec Jodanya's bed; radius 1200, both floors), sleeping off. Through the door by herself (she travels into the cell) | `GetStageDone 62 == 1` (after the door scene) |
 | `MPM_MQ_JodanyaDoorForceGreet` (new) | Jodanya alias | ForceGreet the player with `MPM_MQ_JodanyaDoorLate`, near her door marker | `GetStageDone 60 == 1`, `GetStageDone 61 == 0` |
 | `MPM_MQ_JodanyaToDoor` (new) | **unused** (was for the first door scene) | Travel to `MPM_MQ_JodanyaDoorMarker`, radius 100 | — |
 
