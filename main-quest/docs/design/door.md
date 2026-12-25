@@ -48,7 +48,7 @@ All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `Get
 | Package | On | What | Conditions |
 |---|---|---|---|
 | `MPM_MQ_LunaFollowRoad` (0x107, C9) | Luna alias | **changed:** `GetStage < 60` becomes `GetStage < 62` | she keeps following through the door talk and the door scene |
-| `MPM_MQ_LunaLibrary` (new) | Luna alias, **above** StayHome (0x0E0) | Sandbox in the library (near Jodanya's bed `MPM_MQ_JodanyaBed`, radius 1200, both floors), sleeping off. Through the door by herself (she travels into the cell) | `GetStageDone 62 == 1` (after the door scene) |
+| `MPM_MQ_LunaLibrary` (new) | Luna alias, **above** StayHome (0x0E0) | Sandbox in the library (near `MPM_MQ_LibraryFloorMarker`, until 25 Dec Jodanya's bed; radius 1200, both floors), sleeping off. Through the door by herself (she travels into the cell) | `GetStageDone 62 == 1` (after the door scene) |
 | `MPM_MQ_JodanyaDoorForceGreet` (new) | Jodanya alias | ForceGreet the player with `MPM_MQ_JodanyaDoorLate`, near her door marker | `GetStageDone 60 == 1`, `GetStageDone 61 == 0` |
 | `MPM_MQ_JodanyaToDoor` (new) | **unused** (was for the first door scene) | Travel to `MPM_MQ_JodanyaDoorMarker`, radius 100 | — |
 

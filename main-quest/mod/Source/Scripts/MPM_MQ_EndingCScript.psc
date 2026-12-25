@@ -81,7 +81,13 @@ EndFunction
 Function BringJodanya()
 	Actor keeper = Jodanya.GetActorReference()
 	If keeper && keeper.GetParentCell() != MPM_MQ_LibraryCell && Game.GetPlayer().GetParentCell() == MPM_MQ_LibraryCell
-		keeper.MoveTo(MPM_MQ_JodanyaBed)
+		; A marker on the open floor of the upper level, found by form ID, because a save keeps the properties this
+		; script had when the quest began. On the bed itself she would stand on top of it.
+		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
+		If !spot
+			spot = MPM_MQ_JodanyaBed
+		EndIf
+		keeper.MoveTo(spot)
 	EndIf
 EndFunction
 

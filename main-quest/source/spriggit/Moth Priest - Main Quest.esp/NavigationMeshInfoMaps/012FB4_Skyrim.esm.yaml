@@ -408,7 +408,7 @@ MapInfos:
     ParentWorldspace: 00003C:Skyrim.esm
     ParentWorldspaceCoord: 31, -12
 - NavigationMesh: 000112:Moth Priest - Main Quest.esp
-  Point: 1104.2168, 506.429, 128.46556
+  Point: 1138.4886, 495.71735, 139.0592
   LinkedDoors:
   - Unknown: -460622861
     Door: 000167:Moth Priest - Main Quest.esp
