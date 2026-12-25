@@ -38,7 +38,9 @@ Killed or spared is read later (stage 87) from whether he is dead. Stage 54 is o
 
 ## The dialogue
 
-A **Normal** branch, `MPM_MQ_UlpiusBranch` (reached only by the force-greet). Every info: `GetIsID MPM_MQ_Ulpius == 1`, `GetStageDone 53 == 1`, `GetStageDone 54 == 0`.
+**A talk that was left** (25 Dec 2026, seen in the game). The branch is **Blocking**: E on Ulpius opens the same talk again. It was Normal at first, so only the force-greet could open it, and after a talk left without an answer he only said "Need something?", so he could be neither let go nor refused. The first line has `IsInDialogueWithPlayer == 1`, because a Blocking branch's first line is also the hello: without it he could say "I yield" in passing, and the end of that line lets the player kill him. The force-greet still works with that condition. *Hellos to player* is off in the package for the same reason.
+
+A **Blocking** branch, `MPM_MQ_UlpiusBranch`. Every info: `GetIsID MPM_MQ_Ulpius == 1`, `GetStageDone 53 == 1`, `GetStageDone 54 == 0`.
 
 | Topic | Player says | He says | End fragment | Links to |
 |---|---|---|---|---|
