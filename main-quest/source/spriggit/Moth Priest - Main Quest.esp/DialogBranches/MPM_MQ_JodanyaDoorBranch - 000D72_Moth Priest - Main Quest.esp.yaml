@@ -2,5 +2,6 @@ FormKey: 000D72:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_JodanyaDoorBranch
 Quest: 000D65:Moth Priest - Main Quest.esp
 Category: Player
-Flags: []
+Flags:
+- Blocking
 StartingTopic: 000D73:Moth Priest - Main Quest.esp

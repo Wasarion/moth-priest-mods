@@ -3,7 +3,6 @@ EditorID: MPM_MQ_UlpiusForceGreet
 Type: Package
 PreferredSpeed: Run
 InterruptFlags:
-- HellosToPlayer
 - RandomConversations
 - ObserveCombatBehavior
 - GreetCorpseBehavior
