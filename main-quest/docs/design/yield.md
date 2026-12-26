@@ -60,7 +60,9 @@ Info 1 is for a player who walked off in the middle and is greeted again. The pl
 
 - Down in the fight, he stays down until each sword is dead or more than 4000 units away.
 - `Yield()` makes the Cult neutral to the player again, stops the fight, and gets him up.
-- Until he has said that he yields, the script looks every 5 seconds: down, he is helped up; still in a fight, it is stopped. The quest waits for those words.
+- Until he has said that he yields, the script looks every 5 seconds: down, he is helped up; still in a fight, it is stopped. If he stands within 500 units of the player and says nothing three looks in a row, he opens the talk himself (`Activate`, as if the player had pressed E on him). While he talks, the script leaves him alone. The quest waits for those words.
+  - Why (25 and 26 Dec 2026): in 5 of 105 rounds he walked up and then only stood there: the right package, no fight. Four times he had stopped at 303 to 312 units from the player, just outside the 300 in which his package greets (the distance vanilla uses most: 237 of its 395 greeting packages). The fifth time he stood at 86, so that isn't the whole cause. Without the net he stayed silent (2 of 2); with it he began after 15 to 17 seconds (3 of 3). No way was found to make it happen on purpose, so there is no test for it. Jodanya has the same trouble at the lamp.
+  - He can also stop halfway through his lines with the talk still open. In the rounds of 25 Dec that only came with Luna put exactly on the player (13 of 84; with her elsewhere 0 of 58). Tab, then E on him, begins the talk again.
 - Let go, he walks off and is disabled once he is out of sight (unloaded, or 6000 units away). He is not deleted: he comes back at stage 87.
 - Killed, objective 53 is done once the player has the writ. If it's still on his body, the marker stays there, so the writ can't be missed.
 

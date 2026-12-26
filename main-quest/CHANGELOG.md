@@ -187,3 +187,4 @@ Not released yet.
     - *Moth Sight* and *Look It Up* say in the magic menu what they do.
   - The library (25 Dec): the way to Luna's bed is open (the long reading table stood right across it; now a square one), and Luna and Jodanya walk to their beds by themselves while the player is in the room. The room has a new navmesh that stays off the walls and the furniture, Jodanya gets up from her writing table on the open side, and Luna no longer stands on top of Jodanya's bed.
 - Fixed (25 Dec): a player who left Jodanya's talk at the lamp, or Brother Ulpius's after his yield, without an answer couldn't always speak to them again, and the quest stood still. Now E on them opens the same talk again. Two new tests.
+- Fixed (26 Dec): after the fight at Solvig's door, Brother Ulpius sometimes (about 1 time in 20) walked up to the player and then said nothing. Now he begins the talk himself after about 15 seconds.
