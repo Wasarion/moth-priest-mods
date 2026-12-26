@@ -19,5 +19,25 @@
      {"tool": "menu", "args": {"action": "list"}, "expect": {"blockedBy.0.name": "Book Menu"}},
      {"screenshot": "book"},
      {"tool": "menu", "args": {"action": "close", "name": "Book Menu"}}
+   ]},
+  {"name": "the shrine's copy opens with E",
+   "note": "The rock you see and the invisible rock you bump into (its collision) are not the same shape: here the invisible one is up to 4 units higher. A book below it shows, but the crosshair can't reach it, as in 1.0.0. So this test stands in front of the rock, looks down at the book and presses E, like a player. Look at the picture too: the whole book must show.",
+   "steps": [
+     {"tool": "console", "args": {"command": "coc POIPineForest21", "capture": true}},
+     {"tool": "wait", "args": {"ms": 12000}},
+     {"tool": "inspect", "args": {"kind": "scene"}, "expect": {"cell.editorId": "POIPineForest21"}},
+     {"tool": "camera", "args": {"action": "setPov", "pov": "first"}},
+     {"tool": "console", "args": {"command": "player.setpos x -2865", "capture": true}},
+     {"tool": "console", "args": {"command": "player.setpos y -68300", "capture": true}},
+     {"tool": "console", "args": {"command": "player.setpos z 3440", "capture": true}},
+     {"tool": "wait", "args": {"ms": 3000}},
+     {"tool": "console", "args": {"command": "player.setangle z 180", "capture": true}},
+     {"tool": "console", "args": {"command": "player.setangle x 42", "capture": true}},
+     {"tool": "wait", "args": {"ms": 1500}},
+     {"screenshot": "shrine-copy"},
+     {"tool": "input", "args": {"action": "tap", "device": "keyboard", "key": "E", "durationMs": 60}},
+     {"tool": "wait", "args": {"ms": 2000}},
+     {"tool": "menu", "args": {"action": "list"}, "expect": {"blockedBy.0.name": "Book Menu"}},
+     {"tool": "menu", "args": {"action": "close", "name": "Book Menu"}}
    ]}
 ]}
