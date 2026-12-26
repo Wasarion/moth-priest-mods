@@ -31,10 +31,10 @@ Masters: Skyrim.esm, Update.esm, Dawnguard.esm. The book uses the vanilla journa
    `python esp_tools.py clean after-ck.esp out.esp --drop <FormIDs touched by accident>`
 5. Two copies were then moved in game (hold E to grab, set down, read the spot with the console or devbench) and written back with
    `python esp_tools.py setpos in.esp out.esp <FormID> x y z rx ry rz`.
-   The third, at the shrine, was left where it stood in the Creation Kit, half inside the rock, until 1.0.1.
-   Its new place comes from measuring the rock. A rock in Skyrim has two shapes: the one you see, and an invisible one that you bump into (its collision). By the shrine the invisible one is up to 4 units higher, and a book below it can be seen but not picked up. The book now lies where the two are less than 1 unit apart. The test in `mod.json` presses E on it.
-
-6. Later changes to the text go in with `python esp_tools.py settext in.esp out.esp 03000800 DESC book.txt`.
+6. The third copy, at the shrine, stayed where it stood in the Creation Kit, half inside the rock, until 1.0.1. A rock in Skyrim has two shapes: the one you see, and an invisible one that you bump into (its collision). By the shrine the invisible one is up to 4 units higher (the book is about 18 units long). A book below it can be seen, but not picked up. Claude compared the two shapes in the rock's mesh (`RockL05.nif`) with a throwaway script, chose a spot where they are less than 1 unit apart, and wrote it with
+   `python esp_tools.py setpos in.esp out.esp 03000802 -2865 -68376 3473.3 -0.0175 -0.0785 2.2`.
+   To check it: start the game, load any save, and run `py mpm.py test lamp-book` from the MPM dev kit. The test goes to the shrine and presses E on the book. Don't save afterwards.
+7. Later changes to the text go in with `python esp_tools.py settext in.esp out.esp 03000800 DESC book.txt`.
 
 `python esp_tools.py dump plugin.esp` lists what a plugin contains.
 
