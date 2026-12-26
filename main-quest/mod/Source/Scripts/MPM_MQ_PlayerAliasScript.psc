@@ -84,6 +84,8 @@ ObjectReference moth
 Bool bDreaming = False
 ; The player is in a sleep that brings the dream. The moth doesn't come then: the whisper is part of the sleep.
 Bool bDreamSleep = False
+; That sleep is over and the player lies in the dark: the whisper and the dream are on their way.
+Bool bInTheDark = False
 
 
 ; Stage 10 calls this.
@@ -244,9 +246,14 @@ Event OnSleepStop(Bool abInterrupted)
 		bDreamSleep = False
 		FadeToBlackHoldImod.Remove()
 		Silence(False)
+		If GetOwningQuest().GetStageDone(20)
+			; The whisper ended just as the sleep began: the objective was held back for a dream that didn't come.
+			GetOwningQuest().SetObjectiveDisplayed(20)
+		EndIf
 		Return
 	EndIf
 	UnregisterForSleep()
+	bInTheDark = True
 
 	Game.DisablePlayerControls()
 	; The game's own "rested" notice shows now. Let it pass: the player wakes
@@ -319,7 +326,7 @@ EndFunction
 ; A game loaded in the middle of a dream must not stay silent, nor dark: the save the game makes as the player goes
 ; to sleep may hold the black screen.
 Event OnPlayerLoadGame()
-	If !MPM_MQ_DreamScene.IsPlaying() && !bDreaming
+	If !MPM_MQ_DreamScene.IsPlaying() && !bDreaming && !bInTheDark
 		Silence(False)
 		; Only while the dream is still to come: other scenes and mods use the same fade.
 		If GetOwningQuest().GetStageDone(10) && !DreamDone()
@@ -350,6 +357,7 @@ EndFunction
 ; Stage 22 calls this: the light and the sound come back, and a wing lies with the player.
 Function WakeFromDream()
 	bDreamSleep = False
+	bInTheDark = False
 	FadeToBlackHoldImod.PopTo(FadeToBlackBackImod)
 	FadeToBlackHoldImod.Remove()
 	Silence(False)
