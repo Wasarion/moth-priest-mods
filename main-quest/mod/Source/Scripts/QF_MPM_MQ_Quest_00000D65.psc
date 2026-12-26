@@ -536,10 +536,13 @@ Function Fragment_40()
 ;BEGIN CODE
 SetObjectiveCompleted(58)
 SetObjectiveCompleted(59)
-Alias_Jodanya.ForceRefTo(MPM_MQ_JodanyaRef)
 MPM_MQ_LibraryDoorOutside.Lock(False)
 MPM_MQ_LibraryDoorOutside.SetOpen(True)
-MPM_MQ_JodanyaRef.MoveTo(MPM_MQ_JodanyaDoorMarker)
+; First to the door, then the alias with her greeting. The other way round she began the talk where she stood (she is at her door already from 19:00 to 22:00), and MoveTo broke it off.
+If !MPM_MQ_JodanyaRef.Is3DLoaded() || MPM_MQ_JodanyaRef.GetDistance(MPM_MQ_JodanyaDoorMarker) > 300.0
+	MPM_MQ_JodanyaRef.MoveTo(MPM_MQ_JodanyaDoorMarker)
+EndIf
+Alias_Jodanya.ForceRefTo(MPM_MQ_JodanyaRef)
 MPM_MQ_JodanyaRef.EvaluatePackage()
 MPM_MQ_LibraryCell.SetPublic(True)
 SetObjectiveDisplayed(60)

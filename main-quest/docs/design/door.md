@@ -16,9 +16,9 @@ Build sheet, 18 Dec 2026. The story (`quest.md`, "Stage 60 and 65: the lamp lit 
 - **`MPM_MQ_LampTriggerScript`** on the trigger box `MPM_MQ_LampTrigger` (0x114, E2): a copy of the game's `defaultSetStageTrigSCRIPT` (`myQuest`, `stage` 60, `prereqStageOPT` 58) with one more check: **Luna within 1,000 units of the box**. Without her nothing happens; while the player stands in the box it looks for her again every 2 seconds, so a player who waits at the lamp for her isn't stuck. Any hour (question 8). Properties: `myQuest` = `MPM_MQ_Quest`, `MPM_MQ_LunaRef`.
 - **Stage 60's fragment**, in this order:
   1. objectives 58 and 59 completed;
-  2. `Alias_Jodanya.ForceRefTo(MPM_MQ_JodanyaRef)` (the alias is empty in the test saves: rule 4);
-  3. the cellar door `MPM_MQ_LibraryDoorOutside` (0x109) `Lock(False)` and `SetOpen(True)`;
-  4. Jodanya `MoveTo` her door marker `MPM_MQ_JodanyaDoorMarker` (0x10A), `EvaluatePackage()` (her force-greet);
+  2. the cellar door `MPM_MQ_LibraryDoorOutside` (0x109) `Lock(False)` and `SetOpen(True)`;
+  3. Jodanya `MoveTo` her door marker `MPM_MQ_JodanyaDoorMarker` (0x10A), only if she isn't loaded or stands more than 300 units from it;
+  4. `Alias_Jodanya.ForceRefTo(MPM_MQ_JodanyaRef)` (the alias is empty in the test saves: rule 4), then `EvaluatePackage()` (her force-greet). **The move comes before the alias** (26 Dec 2026): the alias brings the greeting, and in the evening, when she is at her door already, the talk began at once and the move broke it off. In 11 of 14 evening rounds the talk failed and didn't come back within 40 seconds; with this order 0 of 14;
   5. the library cell `SetPublic(True)`: the player is her guest now. In E3 the player was a trespasser in it, and the game wouldn't Wait there. Public, the cell's things still belong to Jodanya, so taking them is still stealing (unlike adding the player to a household faction, which would make them the player's to take).
   6. objective 60 "Speak with Jodanya" on the `Jodanya` alias.
 - **Journal 60** (the story's): "The lamp lit at noon burned by a cellar door at the foot of Solitude's lighthouse. The lamplighter, Jodanya, an old High Elf and blind, opened it before I knocked. Under the rock there is a library, and Luna is safe in it."
@@ -35,7 +35,7 @@ Jodanya force-greets the player (B4/C7's way: a ForceGreet package on her alias,
 
 All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `GetIsID MPM_MQ_Jodanya`, stage 60 done, stage 61 not done.
 
-**A talk that was left** (25 Dec 2026, seen in the game). The branch is **Blocking**: E on Jodanya opens the same talk again. It was Normal at first, so only the force-greet could open it, and a player who left it with Tab for the second time couldn't speak to her any more: the quest stood still at stage 60 until they went away and came back. A fight closes the talk too: the horkers on the beach attack now and then, and Jodanya, who isn't brave, may run into her library. Once the fight is over she starts the talk again by herself (17 of 17 tries, 3 of them after she had run inside). The first line has `IsInDialogueWithPlayer == 1`, because a Blocking branch's first line is also the hello: without it she sometimes said "You're late" to a player she hadn't begun to talk to. The force-greet still works with that condition. *Hellos to player* is off in the package for the same reason.
+**A talk that was left** (25 Dec 2026, seen in the game). The branch is **Blocking**: E on Jodanya opens the same talk again. It was Normal at first, so only the force-greet could open it, and a player who left it with Tab for the second time couldn't speak to her any more: the quest stood still at stage 60 until they went away and came back. A fight closes the talk too: three horkers on the beach hunt a snow fox there (vanilla's own animals; measured on 26 Dec: 8 of 22 talks closed, 0 of 22 with fights switched off, and the talk began again by itself 8 of 8 times within 18 seconds of her first line), and Jodanya, who isn't brave, may run into her library. Once the fight is over she starts the talk again by herself (17 of 17 tries, 3 of them after she had run inside). The first line has `IsInDialogueWithPlayer == 1`, because a Blocking branch's first line is also the hello: without it she sometimes said "You're late" to a player she hadn't begun to talk to. The force-greet still works with that condition. *Hellos to player* is off in the package for the same reason.
 
 **Stage 61** (quiet, no journal): the door talk is over (set by both answers' end fragment). Its fragment sets stage 62 at once.
 
@@ -59,6 +59,8 @@ Luna's bed and night (sleep in her bed, never walk to Morthal) are E5's, with th
 ## The night test fix from E3
 
 `MPM_MQ_JodanyaActorScript` on her NPC record (`MPM_MQ_Jodanya`): `OnLoad` calls `EvaluatePackage()`. On her NPC, not on her alias: the alias is empty until stage 60. After a long Wait the game sometimes kept her dusk package at 02:00 (E3, 1 run in 3). Tested by rerunning E3's night test.
+
+**She begins the talk herself when her package doesn't** (25 Dec 2026, seen in the game). From 19:00 to 22:00 she stands at her door already when the player and Luna arrive. She gets the greeting package at once, but sometimes it doesn't begin the talk (1 of 8 rounds; with stage 60's new order 3 of 8 with Luna beside the player, 0 of 8 with her on the player, and 0 of 14 after the real Wait; by day 0 of 16). E on her always opened it. The cause isn't known: a new `EvaluatePackage` didn't help (so the script leaves it out while she should greet), nor did taking RandomConversations, AllowIdleChatter and GreetCorpseBehavior out of the package. So from stage 60 to 61 the same script looks every 5 seconds. If she stands within 500 units of the player and says nothing three looks in a row, she opens the talk herself (`Activate`, as if the player had pressed E on her). Not in a fight, and not while the player talks to Luna. `OnPackageStart` starts the looks, because in the evening no `OnLoad` comes after stage 60.
 
 ## Stand-in voices
 
