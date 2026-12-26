@@ -208,7 +208,10 @@ EndIf
 If IsObjectiveDisplayed(10)
   SetObjectiveCompleted(10)
 EndIf
-SetObjectiveDisplayed(20)
+; Whispered in the sleep itself, the dream follows at once: nothing left to ask the player for.
+If !(Alias_Player as MPM_MQ_PlayerAliasScript).IsDreamSleep()
+  SetObjectiveDisplayed(20)
+EndIf
 ;END CODE
 EndFunction
 ;END FRAGMENT

@@ -6,8 +6,10 @@ scene plays in the player's head. The scene's end sets stage 20, and stage 20
 sends the moth away.
 Vanilla only (no SKSE). The voice is done the way DA10 does Molag Bal's voice:
 an XMarker in an alias speaks the line, through SOMDialogue2D.
-A3, the dream: stage 20 waits for the next sleep (RegisterForSleep, as
-PlayerSleepQuestScript does). When the sleep starts the screen is held black
+A3, the dream: it comes with a sleep (RegisterForSleep, as PlayerSleepQuestScript
+does). After the whisper that is the next sleep, whatever the hour. A player who goes
+to bed before the moth has come hears the whisper in the sleep, and the dream
+right after it, if the sleep touches the night: one sleep is always enough. When the sleep starts the screen is held black
 (FadeToBlackHoldImod, as Miraak's vision does it in DLC2StandingStoneScript)
 and the world's voices, sounds and music are muted, so the player never wakes into
 the room: after a few seconds of dark the dream scene plays, Luna's lines, then Velenne's.
@@ -65,6 +67,9 @@ Float Property NightEnds = 5.0 Auto
 Float Property DarkBeforeDream = 3.0 Auto
 {Seconds of dark silence after waking, before the dream's first line.}
 
+Float Property DarkAfterWhisper = 2.0 AutoReadOnly
+{Seconds between the whisper and the dream, when both come in one sleep.}
+
 Float Property RetryHours = 0.25 Auto
 {Game hours to wait when the player is busy (fighting, talking, or controls taken).}
 
@@ -77,6 +82,10 @@ LocationAlias Property MorthalLoc Auto
 ObjectReference moth
 ; The dream has begun and hasn't ended yet.
 Bool bDreaming = False
+; The player is in a sleep that brings the dream. The moth doesn't come then: the whisper is part of the sleep.
+Bool bDreamSleep = False
+; That sleep is over and the player lies in the dark: the whisper and the dream are on their way.
+Bool bInTheDark = False
 
 
 ; Stage 10 calls this.
@@ -88,6 +97,7 @@ Function StartNightWait()
 	Else
 		RegisterForSingleUpdateGameTime(NightStarts - hour)
 	EndIf
+	StartDreamWait()
 	CheckMorthal(GetActorReference().GetCurrentLocation())
 EndFunction
 
@@ -100,7 +110,7 @@ Event OnUpdateGameTime()
 	If q.GetStageDone(20) || q.GetStageDone(30)
 		Return
 	EndIf
-	If MPM_MQ_WhisperScene.IsPlaying()
+	If bDreamSleep || MPM_MQ_WhisperScene.IsPlaying()
 		RegisterForSingleUpdateGameTime(RetryHours)
 		Return
 	EndIf
@@ -180,9 +190,23 @@ Event OnUpdate()
 	EndIf
 EndEvent
 
-; Stage 20 calls this: the dream comes with the next sleep.
+; Stages 10 and 20 call this: from now on a sleep can bring the dream.
 Function StartDreamWait()
+	UnregisterForSleep()
 	RegisterForSleep()
+EndFunction
+
+
+; Stage 20 asks this: in the sleep the objective "Sleep" would come too late.
+Bool Function IsDreamSleep()
+	Return bDreamSleep
+EndFunction
+
+
+; Does a sleep between these two times (in game days) touch the night? Moths fly at night.
+Bool Function TouchesNight(Float afStart, Float afEnd)
+	Float startHour = (afStart - Math.Floor(afStart)) * 24.0
+	Return startHour < NightEnds || startHour + (afEnd - afStart) * 24.0 > NightStarts
 EndFunction
 
 
@@ -198,6 +222,12 @@ Event OnSleepStart(Float afSleepStartTime, Float afDesiredSleepEndTime)
 		UnregisterForSleep()
 		Return
 	EndIf
+	If !GetOwningQuest().GetStageDone(20) && !TouchesNight(afSleepStartTime, afDesiredSleepEndTime)
+		; A nap by day, before the moth has come: an ordinary sleep.
+		bDreamSleep = False
+		Return
+	EndIf
+	bDreamSleep = True
 	FadeToBlackHoldImod.Apply()
 	Silence(True)
 EndEvent
@@ -208,23 +238,54 @@ Event OnSleepStop(Bool abInterrupted)
 		UnregisterForSleep()
 		Return
 	EndIf
+	If !bDreamSleep
+		Return
+	EndIf
 	If abInterrupted
 		; Woken early (an attack): no dream, wait for a whole sleep.
+		bDreamSleep = False
 		FadeToBlackHoldImod.Remove()
 		Silence(False)
+		If GetOwningQuest().GetStageDone(20)
+			; The whisper ended just as the sleep began: the objective was held back for a dream that didn't come.
+			GetOwningQuest().SetObjectiveDisplayed(20)
+		EndIf
 		Return
 	EndIf
 	UnregisterForSleep()
+	bInTheDark = True
 
 	Game.DisablePlayerControls()
 	; The game's own "rested" notice shows now. Let it pass: the player wakes
 	; into the dark and the quiet, unable to move, and then the whispers come.
 	Utility.Wait(DarkBeforeDream)
 	WhisperMarker.GetReference().MoveTo(GetActorReference(), 0.0, 0.0, 120.0)
+	If !GetOwningQuest().GetStageDone(20)
+		WhisperInSleep()
+	EndIf
 	MPM_MQ_DreamScene.Start()
 	bDreaming = True
 	RegisterForSingleUpdate(20.0)
 EndEvent
+
+
+; The whisper the moth would have brought, in the dark before the dream. Its end sets stage 20, as always.
+Function WhisperInSleep()
+	If !MPM_MQ_WhisperScene.IsPlaying()
+		MPM_MQ_WhisperScene.Start()
+	EndIf
+	Int tries = 0
+	While !GetOwningQuest().GetStageDone(20) && tries < 40
+		Utility.Wait(0.5)
+		tries += 1
+	EndWhile
+	If !GetOwningQuest().GetStageDone(20)
+		; It didn't play to its end. The dream comes all the same.
+		MPM_MQ_WhisperScene.Stop()
+		GetOwningQuest().SetStage(20)
+	EndIf
+	Utility.Wait(DarkAfterWhisper)
+EndFunction
 
 
 Function Silence(Bool quiet)
@@ -265,11 +326,14 @@ EndFunction
 ; A game loaded in the middle of a dream must not stay silent, nor dark: the save the game makes as the player goes
 ; to sleep may hold the black screen.
 Event OnPlayerLoadGame()
-	If !MPM_MQ_DreamScene.IsPlaying() && !bDreaming
+	If !MPM_MQ_DreamScene.IsPlaying() && !bDreaming && !bInTheDark
 		Silence(False)
 		; Only while the dream is still to come: other scenes and mods use the same fade.
-		If GetOwningQuest().GetStageDone(20) && !DreamDone()
+		If GetOwningQuest().GetStageDone(10) && !DreamDone()
 			FadeToBlackHoldImod.Remove()
+			bDreamSleep = False
+			; Also for a save from before a sleep could bring the whisper (stage 10 didn't listen for it then).
+			StartDreamWait()
 		EndIf
 	EndIf
 	StartKagrBthar()
@@ -292,6 +356,8 @@ EndFunction
 
 ; Stage 22 calls this: the light and the sound come back, and a wing lies with the player.
 Function WakeFromDream()
+	bDreamSleep = False
+	bInTheDark = False
 	FadeToBlackHoldImod.PopTo(FadeToBlackBackImod)
 	FadeToBlackHoldImod.Remove()
 	Silence(False)

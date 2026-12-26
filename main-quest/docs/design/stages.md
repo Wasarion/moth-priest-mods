@@ -9,7 +9,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 0 | Not started | | | | |
 | 10 | The player reads *What the Lamp Saw* | the book's script (`DefaultOnReadSetQuestStageNotAlias`) | yes | 10 *Learn more about Velenne the Unlit and her followers* | A1 |
 | 20 | The first night after reading: a Duskwing Moth, and the whisper "Who reads the Lamp?" | the end of `MPM_MQ_WhisperScene` | yes | 20 *Sleep* | A2 |
-| 22 | The next whole sleep: the dream | the end of `MPM_MQ_DreamScene`; the player alias script if the scene breaks off | yes | 22 *Find the place from the dream* (Morthal) | A3 |
+| 22 | The dream: with the next whole sleep after 20. A player who goes to bed before the moth has come, in a sleep that touches the night (20:00 to 5:00), hears the whisper in the sleep (that sets 20) and the dream right after it | the end of `MPM_MQ_DreamScene`; the player alias script if the scene breaks off | yes | 22 *Find the place from the dream* (Morthal) | A3 |
 | 25 | A scholar (Urag, Farengar or Lami) names Solvig | the end of their answer | yes | 25 *Speak to Solvig in Morthal* | A4 |
 | 26 | Quiet: it was Urag who answered at 25, so he knows the player when the black book comes up (70) | the end of Urag's answer | | | F1 |
 | 27 | The courier brings Solvig's letter, if nothing else led the player to Morthal | picking up the letter | yes | 25 *Speak to Solvig in Morthal* | A5 |
