@@ -27,6 +27,10 @@ Function GiveSupper()
 		Return
 	EndIf
 	owner.SetStage(SupperStage)
+	; Have supper at Solvig's house: not shown in a save that was past stage 35 before this objective was made.
+	If owner.IsObjectiveDisplayed(SupperStage)
+		owner.SetObjectiveCompleted(SupperStage)
+	EndIf
 	Actor player = Game.GetPlayer()
 	player.AddItem(FoodVenisonStew, 1)
 	; Placed, held by the quest's LunaLetter alias (a quest item: it can't be sold or dropped),

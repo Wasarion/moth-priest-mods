@@ -18,9 +18,9 @@ Not in this piece: Luna following the player to Solitude, and the objective's ma
 
 | Stage | Set by | Fragment |
 |---|---|---|
-| 53 (already there) | Ulpius yields | new last line: `(Alias_Solvig as MPM_MQ_SolvigNightScript).GetUp()` |
-| 55 (already there) | reading the writ | new: `(Alias_Luna as MPM_MQ_LunaNightScript).StartNightWait()` |
-| 58 (new) | the end of `MPM_MQ_NightScene` | objectives 58 and 59 shown |
+| 53 (already there) | Ulpius yields | new: `(Alias_Solvig as MPM_MQ_SolvigNightScript).GetUp()`; since 24 Dec also objective 55, if the writ was read before he yielded |
+| 55 (already there) | reading the writ | new: `(Alias_Luna as MPM_MQ_LunaNightScript).StartNightWait()`; since 24 Dec also objective 55, once the writ is closed |
+| 58 (new) | the end of `MPM_MQ_NightScene` | objective 55 completed (since 24 Dec), objectives 58 and 59 shown |
 
 - **Journal 58** (the story's): "That night a moth came to Luna from Solitude, with a riddle: "Little moth of the marsh, come where the lamps never sleep. Find the one lit at noon." Solvig is hurt, but she sent Luna away with me."
 - **Objective 58:** "Bring Luna to Solitude" (target: the Luna alias for now; C9 puts the marker on Solitude).
@@ -71,7 +71,7 @@ Properties: `MPM_MQ_NightScene`, `WhisperMarker`, `Solvig`, `MPM_CritterMothDusk
 
 ## Question 7, and why inside only
 
-Question 7's answer was: stage 58 also starts if the player is near the house, not only inside. That doesn't work in the game: Luna and Solvig are inside, and while the player is outside the house's interior isn't loaded, so their lines can't play. So the scene waits for the player to come in. **Open for Wasarion:** if players don't think to go in, a short objective at 55 ("Go back to the house after dark" or your words) is the other way.
+Question 7's answer was: stage 58 also starts if the player is near the house, not only inside. That doesn't work in the game: Luna and Solvig are inside, and while the player is outside the house's interior isn't loaded, so their lines can't play. So the scene waits for the player to come in. Players may not think to go in, so since 24 Dec there is an objective: 55, *Go back to Solvig's house after dark*. It shows once the writ is read (55) and Ulpius has yielded (53), until the night's scene is over (58).
 
 ## The test save `MPM_C-Night`
 
@@ -96,7 +96,7 @@ The test ran to the end of the talk: the moth came in, Jodanya's whisper and all
 
 ## C8 part 2 (15 Dec evening): the fixes, and what the tests show
 
-- **Trespass, fixed.** (Since 24 Dec the player is welcome from the supper on, stage 37: a guest who stayed after it got a bounty and a guard at the table.) `MPM_MQ_SolvigNightScript` has a new property `MPM_MQ_SolvigHouseFaction`, filled in the CK on the Solvig alias, and `GetUp` (stage 53) adds the player to that faction. Checked in the game: after C7's test reached stage 53 from `MPM_C-Glade`, `IsInFaction` on the player returned true. The test save's recipe no longer adds the player by console: it checks the faction instead.
+- **Trespass, fixed.** (Since 24 Dec the player is welcome from stage 35 on, before the supper at 37: a guest who stayed after it got a bounty and a guard at the table.) `MPM_MQ_SolvigNightScript` has a new property `MPM_MQ_SolvigHouseFaction`, filled in the CK on the Solvig alias, and `GetUp` (stage 53) adds the player to that faction. Checked in the game: after C7's test reached stage 53 from `MPM_C-Glade`, `IsInFaction` on the player returned true. The test save's recipe no longer adds the player by console: it checks the faction instead.
 - **The scene's end, fixed.** `MPM_MQ_NightScene`'s last phase (phase 5) now ends on a condition: `IsSceneActionComplete MPM_MQ_NightScene 5 == 1` (Solvig's last line), so Luna's never-ending stand package no longer holds it. The C8 test passes: the moth, the whisper, the four lines, stage 58, objectives 58 and 59.
 - **B5's dusk scene** had the same never-ending package action to its last phase (`MPM_MQ_LunaDuskStand`); it had no End fragment, so nothing showed, but the scene may have kept playing and kept Luna in that package. Its last phase (phase 3) now ends on `IsSceneActionComplete MPM_MQ_DuskScene 3 == 1`. The B5 tests were not run again.
 - **Stray masters removed** with xEdit's Clean Masters (through `mpm xedit`): `GSQTutorial.esp` and `Moth Priest - Dialogue Probe.esp`. The masters are now Skyrim, Update, Dawnguard, What the Lamp Saw and Duskwing Moth. xEdit's save also reordered some lists in the Spriggit text (regions of six vanilla cells we override, the navmesh info map, one quest's script order) and cleared an unused bit in those cells' grid flags (bit 0x400, outside the land-hiding bits). The navmesh map's lines are the same when sorted.

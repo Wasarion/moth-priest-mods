@@ -522,6 +522,9 @@ Function Fragment_35()
 ;BEGIN CODE
 Alias_SolitudeMarker.ForceRefTo(SolitudeMapmarkerRef)
 Alias_Luna.GetActorRef().EvaluatePackage()
+If IsObjectiveDisplayed(55)
+	SetObjectiveCompleted(55)
+EndIf
 SetObjectiveDisplayed(58)
 SetObjectiveDisplayed(59)
 ;END CODE
@@ -549,6 +552,11 @@ EndFunction
 Function Fragment_33()
 ;BEGIN CODE
 (Alias_Luna as MPM_MQ_LunaNightScript).StartNightWait()
+; The writ is still open: Wait only goes on once it's closed, so the new objective doesn't cover the page.
+Utility.Wait(0.1)
+If GetStageDone(53) && !GetStageDone(58)
+	SetObjectiveDisplayed(55)
+EndIf
 ;END CODE
 EndFunction
 ;END FRAGMENT
@@ -673,6 +681,10 @@ SetObjectiveDisplayed(53)
 (Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()
 
 (Alias_Solvig as MPM_MQ_SolvigNightScript).GetUp()
+If GetStageDone(55) && !GetStageDone(58)
+	; The writ was read before he yielded.
+	SetObjectiveDisplayed(55)
+EndIf
 ;END CODE
 EndFunction
 ;END FRAGMENT

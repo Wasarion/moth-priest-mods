@@ -262,10 +262,15 @@ Function CheckMorthal(Location here)
 EndFunction
 
 
-; A game loaded in the middle of a dream must not stay silent.
+; A game loaded in the middle of a dream must not stay silent, nor dark: the save the game makes as the player goes
+; to sleep may hold the black screen.
 Event OnPlayerLoadGame()
-	If !MPM_MQ_DreamScene.IsPlaying()
+	If !MPM_MQ_DreamScene.IsPlaying() && !bDreaming
 		Silence(False)
+		; Only while the dream is still to come: other scenes and mods use the same fade.
+		If GetOwningQuest().GetStageDone(20) && !DreamDone()
+			FadeToBlackHoldImod.Remove()
+		EndIf
 	EndIf
 	StartKagrBthar()
 EndEvent

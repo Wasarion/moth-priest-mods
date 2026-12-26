@@ -25,6 +25,12 @@ Conditions:
     Quest: 000D65:Moth Priest - Main Quest.esp
   ComparisonValue: 40
 - MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetStageConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+  ComparisonValue: 58
+- MutagenObjectType: ConditionFloat
   Data:
     MutagenObjectType: GetGlobalValueConditionData
     Global: 000D62:Moth Priest - Main Quest.esp
