@@ -170,6 +170,21 @@ Not released yet.
   - Stage 115 has a journal text (24 Dec, Q10): "Luna and Jodanya have the Scroll. Jodanya thinks he will come for it at night." It only comes when the player has to wait for the night: by day, with the eye never turned.
   - Luna and Jodanya no longer stand frozen in the middle of a step on the library's stairs when the player comes in (24 Dec): `MPM_MQ_GetUpScript` puts them on the upper floor while the loading screen still shows.
   - Ending B's farewell always comes (24 Dec): when the last foe is dead, Luna and Jodanya also stop fighting each other, and if either isn't ready for half a minute, both are put on their feet in a moment of darkness.
+  - A check before the first play-through by hand (24 Dec):
+    - Whoever comes to the lamp between 19:00 and 22:00 gets the talk in the library at once: Jodanya goes in with Luna (62) and stays in until she has given her warning (65), instead of standing at her door until 22:00.
+    - The player is Solvig's guest from stage 35 on (in a save already past 35, from the supper on, as before). Going in for the supper in the evening was trespassing.
+    - A save made as the player goes to sleep for the dream can't load with a black screen.
+    - Brother Ulpius can be killed after "You don't walk away" also when his writ was stolen from him before.
+    - The journal at stage 35 names Aurelian only when the quest sends the player to him, not to Dexion.
+    - *Return to Luna in Morthal* (objective 40) has a marker now, on Luna.
+    - Luna no longer says "Nothing in Morthal is safe" once she has left Morthal (58), and the townspeople no longer say that she sits at the mill.
+    - "You're the girl from my dream." is only there for a player who had the dream (22).
+    - One door in Morthal keeps the Unofficial Patch's correction, which our plugin undid.
+  - Texts from the same check (24 Dec), approved by Wasarion:
+    - Two new objectives where the journal gave no hint: *Have supper at Solvig's house* (37), from stage 35 until Solvig has given the stew and the letter, and *Go back to Solvig's house after dark* (55), from reading the writ (once Ulpius has yielded) until the night's scene is over. Both point at Solvig. A save already past stage 35 or 55 doesn't show them.
+    - The journal at stage 32 has the story's own words, with a version for a player who didn't have the dream. Stage 82 has them too: they say that the Argonians sold the speaking-thing and that Calixto Corrium has it.
+    - The journal at stage 120 says "At once" instead of "That night" when the attack comes by day because the eye was turned.
+    - *Moth Sight* and *Look It Up* say in the magic menu what they do.
   - The library (25 Dec): the way to Luna's bed is open (the long reading table stood right across it; now a square one), and Luna and Jodanya walk to their beds by themselves while the player is in the room. The room has a new navmesh that stays off the walls and the furniture, Jodanya gets up from her writing table on the open side, and Luna no longer stands on top of Jodanya's bed.
 - Fixed (25 Dec): a player who left Jodanya's talk at the lamp, or Brother Ulpius's after his yield, without an answer couldn't always speak to them again, and the quest stood still. Now E on them opens the same talk again. Two new tests.
 - Fixed (26 Dec): after the fight at Solvig's door, Brother Ulpius sometimes (about 1 time in 20) walked up to the player and then said nothing. Now he begins the talk himself after about 15 seconds.

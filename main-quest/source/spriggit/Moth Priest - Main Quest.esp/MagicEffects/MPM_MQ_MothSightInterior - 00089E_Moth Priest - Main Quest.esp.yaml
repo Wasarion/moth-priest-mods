@@ -33,7 +33,7 @@ CastingSoundLevel: Silent
 Sounds: []
 Description:
   TargetLanguage: English
-  Value: See through a moth's eyes to scout ahead.
+  Value: ''
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

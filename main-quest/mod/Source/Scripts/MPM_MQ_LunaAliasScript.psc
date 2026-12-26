@@ -198,6 +198,9 @@ EndFunction
 ; The MothPriest alias is filled first, so the objective's marker points at him.
 Function ShowNextObjective()
 	Quest q = GetOwningQuest()
+	; It is dark now and the supper waits (stage 37): the player is a guest in Solvig's house from here on, not a
+	; trespasser. Her house's faction is found by its form ID, because a save keeps the properties of this script.
+	Game.GetPlayer().AddToFaction(Game.GetFormFromFile(0x00000018, "Moth Priest - Main Quest.esp") as Faction)
 	If q.IsObjectiveDisplayed(32)
 		q.SetObjectiveCompleted(32)
 	EndIf
@@ -207,5 +210,9 @@ Function ShowNextObjective()
 	Else
 		MothPriest.ForceRefTo(Aurelian.GetReference())
 		q.SetObjectiveDisplayed(36)
+	EndIf
+	; Luna's letter for him waits at the supper.
+	If !q.GetStageDone(37)
+		q.SetObjectiveDisplayed(37)
 	EndIf
 EndFunction
