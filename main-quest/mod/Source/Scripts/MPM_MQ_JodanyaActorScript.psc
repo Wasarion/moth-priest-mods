@@ -34,12 +34,7 @@ Event OnUpdate()
 	If !ShouldGreet()
 		EvaluatePackage()
 	Else
-		If IsInDialogueWithPlayer()
-			quietLooks = 0
-		Else
-			EvaluatePackage()
-			SpeakIfQuiet()
-		EndIf
+		SpeakIfQuiet()
 		RegisterForSingleUpdate(5.0)
 	EndIf
 EndEvent
@@ -62,7 +57,7 @@ EndFunction
 Function SpeakIfQuiet()
 	Actor player = Game.GetPlayer()
 	Actor luna = Game.GetFormFromFile(0x00000D64, "Moth Priest - Main Quest.esp") as Actor
-	If GetDistance(player) > 500.0 || player.IsInCombat() || IsInCombat() || (luna && luna.IsInDialogueWithPlayer())
+	If IsInDialogueWithPlayer() || GetDistance(player) > 500.0 || player.IsInCombat() || IsInCombat() || (luna && luna.IsInDialogueWithPlayer())
 		quietLooks = 0
 		Return
 	EndIf
