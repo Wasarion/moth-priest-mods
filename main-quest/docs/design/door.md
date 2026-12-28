@@ -31,7 +31,7 @@ Jodanya force-greets the player (B4/C7's way: a ForceGreet package on her alias,
 |---|---|---|---|
 | `MPM_MQ_JodanyaDoorLate` (force-greet) | Jodanya | "You're late. The moths told me noon." | the two answers below |
 | `MPM_MQ_JodanyaDoorFast` | player: "We came as fast as we could." | Jodanya: "Everyone says that. Only the moths ever mean it." then, to Luna, gently: "And you must be the little moth. Come in, come in. Mind the third step. It's even older than I am, and I am very old." | **Goodbye**; end fragment: stage 61 |
-| `MPM_MQ_JodanyaDoorWho` | player: "Who are you?" | Jodanya: "I am Jodanya. I light the lamps in this city. Some of them are even for people." then the same "Little moth. Come in…" line | **Goodbye**; end fragment: stage 61 |
+| `MPM_MQ_JodanyaDoorWho` | player: "Who are you?" | Jodanya: "I am Jodanya. I light the lamps in this city. Some of them are even for people." then the same "And you must be the little moth…" line | **Goodbye**; end fragment: stage 61 |
 
 All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `GetIsID MPM_MQ_Jodanya`, stage 60 done, stage 61 not done.
 

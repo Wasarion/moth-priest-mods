@@ -37,15 +37,5 @@ Conditions:
   Data:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
-    Stage: 115
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetStageDoneConditionData
-    Quest: 000D65:Moth Priest - Main Quest.esp
-    Stage: 130
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetStageDoneConditionData
-    Quest: 000D65:Moth Priest - Main Quest.esp
     Stage: 65
   ComparisonValue: 1

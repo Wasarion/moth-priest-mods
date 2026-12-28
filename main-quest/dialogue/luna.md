@@ -17,7 +17,7 @@ Luna: Is someone there? You walk like you've come a long way. (head turned towar
 when: stage 30
 
 Luna: It's you! I know your step by now.
-when: stage >= 40
+when: stage >= 40, stage < 58
 
 Solvig: You came! She said you would. She goes to the mill when the saw stops, every evening since her father died. Come and have supper afterwards.
 when: stage done 30, stage < 32

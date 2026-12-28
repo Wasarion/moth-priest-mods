@@ -27,7 +27,7 @@ Her packages, top first: the scene (none on the road), the `Luna` alias (`MPM_MQ
 
 ## What she says on the way (t54, 28 Dec)
 
-"You came back" (0xD68) ends at stage 58. On the road she has eight greetings (0x8C8 to 0x8CF, stage 58 to 60), and in the library three more (0x8D0 to 0x8D2, from stage 63 until an ending begins). They are Random (not *Do all before repeating*: tried on 28 Dec, and with it the voice type's stock greetings, "What can I do for you?", came in between). Four are only for outdoors or for the day, and "The ground is dry here" only for outside Hjaalmarch, where the marsh is. The ones that can always be said come last, so there is always one.
+"You came back" (0xD68) ends at stage 58. On the road she has eight greetings (0x8C8 to 0x8CF, stage 58 to 60; the ones about her mother and the socks go on until 63, while they are at the lamp), and in the library three more (0x8D0 to 0x8D2, from stage 63). Two of those go on until the greetings of ending B or C take over. "Is there any news of the Scroll?" is only for stage 70 to 97: the player has been away, and does not have it yet. They are Random (not *Do all before repeating*: tried on 28 Dec, and with it the voice type's stock greetings, "What can I do for you?", came in between). Four are only for outdoors or for the day, and "The ground is dry here" only for outside Hjaalmarch, where the marsh is. The ones that can always be said come last, so there is always one.
 
 ## Not in this piece
 

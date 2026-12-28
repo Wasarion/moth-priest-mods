@@ -64,10 +64,10 @@ Built 20 Dec. His vanilla record, favour and training stay as they are. What is 
 
 | Player says (topic) | He says | Then |
 |---|---|---|
-| "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "The song? Old as the docks…", "Kota-Wasseek. Blind from the egg…", "Later a trader of ours…", "'Keep it until a reader comes,'…" | offers the two questions below |
-| "Do your people know of a blind girl from Black Marsh?" (`MPM_MQ_ScoutsMarsh`, branch `MPM_MQ_ScoutsMarshBranch`): stage 75 done, 80 not done | the same four responses | sets 80 (`TIF__060002D7`), offers the two questions |
-| "What happened to it?" (`MPM_MQ_ScoutsWhatHappened`) | Calixto dead (`GetDeadCount Calixto > 0`, the first answer): "When the Butcher's things were sold off…", "A reader came…" / alive: "Someone was hungry…", "and now it sits in the Imperial's house…" | sets 82 if it isn't (`TIF__060002D9`, `TIF__060002DA`); offers "Where did she go?" |
-| "Where did she go?" (`MPM_MQ_ScoutsWhereWent`) | "South. Where the water falls, to the stone-folk's door…" | offers "What happened to it?" |
+| "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "It's an old song, as old as the docks…", "Kota-Wasseek was her name…", "Later she sent us a speaking-thing…", "'Keep it until a reader comes,'…" | offers the two questions below |
+| "Do your people know of a blind girl from Black Marsh?" (`MPM_MQ_ScoutsMarsh`, branch `MPM_MQ_ScoutsMarshBranch`): stage 75 done, 80 not done | the same story; only the first line is another: "There is a song about her, as old as the docks…" | sets 80 (`TIF__060002D7`), offers the two questions |
+| "What happened to it?" (`MPM_MQ_ScoutsWhatHappened`) | Calixto dead (`GetDeadCount Calixto > 0`, the first answer): "When they sold off the Butcher's things…", "And now a reader has come…" / alive: "Someone was hungry…", "Now it sits in that Imperial's house of curiosities…" | sets 82 if it isn't (`TIF__060002D9`, `TIF__060002DA`); offers "Where did she go?" |
+| "Where did she go?" (`MPM_MQ_ScoutsWhereWent`) | "South, to the stone-folk's door, where the water falls…" | offers "What happened to it?" |
 
 - The follow-up questions are only offered after the story (links), as in the game's own talks. After stage 82 the story stays on offer ("What is that song about?") until 85, so the player can hear it and ask again.
 - Each answer has these conditions: `GetIsID` Scouts-Many-Marshes OR Neetrenaza OR Stands-In-Shallows (so the CK knows their voice type, `MaleArgonian` for all three), AND `GetIsAliasRef Teller`. One set of recordings serves whoever tells it.

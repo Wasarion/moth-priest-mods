@@ -33,4 +33,4 @@ Conditions:
   Data:
     MutagenObjectType: GetStageConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
-  ComparisonValue: 60
+  ComparisonValue: 63

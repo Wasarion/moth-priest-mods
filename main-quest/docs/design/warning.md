@@ -36,7 +36,7 @@ A **Blocking** branch, `MPM_MQ_JodanyaWarningBranch`: its first topic takes the 
 - **Jodanya's greetings**, approved by Wasarion on 18 Dec. Her voice type is our own, so the game has no greeting for her. Both are in the quest's greetings topic (`MPM_MQ_LunaHellos`, which all our people share), for Jodanya once stage 65 is done; the game picks one at random:
   - "Winterhold is a long walk. The book will wait. That is what worries me." Only before stage 70, because the player has the book after that.
   - "Mind the lamps. Luna is still learning which ones are for people." No end.
-- Luna has the game's own greetings.
+- Luna has greetings of her own since 28 Dec (road.md, "What she says on the way").
 
 ## Tests (mod.json), from `MPM_E-Library`
 
