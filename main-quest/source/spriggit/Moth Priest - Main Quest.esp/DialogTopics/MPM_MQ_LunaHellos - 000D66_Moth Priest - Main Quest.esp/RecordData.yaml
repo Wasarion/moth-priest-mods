@@ -1,8 +1,6 @@
 FormKey: 000D66:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_LunaHellos
 Quest: 000D65:Moth Priest - Main Quest.esp
-TopicFlags:
-- DoAllBeforeRepeating
 Category: Misc
 Subtype: Hello
 SubtypeName: HELO
