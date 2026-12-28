@@ -21,7 +21,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: There's a Moth Priest of the Cult in Skyrim. Dexion Evicus. If anyone knows where a lost Elder Scroll is, it's him.
+    Value: The Cult has a Moth Priest here in Skyrim, Dexion Evicus. If anyone knows where to look for a lost Elder Scroll, he does.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -32,7 +32,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Mother says never trust the Cult. Mother says a lot of things.
+    Value: Mother says we should never trust the Cult. But then, Mother says a lot of things.
   ScriptNotes: ''
   Edits: ''
 Conditions:

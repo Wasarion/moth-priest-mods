@@ -16,7 +16,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: An honest hand. Not a scholar's.
+    Value: An honest hand, if not a scholar's.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -27,7 +27,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: The Cult keeps very good records. Velenne the Unlit is not in them.
+    Value: The Cult keeps very good records, and there is no Velenne the Unlit in them.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -38,7 +38,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: A woman who is not in the records founded no order, and an order that was never founded has no Scroll.
+    Value: If she never lived, she founded no order. And an order that never was cannot have lost a Scroll.
   ScriptNotes: ''
   Edits: ''
 Conditions:

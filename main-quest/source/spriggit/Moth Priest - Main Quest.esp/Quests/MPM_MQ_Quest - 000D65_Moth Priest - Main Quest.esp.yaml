@@ -815,13 +815,13 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: 'Before his ink was dry on the refusal, the Moth Priest had written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her.'
+      Value: 'The Moth Priest has already written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her before someone reads that letter.'
 - Index: 50
   LogEntries:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: When I came back to Morthal, armed strangers were at Luna's door, and a man in grey was giving the orders. The Moth Priest's letter had found a reader faster than I had.
+      Value: When I came back to Morthal, armed strangers were at Luna's door, and a man in grey was giving the orders. The Moth Priest's letter had reached the Cult before I could reach her.
 - Index: 51
   LogEntries:
   - Flags: []
@@ -891,7 +891,7 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: "Hermaeus Mora has listened to the moths all along. He let Luna's call reach me, and wanted me to know it. He wants the Scroll of the Last Dusk to complete his index. His merchant stole it once and was lost with it in the Black Marsh. For the Scroll, he offers to make the Cult forget Luna, as it forgot Velenne. When I woke, a moth brought me Luna's whisper: \"Swamp-folk sing in the cold city.\""
+      Value: "Hermaeus Mora has listened to the moths all along. He let Luna's call reach me, and wanted me to know it. He wants the Scroll of the Last Dusk to complete his index. His merchant stole it once and was lost with it in Black Marsh. For the Scroll, he offers to make the Cult forget Luna, as it forgot Velenne. When I woke, a moth brought me Luna's whisper: \"Swamp-folk sing in the cold city.\""
 - Index: 80
   LogEntries:
   - Flags: []
@@ -1111,7 +1111,7 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Sleep
+    Value: Find a bed and sleep
 - Index: 22
   Flags: []
   DisplayText:
@@ -1238,12 +1238,12 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Read your way out of Apocrypha
+    Value: Read the book again to leave Apocrypha
 - Index: 75
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Ask the Argonians of Windhelm about the Black Marsh
+    Value: Ask the Argonians of Windhelm about Black Marsh
   Targets:
   - AliasID: 25
 - Index: 80
@@ -1295,6 +1295,13 @@ Objectives:
   DisplayText:
     TargetLanguage: English
     Value: Open the casing
+  Targets:
+  - AliasID: 28
+- Index: 97
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Leave the ruin with the Scroll
   Targets:
   - AliasID: 28
 - Index: 100

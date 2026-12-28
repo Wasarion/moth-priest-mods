@@ -1,0 +1,7 @@
+FormKey: 0008EA:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_LunaRegretBranch
+Quest: 000D65:Moth Priest - Main Quest.esp
+Category: Player
+Flags:
+- TopLevel
+StartingTopic: 0008EB:Moth Priest - Main Quest.esp

@@ -2,6 +2,7 @@
 
 ## 1.0.1
 - The copy at the Talos shrine lay half inside the rock, so it was hard to see and could not be picked up. It now lies in plain view at the front edge of the same rock.
+- One word in part III: the scrolls take a little light from your eyes each time you read, "like a tribute" (it was "like a tax").
 
 ## 1.0.0
 First release.

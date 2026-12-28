@@ -59,7 +59,7 @@ Stage 35 (Luna's alias script, `ShowNextObjective`) fills `MothPriest` **before*
 
 ## His greeting (in `MPM_MQ_LunaHellos`, the quest's greeting topic)
 
-> Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is not closed to visitors, but I would prefer it were. What do you want?
+> Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is open to visitors, though I would rather it were not. What do you want?
 
 The story's own line. Stand-in voice from `mpm stand-in`.
 

@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: The moths say the Cult has stopped looking.
+    Value: You did something, didn't you? The moths say the Cult has stopped looking for me.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: They say it as if they've forgotten what they were looking for.
+    Value: It's strange. It's as if they've forgotten what they were looking for.
   ScriptNotes: ''
   Edits: ''
 Conditions:

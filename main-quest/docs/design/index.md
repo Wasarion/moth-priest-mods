@@ -112,7 +112,7 @@ It all lives in a small quest of our own, `MPM_MQ_Index`, with new scripts.
 
 ## Luna's whisper on waking (F6, 20 Dec)
 
-The player has made the deal (73) and reads the way out. A few quiet seconds later a Duskwing Moth comes close, and Luna whispers in the player's head: "Swamp-folk sing in the cold city. The moths heard them." The end of the whisper sets stage 75: the journal, objective 73 completed, and objective 75 *Ask the Argonians of Windhelm about the Black Marsh*, with its marker on Scouts-Many-Marshes. The moth flies off.
+The player has made the deal (73) and reads the way out. A few quiet seconds later a Duskwing Moth comes close, and Luna whispers in the player's head: "Swamp-folk sing in the cold city. The moths heard them." The end of the whisper sets stage 75: the journal, objective 73 completed, and objective 75 *Ask the Argonians of Windhelm about Black Marsh*, with its marker on Scouts-Many-Marshes. The moth flies off.
 
 | What | Record |
 |---|---|

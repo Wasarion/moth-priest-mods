@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Velenne's lot? The Dusk Wing Cult, the old books call them. Heretics.
+    Value: Velenne's lot? The old books call them the Dusk Wing Cult. Heretics.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Went blind, got scattered, died out centuries ago, or so the books say.
+    Value: They went blind, scattered, and died out centuries ago. Or so the books say.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -45,7 +45,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Odd thing. A herb-woman from Morthal asks me that same question every year or two.
+    Value: Odd thing, though. A herb-woman from Morthal comes and asks me the same question every year or two.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -56,7 +56,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Solvig. Never buys a book. Always brings snowberries.
+    Value: Solvig, her name is. Never buys a book, but she always brings snowberries.
   ScriptNotes: ''
   Edits: ''
 Conditions:

@@ -1,0 +1,8 @@
+FormKey: 0008DF:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_EndingCHellos
+Quest: 000873:Moth Priest - Main Quest.esp
+TopicFlags:
+- DoAllBeforeRepeating
+Category: Misc
+Subtype: Hello
+SubtypeName: HELO

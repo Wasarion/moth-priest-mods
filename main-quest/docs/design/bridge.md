@@ -28,7 +28,7 @@ The middle of the road is x 135020, at height −12565. Two guards walk on the g
 |---|---|---|
 | The speaker | Brother Ulpius Cato (`MPM_MQ_Ulpius`, switched off since he was let go) | Brother Severan Tullo (`MPM_MQ_Severan`, new) |
 | With him | three Cult men (`MPM_MQ_CultMan`, new) | the same |
-| First words | "I told them you'd be easy to find. You were." | "Brother Ulpius yielded. I was sent because I don't." |
+| First words | "I told them you would be easy to find, and here you are." | "Brother Ulpius yielded. They sent me because I never do." |
 | The end | he stops, reads the letter, gives it to the player and goes to Morthal | he dies; the letter is on him |
 
 **Alive or dead** is read from Ulpius himself, not from a stage. A player who never decided about him counts as having spared him.
@@ -60,9 +60,9 @@ Placed by the console in the test, all five stood calm in daylight on the bridge
 2. **They wait** in the court, calm, until the player comes out of either arch (a trigger across the court).
 3. **The line, then the fight.** `MPM_MQ_CultAmbushFaction` turns on the player, as at stage 50.
 4. **Ulpius:** essential in this quest. When his three men are down, or he is beaten, the fight stops as in `MPM_MQ_UlpiusYieldScript` (both sides neutral, the combat alarm off). His three lines:
-   - "Read this. I carried it all the way from Cyrodiil and didn't open it. First letter I never read."
-   - "The writ said alive. Quietly. I believed in quietly."
-   - "I'm done with them. I'll go to Morthal. Someone should stand at that door who knows what's coming."
+   - "Enough! Read this. I carried it all the way from Cyrodiil, the only letter I never opened. I've opened it now."
+   - "The writ said alive, and quietly. I believed in quietly. Now they want the house burned, with the girl and her mother inside."
+   - "I'm done with them. I'm going to Morthal. Someone should stand at that door who knows what's coming."
 
    The player has the letter, and 87 is set with its first journal text. He walks off south.
 5. **Severan:** fights to the death. Taking the letter from his body sets 87 with its second journal text.
@@ -90,7 +90,7 @@ Instead of a trigger box across the court, the script measures the player's dist
 
 ## Ulpius in Morthal (G6)
 
-After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). One greeting: "Nothing for this house today. Nothing that arrived, anyway."
+After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). One greeting: "No letters for this house today. None that arrived, at any rate."
 
 ### What G6 built (21 Dec)
 

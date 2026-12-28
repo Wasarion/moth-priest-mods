@@ -9,7 +9,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Someone's there. You walk like you've come a long way.
+    Value: Is someone there? You walk like you've come a long way.
   ScriptNotes: head turned toward the sound, not the player
   Edits: ''
 Conditions:

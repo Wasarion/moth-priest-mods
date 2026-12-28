@@ -133,6 +133,12 @@ Each ending starts the quest `MPM_MQ_After`. Once every game hour it looks what 
 
 Stage 200 also lets go of the black book, the writ and the lexicon as quest items.
 
+## What they say afterwards (t54, 28 Dec)
+
+Each ending has greetings of its own, in its own quest, so they win over the older ones: `MPM_MQ_EndingAHellos` (0x891), `MPM_MQ_EndingBHellos` (0x8D7), `MPM_MQ_EndingCHellos` (0x8DF). Luna has three or four each time, Jodanya and Solvig one, and Jodanya her older line about the lamps in B and C. All of them are Random, and the topic is *Do all before repeating*: every line comes once before one comes again.
+
+After B and C the player can ask Luna *How are you getting on, Luna?* (`MPM_MQ_LunaHowAreYou`, 0x8E7) and *Do you ever regret writing that letter?* (`MPM_MQ_LunaRegret`, 0x8EB).
+
 ## I7: what a second reading found
 
 All scripts of Parts H and I were read once more by somebody who hadn't written them. Fixed since:

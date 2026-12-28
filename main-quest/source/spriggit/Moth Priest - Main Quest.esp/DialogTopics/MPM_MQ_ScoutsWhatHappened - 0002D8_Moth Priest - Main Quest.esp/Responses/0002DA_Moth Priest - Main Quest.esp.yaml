@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Someone was hungry. Someone is always hungry. It was sold for bread, and sold again,
+    Value: Someone was hungry. Someone is always hungry here. It was sold for bread, and then it was sold again.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: and now it sits in the Imperial's house of curiosities with a little card under it.
+    Value: Now it sits in that Imperial's house of curiosities, with a little card under it.
   ScriptNotes: ''
   Edits: ''
 Conditions:

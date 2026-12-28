@@ -44,11 +44,11 @@ A **Blocking** branch, `MPM_MQ_UlpiusBranch`. Every info: `GetIsID MPM_MQ_Ulpius
 
 | Topic | Player says | He says | End fragment | Links to |
 |---|---|---|---|---|
-| `MPM_MQ_UlpiusYield`, info 1: the player has the writ (`GetItemCount MPM_MQ_CultWrit >= 1` on the Target) | (force-greet) | Kill me or don't. If I don't come back, they'll send someone who doesn't yield. | | the four |
-| `MPM_MQ_UlpiusYield`, info 2 | (force-greet) | Enough! Enough. I yield. / You don't know what she is. The unlit woman's words are a sickness. / They travel by moth. Every blind child who hears them is another wound. | `Yielded()` | Writ (Invisible Continue) |
-| `MPM_MQ_UlpiusWrit` | (none) | Read it. It's older than both of us. / Kill me or don't. If I don't come back, they'll send someone who doesn't yield. | `GiveWrit()` | the four |
-| `MPM_MQ_UlpiusWho` | Who sent you? | No one sent me. The Elders write letters. Men like me read them. | | Fast, Go, Kill |
-| `MPM_MQ_UlpiusFast` | How did you get here so fast? | I carry the Cult's letters in Skyrim. I read them, too. Someone has to. | | Who, Go, Kill |
+| `MPM_MQ_UlpiusYield`, info 1: the player has the writ (`GetItemCount MPM_MQ_CultWrit >= 1` on the Target) | (force-greet) | Kill me or let me go. But if I don't come back, they'll send someone who doesn't yield. | | the four |
+| `MPM_MQ_UlpiusYield`, info 2 | (force-greet) | Enough! Enough. I yield. / You don't know what she is. The unlit woman's words are a sickness, and they travel by moth. / Every blind child who hears them is another wound. | `Yielded()` | Writ (Invisible Continue) |
+| `MPM_MQ_UlpiusWrit` | (none) | Here, read it yourself. It's older than the two of us put together. / Kill me or let me go. But if I don't come back, they'll send someone who doesn't yield. | `GiveWrit()` | the four |
+| `MPM_MQ_UlpiusWho` | Who sent you? | No one sent me. The Elders would have talked it over for a year. I read the priest's report, and I came. | | Fast, Go, Kill |
+| `MPM_MQ_UlpiusFast` | How did you get here so fast? | I carry the Cult's letters in Skyrim, and I read them, too. Someone has to. | | Who, Go, Kill |
 | `MPM_MQ_UlpiusGo` | Go. Tell them she isn't easy to find anymore. | (no words: one response that is a single space) | `SetStage(54)` | (Goodbye) |
 | `MPM_MQ_UlpiusKill` | No. You don't walk away from this. *(new)* | Then do it. *(new)* | `FightToTheDeath()` | (Goodbye) |
 

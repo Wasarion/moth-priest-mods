@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Jodanya. I light the lamps. Some of them for people.
+    Value: I am Jodanya. I light the lamps in this city. Some of them are even for people.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Little moth. Come in. Mind the third step. It's older than I am, and I am very old.
+    Value: And you must be the little moth. Come in, come in. Mind the third step. It's even older than I am, and I am very old.
   ScriptNotes: ''
   Edits: ''
 Conditions:

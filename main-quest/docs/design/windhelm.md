@@ -65,7 +65,7 @@ Built 20 Dec. His vanilla record, favour and training stay as they are. What is 
 | Player says (topic) | He says | Then |
 |---|---|---|
 | "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "The song? Old as the docks…", "Kota-Wasseek. Blind from the egg…", "Later a trader of ours…", "'Keep it until a reader comes,'…" | offers the two questions below |
-| "What do your people know about the Black Marsh and a blind girl?" (`MPM_MQ_ScoutsMarsh`, branch `MPM_MQ_ScoutsMarshBranch`): stage 75 done, 80 not done | the same four responses | sets 80 (`TIF__060002D7`), offers the two questions |
+| "Do your people know of a blind girl from Black Marsh?" (`MPM_MQ_ScoutsMarsh`, branch `MPM_MQ_ScoutsMarshBranch`): stage 75 done, 80 not done | the same four responses | sets 80 (`TIF__060002D7`), offers the two questions |
 | "What happened to it?" (`MPM_MQ_ScoutsWhatHappened`) | Calixto dead (`GetDeadCount Calixto > 0`, the first answer): "When the Butcher's things were sold off…", "A reader came…" / alive: "Someone was hungry…", "and now it sits in the Imperial's house…" | sets 82 if it isn't (`TIF__060002D9`, `TIF__060002DA`); offers "Where did she go?" |
 | "Where did she go?" (`MPM_MQ_ScoutsWhereWent`) | "South. Where the water falls, to the stone-folk's door…" | offers "What happened to it?" |
 
@@ -103,12 +103,12 @@ Built 21 Dec. What is in the plugin:
 
 | Player says (topic) | Conditions | Calixto says | Then |
 |---|---|---|---|
-| "I'm looking for a Dwemer lexicon." (`MPM_MQ_CalixtoLexicon`) | stage 82 done, 85 not done | "Ah, the Dwarven piece. No one knows what it does. That's what makes it priceless. Well. It has a price." | offers the four below |
-| "I'll take it. (500 gold)" (`MPM_MQ_CalixtoBuy`) | 83 not done; the player has 500 gold | "A pleasure. Do tell me if it ever says anything." | takes 500 gold, gives the lexicon (`TIF__060002EA`) |
+| "I'm looking for a Dwemer lexicon." (`MPM_MQ_CalixtoLexicon`) | stage 82 done, 85 not done | "Ah, the Dwarven piece! No one knows what it does, and that is what makes it priceless. Well, almost priceless." | offers the four below |
+| "I'll take it. (500 gold)" (`MPM_MQ_CalixtoBuy`) | 83 not done; the player has 500 gold | "A pleasure doing business with you. Do tell me if it ever says anything!" | takes 500 gold, gives the lexicon (`TIF__060002EA`) |
 | the same | 83 not done; less gold | the game's own "I'm sorry, but you don't seem to have enough gold to pay for that." (shared from `PlayerHouseDecorateBroke`, recorded for his voice, `MaleOldKindly`) | nothing |
 | "I'll take it. (200 gold)" (`MPM_MQ_CalixtoBuyLow`) | 83 done; 200 gold, or the same "not enough gold" | the same two | 200 gold (`TIF__060002EC`) |
-| "It was meant for a reader. I'm the reader. (Persuade)" (`MPM_MQ_CalixtoPersuade`) | 83 not done; the player's Speech ≥ `SpeechAverage` (50) | "Now that is a better story than the one on the card. Two hundred, then." | quiet stage 83, Speech XP through the game's `DialogueFavorGeneric` (`TIF__060002EE`); offers the 200 gold answer |
-| the same | 83 not done; less Speech | "Everyone has a story. The price has none. Five hundred." | offers the 500 gold answer again; the player may try again |
+| "It was meant for a reader, and I'm the reader. (Persuade)" (`MPM_MQ_CalixtoPersuade`) | 83 not done; the player's Speech ≥ `SpeechAverage` (50) | "Now that is a much better story than the one on the card. Very well, two hundred." | quiet stage 83, Speech XP through the game's `DialogueFavorGeneric` (`TIF__060002EE`); offers the 200 gold answer |
+| the same | 83 not done; less Speech | "Everyone who comes in here has a story. The price is still five hundred." | offers the 500 gold answer again; the player may try again |
 | "Another time." (`MPM_MQ_CalixtoLeave`) | | (nothing) | ends the talk |
 
 **Calixto dead.** Scouts's dead-Calixto answer to *What happened to it?* (`TIF__060002D9`, G2) now also gives the lexicon (`Give`) and so sets 85. It is on offer whenever the story is, so it covers both cases: Calixto dead before 82, and Calixto dying while the lexicon is still on the shelf (then the player can also just take it there).

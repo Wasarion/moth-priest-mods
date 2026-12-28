@@ -50,7 +50,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: And now my side. The Cult will forget the girl. I said so. I did not say only the Cult.
+    Value: And now, my side of the bargain. The Cult will forget the girl, as I promised. I never said that only the Cult would.
   ScriptNotes: weight on "only"
   Edits: ''
 - EmotionValue: 50
@@ -61,7 +61,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: By everyone. Her teacher's order, her mother, the lamplighter, the brother who carries letters. Everyone but you.
+    Value: 'Everyone will forget her: her own mother, the lamplighter, the brother who carries the letters. Everyone except you.'
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -72,7 +72,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: You hold my index, and my index holds her. Read it whenever you like. It is the only place she is.
+    Value: You hold my index, and my index now holds her. Read it whenever you wish. It is the only place she is.
   ScriptNotes: ''
   Edits: ''
 Conditions:

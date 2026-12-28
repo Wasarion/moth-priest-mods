@@ -51,10 +51,10 @@ Actors: WhisperMarker, Luna, Solvig. Flags: none (not Begin on quest start). Its
 | Phase | Who | Line |
 |---|---|---|
 | 1 | WhisperMarker (Speaker `MPM_MQ_Jodanya`; Force Subtitle; audio `SOMDialogue2D`) | Little moth of the marsh. Come where the lamps never sleep. Find the one lit at noon. |
-| 2 | Luna | Lamps that never sleep. That's a city. A big one. The moths say west, over the water. |
-| 3 | Solvig | Go. I'll be here when you come back. I always am. |
+| 2 | Luna | Lamps that never sleep... That must be a city, a big one. The moths say it's to the west, across the water. Solitude! |
+| 3 | Solvig | You have to go, Luna. They know where you live now. I'll be here when you come back, like I always am. |
 | 4 | Luna | Mother... |
-| 5 | Solvig | Take your cloak. And take the stranger. They look like they know the roads. |
+| 5 | Solvig | Take your cloak, it's cold by the sea. And go with our friend here. They know the roads, and they've already fought for you once. |
 
 - Phase 1's end fragment: `(GetOwningQuest().GetAlias(0) as MPM_MQ_LunaNightScript).MothFliesOff()` (alias 0 is Luna, as in C6's Wing Dust scene).
 - Luna: package action `MPM_MQ_LunaNightStand`, phases 1 to 5. Solvig: package action `MPM_MQ_SolvigRest`, phases 1 to 5.

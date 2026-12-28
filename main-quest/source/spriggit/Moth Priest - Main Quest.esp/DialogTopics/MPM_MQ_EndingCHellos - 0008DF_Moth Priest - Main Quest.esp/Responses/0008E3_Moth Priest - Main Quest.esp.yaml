@@ -1,0 +1,30 @@
+FormKey: 0008E3:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - Random
+PreviousDialog: 0008E2:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Come in, come in. Luna walks to the market in broad daylight now. I am told that is what young people do.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000F8:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000873:Moth Priest - Main Quest.esp
+    Stage: 20
+  ComparisonValue: 1

@@ -34,3 +34,9 @@ EndFunction
 Function ToTheScroll()
 	Waterfall.ForceRefTo(DeepRoom.GetReference())
 EndFunction
+
+
+; Stage 97, called by the Main Quest: the player has the Scroll and should leave the ruin.
+Function ToTheWayOut()
+	Waterfall.ForceRefTo(OutsideDoor.GetReference())
+EndFunction

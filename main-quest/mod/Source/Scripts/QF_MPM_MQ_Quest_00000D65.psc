@@ -305,6 +305,9 @@ Function Fragment_75()
 If IsObjectiveDisplayed(95) && !IsObjectiveCompleted(95)
 	SetObjectiveCompleted(95)
 EndIf
+If IsObjectiveDisplayed(97)
+	SetObjectiveCompleted(97)
+EndIf
 SetObjectiveDisplayed(100)
 SetObjectiveDisplayed(101)
 ;END CODE
@@ -356,6 +359,10 @@ If !GetStageDone(95)
 EndIf
 SetObjectiveCompleted(95)
 (Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_ScrollQuestScript).GiveBoth()
+If !GetStageDone(100)
+	(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheWayOut()
+	SetObjectiveDisplayed(97)
+EndIf
 ;END CODE
 EndFunction
 ;END FRAGMENT

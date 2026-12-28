@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: May I keep this? For the records.
+    Value: May I keep this letter? For the records.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Tell the girl I am sorry. I am. Good day.
+    Value: Tell the girl that I am sorry. I truly am. Good day.
   ScriptNotes: ''
   Edits: ''
 Conditions:

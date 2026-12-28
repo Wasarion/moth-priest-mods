@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Reader. You held the lamp steady long enough to read it. Good.
+    Value: So you are the reader. You held the lamp steady to the very last page. Good.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: There is a scroll I read once, and should not have. It did not stay where it was put.
+    Value: Long ago I read a scroll that should have stayed sealed. It has travelled far since then, and now it lies hidden in this land.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -45,7 +45,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Something patient has turned its eye to this land. It wants what I read. It must not have it.
+    Value: Something patient has turned its eye to this land. It is looking for the scroll, too, and it must never learn what I read that night.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -56,7 +56,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Find the Scroll of the Last Dusk before the eye does. I was never in this land; I do not know its roads. The girl cannot see them. You can.
+    Value: Find the Scroll of the Last Dusk before the eye in the dark does. I do not know the roads here, and the girl cannot see them. But you can.
   ScriptNotes: ''
   Edits: ''
 Speaker: 000005:Moth Priest - Main Quest.esp
