@@ -576,9 +576,6 @@ VirtualMachineAdapter:
     - Name: MPM_MQ_SolvigAliasScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
-        Name: FoodVenisonStew
-        Object: 0F431D:Skyrim.esm
-      - MutagenObjectType: ScriptObjectProperty
         Name: LunaLetter
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 12
@@ -810,6 +807,11 @@ Stages:
       TargetLanguage: English
       Value: "The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before \"the eye in the dark\" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Aurelian Sevo, a Moth Priest of the Cult camped at the Ancestor Glade, may know where it is."
 - Index: 37
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Solvig gave me soup, and a letter for the Moth Priest. Luna told her what to write. She has a question for him that only somebody who listens to the moths can answer.
 - Index: 38
 - Index: 39
 - Index: 40

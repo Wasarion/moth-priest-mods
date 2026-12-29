@@ -18,6 +18,17 @@ Responses:
     Value: Many people hear voices in the marshes. Most of the time, it is only the marsh.
   ScriptNotes: ''
   Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: She asks if my moths talk to me. No. They never have. I stopped waiting for it a long time ago.
+  ScriptNotes: ''
+  Edits: ''
 Conditions:
 - MutagenObjectType: ConditionFloat
   Flags:

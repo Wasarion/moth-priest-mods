@@ -1,14 +1,4 @@
 FormKey: 0000B4:Moth Priest - Main Quest.esp
-VirtualMachineAdapter:
-  Scripts:
-  - Name: TIF__050000B4
-  ScriptFragments:
-    MutagenObjectType: ScriptFragments
-    FileName: TIF__050000B4
-    OnEnd:
-      ExtraBindDataVersion: 1
-      ScriptName: TIF__050000B4
-      FragmentName: Fragment_0
 Flags: {}
 PreviousDialog: 000093:Moth Priest - Main Quest.esp
 FavorLevel: None
@@ -21,7 +11,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Sit down and eat first. Whatever she told you will still be true after supper.
+    Value: There you are. The soup's hot. Come and talk to me.
   ScriptNotes: ''
   Edits: ''
 Conditions:

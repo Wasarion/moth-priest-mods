@@ -16,7 +16,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 30 | The player reaches Morthal | `MPM_MQ_PlayerAliasScript` (the player's location) | yes, two versions: with or without the dream (22) | 30 *Meet Luna at the lumber mill at dusk* | A6 |
 | 32 | Luna at the mill, and her question about the book | the end of her talk | yes, two versions: with or without the dream (22) | 32 *Wait with Luna until dark* | B4 |
 | 35 | Full dark: the moths cover Luna and Velenne speaks | the last line of `MPM_MQ_DuskScene` | yes, two versions: Dexion, or Aurelian before *Prophet* | 35 *Ask Dexion Evicus about the Scroll of the Last Dusk*, or 36 *Ask Aurelian Sevo at the Ancestor Glade*; with either, 37 *Have supper at Solvig's house* (Solvig) | B5 |
-| 37 | Quiet: Solvig has given the stew and *A Letter for the Moth Priest* | `MPM_MQ_SolvigAliasScript` | | 37 completed | B6 |
+| 37 | Solvig has given the soup and *A Letter for the Moth Priest* | `MPM_MQ_SolvigAliasScript` | yes (29 Dec) | 37 completed | B6 |
 | 38 | Quiet: Luna's line about the letter is said | the end of her line | | | B6 |
 | 39 | Quiet: Solvig's answer is said | the end of her line | | | B6 |
 | 40 | The Moth Priest keeps Luna's letter and says no | the end of his talk | yes | 40 *Return to Luna in Morthal* | C3 |
