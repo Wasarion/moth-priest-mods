@@ -4,6 +4,13 @@ MajorRecordFlagsRaw: 262144
 EditorID: MPM_MQ_Luna
 SkyrimMajorRecordFlags:
 - Compressed
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_LunaBlindfoldScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DLC1ClothesMothPriestBlindfold
+      Object: 0047DA:Dawnguard.esm
 ObjectBounds:
   First: -22, -14, 0
   Second: 22, 14, 128
