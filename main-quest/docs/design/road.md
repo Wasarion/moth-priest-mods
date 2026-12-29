@@ -29,6 +29,17 @@ Her packages, top first: the scene (none on the road), the `Luna` alias (`MPM_MQ
 
 "You came back" (0xD68) ends at stage 58. On the road she has eight greetings (0x8C8 to 0x8CF, stage 58 to 60; the ones about her mother and the socks go on until 63, while they are at the lamp), and in the library three more (0x8D0 to 0x8D2, from stage 63). Two of those go on until the greetings of ending B or C take over. "Is there any news of the Scroll?" is only for stage 70 to 97: the player has been away, and does not have it yet. They are Random (not *Do all before repeating*: tried on 28 Dec, and with it the voice type's stock greetings, "What can I do for you?", came in between). Four are only for outdoors or for the day, and "The ground is dry here" only for outside Hjaalmarch, where the marsh is. The ones that can always be said come last, so there is always one.
 
+## What she says by herself (29 Dec)
+
+After the first play-through ("more idle comments"). Until then she only spoke when the player spoke to her.
+
+- **How the game does it:** hired mercenaries comment on the road with one topic of the kind *Idle*, `HirelingIdles`. After each line `HirelingCommentScript` writes the earliest time for the next one into a global, about one game hour later (three minutes of play). Ours is built the same way, but waits half a game hour (a minute and a half): on the move she speaks less often than the pause allows.
+- **The topic** `MPM_MQ_LunaRoadIdles` (0xEC1) has 17 lines (0xEC2 to 0xED2). Her follow package already allows idle chatter. All of them are Random and need: Luna, stage 58 to 60, the player neither sneaking nor in a fight, and the time in the global `MPM_MQ_LunaCommentNextAllowed` (0xEC0) passed.
+- **The script** `MPM_MQ_LunaRoadCommentScript` is on every line and sets that time. It is a script of its own, on the lines, so saves with the quest already running need nothing.
+- **What the lines are about:** six are general, or about the marsh and the sea (the player hears each once a day at most, and they come up only half the time, so that the others get a turn). The others wait for their moment: night (3), sun, rain, snow, Dragon Bridge, a town by day (not Morthal, where everybody knows her), the streets of Solitude by day, an inn, a dungeon.
+- **Close to the player she greets instead.** With Luna nearer than about 150 units no line came in several minutes, only her greetings; from 180 on they came every 10 to 20 seconds (with the pause switched off). On open ground (the farms by Whiterun) she keeps farther away than that: four lines in two and a half minutes of running. A player who stands still with her right beside them hears only the greetings.
+- She is blind: she only speaks of what she hears, smells and feels.
+
 ## Not in this piece
 
 - Stage 60 (the lamp, the cellar door): Part E.
