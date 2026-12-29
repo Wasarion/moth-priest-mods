@@ -795,7 +795,7 @@
     {"time": "03:00"},
     {"tool": "console", "args": {"command": "player.moveto 020048D7", "capture": true}},
     {"tool": "wait", "args": {"ms": 8000}},
-    {"where": "MPM_MQ_AurelianRef", "near": "MPM_MQ_AurelianBedroll", "within": 300, "asleep": true, "wait": 120},
+    {"where": "MPM_MQ_AurelianRef", "near": "MPM_MQ_AurelianBedMarker", "within": 300, "asleep": true, "wait": 120},
     {"screenshot": "c2-asleep"}
    ]},
   {"name": "Aurelian says no, keeps Luna's letter, and his sealed letter sets stage 45 (C3, C4)",

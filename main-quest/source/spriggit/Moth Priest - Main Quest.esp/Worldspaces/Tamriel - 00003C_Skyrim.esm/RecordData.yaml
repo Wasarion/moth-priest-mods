@@ -81,14 +81,12 @@ TopCell:
   - MutagenObjectType: PlacedObject
     FormKey: 0000B9:Moth Priest - Main Quest.esp
     MajorRecordFlagsRaw: 1024
-    EditorID: MPM_MQ_AurelianBedroll
+    EditorID: MPM_MQ_AurelianBedMarker
     SkyrimMajorRecordFlags:
     - 0x400
-    Base: 03B3CD:Skyrim.esm
-    Owner: 0000B8:Moth Priest - Main Quest.esp
+    Base: 00003B:Skyrim.esm
     Placement:
-      Position: -13440, -95930, 9468
-      Rotation: 0, 0, 1.5707964
+      Position: -12795, -95250, 9462
   - MutagenObjectType: PlacedObject
     FormKey: 0000BA:Moth Priest - Main Quest.esp
     MajorRecordFlagsRaw: 1024
@@ -97,8 +95,8 @@ TopCell:
     - 0x400
     Base: 07872B:Skyrim.esm
     Placement:
-      Position: -13170, -95980, 9480
-      Rotation: 0, 0, 5.6374135
+      Position: -12650, -95265, 9482
+      Rotation: 0, 0, 2.69
   - MutagenObjectType: PlacedNpc
     FormKey: 0000BE:Moth Priest - Main Quest.esp
     MajorRecordFlagsRaw: 1024
@@ -107,8 +105,8 @@ TopCell:
     - 0x400
     Base: 0000B8:Moth Priest - Main Quest.esp
     Placement:
-      Position: -13300, -95850, 9480
-      Rotation: 0, 0, 2.1816616
+      Position: -12700, -95260, 9476
+      Rotation: 0, 0, 2.4
     MajorFlags:
     - Persistent
   - MutagenObjectType: PlacedObject
@@ -120,7 +118,7 @@ TopCell:
     - InitiallyDisabled
     Base: 0000C7:Moth Priest - Main Quest.esp
     Placement:
-      Position: -13290, -96085, 9545
+      Position: -12650, -95185, 9541
       Rotation: 0, 0, 0.34906584
   - MutagenObjectType: PlacedObject
     FormKey: 0000DA:Moth Priest - Main Quest.esp

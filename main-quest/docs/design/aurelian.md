@@ -19,33 +19,34 @@ Build sheet, 9 Dec 2026. Who he is comes from the story's notes (`kb/characters/
 
 **His day** (his life, so on his NPC record; vanilla pattern from Arniel Gane and Paratus: timed packages above a catch-all sandbox):
 
-1. `MPM_MQ_AurelianSleep2x5`: Sleep in his bedroll at 02:00 for 5 hours. He goes to bed late and gets up early: he "sleeps badly".
+1. `MPM_MQ_AurelianSleep2x5`: Sleep in the camp's bedroll at 02:00 for 5 hours. He goes to bed late and gets up early: he "sleeps badly".
 2. `MPM_MQ_AurelianRead18x8`: UseIdleMarker on the camp's `BookReadingIdleMarker` (vanilla, the one Saarthal's and Mzulft's scholars use), 18:00 for 8 hours. He reads by the fire until two.
 3. `MPM_MQ_AurelianSandboxCamp`: Sandbox around his editor location, radius 512, sleeping off. By day he potters about the camp, sits and reads.
 
 ## The camp, in `DLC1AncestorGladeExterior` (Tamriel −4, −24)
 
-All vanilla. As built (9 Dec), its references and where they stand:
+**Since 29 Dec he lives in the hunters' camp that is there already**, about 1,150 units from the Glade's door. The first play-through found two camps next to each other, and ours looked wrong. The hunters' camp is Skyrim's own. Dawnguard took the hunters away, put out the fire and left a bedroll. We change none of it: the bedroll, the ring of stones, the spit with its pots, the furs and the chest are the game's.
+
+What we add, all vanilla:
 
 | Reference | Base (Skyrim.esm) | Form ID | Position (x, y, z) | Notes |
 |---|---|---|---|---|
-| `MPM_MQ_AurelianFire` | `Campfire01LandBurning_Heavy_SN` | 0BB | −13230, −95900, 9480 | |
-| (light, no editor ID) | `LightCampFire01` | 0C1 | −13230, −95900, 9587 | above the fire |
-| `MPM_MQ_AurelianTent` | `ImperialTentSmallSnow` | 0C2 | −13440, −95930, 9466 | turned 90° |
-| `MPM_MQ_AurelianBedroll` | `Bedroll01F` | 0B9 | −13440, −95930, 9468 | in the tent; his (owner); persistent |
-| `MPM_MQ_AurelianReadMarker` | `BookReadingIdleMarker` | 0BA | −13170, −95980, 9480 | by the fire; persistent |
-| `MPM_MQ_AurelianTable` | `CommonTableSquare01` | 0C0 | −13320, −96060, 9480 | |
+| `MPM_MQ_AurelianFire` | `FXfireWithEmbersLogs01` | 0BB | −12600, −95367, 9481 | logs and flames in the game's dead fire |
+| (light, no editor ID) | `LightCampFire01` | 0C1 | −12596, −95362, 9588 | where Skyrim had it before Dawnguard |
+| `MPM_MQ_AurelianBedMarker` | `XMarker` | 0B9 | −12795, −95250, 9462 | on the game's bedroll (`012603:Dawnguard.esm`): his sleep package looks for a bed within 300 units of it; persistent |
+| `MPM_MQ_AurelianReadMarker` | `BookReadingIdleMarker` | 0BA | −12650, −95265, 9482 | by the fire; persistent |
+| `MPM_MQ_AurelianTable` | `CommonTableSquare01` | 0C0 | −12680, −95160, 9476 | |
 | (book) | `Book2CommonPensionOfAncestorMoth` | 0BD | on the table | his |
 | (book) | `Book4RareEffectsOfTheElderScrolls` | 0BC | on the table | his |
-| `MPM_MQ_AurelianChest` | `LargeChestNoRespawn` | 0BF | −13370, −95770, 9478 | his |
-| `MPM_MQ_AurelianRef` | `MPM_MQ_Aurelian` (0B8) | 0BE | −13300, −95850, 9480 | persistent |
+| `MPM_MQ_AurelianSealedLetterRef` | `MPM_MQ_SealedLetterAurelian` (0C7) | 0C9 | on the table | off until stage 40; persistent |
+| `MPM_MQ_AurelianRef` | `MPM_MQ_Aurelian` (0B8) | 0BE | −12700, −95260, 9476 | persistent |
 
-The Form IDs are after the CK's *Compact Active File Form IDs* (they were 350B and up before it).
+Our old camp stood around −13300, −95900. Its tent (0C2) and its chest (0BF) are gone.
 
 - **Only in the exterior cell**: nothing in the Glade's own worldspace (t44, question 2).
-- **At least about 400 units from the Glade's door** (`020048D7`, at −12724, −96504). Vanilla Landscape Corrections (in the Step Guide list, not in Mod Dev) lowers the ground by up to 192 units in a small patch around the door, and changes nothing else in this cell. Away from that patch the camp stands on the same ground with or without it.
+- **Well away from the Glade's door** (`020048D7`, at −12724, −96504). Vanilla Landscape Corrections (in the Step Guide list, not in Mod Dev) lowers the ground by up to 192 units in a small patch around the door, and changes nothing else in this cell. Away from that patch the camp stands on the same ground with or without it.
 - **Conflict check (Step Guide 3.0 list, 9 Dec):** seven plugins touch this cell's record: USSEP, Fires and Embers Clipping Fix, DynDOLOD.esm, Relighting Skyrim, Vanilla Landscape Corrections, Embers XD and Occlusion. Their changes to the cell record itself are only the same six regions in another order and unused bytes, so our copy of the record loses nothing. Their references (2 from USSEP, 5 from Fires and Embers, and so on) aren't ours to touch, and we don't. Occlusion.esp's occlusion data stays theirs: it loads last.
-- Navmesh: the cell has vanilla navmesh. It's patched only if the tent blocks it.
+- Navmesh: the cell has vanilla navmesh, and nothing of ours needs a change to it.
 
 ## The quest: `MothPriest`, filled at stage 35
 
@@ -70,7 +71,7 @@ The story's own line. Stand-in voice from `mpm stand-in`.
 - He says his greeting.
 - Before stage 35 runs again he isn't Essential (only Protected).
 - The quest is started again and run to stage 35 (the save is older than the new aliases): objective 36 shows, 35 doesn't, and Aurelian is Essential now, so `MothPriest` holds him.
-- At 03:00 he is asleep within 300 units of his bedroll. The night passes in Morthal and the player comes back at 03:00: on this PC the game hangs when time passes 20:00 at the Glade, even with the whole camp disabled (9 Dec), so that hang isn't the camp's. It still needs finding out.
+- At 03:00 he is asleep within 300 units of the bedroll (`MPM_MQ_AurelianBedMarker`). The night passes in Morthal and the player comes back at 03:00: on this PC the game hangs when time passes 20:00 at the Glade, even with the whole camp disabled (9 Dec), so that hang isn't the camp's. It still needs finding out.
 
 ## Open
 
