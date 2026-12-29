@@ -30,12 +30,15 @@ Phases:
   Unused2: {}
   EditorWidth: 200
 - Name: ''
+  Unused2: {}
+  EditorWidth: 200
+- Name: ''
   CompletionConditions:
   - MutagenObjectType: ConditionFloat
     Data:
       MutagenObjectType: IsSceneActionCompleteConditionData
       Scene: 000106:Moth Priest - Main Quest.esp
-      SceneActionIndex: 5
+      SceneActionIndex: 8
     ComparisonValue: 1
   Unused2: {}
   EditorWidth: 200
@@ -118,7 +121,7 @@ Actions:
   ActorID: 0
   Index: 6
   StartPhase: 0
-  EndPhase: 4
+  EndPhase: 5
   Packages:
   - 000104:Moth Priest - Main Quest.esp
 - Type: Package
@@ -126,9 +129,22 @@ Actions:
   ActorID: 7
   Index: 7
   StartPhase: 0
-  EndPhase: 4
+  EndPhase: 5
   Packages:
   - 000103:Moth Priest - Main Quest.esp
+- Name: ''
+  ActorID: 0
+  Index: 8
+  Flags:
+  - HeadtrackPlayer
+  StartPhase: 5
+  EndPhase: 5
+  Topic: 000EB0:Moth Priest - Main Quest.esp
+  HeadtrackActorID: -1
+  LoopingMax: 10
+  LoopingMin: 1
+  Emotion: Neutral
+  EmotionValue: 0
 Quest: 000D65:Moth Priest - Main Quest.esp
-LastActionIndex: 7
+LastActionIndex: 8
 VNAM: 0x03000000030000000300000003000000

@@ -1,6 +1,7 @@
 Scriptname MPM_MQ_LunaNightScript extends ReferenceAlias
 {Luna on the night after the fight (The Last Dusk, piece C8, stage 58).
-Stage 55 (the writ read) starts the wait. At full dark (20:00), once the player is in the house with
+Stage 55 (the writ read) starts the wait, and MPM_MQ_LunaNightComingScript has it look again when the
+player comes into the house. Before dark, Solvig and Luna ask the player to stay. At full dark (20:00), once the player is in the house with
 Luna and Solvig, a Duskwing Moth comes in from the dark behind Luna and flies to her face, and the scene
 MPM_MQ_NightScene plays: Jodanya's whisper, spoken by the quest's WhisperMarker at Luna's head with
 Jodanya's voice (as Velenne speaks in B5), then Luna and Solvig. The whisper's end sends the moth
@@ -36,7 +37,7 @@ Float Property DarkEnds = 5.0 Auto
 {The hour the night ends.}
 
 Float Property RetryHours = 0.25 Auto
-{Game hours to wait when the player isn't in the house, or someone is busy.}
+{Game hours to wait when the player isn't in the house.}
 
 Float Property MothSpeed = 120.0 Auto
 {How fast the moth flies from the window to Luna (units a second).}
@@ -47,19 +48,20 @@ Float Property MothFrom = 300.0 Auto
 Float Property MothFlight = 3.0 Auto
 {Seconds between the moth coming in and the whisper.}
 
+Float Property BusyWait = 5.0 Auto
+{Seconds to wait when the player is in the house, but someone is busy.}
+
 ObjectReference moth
+Bool starting = False
+; the moth is on its way and the scene hasn't begun yet
 Float fromX
 Float fromY
 Float fromZ
 
 
-; Stage 55 calls this, when the writ is read.
+; Stage 55 calls this, when the writ is read, and MPM_MQ_LunaNightComingScript when the player comes in.
 Function StartNightWait()
-	If IsDark()
-		RegisterForSingleUpdate(3.0)
-	Else
-		RegisterForSingleUpdateGameTime(DarkStarts - GameHour.GetValue())
-	EndIf
+	RegisterForSingleUpdate(3.0)
 EndFunction
 
 
@@ -90,25 +92,54 @@ Function TryStart()
 		RegisterForSingleUpdate(2.0)
 		Return
 	EndIf
-	If !IsDark()
-		RegisterForSingleUpdateGameTime(DarkStarts - GameHour.GetValue())
+	If starting
 		Return
 	EndIf
 
 	Actor luna = GetActorReference()
 	Actor mother = Solvig.GetActorReference()
-	Actor player = Game.GetPlayer()
-	If !luna || !mother || player.GetParentCell() != luna.GetParentCell() || mother.GetParentCell() != luna.GetParentCell() || player.IsInCombat() || luna.IsInCombat() || mother.IsBleedingOut()
+	Bool dark = IsDark()
+	If !dark
+		RegisterForSingleUpdateGameTime(DarkStarts - GameHour.GetValue())
+	EndIf
+	If !luna || !mother || !InHouse(luna, mother)
 		; The scene waits for the player to come into the house.
-		RegisterForSingleUpdateGameTime(RetryHours)
+		If dark
+			RegisterForSingleUpdateGameTime(RetryHours)
+		EndIf
+		Return
+	EndIf
+	If Busy(luna, mother)
+		RegisterForSingleUpdate(BusyWait)
 		Return
 	EndIf
 
+	MPM_MQ_LunaNightComingScript coming = (Self as ReferenceAlias) as MPM_MQ_LunaNightComingScript
+	If !dark
+		coming.AskToStay()
+		Return
+	EndIf
+
+	starting = True
+	coming.StopAsking()
 	MothToLuna(luna)
 	; Let the moth reach her before the whisper.
 	Utility.Wait(MothFlight)
 	WhisperMarker.GetReference().MoveTo(luna, 0.0, 0.0, 110.0)
 	MPM_MQ_NightScene.Start()
+	starting = False
+EndFunction
+
+
+; The player, Luna and Solvig are all in the house.
+Bool Function InHouse(Actor luna, Actor mother)
+	Cell here = Game.GetPlayer().GetParentCell()
+	Return here && here.IsInterior() && luna.GetParentCell() == here && mother.GetParentCell() == here
+EndFunction
+
+
+Bool Function Busy(Actor luna, Actor mother)
+	Return Game.GetPlayer().IsInCombat() || luna.IsInCombat() || mother.IsBleedingOut() || luna.IsInDialogueWithPlayer() || mother.IsInDialogueWithPlayer()
 EndFunction
 
 
