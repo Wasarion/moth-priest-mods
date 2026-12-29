@@ -1,0 +1,8 @@
+FormKey: 000EF1:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_JodanyaEarlyDoor
+Name:
+  TargetLanguage: English
+  Value: What's behind that door?
+Branch: 000EF0:Moth Priest - Main Quest.esp
+Quest: 000EE4:Moth Priest - Main Quest.esp
+SubtypeName: CUST

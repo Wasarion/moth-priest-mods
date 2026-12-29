@@ -1,0 +1,8 @@
+FormKey: 000EEB:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_JodanyaEarlyWhat
+Name:
+  TargetLanguage: English
+  Value: What are you doing out here?
+Branch: 000EEA:Moth Priest - Main Quest.esp
+Quest: 000EE4:Moth Priest - Main Quest.esp
+SubtypeName: CUST

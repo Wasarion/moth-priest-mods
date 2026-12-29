@@ -216,3 +216,4 @@ Not released yet.
 - **Three more Dwarven chests in Kagr-Bthar** (29 Dec): a chest and a jewellery box in the bedroom, and a locked chest with the best loot behind the pillar in the spheres' room. The chest in the treasure room no longer stands half in the floor. `kagr-bthar.md`.
 - **Luna talks by herself on the road to Solitude** (29 Dec): 17 lines about the way, the night, the weather and the places, with at least half a game hour between two. `road.md`.
 - **Duskwing Moths outside the lighthouse** (29 Dec): eight, by the lamp post and the steps, from 20:00 to 5:00. `library.md`.
+- **Jodanya talks to players who come to the lighthouse before the quest** (29 Dec): a greeting, and three questions. She tells them of *What the Lamp Saw* and where a copy lies. New: the quest `MPM_MQ_JodanyaEarly` and a `Seq` file. `jodanya.md`.

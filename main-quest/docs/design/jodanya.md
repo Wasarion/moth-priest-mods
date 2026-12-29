@@ -37,6 +37,26 @@ Vanilla pattern (Arniel Gane, Paratus, Aurelian): timed packages above a catch-a
 
 The test saves have the quest running, so in them this alias is **empty** (rule 4) until a stage fills it: E4's stage 60 calls `ForceRefTo` before it uses her. E3 adds the alias only.
 
+## Before the quest (29 Dec)
+
+A player can come to the lighthouse first. Until 29 Dec Jodanya stood at her door from 19:00 to 22:00 and said nothing when spoken to. Now she has a few words for every time before stage 60:
+
+| When | She says |
+|---|---|
+| the book not read (before stage 10) | "Good evening. If you're lost, the city is up the hill." or "You can stand in the light, if you like. That is what it's for." |
+| the book read (10), before 58 | "Somebody else needs you first. The moths are quite clear about it." |
+| 58, without Luna | "You came without her. This lamp is lit for two. Go back and fetch her." |
+
+Questions the player can ask:
+
+- "What are you doing out here?": "Keeping a lamp lit. The big one up there is for ships. This one is for people."
+- "What's behind that door?": "Oil, wicks and an old woman's bed. It stays locked."
+- "Which people?", only while the book isn't read: she names *What the Lamp Saw* and says where one copy lies, "at a shrine of Talos, in the pines south-west of the Guardian Stones".
+
+**She doesn't start the quest.** Only reading the book does.
+
+The lines are in a quest of their own, `MPM_MQ_JodanyaEarly` (0xEE4), because `MPM_MQ_Quest` isn't running before the book is read, and a quest that isn't running has no dialogue. It is *Start Game Enabled*, so it needs the file `mod/Seq/Moth Priest - Main Quest.seq`: without it the game may not offer the lines in a new game until the player has saved and loaded once. The file is the list of such quests, one number each. Make it again when another quest gets *Start Game Enabled* or when a master is added or removed, because the number holds the count of the masters.
+
 ## Test (E3)
 
 Two tests in `mod.json`, each loading `MPM_E-Lamp` again, with the game's own Wait menu (never DevBench's wait):
