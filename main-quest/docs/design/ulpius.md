@@ -30,7 +30,7 @@ Only one reference is new in Morthal's cell: the marker.
 | Faction | `MPM_MQ_CultAmbushFaction`, on the record | as vanilla's hired thugs (WIThug) have theirs |
 | Face | made in the CK from Aurelian's copy: black hair (HairMaleRedguard1), clean-shaven, grey eyes | CK only. FaceGen exported in G4 (21 Dec): `000000D9.nif` and `.dds` |
 
-**`MPM_MQ_CultSword`** (NPC, *Hired Sword*): made as vanilla's hired thug `WIThug` is, through **Template Data** on `LvlBanditMeleeAny`, the game's ordinary bandits (until 29 Dec `LvlBanditBoss`, see "How strong they are"). It inherits Traits, Stats, Inventory, Spells, Script, the default package list, Attack Data and Keywords, so the swords look different and scale with the player. It doesn't inherit Factions or AI Data: those are ours, `MPM_MQ_CultAmbushFaction` on the record and Unaggressive, Brave, Helps Allies, so they are calm until stage 50.
+**`MPM_MQ_CultSword`** (NPC, *Hired Sword*): made as vanilla's hired thug `WIThug` is, through **Template Data** on `LvlBanditMeleeAny`, the game's ordinary bandits (until 29 Dec `LvlBanditBoss`, see "How strong they are"). It inherits Traits, Stats, Inventory, Spells, Script, the default package list, Attack Data and Keywords, so the swords look different and grow a little with the player. It doesn't inherit Factions or AI Data: those are ours, `MPM_MQ_CultAmbushFaction` on the record and Unaggressive, Brave, Helps Allies, so they are calm until stage 50.
 
 **`MPM_MQ_CultAmbushFaction`**: Ulpius and the swords, allies of each other (a relation to itself, as WIThugFaction has). Neutral to the player for now. C6 turns them on the player.
 
@@ -40,16 +40,20 @@ Only one reference is new in Morthal's cell: the marker.
 
 ## How strong they are (29 Dec)
 
-In the first play-through this fight was very hard. The swords were bandit chiefs, who are never below level 6, and Ulpius was never below level 10. Measured in the game, with a player who only stands there while the foes are worn down by the console:
+In the first play-through this fight was very hard. The swords were bandit chiefs, who are never below level 6, and Ulpius was never below level 10. Measured in the game, one fight each, with a player who only stands there while the console takes health from the foes at a steady pace (about 12 a second at level 1, 37 at level 20):
 
-| Player | | A sword | Ulpius | Damage to the player |
+| Player | Version | A sword | Ulpius | Damage to the player in the whole fight |
 |---|---|---|---|---|
-| level 1 (100 health), foes lose about 12 health a second | before | level 6, 155 health | level 10, 155 health | 241; the first 100 in 18 seconds |
-| | now | level 1, 35 health | level 4, 85 health | 79 |
-| level 20, foes lose about 37 health a second | before | level 6, 155 health | level 20, 271 health | 124 |
-| | now | level 5, 109 health | level 20, 271 health | 112 |
+| level 1 | before | level 6, 155 health | level 10, 155 health | 241 (a new player has 100, and lost that much in 18 seconds) |
+| level 1 | now | level 1, 35 health | level 4, 85 health | 79 |
+| level 20 | before | level 6, 155 health | level 20, 271 health | 124 |
+| level 20 | now | level 5, 109 health (in this fight) | level 20, 271 health | 112 |
 
-The swords grow more slowly than the player: an alias that creates somebody without a level of its own counts as *Easy*, about a third of the player's level. We keep that. To make them stronger for strong players, set Level to *Medium* on the aliases `CultSword1` to `3` (as most vanilla quests do).
+**The swords stay easy for a strong player.** Two things decide a sword's level, at the moment the swords appear (stage 40):
+- An alias that creates somebody, without a level of its own, counts as *Easy*: about a third of the player's level.
+- The game's list of ordinary bandits then picks at random from every step up to there. At player level 20 a sword is level 1 (35 health) or level 5 (109 health).
+
+We keep both: the fight should be easy to get through, and Ulpius grows with the player. To make the swords stronger, set Level to *Medium* on the aliases `CultSword1` to `3`, as many vanilla quests do. That only raises the highest step: a level 1 sword can still come.
 
 ## The quest's aliases (MPM_MQ_Quest)
 
