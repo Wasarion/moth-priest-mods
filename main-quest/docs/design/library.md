@@ -30,6 +30,8 @@ Not in Skyrim.esm, Dawnguard.esm or USSEP (no name, editor ID or text), and no h
 
 ## The door spot (the walk, 16 Dec)
 
+**The old spot.** Since 29 Dec the door is in the lighthouse's porch: see "The new entrance".
+
 Walked in the game from `MPM_C-Road` (fast travel to the lighthouse, then the free camera). The lighthouse stands on a rocky headland; its keeper's house opens to the west through a deep stone archway with steps (the vanilla door 03BE8A at the end of it), and the vanilla lamp post stands left of the steps. The path comes from the west, where fast travel lands the player (the map marker's heading marker 02357C at -49890, 128358, in the wilderness cell west of the lighthouse).
 
 **The spot: the west face of the big standing rock `RockL04` (Skyrim.esm 07ADF1, at -47822, 128003, z -13738), just south of the keeper's house, at the edge of the headland over the sea.** From the path the player sees the house's archway and, to its right, the tall rock with our lamp. The cellar door goes in the rock's foot, facing west-north-west towards the house's steps, at about **-47950, 128000, z -13610** (E2 sets it exactly in the CK).
@@ -140,24 +142,34 @@ All new references in `SolitudeLighthouseExterior01` (cell -12,31); no vanilla r
 - Inside: 1420, 640, 288 facing west, on **our triangle 23** (291 until 25 Dec) of navmesh 0x112 (its door triangle lists door 0x167).
 - Then **Finalize** in the lighthouse cell, and again in the library cell. Finalize also re-saved the vanilla keeper's-house door 03BE8A (its link to triangle 121, unchanged in the game), overrode both lighthouse navmeshes (10588F, 105893), stitched the neighbouring cells 0091AF, 0091B1, 0091D1 and 003DA6, and changed the navmesh info map NAVI 012FB4. Those are the normal Finalize records; `record_conflicts` shows no new conflict.
 
+## E2's test (17 Dec, from `MPM_E-Lamp`, never saved)
+
+This tested the old door.
+
+- The lamp: its light is on at 11:00 and, after the game's own Wait menu to 00:23, still on (radius 512); at night it glows about as faintly as the vanilla lantern beside the tower.
+- The door: locked, lock level 255, no key; pressing E does not open it.
+- After `Lock(false)`: through the door into "Lamplighter's Cellar", landing on the floor at 1364, 640, 288, with Luna beside the player; back out, landing in front of the door, with Luna at the outside marker.
+- `release --check`: 0 errors. `record_conflicts`: the same groups as before E2.
+
 ## The new entrance (29 Dec)
 
 Wasarion, on the first play-through: "The entrance at the lighthouse looks crazy wrong!" The mine door's rock collar stood in front of the rock, not in it, and the sky showed through the door's windows. His idea: a door on the right as you enter the lighthouse, across from the keeper's.
 
 **The porch.** Behind the steps on the tower's west side is a vaulted porch (it is part of the tower's own mesh, `SLighthouse01`). It has two niches of the same shape. The left one holds the keeper's door (03BE8A). The right one was empty: a flat wall at y 128386, 180 wide, and a level floor at z -13534. Our door stands there now.
 
-The table above shows the old places. These are the new ones, with the same references, so scripts, packages and tests still find them:
+E2's table above shows the old places. These are the new ones, with the same references, so scripts, packages and tests still find them:
 
 | Ref | Base | Where |
 |---|---|---|
 | `MPM_MQ_LibraryDoorOutside` (0x109) | `SHouseDoor03` 05D7EA, the same door as the keeper's | -47826, 128402, -13534, turned 180°. Still locked at 255, still Jodanya's |
-| `MPM_MQ_Lamp` (0x10C) | the same lantern, scale 1.2 | -47830, 128480, -13382: hangs from the vault in front of the door |
+| `MPM_MQ_Lamp` (0x10C) | the same lantern, scale 1.2, on a base of ours, `MPM_MQ_LampLantern` (0x8EF, a movable static: a script can't move the game's fixed one) | -47830, 128480, -13382: hangs from the vault in front of the door |
 | the lamp's light (0x113) | the same | -47830, 128480, -13392. The porch is dark by day, so its glow shows from the path at noon |
 | `MPM_MQ_LampTrigger` (0x114) | the same box, 360×400×300, not turned | -47790, 128570, -13430: the middle of the porch, where the two niches are. Not the narrow passage from the steps (180 wide): a player who stopped there for Jodanya's talk stood in Luna's way, and she couldn't get to the door |
 | `MPM_MQ_JodanyaDoorMarker` (0x10A) | the same | -47775, 128515, -13533: beside her door, facing whoever comes in from the steps |
 | `MPM_MQ_LampPost` (0x10B) | | gone: the lantern doesn't need it |
 
-- **Where the player comes out:** -47830, 128490, facing north, on triangle 49 of the game's own navmesh 10588F. It reaches into the niche already, so no navmesh was drawn. Only the link moved, from triangle 27 to 49, in the navmesh's door list and in the door itself.
+- **Where the player comes out:** -47830, 128490, facing north, on triangle 49 of the game's own navmesh 10588F. It reaches into the niche already, so no navmesh was drawn. Only the link moved, from triangle 27 to 49: in the navmesh's door list, in the door itself, and the *Door* flag of the two triangles (the CK's Finalize sets these three).
+- **Older saves:** a save keeps the place of a persistent object the player has been near. In saves made after a visit to the lighthouse the door, the lamp and Jodanya's marker still stood at the old rock (seen in `MPM_E-Library`: an empty niche). `MPM_MQ_PorchScript`, on the lamp's trigger, puts the three right when the place loads. New games don't need it, so it can go before the release. **The larger library will meet the same thing:** its beds and markers are persistent too.
 - **The inside door** 0x167 has a name now, `MPM_MQ_LibraryDoorInside`, for the test.
 - **The keeper's door, the house behind it and the tower's own stairs are untouched.**
 
@@ -167,13 +179,6 @@ The rooms behind the door come next, in two more pull requests:
 
 1. **The rooms.** Long stairs down, a short corridor, then a larger library: about 12 by 20 metres, two floors high, shelves along the walls, a gallery above and an open floor below. At its far end a door to the living quarters: Jodanya's, Luna's and a guest's bed, a hearth, a table and the lamp workshop (the concept picture). The same cell `MPM_MQ_LibraryCell` and the same references, moved, so the quest and the test saves still find them. The same stone as now.
 2. **Ending B's fight**, set up for the open floor. In today's room the player "died very fast, space is too small for combat with a seeker and a lurker".
-
-## E2's test (17 Dec, from `MPM_E-Lamp`, never saved)
-
-- The lamp: its light is on at 11:00 and, after the game's own Wait menu to 00:23, still on (radius 512); at night it glows about as faintly as the vanilla lantern beside the tower.
-- The door: locked, lock level 255, no key; pressing E does not open it.
-- After `Lock(false)`: through the door into "Lamplighter's Cellar", landing on the floor at 1364, 640, 288, with Luna beside the player; back out, landing in front of the door, with Luna at the outside marker.
-- `release --check`: 0 errors. `record_conflicts`: the same groups as before E2.
 
 ## The new navmesh (25 Dec)
 

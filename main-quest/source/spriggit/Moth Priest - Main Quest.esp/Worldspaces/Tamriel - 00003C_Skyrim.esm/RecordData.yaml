@@ -170,7 +170,7 @@ TopCell:
     EditorID: MPM_MQ_Lamp
     SkyrimMajorRecordFlags:
     - 0x400
-    Base: 02D847:Skyrim.esm
+    Base: 0008EF:Moth Priest - Main Quest.esp
     Scale: 1.2
     Placement:
       Position: -47830, 128480, -13382

@@ -587,7 +587,6 @@ NavigationMeshes:
       EdgeLink_1_2: 28
       EdgeLink_2_0: 150
       Flags:
-      - Door
       - Found
     - Vertices: 29, 7, 21
       EdgeLink_0_1: 196
@@ -739,6 +738,7 @@ NavigationMeshes:
       EdgeLink_1_2: 47
       EdgeLink_2_0: 48
       Flags:
+      - Door
       - Found
       CoverFlags: 16399
       IsCover: True
@@ -2047,6 +2047,17 @@ Temporary:
       - MutagenObjectType: ScriptObjectProperty
         Name: myQuest
         Object: 000D65:Moth Priest - Main Quest.esp
+    - Name: MPM_MQ_PorchScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_JodanyaDoorMarker
+        Object: 00010A:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Lamp
+        Object: 00010C:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LibraryDoorOutside
+        Object: 000109:Moth Priest - Main Quest.esp
   Base: 000F55:Skyrim.esm
   Primitive:
     Bounds: 360, 400, 300

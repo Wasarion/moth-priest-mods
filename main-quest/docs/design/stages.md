@@ -29,7 +29,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 55 | The player reads the Cult's writ | the writ's script (as the book's) | yes | 55 *Go back to Solvig's house after dark* (Solvig; not before Ulpius has yielded, 53) | C7 |
 | 58 | That night: Jodanya's moth, and Solvig sends Luna away with the player | the end of `MPM_MQ_NightScene` | yes | 55 completed, 58 *Bring Luna to Solitude* and 59 *Find the lamp lit at noon* | C8, C9 |
 | 59 | Quiet: on reaching Solitude with the player, Luna gives a hint. Objective 59's marker now points at the lamp | `MPM_MQ_PlayerSolitudeScript` | | | E4 |
-| 60 | The player and Luna are at the lamp. Jodanya unlocks and opens the door, and the library is public from now on | the trigger `MPM_MQ_LampTrigger` | yes | 60 *Speak with Jodanya* | E4 |
+| 60 | The player and Luna are at the lamp. Jodanya unlocks the door, and the library is public from now on | the trigger `MPM_MQ_LampTrigger` | yes | 60 *Speak with Jodanya* | E4 |
 | 61 | Quiet: the talk at the door is over. It sets 62 at once | the end of either answer | | | E4 |
 | 62 | Quiet: Luna and Jodanya go in | stage 61 | | | E4 |
 | 63 | Quiet: Luna and Jodanya have had their talk in the library | the end of `MPM_MQ_LibraryScene` | | | E5 |
