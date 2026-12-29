@@ -201,3 +201,4 @@ Not released yet.
   - Jodanya's warning, the journal (65 and 70), objective 65 and its marker say so too.
   - The copy to look at lies on the counter in Nelacar's room. A script moves it there, so that the inn's own cell isn't changed. For that it has a base of its own, the movable static `MPM_MQ_IndexCopy` (0x8EE).
   - The test walks in from the street now, as a player does.
+- **A proper entrance to Jodanya's library** (29 Dec): the door is in the lighthouse's porch now, across from the keeper's door and just like it, with the lamp hanging in front of it. The old mine door, which stood in front of the rock, and its lamp post are gone. The journal at stage 60 says so too. `library.md`, "The new entrance".

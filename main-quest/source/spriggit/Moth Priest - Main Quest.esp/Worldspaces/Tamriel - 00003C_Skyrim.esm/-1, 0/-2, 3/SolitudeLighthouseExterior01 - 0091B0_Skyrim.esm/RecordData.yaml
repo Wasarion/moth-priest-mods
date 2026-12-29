@@ -587,7 +587,6 @@ NavigationMeshes:
       EdgeLink_1_2: 28
       EdgeLink_2_0: 150
       Flags:
-      - Door
       - Found
     - Vertices: 29, 7, 21
       EdgeLink_0_1: 196
@@ -739,6 +738,7 @@ NavigationMeshes:
       EdgeLink_1_2: 47
       EdgeLink_2_0: 48
       Flags:
+      - Door
       - Found
       CoverFlags: 16399
       IsCover: True
@@ -2017,7 +2017,7 @@ NavigationMeshes:
     - TriangleBeforeDoor: 121
       Unknown: -460622861
       Door: 03BE8A:Skyrim.esm
-    - TriangleBeforeDoor: 27
+    - TriangleBeforeDoor: 49
       Unknown: -460622861
       Door: 000109:Moth Priest - Main Quest.esp
     NavmeshGridDivisor: 6
@@ -2030,17 +2030,10 @@ NavigationMeshes:
   - 0x40000
 Temporary:
 - MutagenObjectType: PlacedObject
-  FormKey: 00010B:Moth Priest - Main Quest.esp
-  EditorID: MPM_MQ_LampPost
-  Base: 0D8759:Skyrim.esm
-  Placement:
-    Position: -48081, 127788, -13595
-    Rotation: 0, 0, 0.34906584
-- MutagenObjectType: PlacedObject
   FormKey: 000113:Moth Priest - Main Quest.esp
   Base: 0B735D:Skyrim.esm
   Placement:
-    Position: -48046.8, 127911.8, -13407.3
+    Position: -47830, 128480, -13392
 - MutagenObjectType: PlacedObject
   FormKey: 000114:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LampTrigger
@@ -2054,14 +2047,24 @@ Temporary:
       - MutagenObjectType: ScriptObjectProperty
         Name: myQuest
         Object: 000D65:Moth Priest - Main Quest.esp
+    - Name: MPM_MQ_PorchScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_JodanyaDoorMarker
+        Object: 00010A:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Lamp
+        Object: 00010C:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LibraryDoorOutside
+        Object: 000109:Moth Priest - Main Quest.esp
   Base: 000F55:Skyrim.esm
   Primitive:
-    Bounds: 400, 400, 300
+    Bounds: 360, 400, 300
     Color: '#00CC4C33'
     Unknown: 0.15
     Type: Box
   Placement:
-    Position: -48031, 127895, -13500
-    Rotation: 0, 0, 1.9198622
+    Position: -47790, 128570, -13430
 MajorFlags:
 - 0x40000

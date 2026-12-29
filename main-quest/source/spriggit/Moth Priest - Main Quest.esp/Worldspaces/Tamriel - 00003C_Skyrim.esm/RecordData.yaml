@@ -138,7 +138,7 @@ TopCell:
     SkyrimMajorRecordFlags:
     - 0x400
     - 0x40000000
-    Base: 037CFE:Skyrim.esm
+    Base: 05D7EA:Skyrim.esm
     TeleportDestination:
       Door: 000167:Moth Priest - Main Quest.esp
       Position: 1420, 640, 290
@@ -149,11 +149,11 @@ TopCell:
       Unused2: 0x0000000000000000000000
     NavigationDoorLink:
       NavMesh: 10588F:Skyrim.esm
-      TeleportMarkerTriangle: 27
+      TeleportMarkerTriangle: 49
     Owner: 0000F8:Moth Priest - Main Quest.esp
     Placement:
-      Position: -47928, 127945, -13615
-      Rotation: 0, 0, 1.9198622
+      Position: -47826, 128402, -13534
+      Rotation: 0, 0, 3.1415927
   - MutagenObjectType: PlacedObject
     FormKey: 00010A:Moth Priest - Main Quest.esp
     MajorRecordFlagsRaw: 1024
@@ -162,19 +162,18 @@ TopCell:
     - 0x400
     Base: 000034:Skyrim.esm
     Placement:
-      Position: -48143, 127938, -13615
-      Rotation: 0, 0, 5.061455
+      Position: -47775, 128515, -13533
+      Rotation: 0, 0, 5.2359877
   - MutagenObjectType: PlacedObject
     FormKey: 00010C:Moth Priest - Main Quest.esp
     MajorRecordFlagsRaw: 1024
     EditorID: MPM_MQ_Lamp
     SkyrimMajorRecordFlags:
     - 0x400
-    Base: 02D847:Skyrim.esm
-    Scale: 1.5
+    Base: 0008EF:Moth Priest - Main Quest.esp
+    Scale: 1.2
     Placement:
-      Position: -48053.6, 127864.9, -13362.85
-      Rotation: 0, 0, 3.1579988
+      Position: -47830, 128480, -13382
   - MutagenObjectType: PlacedObject
     FormKey: 0002F5:Moth Priest - Main Quest.esp
     MajorRecordFlagsRaw: 1024
