@@ -44,7 +44,7 @@ Then three ways lead to Luna, so nobody gets stuck (decided 4 Dec 2026):
 
 | Who | Record | Notes |
 |---|---|---|
-| Luna | `MPM_MQ_Luna` (NPC_) | Nord woman, 16, blind; Morthal; protected, unique; vanilla voice type at first (**Open**: which), new lines later |
+| Luna | `MPM_MQ_Luna` (NPC_) | Nord woman, 16, blind, with a blindfold (29 Dec: the game's `DLC1ClothesMothPriestBlindfold`, put on by `MPM_MQ_LunaBlindfoldScript`; not in her outfit, because a changed outfit leaves her without clothes in a save that already knows her); Morthal; protected, unique; vanilla voice type at first (**Open**: which), new lines later |
 | Solvig, Mani | `MPM_MQ_Solvig`, `MPM_MQ_Mani` | Luna's parents in Morthal (**Open**: are they alive in 4E 201) |
 | Shelur gra-Bagrakh | `MPM_MQ_Shelur` | old Orc woman, two one-handed axes; Old Hroldan; old Orc female voice type, so every vanilla follower line works |
 
