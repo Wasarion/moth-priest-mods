@@ -215,4 +215,4 @@ Not released yet.
 - **Aurelian Sevo lives in the hunters' camp by the Ancestor Glade** (29 Dec), the one that the game already has, instead of a second camp beside it. Its dead fire burns again, and his table and books stand there. Our own tent, bedroll and chest are gone. `aurelian.md`.
 - **Three more Dwarven chests in Kagr-Bthar** (29 Dec): a chest and a jewellery box in the bedroom, and a locked chest with the best loot behind the pillar in the spheres' room. The chest in the treasure room no longer stands half in the floor. `kagr-bthar.md`.
 - **Luna talks by herself on the road to Solitude** (29 Dec): 17 lines about the way, the night, the weather and the places, with at least half a game hour between two. `road.md`.
-- Duskwing Moths outside the lighthouse (29 Dec, Wasarion's idea): eight, by the lamp post and the steps, from 20:00 to 5:00.
+- **Duskwing Moths outside the lighthouse** (29 Dec): eight, by the lamp post and the steps, from 20:00 to 5:00. `library.md`.
