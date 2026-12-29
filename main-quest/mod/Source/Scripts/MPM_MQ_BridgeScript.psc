@@ -170,12 +170,17 @@ EndState
 State Coming
 	Event OnUpdate()
 		Actor man = Speaker.GetActorReference()
+		Float away = man.GetDistance(Game.GetPlayer())
+		If !man.Is3DLoaded() || away > OutOfSight
+			; the player has run off: he speaks when they are back
+			looks = 0
+			RegisterForSingleUpdate(3.0)
+			Return
+		EndIf
 		looks += 1
 		If man.IsBleedingOut()
-			; Somebody who is down with full health only gets up when it changes once more.
-			man.DamageActorValue("Health", 1.0)
-			man.RestoreActorValue("Health", 1000.0)
-		ElseIf looks > 20 || (looks > 2 && man.GetDistance(Game.GetPlayer()) < 350.0)
+			HelpUp(man)
+		ElseIf (looks > 2 && away < 350.0) || (looks > 20 && away < 1200.0)
 			GotoState("Turning")
 			MPM_MQ_BridgeTurnScene.Start()
 			RegisterForSingleUpdate(2.0)
@@ -192,6 +197,9 @@ State Turning
 			Return
 		EndIf
 		Actor man = Speaker.GetActorReference()
+		If man.IsBleedingOut()
+			HelpUp(man)		; struck while he spoke
+		EndIf
 		If man.GetItemCount(MPM_MQ_EldersReply) > 0
 			man.RemoveItem(MPM_MQ_EldersReply, 1, False, Game.GetPlayer())
 		EndIf
@@ -219,6 +227,8 @@ State Deciding
 			Return
 		ElseIf man.IsInDialogueWithPlayer()
 			looks = 0
+		ElseIf man.IsBleedingOut()
+			HelpUp(man)
 		ElseIf man.IsInCombat() && man.GetCombatTarget() == player
 			LastFight()		; struck without an answer
 			Return
@@ -247,6 +257,9 @@ State LastStand
 			GotoState("Leaving")
 			RegisterForSingleUpdate(10.0)
 		Else
+			If !man.IsInCombat() && !man.IsBleedingOut()
+				man.StartCombat(Game.GetPlayer())		; he had lost sight of the player
+			EndIf
 			RegisterForSingleUpdate(1.0)
 		EndIf
 	EndEvent
@@ -255,6 +268,9 @@ EndState
 ; Ulpius has gone: his men, alive and calm, are taken out of the world once the place is out of sight.
 State Leaving
 	Event OnUpdate()
+		If Speaker.GetActorReference().IsDead()
+			KilledStage()		; let go, and killed on his way
+		EndIf
 		If Marker.GetReference().Is3DLoaded()
 			RegisterForSingleUpdate(10.0)
 			Return
@@ -382,8 +398,11 @@ Function LastFight()
 	GotoState("LastStand")
 	SetStage(20)
 	Actor man = Speaker.GetActorReference()
+	; out of MPM_MQ_BridgeToPlayer first: with its Ignore Combat he wouldn't fight
+	man.EvaluatePackage()
 	Form his = Game.GetFormFromFile(0x013982, "Skyrim.esm")
-	If mace
+	If mace && mace.Is3DLoaded()
+		; still on the ground (one the player has taken stays theirs)
 		mace.Disable()
 		mace.Delete()
 	EndIf
@@ -402,10 +421,20 @@ Function Killed()
 	GotoState("Leaving")
 	SetStage(20)
 	Peace(Speaker.GetActorReference())
-	If !MPM_MQ_Quest.GetStageDone(90)
+	KilledStage()
+	RegisterForSingleUpdate(10.0)
+EndFunction
+
+Function KilledStage()
+	If !MPM_MQ_Quest.GetStageDone(88) && !MPM_MQ_Quest.GetStageDone(90)
 		MPM_MQ_Quest.SetStage(88)
 	EndIf
-	RegisterForSingleUpdate(10.0)
+EndFunction
+
+; Somebody who is down with full health only gets up when it changes once more.
+Function HelpUp(Actor man)
+	man.DamageActorValue("Health", 1.0)
+	man.RestoreActorValue("Health", 1000.0)
 EndFunction
 
 ; G6: Ulpius goes to live in Morthal (the quest MPM_MQ_UlpiusMorthal, 0x300). Found by its form ID, not
