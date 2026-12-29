@@ -79,7 +79,7 @@ Float Property NightEnd = 5.0 Auto
 Float Property Near = 1000.0 Auto
 Float Property DustDistance = 1200.0 Auto
 Int Property StrongFrom = 30 Auto
-{From this level on the player meets one Seeker more in every wave.}
+{From this level on the first wave has two Seekers, and one comes with the Lurker.}
 Int Property Rest = 4 Auto
 {Looks (of two seconds) between two waves.}
 
@@ -340,8 +340,9 @@ EndFunction
 ; ---- the fight
 
 ; One Seeker; two Seekers; a Lurker. If the eye was turned, the Lurker comes first. A strong player
-; (StrongFrom) meets one Seeker more each time. At half health every Seeker makes a double of itself (the
-; game's own script), so there are more to fight than are counted here.
+; (StrongFrom) meets two, two, and a Lurker with one Seeker. Never more than two foes at once: at half health a
+; Seeker makes one to three doubles of itself, the stronger the more (the game's own script). And with three
+; places, the one nearest to the player always stays empty.
 Function NextWave()
 	iWave += 1
 	iRest = 0
@@ -358,7 +359,7 @@ Function NextWave()
 	If kind == 3
 		seekers = 0
 	EndIf
-	If Game.GetPlayer().GetLevel() >= StrongFrom
+	If kind != 2 && Game.GetPlayer().GetLevel() >= StrongFrom
 		seekers += 1
 	EndIf
 	ObjectReference[] spots = FarthestFirst()

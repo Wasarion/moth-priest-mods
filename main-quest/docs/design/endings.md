@@ -107,15 +107,15 @@ Luna and Jodanya can't die. They throw Wing Dust in turn, at the foe nearest to 
 
 ### The fight (29 Dec)
 
-In the first play-through the player, level 20, died very fast. There were eight foes in a small room with no pause, and Dragonborn's lists (`DLC2LvlSeeker`, `DLC2LvlLurker`) only grow upwards: a Seeker is never below level 21 (550 health), a Lurker never below level 24 (818 health). At half health every Seeker also makes a double of itself; that is the game's own script (`DLC2LvlSeekerMirrorScript`), and we keep it.
+In the first play-through the player, level 20, died very fast. There were eight foes in a small room with no pause, and Dragonborn's lists (`DLC2LvlSeeker`, `DLC2LvlLurker`) only grow upwards: a Seeker is never below level 21 (550 health), a Lurker never below level 24 (818 health). At half health every Seeker also makes doubles of itself: one, and the stronger kinds two or three. They are weak and fall with it. That is the game's own script (`DLC2LvlSeekerMirrorScript`), and we keep it.
 
 | Wave | Below level 30 | From level 30 |
 |---|---|---|
 | 1 | one Seeker | two Seekers |
-| 2 | two Seekers | three Seekers |
+| 2 | two Seekers | two Seekers |
 | 3 | a Lurker | a Lurker and a Seeker |
 
-- They come out at the place farthest from the player, never at the player's back. The Lurker comes out in the middle of the open floor, where it has room, unless the player stands there.
+- Never more than two at once, not counting the doubles. There are three places, and they take the ones farthest from the player, so the nearest one stays empty. The Lurker comes out in the middle of the open floor, where it has room, unless the player stands there.
 - They are placed switched on. `PlaceAtMe` puts somebody exactly on the marker, but `Enable()` moves them up to 300 units away (measured), and then the Lurker stood stuck in a side aisle.
 - The Lurker stays on the open floor: every walking triangle outside it is marked *No Large Creatures* in the navmesh, because it got stuck under the low arches of the aisles. In the aisles, the corridor and the living quarters it can't follow the player.
 - The second Seeker of a wave goes for Jodanya or Luna first.
