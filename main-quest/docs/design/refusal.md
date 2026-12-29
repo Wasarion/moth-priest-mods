@@ -19,7 +19,7 @@ The first two give the CK the two voice types (MaleEvenToned and DLC1MaleUniqueD
 | Topic | Player says | He says | Links to |
 |---|---|---|---|
 | MPM_MQ_PriestLetter | I have a letter for you, from Morthal. *(new)* | An honest hand, if not a scholar's. / The Cult keeps very good records, and there is no Velenne the Unlit in them. / If she never lived, she founded no order. And an order that never was cannot have lost a Scroll. | the other four |
-| MPM_MQ_PriestVoices | Luna hears her voice. | Many people hear voices in the marshes. Most of the time, it is only the marsh. | Hunt, Look, Keep |
+| MPM_MQ_PriestVoices | Luna hears her voice. | Many people hear voices in the marshes. Most of the time, it is only the marsh. / She asks if my moths talk to me. No. They never have. I stopped waiting for it a long time ago. *(29 Dec, his answer to the question in her letter)* | Hunt, Look, Keep |
 | MPM_MQ_PriestHunt | Something is hunting that Scroll. | Then it will be disappointed. There is nothing to find. | Voices, Look, Keep |
 | MPM_MQ_PriestLook | You could at least look. | Believe me, I have looked. I have read the Elder Scrolls until my eyes bled light. I know what is real. | Voices, Hunt, Keep |
 | MPM_MQ_PriestKeep | That's all I came to say. *(new)* | May I keep this letter? For the records. / Tell the girl that I am sorry. I truly am. Good day. | (Goodbye) |
