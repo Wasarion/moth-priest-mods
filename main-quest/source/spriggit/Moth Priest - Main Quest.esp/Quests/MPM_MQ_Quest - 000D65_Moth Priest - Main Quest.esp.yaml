@@ -352,6 +352,11 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 0
     Scripts:
+    - Name: MPM_MQ_LunaNightComingScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_NightComingScene
+        Object: 000EAB:Moth Priest - Main Quest.esp
     - Name: MPM_MQ_LunaNightScript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
@@ -1196,7 +1201,7 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Go back to Solvig's house after dark
+    Value: Wait in Solvig's house until dark
   Targets:
   - AliasID: 7
 - Index: 58

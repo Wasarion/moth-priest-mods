@@ -26,7 +26,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 52 | Quiet: Solvig goes down (she lives), and Luna throws Wing Dust | `MPM_MQ_SolvigFightScript` | | | C6 |
 | 53 | Ulpius yields | `MPM_MQ_UlpiusYieldScript` | yes | 53 *Decide what to do with Brother Ulpius* | C7 |
 | 54 | Quiet: the player lets him go | the end of that answer | | | C7 |
-| 55 | The player reads the Cult's writ | the writ's script (as the book's) | yes | 55 *Go back to Solvig's house after dark* (Solvig; not before Ulpius has yielded, 53) | C7 |
+| 55 | The player reads the Cult's writ | the writ's script (as the book's) | yes | 55 *Wait in Solvig's house until dark* (Solvig; not before Ulpius has yielded, 53) | C7 |
 | 58 | That night: Jodanya's moth, and Solvig sends Luna away with the player | the end of `MPM_MQ_NightScene` | yes | 55 completed, 58 *Bring Luna to Solitude* and 59 *Find the lamp lit at noon* | C8, C9 |
 | 59 | Quiet: on reaching Solitude with the player, Luna gives a hint. Objective 59's marker now points at the lamp | `MPM_MQ_PlayerSolitudeScript` | | | E4 |
 | 60 | The player and Luna are at the lamp. Jodanya unlocks the door, and the library is public from now on | the trigger `MPM_MQ_LampTrigger` | yes | 60 *Speak with Jodanya* | E4 |
