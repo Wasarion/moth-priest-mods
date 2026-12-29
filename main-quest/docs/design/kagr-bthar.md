@@ -148,7 +148,18 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 - **Places and links are vanilla's.** Bthardamz's pipes and Raldbthar's two ports came with the rooms we copied; the other ports follow the same measures: the sphere 120 before its port, the Centurion 80 before his frame.
 - **Levels:** the zone starts at 16. Seen in the game: at player level 16 or lower the spiders are 6, the spheres 16, the Centurion 30; at 45 the higher ones among them are 16 and 24.
 - **The trap** is Mzulft's: a plate and spears from the ceiling, here the Dwarven ones (`TrapSpearDwemer01`, 20 of them, 64 apart). The plate lies in the middle of the bay under the first row: it hits who stands or walks there, a runner gets through, and one can walk round it. Pistons alone, as first planned, do no harm; one of them is left in the last bay (`MPM_MQ_KagrPlate2`).
-- **Loot:** `MPM_MQ_KagrBossChest` (treasure room, Location Ref Type *BossContainer*), `MPM_MQ_KagrWestChest`.
+- **Loot** (six chests; three more since 29 Dec, after the first play-through). All are the game's own, with its levelled loot:
+
+| Chest | Where | Base |
+|---|---|---|
+| `MPM_MQ_LootChest` | the hidden loot room | `TreasDwarvenChestSmall` |
+| `MPM_MQ_KagrWestChest` | west room, the corner with the pipe | `TreasDwarvenChestSmall` |
+| `MPM_MQ_KagrBedChest` (new) | north side room, behind the panels, by the wall | `TreasDwarvenChestLarge` |
+| `MPM_MQ_KagrJewelBox` (new) | the same room, on the pedestal by the bed | `TreasDwarvenJewelryBox`, scale 0.78 |
+| `MPM_MQ_KagrSpheresChest` (new) | spheres' room, on the ledge behind the pillar at the west wall; lock Apprentice | `TreasDwarvenChestBoss` |
+| `MPM_MQ_KagrBossChest` | treasure room, Location Ref Type *BossContainer* | `TreasDwarvenChestBoss` |
+
+  The three new ones stand where the rooms we copied have theirs (Mzinchaleft's bedroom, Raldbthar's machine hall), outside the navmesh, so it stays as it is. Raldbthar has a `TreasDwarvenChestLarge` behind the pillar; ours is the better kind, since the large one gives everything only by chance. `TreasDwarvenChestBoss` has its origin in the middle: it stands 22 units above the floor's height (the one in the treasure room was sunk by that until 29 Dec).
 - **Stage 95** comes from `MPM_MQ_CenturionAliasScript` on the new alias `Centurion` of `MPM_MQ_KagrBthar`. It has two journal texts: one when he is dead, one when he lives (the casing touched, H6).
 - **Followers and calm spells** need nothing from us. *Harmony* does nothing to them without the perk *Master of the Mind*, and calms them with it.
 - The navmesh goes round the frame, the ports and the chests. The Centurion climbs both stairs of the stage; coming down again he may take his time.
