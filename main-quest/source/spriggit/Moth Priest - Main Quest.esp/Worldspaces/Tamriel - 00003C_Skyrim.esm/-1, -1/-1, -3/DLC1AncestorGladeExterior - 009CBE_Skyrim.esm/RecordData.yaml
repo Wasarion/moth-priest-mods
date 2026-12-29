@@ -67,20 +67,20 @@ Temporary:
   Base: 03010B:Skyrim.esm
   Owner: 0000B8:Moth Priest - Main Quest.esp
   Placement:
-    Position: -12665, -95150, 9540
+    Position: -12665, -95150, 9537
     Rotation: 0, 0, 0.43633232
 - MutagenObjectType: PlacedObject
   FormKey: 0000BD:Moth Priest - Main Quest.esp
   Base: 03010A:Skyrim.esm
   Owner: 0000B8:Moth Priest - Main Quest.esp
   Placement:
-    Position: -12695, -95165, 9540
+    Position: -12695, -95165, 9537
 - MutagenObjectType: PlacedObject
   FormKey: 0000C0:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_AurelianTable
   Base: 02F239:Skyrim.esm
   Placement:
-    Position: -12680, -95160, 9476
+    Position: -12680, -95160, 9473
 - MutagenObjectType: PlacedObject
   FormKey: 0000C1:Moth Priest - Main Quest.esp
   Base: 0AF8BA:Skyrim.esm

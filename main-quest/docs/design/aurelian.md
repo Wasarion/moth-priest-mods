@@ -25,7 +25,7 @@ Build sheet, 9 Dec 2026. Who he is comes from the story's notes (`kb/characters/
 
 ## The camp, in `DLC1AncestorGladeExterior` (Tamriel −4, −24)
 
-**Since 29 Dec he lives in the hunters' camp that is there already**, about 1,150 units from the Glade's door. The first play-through found two camps next to each other, and ours looked wrong. The hunters' camp is Skyrim's own. Dawnguard took the hunters away, put out the fire and left a bedroll. We change none of it: the bedroll, the ring of stones, the spit with its pots, the furs and the chest are the game's.
+**Since 29 Dec he lives in the hunters' camp that is there already**, about 1,150 units from the Glade's door. The first play-through found two camps next to each other, and ours looked wrong. The hunters' camp is Skyrim's own. Dawnguard took the hunters away, put out the fire and left a bedroll. We change none of it: the bedroll, the ring of stones, the spit with its pots, the furs and the chest are the game's. So are the dead ice wolf and the blood by the tree, about 400 units from him.
 
 What we add, all vanilla:
 
@@ -35,7 +35,7 @@ What we add, all vanilla:
 | (light, no editor ID) | `LightCampFire01` | 0C1 | −12596, −95362, 9588 | where Skyrim had it before Dawnguard |
 | `MPM_MQ_AurelianBedMarker` | `XMarker` | 0B9 | −12795, −95250, 9462 | on the game's bedroll (`012603:Dawnguard.esm`): his sleep package looks for a bed within 300 units of it; persistent |
 | `MPM_MQ_AurelianReadMarker` | `BookReadingIdleMarker` | 0BA | −12650, −95265, 9482 | by the fire; persistent |
-| `MPM_MQ_AurelianTable` | `CommonTableSquare01` | 0C0 | −12680, −95160, 9476 | |
+| `MPM_MQ_AurelianTable` | `CommonTableSquare01` | 0C0 | −12680, −95160, 9473 | |
 | (book) | `Book2CommonPensionOfAncestorMoth` | 0BD | on the table | his |
 | (book) | `Book4RareEffectsOfTheElderScrolls` | 0BC | on the table | his |
 | `MPM_MQ_AurelianSealedLetterRef` | `MPM_MQ_SealedLetterAurelian` (0C7) | 0C9 | on the table | off until stage 40; persistent |
@@ -46,7 +46,8 @@ Our old camp stood around −13300, −95900. Its tent (0C2) and its chest (0BF)
 - **Only in the exterior cell**: nothing in the Glade's own worldspace (t44, question 2).
 - **Well away from the Glade's door** (`020048D7`, at −12724, −96504). Vanilla Landscape Corrections (in the Step Guide list, not in Mod Dev) lowers the ground by up to 192 units in a small patch around the door, and changes nothing else in this cell. Away from that patch the camp stands on the same ground with or without it.
 - **Conflict check (Step Guide 3.0 list, 9 Dec):** seven plugins touch this cell's record: USSEP, Fires and Embers Clipping Fix, DynDOLOD.esm, Relighting Skyrim, Vanilla Landscape Corrections, Embers XD and Occlusion. Their changes to the cell record itself are only the same six regions in another order and unused bytes, so our copy of the record loses nothing. Their references (2 from USSEP, 5 from Fires and Embers, and so on) aren't ours to touch, and we don't. Occlusion.esp's occlusion data stays theirs: it loads last.
-- Navmesh: the cell has vanilla navmesh, and nothing of ours needs a change to it.
+- **Conflict check for the hunters' camp (Step Guide 3.0 list, 29 Dec):** *Fires and Embers Clipping Fix* moves the game's campfire up by 3 units and the spit by about 13, and gives the campfire another base (`035F4C`, also a fire that is out). *Relighting Skyrim* puts the light that Dawnguard deleted far under the ground. *Atlas Map Markers* has a map marker near the table. None of them lights a second fire. Not looked at in the game with them.
+- Navmesh: the cell has vanilla navmesh, and we leave it as it is. It runs under the table, so somebody may bump into that, as with the old one.
 
 ## The quest: `MothPriest`, filled at stage 35
 
@@ -67,7 +68,7 @@ The story's own line. Stand-in voice from `mpm stand-in`.
 ## Tests (mod.json)
 
 "Aurelian at his camp: greeting, the marker, asleep at night (C2)", from `MPM_C-Glade` (stage 39, the player by the Glade at noon):
-- Aurelian is within 600 units of his fire.
+- Aurelian is within 700 units of his fire (he may wander 512 from where he starts, and that is 146 from the fire).
 - He says his greeting.
 - Before stage 35 runs again he isn't Essential (only Protected).
 - The quest is started again and run to stage 35 (the save is older than the new aliases): objective 36 shows, 35 doesn't, and Aurelian is Essential now, so `MothPriest` holds him.
