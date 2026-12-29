@@ -175,6 +175,15 @@ E2's table above shows the old places. These are the new ones, with the same ref
 - **The inside door** 0x167 has a name now, `MPM_MQ_LibraryDoorInside`, for the test.
 - **The keeper's door, the house behind it and the tower's own stairs are untouched.**
 
+## The moths outside (29 Dec)
+
+Wasarion: "We should add some Duskwing Moths outside the lighthouse too."
+
+- Two of the Duskwing Moth mod's own spawners (`MPM_critterSpawnDuskwing`, 4 moths each): `MPM_MQ_LighthouseMoths01` (0xED3) by the old lamp post on the path, `MPM_MQ_LighthouseMoths02` (0xED4) by the steps up to Jodanya's lamp.
+- They fly from 20:00 to 5:00 in any weather, as everywhere in the mod. By day there are none. The spawners look at the clock when the place loads.
+- 15 of the game's landing markers (`CritterLandingMarker_Small`, 0xED5 to 0xEE3): one at the post's lantern, the rest just above the ground, on points of the game's navmesh, so no moth sits inside a rock.
+- They are there from the start of the game, before the quest too.
+
 ## The larger library (29 Dec)
 
 Wasarion asked for it after the first play-through and approved the plan, then the empty rooms from ten pictures. The cell is still `MPM_MQ_LibraryCell`, and the quest's own references keep their form IDs; they have only moved. All other furniture is new. Ending B's fight was set up for the open floor afterwards (`endings.md`, "The fight").
