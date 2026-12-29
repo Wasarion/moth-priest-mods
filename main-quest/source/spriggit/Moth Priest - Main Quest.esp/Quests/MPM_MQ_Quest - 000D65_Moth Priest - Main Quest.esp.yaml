@@ -1342,6 +1342,7 @@ Aliases:
   PackageData:
   - 000107:Moth Priest - Main Quest.esp
   - 0000AA:Moth Priest - Main Quest.esp
+  - 000EAA:Moth Priest - Main Quest.esp
   - 0001B7:Moth Priest - Main Quest.esp
   - 000D7A:Moth Priest - Main Quest.esp
   - 0000E0:Moth Priest - Main Quest.esp
@@ -1492,6 +1493,7 @@ Aliases:
   ForcedReference: 0001B1:Moth Priest - Main Quest.esp
   PackageData:
   - 000D79:Moth Priest - Main Quest.esp
+  - 000EAA:Moth Priest - Main Quest.esp
   VoiceTypes: Null
 - ID: 22
   Name: LampMarker

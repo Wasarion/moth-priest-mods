@@ -48,6 +48,8 @@ A picture from the path: `e0-door-spot.jpg` (sent to Wasarion with this sheet).
 
 ## The room plan
 
+**This was the first, small library (16 to 29 Dec).** What stands there now is under "The larger library"; the vault kit, the cell's data and the owner are the same.
+
 The room is **a copy of a vanilla room built from Solitude's vault kit**, refurnished: the vanilla way to make a new interior in a city's own style, and the cleanest way to get the vaults exactly as Bethesda joins them.
 
 ### The vault kit (found by Use Info, as text)
@@ -173,14 +175,50 @@ E2's table above shows the old places. These are the new ones, with the same ref
 - **The inside door** 0x167 has a name now, `MPM_MQ_LibraryDoorInside`, for the test.
 - **The keeper's door, the house behind it and the tower's own stairs are untouched.**
 
-## The larger library (29 Dec, approved by Wasarion, not built yet)
+## The larger library (29 Dec)
 
-The rooms behind the door come next, in two more pull requests:
+Wasarion asked for it after the first play-through and approved the plan, then the empty rooms from ten pictures. The cell is still `MPM_MQ_LibraryCell`, and the quest's own references keep their form IDs; they have only moved. All other furniture is new. Ending B's fight gets its own pull request, for the open floor.
 
-1. **The rooms.** Long stairs down, a short corridor, then a larger library: about 12 by 20 metres, two floors high, shelves along the walls, a gallery above and an open floor below. At its far end a door to the living quarters: Jodanya's, Luna's and a guest's bed, a hearth, a table and the lamp workshop (the concept picture). The same cell `MPM_MQ_LibraryCell` and the same references, moved, so the quest and the test saves still find them. The same stone as now.
-2. **Ending B's fight**, set up for the open floor. In today's room the player "died very fast, space is too small for combat with a seeker and a lurker".
+### The rooms, as the player comes in
+
+Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One bay is about 4 m.
+
+| Room | Where (x, y, floor) | What is there |
+|---|---|---|
+| Lobby | 96, -800, 864 | the door to the lighthouse in the north wall, a candle, a broom |
+| Way down | three stairs over the landings 96, -1664, 576 and 960, -1664, 288 | wall candles |
+| Corridor | 960, -800 to -512, 0 | a runner on the floor |
+| Hall | x 672 to 1536, y -224 to 928, 0 | the open floor in the middle (the fight's place), ten open shelves with books in the aisles, closed bookcases, a reading table, a desk, the moths' table |
+| Gallery | the same, 288 | closed bookcases along the walls, low cupboards as the railing, a desk, a bench to sit and read. Nothing over the north end of the hall |
+| Gallery's stair | 1824, 352 up to 1216 | in a bay of its own in the east |
+| Living quarters | x 672 to 1536, y 1216 and 1504, 0 | behind the door at the hall's north end: hearth, dining table, writing table. Jodanya's room in the north-west, Luna's in the north-east, the guest's in the south-west, the lamp workshop in the south-east |
+
+- **Stone:** the same F set. The hall's high vaults are Castle Dour's own (the Emperor's Tower), piece by piece. Underground we use only wall pieces without windows.
+- **Bookcases:** `WinterholdBookCase01`, the Arcanaeum's (a container with a few books), two between each pair of columns.
+- **The open shelves:** `NobleShelf02` with real books, standing where the player homes' own shelves put them (Hjerim). No skill books, spell books or books with a script. 150 titles, most of them twice. They have the flag "Don't Havok Settle", so they stay where they are until somebody bumps into them.
+- **Turning a standing book:** the game turns an object around its upright axis first and the other two after. So one book needs different numbers at each wall: north side -90, -90, 0; east -90, 0, 0; south -90, 90, 0; west 90, 0, 180.
+
+### Light
+
+- The base light is warmer and brighter than Castle Dour's, and lamps no longer fade out after a few steps (`LightFadeBegin` was 100).
+- `Radius` on a placed light is **added** to the light's own radius. A floor or wall piece takes only a few lights; with too many, the game drops some and a piece turns dark with a hard edge. So the hall has two large lamps at each chandelier, and the lamps along the walls are short and strong.
+
+### Navmesh
+
+569 triangles in one piece: all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 243. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
+
+### Older saves and the scripts
+
+- `MPM_MQ_LibraryPlacesScript`, on `MPM_MQ_LibraryPlaces` in the hall, puts the inside door, the three beds and the markers right when the room loads, as the porch's script does outside.
+- `MPM_MQ_GetUpScript`: Luna or Jodanya between two floors, on top of a bed or under the floor when the room loads (an older save) comes to the middle of the hall.
+- `MPM_MQ_EndingBScript`: "off the floor" knows the new floors, and Luna and Jodanya wait with the attack until the player is in the hall, not on the stairs.
+- `MPM_MQ_LibraryTalkHall` (000EAA), a new package for Luna and Jodanya between stages 62 and 63: they come in and stay in the hall (within 500 of the floor marker), so the first talk can begin. `MPM_MQ_EndingBStand` and `MPM_MQ_EndingCStand` now take them to the middle of the hall too (within 300). Before, they said "stand where you are". In the small room everyone was near anyway; in the large one the talks, which want both within 1000 units of the player, never began.
+- `MPM_MQ_LibraryFloorMarker` (000D82) is now the middle of the hall's open floor.
+- The room's `coc` marker is in the hall, not in the lobby, so that a test that uses `coc` starts near Luna and Jodanya.
 
 ## The new navmesh (25 Dec)
+
+**The small library's, replaced on 29 Dec** ("The larger library"). Kept for what it taught us.
 
 E1's navmesh (Havok, 334 triangles) ran right up to the walls: 30 units into the foot of the gallery's arch, 50 units past the edge of the stair, and between Jodanya's chair and her table. With the player in the room people walked into the stone and stood there. Out of 18 evenings Luna reached her bed 2 times, Jodanya never.
 
