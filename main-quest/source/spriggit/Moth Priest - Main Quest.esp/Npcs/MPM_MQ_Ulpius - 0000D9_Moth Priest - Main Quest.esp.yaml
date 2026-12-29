@@ -12,7 +12,7 @@ Configuration:
   Level:
     MutagenObjectType: PcLevelMult
     LevelMult: 1
-  CalcMinLevel: 10
+  CalcMinLevel: 4
   CalcMaxLevel: 40
   SpeedMultiplier: 100
   DispositionBase: 35
