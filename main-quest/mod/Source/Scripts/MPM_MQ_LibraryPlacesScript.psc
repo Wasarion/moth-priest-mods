@@ -25,9 +25,9 @@ EndEvent
 ; The numbers are the places in the plugin (library.md, "The larger library").
 Function PutRight()
 	Place(MPM_MQ_LibraryFloorMarker, 1104.0, 500.0, 1.0, 0.0)
-	Place(MPM_MQ_BookMarker1, 880.0, 120.0, 1.0, 90.0)
-	Place(MPM_MQ_BookMarker2, 1330.0, 120.0, 1.0, 270.0)
-	Place(MPM_MQ_BookMarker3, 1104.0, 340.0, 1.0, 180.0)
+	Place(MPM_MQ_BookMarker1, 890.0, 700.0, 1.0, 90.0)
+	Place(MPM_MQ_BookMarker2, 1318.0, 700.0, 1.0, 270.0)
+	Place(MPM_MQ_BookMarker3, 1104.0, 240.0, 1.0, 180.0)
 	Place(MPM_MQ_OpenBooks, 1104.0, 208.0, 150.0, 0.0)
 	Place(MPM_MQ_LibraryDoorInside, 98.0, -528.0, 992.0, 270.0)
 	Place(MPM_MQ_JodanyaBed, 644.0, 1538.0, 1.0, 180.0)

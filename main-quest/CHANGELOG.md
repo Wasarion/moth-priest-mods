@@ -205,4 +205,5 @@ Not released yet.
 - **A larger library** (29 Dec): behind the door three stairs lead far down to a short corridor and a hall two floors high, with bookcases along the walls, about 300 books on open shelves, a gallery above and an open floor in the middle. A door at the far end leads to the living quarters: a hearth, a dining table, a room each for Jodanya, Luna and a guest, and the lamp workshop.
   - The paths people walk on are new and reach every room.
   - Older saves: the beds, the markers and the door move to their new places when the room loads (`MPM_MQ_LibraryPlacesScript`).
-  - Ending B's attack waits until the player is down in the hall. The fight itself is as before; it gets its own change. `library.md`, "The larger library".
+  - Ending B's attack waits until the player is down in the hall. `library.md`, "The larger library".
+- **Ending B's fight is fair now** (29 Dec): the first play-through died in it at once, at level 20. Below level 30 it is one Seeker, then two, then a Lurker (before: two, three, and a Lurker with two more). From level 30 the first wave is two Seekers, and one comes with the Lurker. They come out away from the player, one of them goes for Jodanya or Luna, and there is a short rest between the waves. Jodanya stands her ground and throws her Wing Dust instead of running away. `endings.md`, "The fight".

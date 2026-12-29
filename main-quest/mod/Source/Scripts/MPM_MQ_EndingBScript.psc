@@ -5,7 +5,7 @@ One look every two seconds drives it all; this quest's own stages say how far it
 15  Jodanya has already said her line, in the talk itself
 20  the two lines about it are said (MPM_MQ_HandOverScene). Now it waits for the night, or, if the eye was
     ever turned, not at all
-30  the attack: three waves out of the books, while the player is in the library
+30  the attack: three waves out of the books, with a short rest between them, while the player is in the library
 40  the last of them is dead
 50  the farewell is over (MPM_MQ_FarewellScene): the rewards, the end of the quest
 Luna and Jodanya can't die (essential in the Main Quest's aliases). They throw Wing Dust in turn.
@@ -50,11 +50,11 @@ ObjectReference Property MPM_MQ_OpenBooks Auto
 {The parent of all the open books. Initially disabled.}
 
 ObjectReference[] Property BookMarkers Auto
-{Where they come out: at least three, by the shelves, on free floor.}
+{Where they come out. The third is the middle of the open floor: the Lurker needs the room.}
 
 ActorBase Property Seeker Auto
 ActorBase Property Lurker Auto
-{The game's own, that grow with the player.}
+{The game's own. They grow with the player, but a Seeker is never below level 21 and a Lurker never below 24.}
 
 SPELL Property MPM_MQ_WingDustApocrypha Auto
 {Wing Dust that also works on these.}
@@ -78,6 +78,10 @@ Float Property NightStart = 20.0 Auto
 Float Property NightEnd = 5.0 Auto
 Float Property Near = 1000.0 Auto
 Float Property DustDistance = 1200.0 Auto
+Int Property StrongFrom = 30 Auto
+{From this level on the first wave has two Seekers, and one comes with the Lurker.}
+Int Property Rest = 4 Auto
+{Looks (of two seconds) between two waves.}
 
 ; The scene that should be playing has been started.
 Bool bStarted = False
@@ -91,6 +95,11 @@ Int iWaits = 0
 ; Looks since the last Wing Dust, and whose turn it is.
 Int iLooks = 0
 Bool bLunasTurn = True
+; Looks since the last foe of a wave fell.
+Int iRest = 0
+; Jodanya's courage before the fight, and whether she has more of it now.
+Float fCourage = 0.0
+Bool bBrave = False
 
 
 ; The end of the player's talk calls this, right after Start(). True if Jodanya has said her line in it.
@@ -215,8 +224,13 @@ Function PutRight()
 	FadeToBlackImod.Apply()
 	Utility.Wait(1.5)
 	FadeToBlackImod.PopTo(FadeToBlackHoldImod)
-	StandUp(Luna.GetActorReference(), 1)
-	StandUp(Jodanya.GetActorReference(), 0)
+	; The middle of the hall: near enough to the player at either end of it.
+	ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
+	If !spot
+		spot = BookMarkers[0]
+	EndIf
+	StandUp(Luna.GetActorReference(), BookMarkers[2])
+	StandUp(Jodanya.GetActorReference(), spot)
 	Utility.Wait(1.5)
 	Nudge()
 	FadeToBlackHoldImod.PopTo(FadeToBlackBackImod)
@@ -224,11 +238,11 @@ Function PutRight()
 EndFunction
 
 
-Function StandUp(Actor who, Int place)
+Function StandUp(Actor who, ObjectReference place)
 	who.StopCombat()
 	; Off and on again: this ends a fall that never came to its end.
 	who.Disable()
-	who.MoveTo(BookMarkers[place])
+	who.MoveTo(place)
 	who.Enable()
 	GetUp(who)
 EndFunction
@@ -325,9 +339,15 @@ EndFunction
 
 ; ---- the fight
 
-; Two Seekers; three Seekers; a Lurker with two Seekers. If the eye was turned, the Lurker comes first.
+; One Seeker; two Seekers; a Lurker. If the eye was turned, the Lurker comes first. A strong player
+; (StrongFrom) meets two, two, and a Lurker with one Seeker. Never more than two foes at once: at half health a
+; Seeker makes one to three doubles of itself, the stronger the more (the game's own script). And with three
+; places, the one nearest to the player always stays empty.
 Function NextWave()
 	iWave += 1
+	iRest = 0
+	Brave(True)
+	iLooks = 0
 	Int kind = iWave
 	If MPM_MQ_EyeTurned_Bool.GetValue() != 0.0
 		kind -= 1
@@ -335,22 +355,99 @@ Function NextWave()
 			kind = 3
 		EndIf
 	EndIf
-	foes = New Actor[3]
-	foes[0] = ComeOut(Seeker, 0)
-	foes[1] = ComeOut(Seeker, 1)
-	If kind == 2
-		foes[2] = ComeOut(Seeker, 2)
-	ElseIf kind == 3
-		foes[2] = ComeOut(Lurker, 2)
+	Int seekers = kind
+	If kind == 3
+		seekers = 0
 	EndIf
-	iLooks = 0
+	If kind != 2 && Game.GetPlayer().GetLevel() >= StrongFrom
+		seekers += 1
+	EndIf
+	ObjectReference[] spots = FarthestFirst()
+	foes = New Actor[3]
+	Int next = 0
+	If kind == 3
+		; In the middle of the floor, unless the player stands there.
+		ObjectReference middle = BookMarkers[2]
+		If middle.GetDistance(Game.GetPlayer()) < 350.0
+			middle = spots[0]
+		EndIf
+		foes[2] = ComeOut(Lurker, middle, Game.GetPlayer())
+		If spots[0] == middle
+			next = 1
+		EndIf
+	EndIf
+	Int i = 0
+	While i < seekers
+		; The second one goes for Luna or Jodanya, so they aren't all on the player at once.
+		Actor target = Game.GetPlayer()
+		If i == 1
+			target = Helper()
+		EndIf
+		foes[i] = ComeOut(Seeker, spots[next + i], target)
+		i += 1
+	EndWhile
 EndFunction
 
 
-Actor Function ComeOut(ActorBase who, Int place)
-	Actor foe = BookMarkers[place].PlaceAtMe(who, 1, False, True) as Actor
-	foe.Enable(True)
-	foe.StartCombat(Game.GetPlayer())
+; Jodanya stands her ground while the fight lasts. Without this she ran up the stairs, as Luna does.
+Function Brave(Bool now)
+	If now == bBrave
+		Return
+	EndIf
+	Actor keeper = Jodanya.GetActorReference()
+	If now
+		fCourage = keeper.GetActorValue("Confidence")
+		keeper.SetActorValue("Confidence", 4.0)
+	Else
+		keeper.SetActorValue("Confidence", fCourage)
+	EndIf
+	bBrave = now
+EndFunction
+
+
+; The three places, the one farthest from the player first: nobody appears at the player's back.
+ObjectReference[] Function FarthestFirst()
+	Actor player = Game.GetPlayer()
+	ObjectReference[] spots = New ObjectReference[3]
+	spots[0] = BookMarkers[0]
+	spots[1] = BookMarkers[1]
+	spots[2] = BookMarkers[2]
+	Int pass = 0
+	While pass < 2
+		Int i = 0
+		While i < 2
+			If spots[i].GetDistance(player) < spots[i + 1].GetDistance(player)
+				ObjectReference nearer = spots[i]
+				spots[i] = spots[i + 1]
+				spots[i + 1] = nearer
+			EndIf
+			i += 1
+		EndWhile
+		pass += 1
+	EndWhile
+	Return spots
+EndFunction
+
+
+; Jodanya or Luna, whoever is here and on their feet; else the player.
+Actor Function Helper()
+	Actor keeper = Jodanya.GetActorReference()
+	If Here(keeper) && !keeper.IsBleedingOut()
+		Return keeper
+	EndIf
+	Actor girl = Luna.GetActorReference()
+	If Here(girl) && !girl.IsBleedingOut()
+		Return girl
+	EndIf
+	Return Game.GetPlayer()
+EndFunction
+
+
+Actor Function ComeOut(ActorBase who, ObjectReference place, Actor target)
+	; Not switched off first: Enable() moves somebody up to 300 units away from their place (measured 29 Dec),
+	; and the Lurker got stuck in the side aisle.
+	Actor foe = place.PlaceAtMe(who, 1, False, False) as Actor
+	foe.StartCombat(target)
 	Return foe
 EndFunction
 
@@ -383,10 +480,17 @@ Function LookFight()
 		i += 1
 	EndWhile
 	If alive == 0
-		If iWave < 3
+		If iWave >= 3
+			FightOver()
+		ElseIf iRest >= Rest
 			NextWave()
 		Else
-			FightOver()
+			; A moment to drink something, and for Luna and Jodanya to get up again.
+			iRest += 1
+			Calm(Luna.GetActorReference(), True)
+			Calm(Jodanya.GetActorReference(), True)
+			GetUp(Luna.GetActorReference())
+			GetUp(Jodanya.GetActorReference())
 		EndIf
 		Return
 	EndIf
@@ -398,15 +502,29 @@ Function LookFight()
 EndFunction
 
 
-; Luna and Jodanya in turn, at the foe nearest to them.
+; Luna and Jodanya in turn; the other one, if the one whose turn it is can't.
 Function ThrowWingDust()
-	Actor who = Jodanya.GetActorReference()
+	Actor first = Jodanya.GetActorReference()
+	Actor second = Luna.GetActorReference()
 	If bLunasTurn
-		who = Luna.GetActorReference()
+		first = Luna.GetActorReference()
+		second = Jodanya.GetActorReference()
 	EndIf
 	bLunasTurn = !bLunasTurn
-	If !Here(who) || who.IsBleedingOut()
-		Return
+	If !Throws(first)
+		Throws(second)
+	EndIf
+EndFunction
+
+
+; At the foe nearest to them. Somebody who is down gets up instead, and throws the next time.
+Bool Function Throws(Actor who)
+	If !Here(who)
+		Return False
+	EndIf
+	If who.IsBleedingOut()
+		GetUp(who)
+		Return False
 	EndIf
 	Actor target = None
 	Int i = 0
@@ -419,14 +537,17 @@ Function ThrowWingDust()
 		EndIf
 		i += 1
 	EndWhile
-	If target
-		MPM_MQ_WingDustApocrypha.Cast(who, target)
+	If !target
+		Return False
 	EndIf
+	MPM_MQ_WingDustApocrypha.Cast(who, target)
+	Return True
 EndFunction
 
 
 Function FightOver()
 	MPM_MQ_Quest.SetObjectiveCompleted(120)
+	Brave(False)
 	Luna.GetActorReference().StopCombat()
 	Jodanya.GetActorReference().StopCombat()
 	GetUp(Luna.GetActorReference())

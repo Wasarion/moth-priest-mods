@@ -618,310 +618,464 @@ NavigationMeshes:
       EdgeLink_0_1: 188
       EdgeLink_1_2: -1
       EdgeLink_2_0: 14
+      Flags:
+      - NoLargeCreatures
     - Vertices: 63, 7, 215
       EdgeLink_0_1: 13
       EdgeLink_1_2: 367
       EdgeLink_2_0: 15
+      Flags:
+      - NoLargeCreatures
     - Vertices: 390, 63, 215
       EdgeLink_0_1: -1
       EdgeLink_1_2: 14
       EdgeLink_2_0: 16
+      Flags:
+      - NoLargeCreatures
     - Vertices: 390, 215, 385
       EdgeLink_0_1: 15
       EdgeLink_1_2: -1
       EdgeLink_2_0: 17
+      Flags:
+      - NoLargeCreatures
     - Vertices: 387, 390, 385
       EdgeLink_0_1: 484
       EdgeLink_1_2: 16
       EdgeLink_2_0: 18
+      Flags:
+      - NoLargeCreatures
     - Vertices: 387, 385, 384
       EdgeLink_0_1: 17
       EdgeLink_1_2: 483
       EdgeLink_2_0: 19
+      Flags:
+      - NoLargeCreatures
     - Vertices: 378, 387, 384
       EdgeLink_0_1: -1
       EdgeLink_1_2: 18
       EdgeLink_2_0: 20
+      Flags:
+      - NoLargeCreatures
     - Vertices: 378, 384, 373
       EdgeLink_0_1: 19
       EdgeLink_1_2: -1
       EdgeLink_2_0: 21
+      Flags:
+      - NoLargeCreatures
     - Vertices: 375, 378, 373
       EdgeLink_0_1: 478
       EdgeLink_1_2: 20
       EdgeLink_2_0: 22
+      Flags:
+      - NoLargeCreatures
     - Vertices: 375, 373, 372
       EdgeLink_0_1: 21
       EdgeLink_1_2: 477
       EdgeLink_2_0: 23
+      Flags:
+      - NoLargeCreatures
     - Vertices: 366, 375, 372
       EdgeLink_0_1: -1
       EdgeLink_1_2: 22
       EdgeLink_2_0: 24
+      Flags:
+      - NoLargeCreatures
     - Vertices: 366, 372, 361
       EdgeLink_0_1: 23
       EdgeLink_1_2: -1
       EdgeLink_2_0: 25
+      Flags:
+      - NoLargeCreatures
     - Vertices: 363, 366, 361
       EdgeLink_0_1: 472
       EdgeLink_1_2: 24
       EdgeLink_2_0: 26
+      Flags:
+      - NoLargeCreatures
     - Vertices: 363, 361, 360
       EdgeLink_0_1: 25
       EdgeLink_1_2: 471
       EdgeLink_2_0: 27
+      Flags:
+      - NoLargeCreatures
     - Vertices: 355, 363, 360
       EdgeLink_0_1: -1
       EdgeLink_1_2: 26
       EdgeLink_2_0: 28
+      Flags:
+      - NoLargeCreatures
     - Vertices: 355, 360, 350
       EdgeLink_0_1: 27
       EdgeLink_1_2: -1
       EdgeLink_2_0: 29
+      Flags:
+      - NoLargeCreatures
     - Vertices: 352, 355, 350
       EdgeLink_0_1: 466
       EdgeLink_1_2: 28
       EdgeLink_2_0: 30
+      Flags:
+      - NoLargeCreatures
     - Vertices: 352, 350, 349
       EdgeLink_0_1: 29
       EdgeLink_1_2: 465
       EdgeLink_2_0: 31
+      Flags:
+      - NoLargeCreatures
     - Vertices: 343, 352, 349
       EdgeLink_0_1: -1
       EdgeLink_1_2: 30
       EdgeLink_2_0: 32
+      Flags:
+      - NoLargeCreatures
     - Vertices: 343, 349, 29
       EdgeLink_0_1: 31
       EdgeLink_1_2: -1
       EdgeLink_2_0: 33
+      Flags:
+      - NoLargeCreatures
     - Vertices: 340, 343, 29
       EdgeLink_0_1: 460
       EdgeLink_1_2: 32
       EdgeLink_2_0: 34
+      Flags:
+      - NoLargeCreatures
     - Vertices: 340, 29, 28
       EdgeLink_0_1: 33
       EdgeLink_1_2: 126
       EdgeLink_2_0: 35
+      Flags:
+      - NoLargeCreatures
     - Vertices: 340, 28, 131
       EdgeLink_0_1: 34
       EdgeLink_1_2: 283
       EdgeLink_2_0: 37
+      Flags:
+      - NoLargeCreatures
     - Vertices: 131, 4, 5
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 37
+      Flags:
+      - NoLargeCreatures
     - Vertices: 5, 340, 131
       EdgeLink_0_1: -1
       EdgeLink_1_2: 35
       EdgeLink_2_0: 36
+      Flags:
+      - NoLargeCreatures
     - Vertices: 48, 8, 9
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 39
+      Flags:
+      - NoLargeCreatures
     - Vertices: 49, 48, 9
       EdgeLink_0_1: 150
       EdgeLink_1_2: 38
       EdgeLink_2_0: 40
+      Flags:
+      - NoLargeCreatures
     - Vertices: 251, 49, 9
       EdgeLink_0_1: -1
       EdgeLink_1_2: 39
       EdgeLink_2_0: 47
+      Flags:
+      - NoLargeCreatures
     - Vertices: 382, 10, 11
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 42
+      Flags:
+      - NoLargeCreatures
     - Vertices: 379, 382, 11
       EdgeLink_0_1: 480
       EdgeLink_1_2: 41
       EdgeLink_2_0: 43
+      Flags:
+      - NoLargeCreatures
     - Vertices: 370, 379, 11
       EdgeLink_0_1: -1
       EdgeLink_1_2: 42
       EdgeLink_2_0: 44
+      Flags:
+      - NoLargeCreatures
     - Vertices: 367, 370, 11
       EdgeLink_0_1: 474
       EdgeLink_1_2: 43
       EdgeLink_2_0: 45
+      Flags:
+      - NoLargeCreatures
     - Vertices: 62, 367, 11
       EdgeLink_0_1: -1
       EdgeLink_1_2: 44
       EdgeLink_2_0: 46
+      Flags:
+      - NoLargeCreatures
     - Vertices: 59, 62, 11
       EdgeLink_0_1: 176
       EdgeLink_1_2: 45
       EdgeLink_2_0: 62
+      Flags:
+      - NoLargeCreatures
     - Vertices: 251, 9, 336
       EdgeLink_0_1: 40
       EdgeLink_1_2: -1
       EdgeLink_2_0: 48
+      Flags:
+      - NoLargeCreatures
     - Vertices: 251, 336, 339
       EdgeLink_0_1: 47
       EdgeLink_1_2: 458
       EdgeLink_2_0: 49
+      Flags:
+      - NoLargeCreatures
     - Vertices: 251, 339, 344
       EdgeLink_0_1: 48
       EdgeLink_1_2: -1
       EdgeLink_2_0: 50
+      Flags:
+      - NoLargeCreatures
     - Vertices: 251, 344, 347
       EdgeLink_0_1: 49
       EdgeLink_1_2: 462
       EdgeLink_2_0: 51
+      Flags:
+      - NoLargeCreatures
     - Vertices: 251, 347, 356
       EdgeLink_0_1: 50
       EdgeLink_1_2: -1
       EdgeLink_2_0: 52
+      Flags:
+      - NoLargeCreatures
     - Vertices: 52, 251, 356
       EdgeLink_0_1: 401
       EdgeLink_1_2: 51
       EdgeLink_2_0: 53
+      Flags:
+      - NoLargeCreatures
     - Vertices: 53, 52, 356
       EdgeLink_0_1: 155
       EdgeLink_1_2: 52
       EdgeLink_2_0: 54
+      Flags:
+      - NoLargeCreatures
     - Vertices: 123, 53, 356
       EdgeLink_0_1: -1
       EdgeLink_1_2: 53
       EdgeLink_2_0: 55
+      Flags:
+      - NoLargeCreatures
     - Vertices: 124, 123, 356
       EdgeLink_0_1: 273
       EdgeLink_1_2: 54
       EdgeLink_2_0: 56
+      Flags:
+      - NoLargeCreatures
     - Vertices: 268, 124, 356
       EdgeLink_0_1: -1
       EdgeLink_1_2: 55
       EdgeLink_2_0: 57
+      Flags:
+      - NoLargeCreatures
     - Vertices: 268, 356, 59
       EdgeLink_0_1: 56
       EdgeLink_1_2: 468
       EdgeLink_2_0: 58
+      Flags:
+      - NoLargeCreatures
     - Vertices: 111, 268, 59
       EdgeLink_0_1: 419
       EdgeLink_1_2: 57
       EdgeLink_2_0: 59
+      Flags:
+      - NoLargeCreatures
     - Vertices: 112, 111, 59
       EdgeLink_0_1: 261
       EdgeLink_1_2: 58
       EdgeLink_2_0: 60
+      Flags:
+      - NoLargeCreatures
     - Vertices: 75, 112, 59
       EdgeLink_0_1: -1
       EdgeLink_1_2: 59
       EdgeLink_2_0: 61
+      Flags:
+      - NoLargeCreatures
     - Vertices: 76, 75, 59
       EdgeLink_0_1: 201
       EdgeLink_1_2: 60
       EdgeLink_2_0: 62
+      Flags:
+      - NoLargeCreatures
     - Vertices: 59, 11, 76
       EdgeLink_0_1: 46
       EdgeLink_1_2: -1
       EdgeLink_2_0: 61
+      Flags:
+      - NoLargeCreatures
     - Vertices: 12, 13, 211
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 64
+      Flags:
+      - NoLargeCreatures
     - Vertices: 12, 211, 27
       EdgeLink_0_1: 63
       EdgeLink_1_2: 362
       EdgeLink_2_0: 65
+      Flags:
+      - NoLargeCreatures
     - Vertices: 12, 27, 30
       EdgeLink_0_1: 64
       EdgeLink_1_2: 123
       EdgeLink_2_0: 66
+      Flags:
+      - NoLargeCreatures
     - Vertices: 12, 30, 304
       EdgeLink_0_1: 65
       EdgeLink_1_2: -1
       EdgeLink_2_0: 67
+      Flags:
+      - NoLargeCreatures
     - Vertices: 168, 12, 304
       EdgeLink_0_1: 333
       EdgeLink_1_2: 66
       EdgeLink_2_0: 68
+      Flags:
+      - NoLargeCreatures
     - Vertices: 168, 304, 307
       EdgeLink_0_1: 67
       EdgeLink_1_2: 442
       EdgeLink_2_0: 69
+      Flags:
+      - NoLargeCreatures
     - Vertices: 168, 307, 308
       EdgeLink_0_1: 68
       EdgeLink_1_2: -1
       EdgeLink_2_0: 70
+      Flags:
+      - NoLargeCreatures
     - Vertices: 276, 168, 308
       EdgeLink_0_1: -1
       EdgeLink_1_2: 69
       EdgeLink_2_0: 71
+      Flags:
+      - NoLargeCreatures
     - Vertices: 277, 276, 308
       EdgeLink_0_1: 427
       EdgeLink_1_2: 70
       EdgeLink_2_0: 72
+      Flags:
+      - NoLargeCreatures
     - Vertices: 277, 308, 311
       EdgeLink_0_1: 71
       EdgeLink_1_2: 444
       EdgeLink_2_0: 73
+      Flags:
+      - NoLargeCreatures
     - Vertices: 161, 277, 311
       EdgeLink_0_1: -1
       EdgeLink_1_2: 72
       EdgeLink_2_0: 74
+      Flags:
+      - NoLargeCreatures
     - Vertices: 161, 311, 320
       EdgeLink_0_1: 73
       EdgeLink_1_2: -1
       EdgeLink_2_0: 75
+      Flags:
+      - NoLargeCreatures
     - Vertices: 161, 320, 323
       EdgeLink_0_1: 74
       EdgeLink_1_2: 450
       EdgeLink_2_0: 76
+      Flags:
+      - NoLargeCreatures
     - Vertices: 15, 161, 323
       EdgeLink_0_1: 321
       EdgeLink_1_2: 75
       EdgeLink_2_0: 77
+      Flags:
+      - NoLargeCreatures
     - Vertices: 15, 323, 332
       EdgeLink_0_1: 76
       EdgeLink_1_2: -1
       EdgeLink_2_0: 78
+      Flags:
+      - NoLargeCreatures
     - Vertices: 15, 332, 335
       EdgeLink_0_1: 77
       EdgeLink_1_2: 456
       EdgeLink_2_0: 79
+      Flags:
+      - NoLargeCreatures
     - Vertices: 335, 14, 15
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 78
+      Flags:
+      - NoLargeCreatures
     - Vertices: 183, 16, 17
       EdgeLink_0_1: -1
       EdgeLink_1_2: 399
       EdgeLink_2_0: 81
+      Flags:
+      - NoLargeCreatures
     - Vertices: 183, 17, 186
       EdgeLink_0_1: 80
       EdgeLink_1_2: -1
       EdgeLink_2_0: 82
+      Flags:
+      - NoLargeCreatures
     - Vertices: 183, 186, 189
       EdgeLink_0_1: 81
       EdgeLink_1_2: 343
       EdgeLink_2_0: 83
+      Flags:
+      - NoLargeCreatures
     - Vertices: 184, 183, 189
       EdgeLink_0_1: 342
       EdgeLink_1_2: 82
       EdgeLink_2_0: 84
+      Flags:
+      - NoLargeCreatures
     - Vertices: 184, 189, 194
       EdgeLink_0_1: 83
       EdgeLink_1_2: -1
       EdgeLink_2_0: 85
+      Flags:
+      - NoLargeCreatures
     - Vertices: 191, 184, 194
       EdgeLink_0_1: -1
       EdgeLink_1_2: 84
       EdgeLink_2_0: 86
+      Flags:
+      - NoLargeCreatures
     - Vertices: 191, 194, 197
       EdgeLink_0_1: 85
       EdgeLink_1_2: 347
       EdgeLink_2_0: 87
+      Flags:
+      - NoLargeCreatures
     - Vertices: 192, 191, 197
       EdgeLink_0_1: 346
       EdgeLink_1_2: 86
       EdgeLink_2_0: 88
+      Flags:
+      - NoLargeCreatures
     - Vertices: 192, 197, 47
       EdgeLink_0_1: 87
       EdgeLink_1_2: -1
       EdgeLink_2_0: 89
+      Flags:
+      - NoLargeCreatures
     - Vertices: 115, 192, 47
       EdgeLink_0_1: -1
       EdgeLink_1_2: 88
       EdgeLink_2_0: 90
+      Flags:
+      - NoLargeCreatures
     - Vertices: 115, 47, 50
       EdgeLink_0_1: 89
       EdgeLink_1_2: 149
@@ -965,198 +1119,296 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 502
       EdgeLink_2_0: 104
+      Flags:
+      - NoLargeCreatures
     - Vertices: 289, 19, 20
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 102
+      Flags:
+      - NoLargeCreatures
     - Vertices: 290, 289, 20
       EdgeLink_0_1: 435
       EdgeLink_1_2: 101
       EdgeLink_2_0: 103
+      Flags:
+      - NoLargeCreatures
     - Vertices: 297, 290, 20
       EdgeLink_0_1: -1
       EdgeLink_1_2: 102
       EdgeLink_2_0: 110
+      Flags:
+      - NoLargeCreatures
     - Vertices: 118, 121, 414
       EdgeLink_0_1: 269
       EdgeLink_1_2: 100
       EdgeLink_2_0: 105
+      Flags:
+      - NoLargeCreatures
     - Vertices: 117, 118, 414
       EdgeLink_0_1: -1
       EdgeLink_1_2: 104
       EdgeLink_2_0: 107
+      Flags:
+      - NoLargeCreatures
     - Vertices: 414, 22, 298
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 107
+      Flags:
+      - NoLargeCreatures
     - Vertices: 117, 414, 298
       EdgeLink_0_1: 105
       EdgeLink_1_2: 106
       EdgeLink_2_0: 108
+      Flags:
+      - NoLargeCreatures
     - Vertices: 117, 298, 297
       EdgeLink_0_1: 107
       EdgeLink_1_2: 439
       EdgeLink_2_0: 109
+      Flags:
+      - NoLargeCreatures
     - Vertices: 114, 117, 297
       EdgeLink_0_1: 267
       EdgeLink_1_2: 108
       EdgeLink_2_0: 110
+      Flags:
+      - NoLargeCreatures
     - Vertices: 20, 114, 297
       EdgeLink_0_1: -1
       EdgeLink_1_2: 109
       EdgeLink_2_0: 103
+      Flags:
+      - NoLargeCreatures
     - Vertices: 419, 24, 261
       EdgeLink_0_1: 505
       EdgeLink_1_2: -1
       EdgeLink_2_0: 116
+      Flags:
+      - NoLargeCreatures
     - Vertices: 73, 25, 26
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 113
+      Flags:
+      - NoLargeCreatures
     - Vertices: 70, 73, 26
       EdgeLink_0_1: 195
       EdgeLink_1_2: 112
       EdgeLink_2_0: 114
+      Flags:
+      - NoLargeCreatures
     - Vertices: 109, 70, 26
       EdgeLink_0_1: -1
       EdgeLink_1_2: 113
       EdgeLink_2_0: 120
+      Flags:
+      - NoLargeCreatures
     - Vertices: 313, 23, 419
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 116
+      Flags:
+      - NoLargeCreatures
     - Vertices: 313, 419, 261
       EdgeLink_0_1: 115
       EdgeLink_1_2: 111
       EdgeLink_2_0: 117
+      Flags:
+      - NoLargeCreatures
     - Vertices: 314, 313, 261
       EdgeLink_0_1: 447
       EdgeLink_1_2: 116
       EdgeLink_2_0: 118
+      Flags:
+      - NoLargeCreatures
     - Vertices: 325, 314, 261
       EdgeLink_0_1: -1
       EdgeLink_1_2: 117
       EdgeLink_2_0: 119
+      Flags:
+      - NoLargeCreatures
     - Vertices: 326, 325, 261
       EdgeLink_0_1: 453
       EdgeLink_1_2: 118
       EdgeLink_2_0: 121
+      Flags:
+      - NoLargeCreatures
     - Vertices: 106, 109, 26
       EdgeLink_0_1: 254
       EdgeLink_1_2: 114
       EdgeLink_2_0: 122
+      Flags:
+      - NoLargeCreatures
     - Vertices: 326, 261, 106
       EdgeLink_0_1: 119
       EdgeLink_1_2: 413
       EdgeLink_2_0: 122
+      Flags:
+      - NoLargeCreatures
     - Vertices: 106, 26, 326
       EdgeLink_0_1: 120
       EdgeLink_1_2: -1
       EdgeLink_2_0: 121
+      Flags:
+      - NoLargeCreatures
     - Vertices: 30, 27, 213
       EdgeLink_0_1: 65
       EdgeLink_1_2: 363
       EdgeLink_2_0: 124
+      Flags:
+      - NoLargeCreatures
     - Vertices: 391, 30, 213
       EdgeLink_0_1: -1
       EdgeLink_1_2: 123
       EdgeLink_2_0: 125
+      Flags:
+      - NoLargeCreatures
     - Vertices: 392, 391, 213
       EdgeLink_0_1: 486
       EdgeLink_1_2: 124
       EdgeLink_2_0: 128
+      Flags:
+      - NoLargeCreatures
     - Vertices: 28, 29, 404
       EdgeLink_0_1: 34
       EdgeLink_1_2: -1
       EdgeLink_2_0: 127
+      Flags:
+      - NoLargeCreatures
     - Vertices: 132, 28, 404
       EdgeLink_0_1: 284
       EdgeLink_1_2: 126
       EdgeLink_2_0: 129
+      Flags:
+      - NoLargeCreatures
     - Vertices: 403, 392, 213
       EdgeLink_0_1: -1
       EdgeLink_1_2: 125
       EdgeLink_2_0: 132
+      Flags:
+      - NoLargeCreatures
     - Vertices: 132, 404, 403
       EdgeLink_0_1: 127
       EdgeLink_1_2: 492
       EdgeLink_2_0: 130
+      Flags:
+      - NoLargeCreatures
     - Vertices: 509, 132, 403
       EdgeLink_0_1: 568
       EdgeLink_1_2: 129
       EdgeLink_2_0: 131
+      Flags:
+      - NoLargeCreatures
     - Vertices: 506, 509, 403
       EdgeLink_0_1: -1
       EdgeLink_1_2: 130
       EdgeLink_2_0: 132
+      Flags:
+      - NoLargeCreatures
     - Vertices: 213, 506, 403
       EdgeLink_0_1: 566
       EdgeLink_1_2: 131
       EdgeLink_2_0: 128
+      Flags:
+      - NoLargeCreatures
     - Vertices: 32, 33, 34
       EdgeLink_0_1: -1
       EdgeLink_1_2: 216
       EdgeLink_2_0: 136
+      Flags:
+      - NoLargeCreatures
     - Vertices: 34, 31, 239
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 135
+      Flags:
+      - NoLargeCreatures
     - Vertices: 34, 239, 238
       EdgeLink_0_1: 134
       EdgeLink_1_2: 389
       EdgeLink_2_0: 136
+      Flags:
+      - NoLargeCreatures
     - Vertices: 238, 32, 34
       EdgeLink_0_1: -1
       EdgeLink_1_2: 133
       EdgeLink_2_0: 135
+      Flags:
+      - NoLargeCreatures
     - Vertices: 38, 35, 36
       EdgeLink_0_1: 220
       EdgeLink_1_2: -1
       EdgeLink_2_0: 140
+      Flags:
+      - NoLargeCreatures
     - Vertices: 244, 37, 38
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 139
+      Flags:
+      - NoLargeCreatures
     - Vertices: 242, 244, 38
       EdgeLink_0_1: 394
       EdgeLink_1_2: 138
       EdgeLink_2_0: 140
+      Flags:
+      - NoLargeCreatures
     - Vertices: 36, 242, 38
       EdgeLink_0_1: -1
       EdgeLink_1_2: 139
       EdgeLink_2_0: 137
+      Flags:
+      - NoLargeCreatures
     - Vertices: 42, 39, 40
       EdgeLink_0_1: -1
       EdgeLink_1_2: 224
       EdgeLink_2_0: 144
+      Flags:
+      - NoLargeCreatures
     - Vertices: 40, 41, 249
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 143
+      Flags:
+      - NoLargeCreatures
     - Vertices: 40, 249, 248
       EdgeLink_0_1: 142
       EdgeLink_1_2: 398
       EdgeLink_2_0: 144
+      Flags:
+      - NoLargeCreatures
     - Vertices: 40, 248, 42
       EdgeLink_0_1: 143
       EdgeLink_1_2: -1
       EdgeLink_2_0: 141
+      Flags:
+      - NoLargeCreatures
     - Vertices: 44, 45, 46
       EdgeLink_0_1: -1
       EdgeLink_1_2: 228
       EdgeLink_2_0: 148
+      Flags:
+      - NoLargeCreatures
     - Vertices: 46, 43, 255
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 147
+      Flags:
+      - NoLargeCreatures
     - Vertices: 46, 255, 254
       EdgeLink_0_1: 146
       EdgeLink_1_2: 406
       EdgeLink_2_0: 148
+      Flags:
+      - NoLargeCreatures
     - Vertices: 254, 44, 46
       EdgeLink_0_1: -1
       EdgeLink_1_2: 145
       EdgeLink_2_0: 147
+      Flags:
+      - NoLargeCreatures
     - Vertices: 50, 47, 398
       EdgeLink_0_1: 90
       EdgeLink_1_2: -1
@@ -1165,6 +1417,8 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 39
       EdgeLink_2_0: 151
+      Flags:
+      - NoLargeCreatures
     - Vertices: 397, 49, 95
       EdgeLink_0_1: 150
       EdgeLink_1_2: -1
@@ -1185,6 +1439,8 @@ NavigationMeshes:
       EdgeLink_0_1: 53
       EdgeLink_1_2: -1
       EdgeLink_2_0: 156
+      Flags:
+      - NoLargeCreatures
     - Vertices: 96, 52, 202
       EdgeLink_0_1: 402
       EdgeLink_1_2: 155
@@ -1213,142 +1469,212 @@ NavigationMeshes:
       EdgeLink_0_1: 410
       EdgeLink_1_2: -1
       EdgeLink_2_0: 163
+      Flags:
+      - NoLargeCreatures
     - Vertices: 258, 58, 218
       EdgeLink_0_1: 162
       EdgeLink_1_2: 370
       EdgeLink_2_0: 164
+      Flags:
+      - NoLargeCreatures
     - Vertices: 469, 258, 218
       EdgeLink_0_1: -1
       EdgeLink_1_2: 163
       EdgeLink_2_0: 165
+      Flags:
+      - NoLargeCreatures
     - Vertices: 469, 218, 256
       EdgeLink_0_1: 164
       EdgeLink_1_2: -1
       EdgeLink_2_0: 172
+      Flags:
+      - NoLargeCreatures
     - Vertices: 205, 55, 223
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 167
+      Flags:
+      - NoLargeCreatures
     - Vertices: 205, 223, 222
       EdgeLink_0_1: 166
       EdgeLink_1_2: 372
       EdgeLink_2_0: 169
+      Flags:
+      - NoLargeCreatures
     - Vertices: 222, 56, 464
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 169
+      Flags:
+      - NoLargeCreatures
     - Vertices: 205, 222, 464
       EdgeLink_0_1: 167
       EdgeLink_1_2: 168
       EdgeLink_2_0: 170
+      Flags:
+      - NoLargeCreatures
     - Vertices: 79, 205, 464
       EdgeLink_0_1: 358
       EdgeLink_1_2: 169
       EdgeLink_2_0: 171
+      Flags:
+      - NoLargeCreatures
     - Vertices: 80, 79, 464
       EdgeLink_0_1: 214
       EdgeLink_1_2: 170
       EdgeLink_2_0: 174
+      Flags:
+      - NoLargeCreatures
     - Vertices: 139, 469, 256
       EdgeLink_0_1: 538
       EdgeLink_1_2: 165
       EdgeLink_2_0: 173
+      Flags:
+      - NoLargeCreatures
     - Vertices: 136, 139, 256
       EdgeLink_0_1: 293
       EdgeLink_1_2: 172
       EdgeLink_2_0: 175
+      Flags:
+      - NoLargeCreatures
     - Vertices: 80, 464, 136
       EdgeLink_0_1: 171
       EdgeLink_1_2: 536
       EdgeLink_2_0: 175
+      Flags:
+      - NoLargeCreatures
     - Vertices: 136, 256, 80
       EdgeLink_0_1: 173
       EdgeLink_1_2: 408
       EdgeLink_2_0: 174
+      Flags:
+      - NoLargeCreatures
     - Vertices: 62, 59, 358
       EdgeLink_0_1: 46
       EdgeLink_1_2: 469
       EdgeLink_2_0: 177
+      Flags:
+      - NoLargeCreatures
     - Vertices: 152, 62, 358
       EdgeLink_0_1: -1
       EdgeLink_1_2: 176
       EdgeLink_2_0: 178
+      Flags:
+      - NoLargeCreatures
     - Vertices: 152, 358, 287
       EdgeLink_0_1: 177
       EdgeLink_1_2: -1
       EdgeLink_2_0: 179
+      Flags:
+      - NoLargeCreatures
     - Vertices: 153, 152, 287
       EdgeLink_0_1: 313
       EdgeLink_1_2: 178
       EdgeLink_2_0: 180
+      Flags:
+      - NoLargeCreatures
     - Vertices: 153, 287, 60
       EdgeLink_0_1: 179
       EdgeLink_1_2: 433
       EdgeLink_2_0: 181
+      Flags:
+      - NoLargeCreatures
     - Vertices: 60, 61, 153
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 180
+      Flags:
+      - NoLargeCreatures
     - Vertices: 158, 64, 65
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 183
+      Flags:
+      - NoLargeCreatures
     - Vertices: 158, 65, 228
       EdgeLink_0_1: 182
       EdgeLink_1_2: -1
       EdgeLink_2_0: 184
+      Flags:
+      - NoLargeCreatures
     - Vertices: 159, 158, 228
       EdgeLink_0_1: 316
       EdgeLink_1_2: 183
       EdgeLink_2_0: 185
+      Flags:
+      - NoLargeCreatures
     - Vertices: 159, 228, 227
       EdgeLink_0_1: 184
       EdgeLink_1_2: 378
       EdgeLink_2_0: 186
+      Flags:
+      - NoLargeCreatures
     - Vertices: 159, 227, 269
       EdgeLink_0_1: 185
       EdgeLink_1_2: 420
       EdgeLink_2_0: 187
+      Flags:
+      - NoLargeCreatures
     - Vertices: 63, 159, 269
       EdgeLink_0_1: -1
       EdgeLink_1_2: 186
       EdgeLink_2_0: 188
+      Flags:
+      - NoLargeCreatures
     - Vertices: 63, 269, 6
       EdgeLink_0_1: 187
       EdgeLink_1_2: -1
       EdgeLink_2_0: 13
+      Flags:
+      - NoLargeCreatures
     - Vertices: 176, 67, 68
       EdgeLink_0_1: -1
       EdgeLink_1_2: 390
       EdgeLink_2_0: 190
+      Flags:
+      - NoLargeCreatures
     - Vertices: 176, 68, 145
       EdgeLink_0_1: 189
       EdgeLink_1_2: -1
       EdgeLink_2_0: 191
+      Flags:
+      - NoLargeCreatures
     - Vertices: 177, 176, 145
       EdgeLink_0_1: 338
       EdgeLink_1_2: 190
       EdgeLink_2_0: 192
+      Flags:
+      - NoLargeCreatures
     - Vertices: 177, 145, 144
       EdgeLink_0_1: 191
       EdgeLink_1_2: 307
       EdgeLink_2_0: 194
+      Flags:
+      - NoLargeCreatures
     - Vertices: 69, 66, 177
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 194
+      Flags:
+      - NoLargeCreatures
     - Vertices: 177, 144, 69
       EdgeLink_0_1: 192
       EdgeLink_1_2: -1
       EdgeLink_2_0: 193
+      Flags:
+      - NoLargeCreatures
     - Vertices: 73, 70, 433
       EdgeLink_0_1: 113
       EdgeLink_1_2: -1
       EdgeLink_2_0: 196
+      Flags:
+      - NoLargeCreatures
     - Vertices: 263, 73, 433
       EdgeLink_0_1: -1
       EdgeLink_1_2: 195
       EdgeLink_2_0: 197
+      Flags:
+      - NoLargeCreatures
     - Vertices: 263, 433, 141
       EdgeLink_0_1: 196
       EdgeLink_1_2: 515
@@ -1369,6 +1695,8 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 61
       EdgeLink_2_0: 202
+      Flags:
+      - NoLargeCreatures
     - Vertices: 445, 76, 199
       EdgeLink_0_1: 201
       EdgeLink_1_2: -1
@@ -1393,102 +1721,152 @@ NavigationMeshes:
       EdgeLink_0_1: 526
       EdgeLink_1_2: -1
       EdgeLink_2_0: 208
+      Flags:
+      - NoLargeCreatures
     - Vertices: 449, 78, 274
       EdgeLink_0_1: 207
       EdgeLink_1_2: 425
       EdgeLink_2_0: 209
+      Flags:
+      - NoLargeCreatures
     - Vertices: 458, 449, 274
       EdgeLink_0_1: -1
       EdgeLink_1_2: 208
       EdgeLink_2_0: 210
+      Flags:
+      - NoLargeCreatures
     - Vertices: 126, 458, 274
       EdgeLink_0_1: 532
       EdgeLink_1_2: 209
       EdgeLink_2_0: 211
+      Flags:
+      - NoLargeCreatures
     - Vertices: 127, 126, 274
       EdgeLink_0_1: 279
       EdgeLink_1_2: 210
       EdgeLink_2_0: 212
+      Flags:
+      - NoLargeCreatures
     - Vertices: 127, 274, 206
       EdgeLink_0_1: 211
       EdgeLink_1_2: -1
       EdgeLink_2_0: 213
+      Flags:
+      - NoLargeCreatures
     - Vertices: 224, 127, 206
       EdgeLink_0_1: 373
       EdgeLink_1_2: 212
       EdgeLink_2_0: 215
+      Flags:
+      - NoLargeCreatures
     - Vertices: 206, 79, 80
       EdgeLink_0_1: 358
       EdgeLink_1_2: 171
       EdgeLink_2_0: 215
+      Flags:
+      - NoLargeCreatures
     - Vertices: 206, 80, 224
       EdgeLink_0_1: 214
       EdgeLink_1_2: 407
       EdgeLink_2_0: 213
+      Flags:
+      - NoLargeCreatures
     - Vertices: 83, 34, 33
       EdgeLink_0_1: -1
       EdgeLink_1_2: 133
       EdgeLink_2_0: 219
+      Flags:
+      - NoLargeCreatures
     - Vertices: 33, 82, 236
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 218
+      Flags:
+      - NoLargeCreatures
     - Vertices: 33, 236, 235
       EdgeLink_0_1: 217
       EdgeLink_1_2: 387
       EdgeLink_2_0: 219
+      Flags:
+      - NoLargeCreatures
     - Vertices: 33, 235, 83
       EdgeLink_0_1: 218
       EdgeLink_1_2: -1
       EdgeLink_2_0: 216
+      Flags:
+      - NoLargeCreatures
     - Vertices: 84, 35, 38
       EdgeLink_0_1: -1
       EdgeLink_1_2: 137
       EdgeLink_2_0: 223
+      Flags:
+      - NoLargeCreatures
     - Vertices: 38, 85, 241
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 222
+      Flags:
+      - NoLargeCreatures
     - Vertices: 38, 241, 240
       EdgeLink_0_1: 221
       EdgeLink_1_2: 391
       EdgeLink_2_0: 223
+      Flags:
+      - NoLargeCreatures
     - Vertices: 84, 38, 240
       EdgeLink_0_1: 220
       EdgeLink_1_2: 222
       EdgeLink_2_0: -1
+      Flags:
+      - NoLargeCreatures
     - Vertices: 87, 40, 39
       EdgeLink_0_1: -1
       EdgeLink_1_2: 141
       EdgeLink_2_0: 227
+      Flags:
+      - NoLargeCreatures
     - Vertices: 39, 86, 247
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 226
+      Flags:
+      - NoLargeCreatures
     - Vertices: 39, 247, 246
       EdgeLink_0_1: 225
       EdgeLink_1_2: 397
       EdgeLink_2_0: 227
+      Flags:
+      - NoLargeCreatures
     - Vertices: 246, 87, 39
       EdgeLink_0_1: -1
       EdgeLink_1_2: 224
       EdgeLink_2_0: 226
+      Flags:
+      - NoLargeCreatures
     - Vertices: 89, 46, 45
       EdgeLink_0_1: -1
       EdgeLink_1_2: 145
       EdgeLink_2_0: 231
+      Flags:
+      - NoLargeCreatures
     - Vertices: 45, 88, 253
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 230
+      Flags:
+      - NoLargeCreatures
     - Vertices: 45, 253, 252
       EdgeLink_0_1: 229
       EdgeLink_1_2: 403
       EdgeLink_2_0: 231
+      Flags:
+      - NoLargeCreatures
     - Vertices: 45, 252, 89
       EdgeLink_0_1: 230
       EdgeLink_1_2: -1
       EdgeLink_2_0: 228
+      Flags:
+      - NoLargeCreatures
     - Vertices: 427, 91, 92
       EdgeLink_0_1: 511
       EdgeLink_1_2: 10
@@ -1497,6 +1875,8 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 234
+      Flags:
+      - NoLargeCreatures
     - Vertices: 231, 93, 427
       EdgeLink_0_1: -1
       EdgeLink_1_2: 233
@@ -1529,52 +1909,75 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 386
       EdgeLink_2_0: 242
+      Flags:
+      - NoLargeCreatures
     - Vertices: 171, 99, 207
       EdgeLink_0_1: 241
       EdgeLink_1_2: -1
       EdgeLink_2_0: 244
+      Flags:
+      - NoLargeCreatures
     - Vertices: 210, 100, 101
       EdgeLink_0_1: 498
       EdgeLink_1_2: -1
       EdgeLink_2_0: 246
       Flags:
+      - NoLargeCreatures
       - Door
     - Vertices: 172, 171, 207
       EdgeLink_0_1: 336
       EdgeLink_1_2: 242
       EdgeLink_2_0: 245
+      Flags:
+      - NoLargeCreatures
     - Vertices: 172, 207, 210
       EdgeLink_0_1: 244
       EdgeLink_1_2: 361
       EdgeLink_2_0: 246
+      Flags:
+      - NoLargeCreatures
     - Vertices: 210, 101, 172
       EdgeLink_0_1: 243
       EdgeLink_1_2: -1
       EdgeLink_2_0: 245
+      Flags:
+      - NoLargeCreatures
     - Vertices: 105, 102, 181
       EdgeLink_0_1: 393
       EdgeLink_1_2: -1
       EdgeLink_2_0: 249
+      Flags:
+      - NoLargeCreatures
     - Vertices: 103, 104, 149
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 252
+      Flags:
+      - NoLargeCreatures
     - Vertices: 148, 105, 181
       EdgeLink_0_1: 500
       EdgeLink_1_2: 247
       EdgeLink_2_0: 250
+      Flags:
+      - NoLargeCreatures
     - Vertices: 149, 148, 181
       EdgeLink_0_1: 309
       EdgeLink_1_2: 249
       EdgeLink_2_0: 251
+      Flags:
+      - NoLargeCreatures
     - Vertices: 149, 181, 180
       EdgeLink_0_1: 250
       EdgeLink_1_2: 340
       EdgeLink_2_0: 252
+      Flags:
+      - NoLargeCreatures
     - Vertices: 180, 103, 149
       EdgeLink_0_1: -1
       EdgeLink_1_2: 248
       EdgeLink_2_0: 251
+      Flags:
+      - NoLargeCreatures
     - Vertices: 3, 107, 281
       EdgeLink_0_1: 4
       EdgeLink_1_2: 428
@@ -1583,6 +1986,8 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 120
       EdgeLink_2_0: 255
+      Flags:
+      - NoLargeCreatures
     - Vertices: 428, 106, 232
       EdgeLink_0_1: 254
       EdgeLink_1_2: 414
@@ -1611,6 +2016,8 @@ NavigationMeshes:
       EdgeLink_0_1: 59
       EdgeLink_1_2: -1
       EdgeLink_2_0: 262
+      Flags:
+      - NoLargeCreatures
     - Vertices: 234, 111, 440
       EdgeLink_0_1: 419
       EdgeLink_1_2: 261
@@ -1635,6 +2042,8 @@ NavigationMeshes:
       EdgeLink_0_1: 109
       EdgeLink_1_2: -1
       EdgeLink_2_0: 268
+      Flags:
+      - NoLargeCreatures
     - Vertices: 115, 116, 117
       EdgeLink_0_1: 91
       EdgeLink_1_2: -1
@@ -1643,10 +2052,14 @@ NavigationMeshes:
       EdgeLink_0_1: 104
       EdgeLink_1_2: -1
       EdgeLink_2_0: 270
+      Flags:
+      - NoLargeCreatures
     - Vertices: 423, 121, 422
       EdgeLink_0_1: -1
       EdgeLink_1_2: 269
       EdgeLink_2_0: 271
+      Flags:
+      - NoLargeCreatures
     - Vertices: 423, 422, 119
       EdgeLink_0_1: 270
       EdgeLink_1_2: 507
@@ -1659,6 +2072,8 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 55
       EdgeLink_2_0: 274
+      Flags:
+      - NoLargeCreatures
     - Vertices: 439, 124, 233
       EdgeLink_0_1: 273
       EdgeLink_1_2: -1
@@ -1675,90 +2090,134 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 289
       EdgeLink_2_0: 278
+      Flags:
+      - NoLargeCreatures
     - Vertices: 226, 128, 134
       EdgeLink_0_1: -1
       EdgeLink_1_2: 277
       EdgeLink_2_0: 280
+      Flags:
+      - NoLargeCreatures
     - Vertices: 126, 127, 226
       EdgeLink_0_1: 211
       EdgeLink_1_2: 374
       EdgeLink_2_0: 282
+      Flags:
+      - NoLargeCreatures
     - Vertices: 226, 134, 462
       EdgeLink_0_1: 278
       EdgeLink_1_2: 535
       EdgeLink_2_0: 281
+      Flags:
+      - NoLargeCreatures
     - Vertices: 226, 462, 459
       EdgeLink_0_1: 280
       EdgeLink_1_2: -1
       EdgeLink_2_0: 282
+      Flags:
+      - NoLargeCreatures
     - Vertices: 126, 226, 459
       EdgeLink_0_1: 279
       EdgeLink_1_2: 281
       EdgeLink_2_0: 533
+      Flags:
+      - NoLargeCreatures
     - Vertices: 401, 131, 28
       EdgeLink_0_1: -1
       EdgeLink_1_2: 35
       EdgeLink_2_0: 284
+      Flags:
+      - NoLargeCreatures
     - Vertices: 401, 28, 132
       EdgeLink_0_1: 283
       EdgeLink_1_2: 127
       EdgeLink_2_0: 287
+      Flags:
+      - NoLargeCreatures
     - Vertices: 508, 130, 402
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 286
+      Flags:
+      - NoLargeCreatures
     - Vertices: 132, 508, 402
       EdgeLink_0_1: 568
       EdgeLink_1_2: 285
       EdgeLink_2_0: 287
+      Flags:
+      - NoLargeCreatures
     - Vertices: 402, 401, 132
       EdgeLink_0_1: 491
       EdgeLink_1_2: 284
       EdgeLink_2_0: 286
+      Flags:
+      - NoLargeCreatures
     - Vertices: 135, 133, 454
       EdgeLink_0_1: -1
       EdgeLink_1_2: 529
       EdgeLink_2_0: 292
+      Flags:
+      - NoLargeCreatures
     - Vertices: 463, 134, 129
       EdgeLink_0_1: 535
       EdgeLink_1_2: 277
       EdgeLink_2_0: 290
+      Flags:
+      - NoLargeCreatures
     - Vertices: 463, 129, 455
       EdgeLink_0_1: 289
       EdgeLink_1_2: -1
       EdgeLink_2_0: 291
+      Flags:
+      - NoLargeCreatures
     - Vertices: 454, 463, 455
       EdgeLink_0_1: -1
       EdgeLink_1_2: 290
       EdgeLink_2_0: 292
+      Flags:
+      - NoLargeCreatures
     - Vertices: 454, 455, 135
       EdgeLink_0_1: 291
       EdgeLink_1_2: 530
       EdgeLink_2_0: 288
+      Flags:
+      - NoLargeCreatures
     - Vertices: 139, 136, 466
       EdgeLink_0_1: 173
       EdgeLink_1_2: 537
       EdgeLink_2_0: 294
+      Flags:
+      - NoLargeCreatures
     - Vertices: 467, 139, 466
       EdgeLink_0_1: 538
       EdgeLink_1_2: 293
       EdgeLink_2_0: 295
+      Flags:
+      - NoLargeCreatures
     - Vertices: 467, 466, 491
       EdgeLink_0_1: 294
       EdgeLink_1_2: -1
       EdgeLink_2_0: 296
+      Flags:
+      - NoLargeCreatures
     - Vertices: 492, 467, 491
       EdgeLink_0_1: -1
       EdgeLink_1_2: 295
       EdgeLink_2_0: 297
+      Flags:
+      - NoLargeCreatures
     - Vertices: 492, 491, 137
       EdgeLink_0_1: 296
       EdgeLink_1_2: 554
       EdgeLink_2_0: 298
+      Flags:
+      - NoLargeCreatures
     - Vertices: 137, 138, 492
       EdgeLink_0_1: -1
       EdgeLink_1_2: 555
       EdgeLink_2_0: 297
+      Flags:
+      - NoLargeCreatures
     - Vertices: 429, 140, 108
       EdgeLink_0_1: 513
       EdgeLink_1_2: 257
@@ -1795,190 +2254,284 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 192
       EdgeLink_2_0: 308
+      Flags:
+      - NoLargeCreatures
     - Vertices: 145, 146, 147
       EdgeLink_0_1: -1
       EdgeLink_1_2: 388
       EdgeLink_2_0: 307
+      Flags:
+      - NoLargeCreatures
     - Vertices: 148, 149, 502
       EdgeLink_0_1: 250
       EdgeLink_1_2: -1
       EdgeLink_2_0: 311
+      Flags:
+      - NoLargeCreatures
     - Vertices: 150, 151, 413
       EdgeLink_0_1: 396
       EdgeLink_1_2: -1
       EdgeLink_2_0: 312
+      Flags:
+      - NoLargeCreatures
     - Vertices: 413, 148, 502
       EdgeLink_0_1: 501
       EdgeLink_1_2: 309
       EdgeLink_2_0: 312
+      Flags:
+      - NoLargeCreatures
     - Vertices: 502, 150, 413
       EdgeLink_0_1: 563
       EdgeLink_1_2: 310
       EdgeLink_2_0: 311
+      Flags:
+      - NoLargeCreatures
     - Vertices: 155, 152, 153
       EdgeLink_0_1: -1
       EdgeLink_1_2: 179
       EdgeLink_2_0: 314
+      Flags:
+      - NoLargeCreatures
     - Vertices: 153, 154, 155
       EdgeLink_0_1: -1
       EdgeLink_1_2: 405
       EdgeLink_2_0: 313
+      Flags:
+      - NoLargeCreatures
     - Vertices: 159, 156, 157
       EdgeLink_0_1: -1
       EdgeLink_1_2: 404
       EdgeLink_2_0: 316
+      Flags:
+      - NoLargeCreatures
     - Vertices: 157, 158, 159
       EdgeLink_0_1: -1
       EdgeLink_1_2: 184
       EdgeLink_2_0: 315
+      Flags:
+      - NoLargeCreatures
     - Vertices: 15, 162, 330
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 319
+      Flags:
+      - NoLargeCreatures
     - Vertices: 317, 160, 161
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 320
+      Flags:
+      - NoLargeCreatures
     - Vertices: 15, 330, 329
       EdgeLink_0_1: 317
       EdgeLink_1_2: 455
       EdgeLink_2_0: 322
+      Flags:
+      - NoLargeCreatures
     - Vertices: 318, 317, 161
       EdgeLink_0_1: 449
       EdgeLink_1_2: 318
       EdgeLink_2_0: 321
+      Flags:
+      - NoLargeCreatures
     - Vertices: 318, 161, 15
       EdgeLink_0_1: 320
       EdgeLink_1_2: 76
       EdgeLink_2_0: 322
+      Flags:
+      - NoLargeCreatures
     - Vertices: 15, 329, 318
       EdgeLink_0_1: 319
       EdgeLink_1_2: -1
       EdgeLink_2_0: 321
+      Flags:
+      - NoLargeCreatures
     - Vertices: 472, 164, 165
       EdgeLink_0_1: 541
       EdgeLink_1_2: -1
       EdgeLink_2_0: 324
+      Flags:
+      - NoLargeCreatures
     - Vertices: 472, 165, 473
       EdgeLink_0_1: 323
       EdgeLink_1_2: 542
       EdgeLink_2_0: 325
+      Flags:
+      - NoLargeCreatures
     - Vertices: 163, 472, 473
       EdgeLink_0_1: -1
       EdgeLink_1_2: 324
       EdgeLink_2_0: 326
+      Flags:
+      - NoLargeCreatures
     - Vertices: 486, 163, 473
       EdgeLink_0_1: 562
       EdgeLink_1_2: 325
       EdgeLink_2_0: 328
+      Flags:
+      - NoLargeCreatures
     - Vertices: 473, 166, 487
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 328
+      Flags:
+      - NoLargeCreatures
     - Vertices: 473, 487, 486
       EdgeLink_0_1: 327
       EdgeLink_1_2: 550
       EdgeLink_2_0: 326
+      Flags:
+      - NoLargeCreatures
     - Vertices: 293, 167, 12
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 331
+      Flags:
+      - NoLargeCreatures
     - Vertices: 168, 169, 302
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 332
+      Flags:
+      - NoLargeCreatures
     - Vertices: 294, 293, 12
       EdgeLink_0_1: 437
       EdgeLink_1_2: 329
       EdgeLink_2_0: 334
+      Flags:
+      - NoLargeCreatures
     - Vertices: 168, 302, 301
       EdgeLink_0_1: 330
       EdgeLink_1_2: 441
       EdgeLink_2_0: 333
+      Flags:
+      - NoLargeCreatures
     - Vertices: 12, 168, 301
       EdgeLink_0_1: 67
       EdgeLink_1_2: 332
       EdgeLink_2_0: 334
+      Flags:
+      - NoLargeCreatures
     - Vertices: 12, 301, 294
       EdgeLink_0_1: 333
       EdgeLink_1_2: -1
       EdgeLink_2_0: 331
+      Flags:
+      - NoLargeCreatures
     - Vertices: 173, 170, 171
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 336
+      Flags:
+      - NoLargeCreatures
     - Vertices: 171, 172, 173
       EdgeLink_0_1: 244
       EdgeLink_1_2: -1
       EdgeLink_2_0: 335
+      Flags:
+      - NoLargeCreatures
     - Vertices: 177, 174, 175
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 338
+      Flags:
+      - NoLargeCreatures
     - Vertices: 175, 176, 177
       EdgeLink_0_1: -1
       EdgeLink_1_2: 191
       EdgeLink_2_0: 337
+      Flags:
+      - NoLargeCreatures
     - Vertices: 181, 178, 179
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 340
+      Flags:
+      - NoLargeCreatures
     - Vertices: 179, 180, 181
       EdgeLink_0_1: -1
       EdgeLink_1_2: 251
       EdgeLink_2_0: 339
+      Flags:
+      - NoLargeCreatures
     - Vertices: 185, 182, 183
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 342
+      Flags:
+      - NoLargeCreatures
     - Vertices: 183, 184, 185
       EdgeLink_0_1: 83
       EdgeLink_1_2: -1
       EdgeLink_2_0: 341
+      Flags:
+      - NoLargeCreatures
     - Vertices: 189, 186, 187
       EdgeLink_0_1: 82
       EdgeLink_1_2: -1
       EdgeLink_2_0: 344
+      Flags:
+      - NoLargeCreatures
     - Vertices: 187, 188, 189
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 343
+      Flags:
+      - NoLargeCreatures
     - Vertices: 193, 190, 191
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 346
+      Flags:
+      - NoLargeCreatures
     - Vertices: 191, 192, 193
       EdgeLink_0_1: 87
       EdgeLink_1_2: -1
       EdgeLink_2_0: 345
+      Flags:
+      - NoLargeCreatures
     - Vertices: 197, 194, 195
       EdgeLink_0_1: 86
       EdgeLink_1_2: -1
       EdgeLink_2_0: 348
+      Flags:
+      - NoLargeCreatures
     - Vertices: 195, 196, 197
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 347
+      Flags:
+      - NoLargeCreatures
     - Vertices: 201, 198, 77
       EdgeLink_0_1: -1
       EdgeLink_1_2: 497
       EdgeLink_2_0: 353
+      Flags:
+      - NoLargeCreatures
     - Vertices: 77, 199, 200
       EdgeLink_0_1: 206
       EdgeLink_1_2: -1
       EdgeLink_2_0: 351
+      Flags:
+      - NoLargeCreatures
     - Vertices: 77, 200, 221
       EdgeLink_0_1: 350
       EdgeLink_1_2: -1
       EdgeLink_2_0: 352
+      Flags:
+      - NoLargeCreatures
     - Vertices: 77, 221, 220
       EdgeLink_0_1: 351
       EdgeLink_1_2: 371
       EdgeLink_2_0: 353
+      Flags:
+      - NoLargeCreatures
     - Vertices: 77, 220, 201
       EdgeLink_0_1: 352
       EdgeLink_1_2: -1
       EdgeLink_2_0: 349
+      Flags:
+      - NoLargeCreatures
     - Vertices: 202, 203, 1
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
@@ -1995,90 +2548,134 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 358
+      Flags:
+      - NoLargeCreatures
     - Vertices: 205, 79, 206
       EdgeLink_0_1: 170
       EdgeLink_1_2: 214
       EdgeLink_2_0: 357
+      Flags:
+      - NoLargeCreatures
     - Vertices: 208, 209, 411
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 360
+      Flags:
+      - NoLargeCreatures
     - Vertices: 207, 208, 411
       EdgeLink_0_1: -1
       EdgeLink_1_2: 359
       EdgeLink_2_0: 361
+      Flags:
+      - NoLargeCreatures
     - Vertices: 207, 411, 210
       EdgeLink_0_1: 360
       EdgeLink_1_2: 498
       EdgeLink_2_0: 245
+      Flags:
+      - NoLargeCreatures
     - Vertices: 27, 211, 212
       EdgeLink_0_1: 64
       EdgeLink_1_2: -1
       EdgeLink_2_0: 364
+      Flags:
+      - NoLargeCreatures
     - Vertices: 504, 213, 27
       EdgeLink_0_1: 565
       EdgeLink_1_2: 123
       EdgeLink_2_0: 364
+      Flags:
+      - NoLargeCreatures
     - Vertices: 212, 504, 27
       EdgeLink_0_1: -1
       EdgeLink_1_2: 363
       EdgeLink_2_0: 362
+      Flags:
+      - NoLargeCreatures
     - Vertices: 216, 214, 215
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 366
+      Flags:
+      - NoLargeCreatures
     - Vertices: 479, 216, 215
       EdgeLink_0_1: 546
       EdgeLink_1_2: 365
       EdgeLink_2_0: 367
+      Flags:
+      - NoLargeCreatures
     - Vertices: 215, 7, 479
       EdgeLink_0_1: 14
       EdgeLink_1_2: -1
       EdgeLink_2_0: 366
+      Flags:
+      - NoLargeCreatures
     - Vertices: 476, 219, 217
       EdgeLink_0_1: 544
       EdgeLink_1_2: -1
       EdgeLink_2_0: 369
+      Flags:
+      - NoLargeCreatures
     - Vertices: 476, 217, 218
       EdgeLink_0_1: 368
       EdgeLink_1_2: -1
       EdgeLink_2_0: 370
+      Flags:
+      - NoLargeCreatures
     - Vertices: 218, 58, 476
       EdgeLink_0_1: 163
       EdgeLink_1_2: -1
       EdgeLink_2_0: 369
+      Flags:
+      - NoLargeCreatures
     - Vertices: 223, 220, 221
       EdgeLink_0_1: -1
       EdgeLink_1_2: 352
       EdgeLink_2_0: 372
+      Flags:
+      - NoLargeCreatures
     - Vertices: 221, 222, 223
       EdgeLink_0_1: -1
       EdgeLink_1_2: 167
       EdgeLink_2_0: 371
+      Flags:
+      - NoLargeCreatures
     - Vertices: 127, 224, 257
       EdgeLink_0_1: 213
       EdgeLink_1_2: 407
       EdgeLink_2_0: 374
+      Flags:
+      - NoLargeCreatures
     - Vertices: 226, 127, 257
       EdgeLink_0_1: 279
       EdgeLink_1_2: 373
       EdgeLink_2_0: 375
+      Flags:
+      - NoLargeCreatures
     - Vertices: 257, 225, 226
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 374
+      Flags:
+      - NoLargeCreatures
     - Vertices: 229, 230, 270
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 377
+      Flags:
+      - NoLargeCreatures
     - Vertices: 228, 229, 270
       EdgeLink_0_1: -1
       EdgeLink_1_2: 376
       EdgeLink_2_0: 378
+      Flags:
+      - NoLargeCreatures
     - Vertices: 227, 228, 270
       EdgeLink_0_1: 185
       EdgeLink_1_2: 377
       EdgeLink_2_0: 421
+      Flags:
+      - NoLargeCreatures
     - Vertices: 3, 232, 262
       EdgeLink_0_1: 259
       EdgeLink_1_2: 414
@@ -2107,62 +2704,92 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 387
+      Flags:
+      - NoLargeCreatures
     - Vertices: 99, 98, 235
       EdgeLink_0_1: 241
       EdgeLink_1_2: -1
       EdgeLink_2_0: 387
+      Flags:
+      - NoLargeCreatures
     - Vertices: 235, 236, 99
       EdgeLink_0_1: 218
       EdgeLink_1_2: 385
       EdgeLink_2_0: 386
+      Flags:
+      - NoLargeCreatures
     - Vertices: 239, 147, 146
       EdgeLink_0_1: -1
       EdgeLink_1_2: 308
       EdgeLink_2_0: 389
+      Flags:
+      - NoLargeCreatures
     - Vertices: 146, 238, 239
       EdgeLink_0_1: -1
       EdgeLink_1_2: 135
       EdgeLink_2_0: 388
+      Flags:
+      - NoLargeCreatures
     - Vertices: 68, 67, 240
       EdgeLink_0_1: 189
       EdgeLink_1_2: -1
       EdgeLink_2_0: 391
+      Flags:
+      - NoLargeCreatures
     - Vertices: 240, 241, 68
       EdgeLink_0_1: 222
       EdgeLink_1_2: -1
       EdgeLink_2_0: 390
+      Flags:
+      - NoLargeCreatures
     - Vertices: 105, 243, 244
       EdgeLink_0_1: 500
       EdgeLink_1_2: -1
       EdgeLink_2_0: 394
+      Flags:
+      - NoLargeCreatures
     - Vertices: 242, 102, 105
       EdgeLink_0_1: -1
       EdgeLink_1_2: 247
       EdgeLink_2_0: 394
+      Flags:
+      - NoLargeCreatures
     - Vertices: 242, 105, 244
       EdgeLink_0_1: 393
       EdgeLink_1_2: 392
       EdgeLink_2_0: 139
+      Flags:
+      - NoLargeCreatures
     - Vertices: 150, 245, 246
       EdgeLink_0_1: 564
       EdgeLink_1_2: -1
       EdgeLink_2_0: 397
+      Flags:
+      - NoLargeCreatures
     - Vertices: 247, 151, 150
       EdgeLink_0_1: -1
       EdgeLink_1_2: 310
       EdgeLink_2_0: 397
+      Flags:
+      - NoLargeCreatures
     - Vertices: 150, 246, 247
       EdgeLink_0_1: 395
       EdgeLink_1_2: 226
       EdgeLink_2_0: 396
+      Flags:
+      - NoLargeCreatures
     - Vertices: 16, 248, 249
       EdgeLink_0_1: -1
       EdgeLink_1_2: 143
       EdgeLink_2_0: 399
+      Flags:
+      - NoLargeCreatures
     - Vertices: 249, 17, 16
       EdgeLink_0_1: -1
       EdgeLink_1_2: 80
       EdgeLink_2_0: 398
+      Flags:
+      - NoLargeCreatures
     - Vertices: 96, 250, 436
       EdgeLink_0_1: 239
       EdgeLink_1_2: 517
@@ -2171,6 +2798,8 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 52
       EdgeLink_2_0: 402
+      Flags:
+      - NoLargeCreatures
     - Vertices: 436, 52, 96
       EdgeLink_0_1: 401
       EdgeLink_1_2: 156
@@ -2179,46 +2808,68 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: 230
       EdgeLink_2_0: 404
+      Flags:
+      - NoLargeCreatures
     - Vertices: 253, 157, 156
       EdgeLink_0_1: -1
       EdgeLink_1_2: 315
       EdgeLink_2_0: 403
+      Flags:
+      - NoLargeCreatures
     - Vertices: 255, 155, 154
       EdgeLink_0_1: -1
       EdgeLink_1_2: 314
       EdgeLink_2_0: 406
+      Flags:
+      - NoLargeCreatures
     - Vertices: 154, 254, 255
       EdgeLink_0_1: -1
       EdgeLink_1_2: 147
       EdgeLink_2_0: 405
+      Flags:
+      - NoLargeCreatures
     - Vertices: 257, 224, 80
       EdgeLink_0_1: 373
       EdgeLink_1_2: 215
       EdgeLink_2_0: 408
+      Flags:
+      - NoLargeCreatures
     - Vertices: 80, 256, 257
       EdgeLink_0_1: 175
       EdgeLink_1_2: -1
       EdgeLink_2_0: 407
+      Flags:
+      - NoLargeCreatures
     - Vertices: 501, 260, 485
       EdgeLink_0_1: 561
       EdgeLink_1_2: 551
       EdgeLink_2_0: 412
+      Flags:
+      - NoLargeCreatures
     - Vertices: 57, 258, 259
       EdgeLink_0_1: 162
       EdgeLink_1_2: -1
       EdgeLink_2_0: 411
+      Flags:
+      - NoLargeCreatures
     - Vertices: 485, 57, 259
       EdgeLink_0_1: -1
       EdgeLink_1_2: 410
       EdgeLink_2_0: 412
+      Flags:
+      - NoLargeCreatures
     - Vertices: 259, 501, 485
       EdgeLink_0_1: -1
       EdgeLink_1_2: 409
       EdgeLink_2_0: 411
+      Flags:
+      - NoLargeCreatures
     - Vertices: 106, 261, 262
       EdgeLink_0_1: 121
       EdgeLink_1_2: -1
       EdgeLink_2_0: 414
+      Flags:
+      - NoLargeCreatures
     - Vertices: 262, 232, 106
       EdgeLink_0_1: 379
       EdgeLink_1_2: 255
@@ -2243,38 +2894,56 @@ NavigationMeshes:
       EdgeLink_0_1: 58
       EdgeLink_1_2: 262
       EdgeLink_2_0: 418
+      Flags:
+      - NoLargeCreatures
     - Vertices: 271, 269, 227
       EdgeLink_0_1: -1
       EdgeLink_1_2: 186
       EdgeLink_2_0: 421
+      Flags:
+      - NoLargeCreatures
     - Vertices: 227, 270, 271
       EdgeLink_0_1: 378
       EdgeLink_1_2: -1
       EdgeLink_2_0: 420
+      Flags:
+      - NoLargeCreatures
     - Vertices: 484, 273, 274
       EdgeLink_0_1: 549
       EdgeLink_1_2: -1
       EdgeLink_2_0: 424
+      Flags:
+      - NoLargeCreatures
     - Vertices: 78, 272, 448
       EdgeLink_0_1: -1
       EdgeLink_1_2: 525
       EdgeLink_2_0: 425
+      Flags:
+      - NoLargeCreatures
     - Vertices: 448, 484, 274
       EdgeLink_0_1: -1
       EdgeLink_1_2: 422
       EdgeLink_2_0: 425
+      Flags:
+      - NoLargeCreatures
     - Vertices: 448, 274, 78
       EdgeLink_0_1: 424
       EdgeLink_1_2: 208
       EdgeLink_2_0: 423
+      Flags:
+      - NoLargeCreatures
     - Vertices: 278, 275, 276
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 427
+      Flags:
+      - NoLargeCreatures
     - Vertices: 276, 277, 278
       EdgeLink_0_1: 71
       EdgeLink_1_2: -1
       EdgeLink_2_0: 426
+      Flags:
+      - NoLargeCreatures
     - Vertices: 281, 107, 279
       EdgeLink_0_1: 253
       EdgeLink_1_2: 7
@@ -2295,226 +2964,338 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 433
+      Flags:
+      - NoLargeCreatures
     - Vertices: 286, 60, 287
       EdgeLink_0_1: -1
       EdgeLink_1_2: 180
       EdgeLink_2_0: 432
+      Flags:
+      - NoLargeCreatures
     - Vertices: 291, 288, 289
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 435
+      Flags:
+      - NoLargeCreatures
     - Vertices: 289, 290, 291
       EdgeLink_0_1: 102
       EdgeLink_1_2: -1
       EdgeLink_2_0: 434
+      Flags:
+      - NoLargeCreatures
     - Vertices: 295, 292, 293
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 437
+      Flags:
+      - NoLargeCreatures
     - Vertices: 293, 294, 295
       EdgeLink_0_1: 331
       EdgeLink_1_2: -1
       EdgeLink_2_0: 436
+      Flags:
+      - NoLargeCreatures
     - Vertices: 299, 296, 297
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 439
+      Flags:
+      - NoLargeCreatures
     - Vertices: 297, 298, 299
       EdgeLink_0_1: 108
       EdgeLink_1_2: -1
       EdgeLink_2_0: 438
+      Flags:
+      - NoLargeCreatures
     - Vertices: 303, 300, 301
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 441
+      Flags:
+      - NoLargeCreatures
     - Vertices: 301, 302, 303
       EdgeLink_0_1: 332
       EdgeLink_1_2: -1
       EdgeLink_2_0: 440
+      Flags:
+      - NoLargeCreatures
     - Vertices: 307, 304, 305
       EdgeLink_0_1: 68
       EdgeLink_1_2: -1
       EdgeLink_2_0: 443
+      Flags:
+      - NoLargeCreatures
     - Vertices: 305, 306, 307
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 442
+      Flags:
+      - NoLargeCreatures
     - Vertices: 311, 308, 309
       EdgeLink_0_1: 72
       EdgeLink_1_2: -1
       EdgeLink_2_0: 445
+      Flags:
+      - NoLargeCreatures
     - Vertices: 309, 310, 311
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 444
+      Flags:
+      - NoLargeCreatures
     - Vertices: 315, 312, 313
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 447
+      Flags:
+      - NoLargeCreatures
     - Vertices: 313, 314, 315
       EdgeLink_0_1: 117
       EdgeLink_1_2: -1
       EdgeLink_2_0: 446
+      Flags:
+      - NoLargeCreatures
     - Vertices: 319, 316, 317
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 449
+      Flags:
+      - NoLargeCreatures
     - Vertices: 317, 318, 319
       EdgeLink_0_1: 320
       EdgeLink_1_2: -1
       EdgeLink_2_0: 448
+      Flags:
+      - NoLargeCreatures
     - Vertices: 323, 320, 321
       EdgeLink_0_1: 75
       EdgeLink_1_2: -1
       EdgeLink_2_0: 451
+      Flags:
+      - NoLargeCreatures
     - Vertices: 321, 322, 323
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 450
+      Flags:
+      - NoLargeCreatures
     - Vertices: 327, 324, 325
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 453
+      Flags:
+      - NoLargeCreatures
     - Vertices: 325, 326, 327
       EdgeLink_0_1: 119
       EdgeLink_1_2: -1
       EdgeLink_2_0: 452
+      Flags:
+      - NoLargeCreatures
     - Vertices: 331, 328, 329
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 455
+      Flags:
+      - NoLargeCreatures
     - Vertices: 329, 330, 331
       EdgeLink_0_1: 319
       EdgeLink_1_2: -1
       EdgeLink_2_0: 454
+      Flags:
+      - NoLargeCreatures
     - Vertices: 335, 332, 333
       EdgeLink_0_1: 78
       EdgeLink_1_2: -1
       EdgeLink_2_0: 457
+      Flags:
+      - NoLargeCreatures
     - Vertices: 333, 334, 335
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 456
+      Flags:
+      - NoLargeCreatures
     - Vertices: 339, 336, 337
       EdgeLink_0_1: 48
       EdgeLink_1_2: -1
       EdgeLink_2_0: 459
+      Flags:
+      - NoLargeCreatures
     - Vertices: 337, 338, 339
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 458
+      Flags:
+      - NoLargeCreatures
     - Vertices: 343, 340, 341
       EdgeLink_0_1: 33
       EdgeLink_1_2: -1
       EdgeLink_2_0: 461
+      Flags:
+      - NoLargeCreatures
     - Vertices: 341, 342, 343
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 460
+      Flags:
+      - NoLargeCreatures
     - Vertices: 347, 344, 345
       EdgeLink_0_1: 50
       EdgeLink_1_2: -1
       EdgeLink_2_0: 463
+      Flags:
+      - NoLargeCreatures
     - Vertices: 345, 346, 347
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 462
+      Flags:
+      - NoLargeCreatures
     - Vertices: 351, 348, 349
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 465
+      Flags:
+      - NoLargeCreatures
     - Vertices: 349, 350, 351
       EdgeLink_0_1: 30
       EdgeLink_1_2: -1
       EdgeLink_2_0: 464
+      Flags:
+      - NoLargeCreatures
     - Vertices: 355, 352, 353
       EdgeLink_0_1: 29
       EdgeLink_1_2: -1
       EdgeLink_2_0: 467
+      Flags:
+      - NoLargeCreatures
     - Vertices: 353, 354, 355
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 466
+      Flags:
+      - NoLargeCreatures
     - Vertices: 59, 356, 357
       EdgeLink_0_1: 57
       EdgeLink_1_2: -1
       EdgeLink_2_0: 469
+      Flags:
+      - NoLargeCreatures
     - Vertices: 357, 358, 59
       EdgeLink_0_1: -1
       EdgeLink_1_2: 176
       EdgeLink_2_0: 468
+      Flags:
+      - NoLargeCreatures
     - Vertices: 362, 359, 360
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 471
+      Flags:
+      - NoLargeCreatures
     - Vertices: 360, 361, 362
       EdgeLink_0_1: 26
       EdgeLink_1_2: -1
       EdgeLink_2_0: 470
+      Flags:
+      - NoLargeCreatures
     - Vertices: 366, 363, 364
       EdgeLink_0_1: 25
       EdgeLink_1_2: -1
       EdgeLink_2_0: 473
+      Flags:
+      - NoLargeCreatures
     - Vertices: 364, 365, 366
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 472
+      Flags:
+      - NoLargeCreatures
     - Vertices: 370, 367, 368
       EdgeLink_0_1: 44
       EdgeLink_1_2: -1
       EdgeLink_2_0: 475
+      Flags:
+      - NoLargeCreatures
     - Vertices: 368, 369, 370
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 474
+      Flags:
+      - NoLargeCreatures
     - Vertices: 374, 371, 372
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 477
+      Flags:
+      - NoLargeCreatures
     - Vertices: 372, 373, 374
       EdgeLink_0_1: 22
       EdgeLink_1_2: -1
       EdgeLink_2_0: 476
+      Flags:
+      - NoLargeCreatures
     - Vertices: 378, 375, 376
       EdgeLink_0_1: 21
       EdgeLink_1_2: -1
       EdgeLink_2_0: 479
+      Flags:
+      - NoLargeCreatures
     - Vertices: 376, 377, 378
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 478
+      Flags:
+      - NoLargeCreatures
     - Vertices: 382, 379, 380
       EdgeLink_0_1: 42
       EdgeLink_1_2: -1
       EdgeLink_2_0: 481
+      Flags:
+      - NoLargeCreatures
     - Vertices: 380, 381, 382
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 480
+      Flags:
+      - NoLargeCreatures
     - Vertices: 386, 383, 384
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 483
+      Flags:
+      - NoLargeCreatures
     - Vertices: 384, 385, 386
       EdgeLink_0_1: 18
       EdgeLink_1_2: -1
       EdgeLink_2_0: 482
+      Flags:
+      - NoLargeCreatures
     - Vertices: 390, 387, 388
       EdgeLink_0_1: 17
       EdgeLink_1_2: -1
       EdgeLink_2_0: 485
+      Flags:
+      - NoLargeCreatures
     - Vertices: 388, 389, 390
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 484
+      Flags:
+      - NoLargeCreatures
     - Vertices: 394, 391, 392
       EdgeLink_0_1: -1
       EdgeLink_1_2: 125
       EdgeLink_2_0: 487
+      Flags:
+      - NoLargeCreatures
     - Vertices: 392, 393, 394
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 486
+      Flags:
+      - NoLargeCreatures
     - Vertices: 398, 395, 396
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
@@ -2527,18 +3308,26 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 491
+      Flags:
+      - NoLargeCreatures
     - Vertices: 400, 401, 402
       EdgeLink_0_1: -1
       EdgeLink_1_2: 287
       EdgeLink_2_0: 490
+      Flags:
+      - NoLargeCreatures
     - Vertices: 406, 403, 404
       EdgeLink_0_1: -1
       EdgeLink_1_2: 129
       EdgeLink_2_0: 493
+      Flags:
+      - NoLargeCreatures
     - Vertices: 404, 405, 406
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 492
+      Flags:
+      - NoLargeCreatures
     - Vertices: 72, 407, 408
       EdgeLink_0_1: 200
       EdgeLink_1_2: -1
@@ -2559,34 +3348,50 @@ NavigationMeshes:
       EdgeLink_0_1: 243
       EdgeLink_1_2: 361
       EdgeLink_2_0: 499
+      Flags:
+      - NoLargeCreatures
     - Vertices: 411, 412, 100
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 498
+      Flags:
+      - NoLargeCreatures
     - Vertices: 243, 105, 148
       EdgeLink_0_1: 392
       EdgeLink_1_2: 249
       EdgeLink_2_0: 501
+      Flags:
+      - NoLargeCreatures
     - Vertices: 148, 413, 243
       EdgeLink_0_1: 311
       EdgeLink_1_2: -1
       EdgeLink_2_0: 500
+      Flags:
+      - NoLargeCreatures
     - Vertices: 416, 414, 21
       EdgeLink_0_1: -1
       EdgeLink_1_2: 100
       EdgeLink_2_0: 503
+      Flags:
+      - NoLargeCreatures
     - Vertices: 21, 415, 416
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 502
+      Flags:
+      - NoLargeCreatures
     - Vertices: 419, 417, 418
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 505
+      Flags:
+      - NoLargeCreatures
     - Vertices: 418, 24, 419
       EdgeLink_0_1: -1
       EdgeLink_1_2: 111
       EdgeLink_2_0: 504
+      Flags:
+      - NoLargeCreatures
     - Vertices: 422, 420, 421
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
@@ -2663,134 +3468,200 @@ NavigationMeshes:
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 525
+      Flags:
+      - NoLargeCreatures
     - Vertices: 447, 448, 272
       EdgeLink_0_1: -1
       EdgeLink_1_2: 423
       EdgeLink_2_0: 524
+      Flags:
+      - NoLargeCreatures
     - Vertices: 451, 81, 449
       EdgeLink_0_1: -1
       EdgeLink_1_2: 207
       EdgeLink_2_0: 527
+      Flags:
+      - NoLargeCreatures
     - Vertices: 449, 450, 451
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 526
+      Flags:
+      - NoLargeCreatures
     - Vertices: 133, 452, 453
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 529
+      Flags:
+      - NoLargeCreatures
     - Vertices: 453, 454, 133
       EdgeLink_0_1: -1
       EdgeLink_1_2: 288
       EdgeLink_2_0: 528
+      Flags:
+      - NoLargeCreatures
     - Vertices: 457, 135, 455
       EdgeLink_0_1: -1
       EdgeLink_1_2: 292
       EdgeLink_2_0: 531
+      Flags:
+      - NoLargeCreatures
     - Vertices: 455, 456, 457
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 530
+      Flags:
+      - NoLargeCreatures
     - Vertices: 460, 458, 126
       EdgeLink_0_1: -1
       EdgeLink_1_2: 210
       EdgeLink_2_0: 533
+      Flags:
+      - NoLargeCreatures
     - Vertices: 126, 459, 460
       EdgeLink_0_1: 282
       EdgeLink_1_2: -1
       EdgeLink_2_0: 532
+      Flags:
+      - NoLargeCreatures
     - Vertices: 463, 461, 462
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 535
+      Flags:
+      - NoLargeCreatures
     - Vertices: 462, 134, 463
       EdgeLink_0_1: 280
       EdgeLink_1_2: 289
       EdgeLink_2_0: 534
+      Flags:
+      - NoLargeCreatures
     - Vertices: 136, 464, 465
       EdgeLink_0_1: 174
       EdgeLink_1_2: -1
       EdgeLink_2_0: 537
+      Flags:
+      - NoLargeCreatures
     - Vertices: 465, 466, 136
       EdgeLink_0_1: -1
       EdgeLink_1_2: 293
       EdgeLink_2_0: 536
+      Flags:
+      - NoLargeCreatures
     - Vertices: 469, 139, 467
       EdgeLink_0_1: 172
       EdgeLink_1_2: 294
       EdgeLink_2_0: 539
+      Flags:
+      - NoLargeCreatures
     - Vertices: 467, 468, 469
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 538
+      Flags:
+      - NoLargeCreatures
     - Vertices: 472, 470, 471
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 541
+      Flags:
+      - NoLargeCreatures
     - Vertices: 471, 164, 472
       EdgeLink_0_1: -1
       EdgeLink_1_2: 323
       EdgeLink_2_0: 540
+      Flags:
+      - NoLargeCreatures
     - Vertices: 475, 473, 165
       EdgeLink_0_1: -1
       EdgeLink_1_2: 324
       EdgeLink_2_0: 543
+      Flags:
+      - NoLargeCreatures
     - Vertices: 165, 474, 475
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 542
+      Flags:
+      - NoLargeCreatures
     - Vertices: 478, 219, 476
       EdgeLink_0_1: -1
       EdgeLink_1_2: 368
       EdgeLink_2_0: 545
+      Flags:
+      - NoLargeCreatures
     - Vertices: 476, 477, 478
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 544
+      Flags:
+      - NoLargeCreatures
     - Vertices: 481, 216, 479
       EdgeLink_0_1: -1
       EdgeLink_1_2: 366
       EdgeLink_2_0: 547
+      Flags:
+      - NoLargeCreatures
     - Vertices: 479, 480, 481
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 546
+      Flags:
+      - NoLargeCreatures
     - Vertices: 484, 482, 483
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 549
+      Flags:
+      - NoLargeCreatures
     - Vertices: 483, 273, 484
       EdgeLink_0_1: -1
       EdgeLink_1_2: 422
       EdgeLink_2_0: 548
+      Flags:
+      - NoLargeCreatures
     - Vertices: 260, 486, 487
       EdgeLink_0_1: 562
       EdgeLink_1_2: 328
       EdgeLink_2_0: 552
+      Flags:
+      - NoLargeCreatures
     - Vertices: 488, 485, 260
       EdgeLink_0_1: -1
       EdgeLink_1_2: 409
       EdgeLink_2_0: 552
+      Flags:
+      - NoLargeCreatures
     - Vertices: 260, 487, 488
       EdgeLink_0_1: 550
       EdgeLink_1_2: -1
       EdgeLink_2_0: 551
+      Flags:
+      - NoLargeCreatures
     - Vertices: 491, 489, 490
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 554
+      Flags:
+      - NoLargeCreatures
     - Vertices: 490, 137, 491
       EdgeLink_0_1: -1
       EdgeLink_1_2: 297
       EdgeLink_2_0: 553
+      Flags:
+      - NoLargeCreatures
     - Vertices: 494, 492, 138
       EdgeLink_0_1: -1
       EdgeLink_1_2: 298
       EdgeLink_2_0: 556
+      Flags:
+      - NoLargeCreatures
     - Vertices: 138, 493, 494
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 555
+      Flags:
+      - NoLargeCreatures
     - Vertices: 51, 495, 496
       EdgeLink_0_1: 98
       EdgeLink_1_2: -1
@@ -2811,34 +3682,50 @@ NavigationMeshes:
       EdgeLink_0_1: 409
       EdgeLink_1_2: -1
       EdgeLink_2_0: 562
+      Flags:
+      - NoLargeCreatures
     - Vertices: 163, 486, 260
       EdgeLink_0_1: 326
       EdgeLink_1_2: 550
       EdgeLink_2_0: 561
+      Flags:
+      - NoLargeCreatures
     - Vertices: 150, 502, 503
       EdgeLink_0_1: 312
       EdgeLink_1_2: -1
       EdgeLink_2_0: 564
+      Flags:
+      - NoLargeCreatures
     - Vertices: 503, 245, 150
       EdgeLink_0_1: -1
       EdgeLink_1_2: 395
       EdgeLink_2_0: 563
+      Flags:
+      - NoLargeCreatures
     - Vertices: 213, 504, 505
       EdgeLink_0_1: 363
       EdgeLink_1_2: -1
       EdgeLink_2_0: 566
+      Flags:
+      - NoLargeCreatures
     - Vertices: 505, 506, 213
       EdgeLink_0_1: -1
       EdgeLink_1_2: 132
       EdgeLink_2_0: 565
+      Flags:
+      - NoLargeCreatures
     - Vertices: 509, 507, 508
       EdgeLink_0_1: -1
       EdgeLink_1_2: -1
       EdgeLink_2_0: 568
+      Flags:
+      - NoLargeCreatures
     - Vertices: 508, 132, 509
       EdgeLink_0_1: 286
       EdgeLink_1_2: 130
       EdgeLink_2_0: 567
+      Flags:
+      - NoLargeCreatures
     DoorTriangles:
     - TriangleBeforeDoor: 243
       Unknown: -460622861
@@ -2918,7 +3805,7 @@ Persistent:
   - 0x400
   Base: 000034:Skyrim.esm
   Placement:
-    Position: 880, 120, 1
+    Position: 890, 700, 1
     Rotation: 0, 0, 1.5707963
 - MutagenObjectType: PlacedObject
   FormKey: 0008A5:Moth Priest - Main Quest.esp
@@ -2928,7 +3815,7 @@ Persistent:
   - 0x400
   Base: 000034:Skyrim.esm
   Placement:
-    Position: 1330, 120, 1
+    Position: 1318, 700, 1
     Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 0008A6:Moth Priest - Main Quest.esp
@@ -2938,7 +3825,7 @@ Persistent:
   - 0x400
   Base: 000034:Skyrim.esm
   Placement:
-    Position: 1104, 340, 1
+    Position: 1104, 240, 1
     Rotation: 0, 0, 3.1415927
 - MutagenObjectType: PlacedObject
   FormKey: 0008A7:Moth Priest - Main Quest.esp
