@@ -1,14 +1,4 @@
 FormKey: 0001CE:Moth Priest - Main Quest.esp
-VirtualMachineAdapter:
-  Scripts:
-  - Name: TIF__060001CE
-  ScriptFragments:
-    MutagenObjectType: ScriptFragments
-    FileName: TIF__060001CE
-    OnEnd:
-      ExtraBindDataVersion: 1
-      ScriptName: TIF__060001CE
-      FragmentName: Fragment_0
 Flags:
   Flags:
   - Goodbye
@@ -34,29 +24,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: The black book? Good. Take it. I've thrown it into the Sea of Ghosts three times. Every morning it's back on the shelf. Dry.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 3
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: I've never been so insulted by a book.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 4
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Take it away. If you bring it back, I'll break your arm.
+    Value: It's not here anymore. Nelacar has it, down at the inn.
   ScriptNotes: ''
   Edits: ''
 Conditions:

@@ -196,3 +196,8 @@ Not released yet.
   - After endings B and C the player can ask Luna two new questions.
   - New objective 97, *Leave the ruin with the Scroll*: before, nothing said what to do until the player was outside.
   - In *What the Lamp Saw* the Scrolls take light "like a tribute", not "like a tax".
+- The black book is at the inn (29 Dec, after the first play-through): only students get into the College, so most players could not reach Urag gro-Shub and the quest stopped at stage 65.
+  - Nelacar, the game's own mage at the Frozen Hearth in Winterhold, gives the player the black book. A player who does get in and asks Urag hears that Nelacar has it.
+  - Jodanya's warning, the journal (65 and 70), objective 65 and its marker say so too.
+  - The copy to look at lies on the counter in Nelacar's room. A script moves it there, so that the inn's own cell isn't changed. For that it has a base of its own, the movable static `MPM_MQ_IndexCopy` (0x8EE).
+  - The test walks in from the street now, as a player does.
