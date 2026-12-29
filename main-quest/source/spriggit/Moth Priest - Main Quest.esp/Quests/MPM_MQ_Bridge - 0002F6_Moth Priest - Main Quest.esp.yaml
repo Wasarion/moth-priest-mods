@@ -66,6 +66,13 @@ VirtualMachineAdapter:
   ExtraBindDataVersion: 0
   FileName: ''
 Priority: 70
+Stages:
+- Index: 10
+  LogEntries:
+  - Flags: []
+- Index: 20
+  LogEntries:
+  - Flags: []
 NextAliasID: 8
 Aliases:
 - Name: Marker
@@ -120,6 +127,7 @@ Aliases:
   Flags:
   - Optional
   PackageData:
+  - 000EB2:Moth Priest - Main Quest.esp
   - 0002F7:Moth Priest - Main Quest.esp
   - 0002F8:Moth Priest - Main Quest.esp
   VoiceTypes: Null

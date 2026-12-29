@@ -1,7 +1,7 @@
 Scriptname MPM_MQ_UlpiusMorthalScript extends Quest
 {Brother Ulpius lives in Morthal after the bridge (The Last Dusk, piece G6, after stage 87), on the quest
 MPM_MQ_UlpiusMorthal. MPM_MQ_BridgeScript starts this quest and calls Begin() once Ulpius has given the
-player the Elders' reply; in the other version (Ulpius dead) it never starts.
+player the Elders' reply and has been let go; if he is dead, or killed there, it never starts.
 - Walking: he walks off toward Morthal. Once he is out of sight (the player indoors, in another world,
   or far off), he is moved there: outside Solvig's house by day, into Moorside Inn by night. If the
   player is looking at that place, he is moved to the other one and walks over. A player who walks

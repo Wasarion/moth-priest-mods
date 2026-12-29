@@ -1,0 +1,8 @@
+FormKey: 000EB6:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_BridgeUlpiusGo
+Name:
+  TargetLanguage: English
+  Value: Then go to Morthal, and stand at that door.
+Branch: 000EB3:Moth Priest - Main Quest.esp
+Quest: 0002F6:Moth Priest - Main Quest.esp
+SubtypeName: CUST
