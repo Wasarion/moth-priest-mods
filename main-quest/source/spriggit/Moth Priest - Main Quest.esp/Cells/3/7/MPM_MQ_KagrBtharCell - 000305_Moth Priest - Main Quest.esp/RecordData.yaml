@@ -19336,7 +19336,7 @@ Temporary:
   - 0130F8:Skyrim.esm
   LocationReference: 000311:Moth Priest - Main Quest.esp
   Placement:
-    Position: 560, 11600, -512
+    Position: 560, 11600, -490
     Rotation: 0, 0, 4.712389
 - MutagenObjectType: PlacedObject
   FormKey: 000842:Moth Priest - Main Quest.esp
@@ -19554,5 +19554,31 @@ Temporary:
     ShadowDepthBias: 1
   Placement:
     Position: 800, 13824, -80
+- MutagenObjectType: PlacedObject
+  FormKey: 000EBD:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrBedChest
+  Base: 02069A:Skyrim.esm
+  Placement:
+    Position: -1974, 7862, 0
+    Rotation: 0, 0, 6.2482
+- MutagenObjectType: PlacedObject
+  FormKey: 000EBE:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrJewelBox
+  Base: 020653:Skyrim.esm
+  Scale: 0.78
+  Placement:
+    Position: -2217, 7567, 51
+    Rotation: 0, 0, 3.1415927
+- MutagenObjectType: PlacedObject
+  FormKey: 000EBF:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrSpheresChest
+  Base: 020652:Skyrim.esm
+  Lock:
+    Level: Apprentice
+    Unused: 0x000000
+    Unused2: 0x0000000000000000000000
+  Placement:
+    Position: -4080, 13808, -474
+    Rotation: 0, 0, 1.5707964
 MajorFlags:
 - 0x40000
