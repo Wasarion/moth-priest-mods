@@ -417,7 +417,7 @@
   },
   "MPM_F-Arcanaeum": {
    "from": "MPM_E-Library",
-   "note": "plan t47 F0, index.md: from MPM_E-Library, Jodanya's warning (E6) sets stage 65, then the player is moved to Urag gro-Shub in the Arcanaeum. The player stands beside Urag by day, stage 65 done, 25 and 26 not set by him, no black book yet. For F1 and F3. Made before F1: Urag's desk copy is switched on by stage 65's fragment, so it's still off in this save, and F1's tests switch it on themselves",
+   "note": "plan t47 F0, index.md: from MPM_E-Library, Jodanya's warning (E6) sets stage 65, then the player is moved to Urag gro-Shub in the Arcanaeum. The player stands beside Urag by day, stage 65 done, 25 and 26 not set by him, no black book yet. For F1 and F3. Made before F1: the copy of the black book is switched on by stage 65's fragment (and since 29 Dec moved to the inn), so in this save it's still off and in the Arcanaeum, and F1's tests switch it on themselves",
    "steps": [
     {
      "tool": "menu",

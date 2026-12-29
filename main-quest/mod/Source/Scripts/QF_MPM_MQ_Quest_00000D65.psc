@@ -623,7 +623,7 @@ Alias_Nelacar.ForceRefTo(NelacarREF)
 SetObjectiveDisplayed(65)
 ; The black book to look at goes to Nelacar's counter in the Frozen Hearth. It is moved there, so that
 ; the inn's own cell stays out of our plugin (many mods change that inn).
-MPM_MQ_IndexDeskRef.MoveTo(WinterholdNelacarRoomMarker, -271.0, -27.0, 82.0, False)
+MPM_MQ_IndexDeskRef.MoveTo(WinterholdNelacarRoomMarker, -241.0, -27.0, 82.0, False)
 MPM_MQ_IndexDeskRef.SetAngle(0.0, 0.0, 345.0)
 MPM_MQ_IndexDeskRef.Enable()
 ;END CODE

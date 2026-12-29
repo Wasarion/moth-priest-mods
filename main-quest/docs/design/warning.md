@@ -27,7 +27,8 @@ A **Blocking** branch, `MPM_MQ_JodanyaWarningBranch`: its first topic takes the 
 - **Fragment**, in this order:
   1. `SetObjectiveCompleted(60)`;
   2. `Alias_Nelacar.ForceRefTo(NelacarREF)` (the test saves hold a running quest, where a new alias is empty: rule 4);
-  3. `SetObjectiveDisplayed(65)`.
+  3. `SetObjectiveDisplayed(65)`;
+  4. the copy of the black book is moved to Nelacar's counter, turned and switched on ([index.md](index.md)).
 - **The `Nelacar` alias:** Unique Actor `Nelacar` (Skyrim.esm 01E7D5), **Optional** and **Allow Reserved**, as the game's main quest does with Urag (`MQ204` "Lorekeeper", `MQ205` "Urag"). Optional, so our quest still starts without him; Allow Reserved, so *The Black Star*, which uses Nelacar, doesn't stop ours. Nelacar's own records aren't changed. Nelacar is Essential in the game.
 
 ## After the talk

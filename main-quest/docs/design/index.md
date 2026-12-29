@@ -6,7 +6,7 @@ Build sheet, 18 Dec 2026 (plan t47, Part F). F1 and F3 were built on 19 Dec (see
 
 In the first play-through (28 Dec) the quest stopped here: only students may enter the College, so most players never reach Urag in the Arcanaeum. Our tests had moved the player straight to Urag, so they never met the gate. Wasarion's decision: the player gets the book at the inn, the Frozen Hearth.
 
-**Nelacar** (`01E7D5:Skyrim.esm`) hands it over. Nelacar is the game's own mage who lives there: once at the College, essential, and always in the inn (every everyday package is for the inn). Urag stays in the Arcanaeum, because the game's own main quest needs him there. A player who does get in and asks Urag is sent on to Nelacar.
+**Nelacar** (`01E7D5:Skyrim.esm`) hands it over. Nelacar is the game's own mage who lives there: once at the College, essential, and at home in the inn (every everyday package is for the inn, and so is the one from the College quest `MG05`). Urag stays in the Arcanaeum, because the game's own main quest needs him there. A player who does get in and asks Urag is sent on to Nelacar.
 
 While the game's quest *The Black Star* has Nelacar in the middle of a talk of its own, that talk comes first. Ours is there again afterwards.
 
@@ -29,7 +29,7 @@ While the game's quest *The Black Star* has Nelacar in the middle of a talk of i
 
 **The book on the counter**, `MPM_MQ_IndexDeskRef`: a book to look at only, so nobody can open it before Nelacar hands it over. It can't be picked up, read, stolen or knocked over.
 - **Its base** is our own movable static `MPM_MQ_IndexCopy` (0x8EE), with the game's Black Book model. The game's own static of that book (`HighPolyDLC02BlackBook`) was used first, but a script can't move a static: "cannot be moved", says the Papyrus log.
-- **Where:** it stands in the Arcanaeum, *Initially Disabled*. Stage 65 moves it to the counter in Nelacar's room, 271 west, 27 south and 82 up from the game's own marker `WinterholdNelacarRoomMarker` (024B7F), and switches it on. Stage 70 switches it off.
+- **Where:** it stands in the Arcanaeum, *Initially Disabled*. Stage 65 moves it to the counter in Nelacar's room, 241 west, 27 south and 82 up from the game's own marker `WinterholdNelacarRoomMarker` (024B7F), and switches it on. That is between the candle and the place where *The Black Star* puts Azura's Star for a moment. Stage 70 switches it off.
 - **Why it is moved there:** a new reference in the inn would put the inn's cell into our plugin, and with it the inn's light and music. Many mods change those.
 - If another mod hides it, nothing breaks: Nelacar still gives the book.
 
@@ -68,7 +68,7 @@ Only Nelacar's answer sets a stage. None is *Say Once*: the stage is what stops 
 
 The fragments: stage 65 moves the copy to the inn and switches it on; stage 70 completes objective 65, gives the book, switches the copy off and shows objective 70. Urag's answer about Velenne (0x00E) sets 25, then 26; only its script changed. The Arcanaeum's own cell record in our plugin is the same as the game's and USSEP's.
 
-**A game already at 65 when this comes in** never sees the copy at the inn, and its marker still points at Urag, who sends the player on to Nelacar. Nelacar gives the book all the same.
+**A game already at 65 when this comes in** never sees the copy at the inn. The old copy stays on Urag's counter until stage 70, and the marker still points at Urag, who sends the player on to Nelacar. Nelacar gives the book all the same.
 
 ## The pull (F3)
 
