@@ -71,6 +71,10 @@ Conditions:
   Data:
     MutagenObjectType: IsInInteriorConditionData
 - MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetInWorldspaceConditionData
+    WorldspaceOrList: 037EDF:Skyrim.esm
+- MutagenObjectType: ConditionFloat
   CompareOperator: LessThan
   Data:
     MutagenObjectType: GetRandomPercentConditionData

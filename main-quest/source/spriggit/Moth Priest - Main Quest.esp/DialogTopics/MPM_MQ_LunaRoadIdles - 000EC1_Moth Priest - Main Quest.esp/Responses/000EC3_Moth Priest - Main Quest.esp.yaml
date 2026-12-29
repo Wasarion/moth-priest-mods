@@ -73,6 +73,10 @@ Conditions:
     MutagenObjectType: IsInInteriorConditionData
 - MutagenObjectType: ConditionFloat
   Data:
+    MutagenObjectType: GetInWorldspaceConditionData
+    WorldspaceOrList: 037EDF:Skyrim.esm
+- MutagenObjectType: ConditionFloat
+  Data:
     MutagenObjectType: IsMovingConditionData
   ComparisonValue: 1
 - MutagenObjectType: ConditionFloat

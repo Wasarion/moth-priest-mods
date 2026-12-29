@@ -70,6 +70,19 @@ Conditions:
     Reference: 000014:Skyrim.esm
 - MutagenObjectType: ConditionFloat
   Data:
-    MutagenObjectType: LocationHasKeywordConditionData
-    Keyword: 013168:Skyrim.esm
+    MutagenObjectType: IsInInteriorConditionData
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThanOrEqualTo
+  Data:
+    MutagenObjectType: GetCurrentTimeConditionData
+  ComparisonValue: 8
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetCurrentTimeConditionData
+  ComparisonValue: 18
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetInWorldspaceConditionData
+    WorldspaceOrList: 037EDF:Skyrim.esm
   ComparisonValue: 1
