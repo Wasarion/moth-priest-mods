@@ -141,7 +141,7 @@ TopCell:
     Base: 05D7EA:Skyrim.esm
     TeleportDestination:
       Door: 000167:Moth Priest - Main Quest.esp
-      Position: 96, -630, 864
+      Position: 96, -700, 864
       Rotation: 0, 0, 3.1415927
     Lock:
       Level: 255

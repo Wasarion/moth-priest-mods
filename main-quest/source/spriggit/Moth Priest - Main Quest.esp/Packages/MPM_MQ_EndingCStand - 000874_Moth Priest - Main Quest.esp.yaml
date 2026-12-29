@@ -42,7 +42,7 @@ Data:
     Location:
       Target:
         MutagenObjectType: LocationTarget
-        Link: 000D82:Moth Priest - Main Quest.esp
+        Link: 000014:Skyrim.esm
       Radius: 300
 - Key: 1
   Value:
