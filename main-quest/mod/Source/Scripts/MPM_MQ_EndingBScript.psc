@@ -194,19 +194,19 @@ Function NotYet()
 EndFunction
 
 
-; Down, or standing where no floor is. The library has an upper floor (288 high), a lower one (0) that ends
-; under the landing, and the stair between them in the west.
+; Down, or standing where no floor is. The hall's floor is 0 high, its gallery 288, and nothing is below. The
+; stair to the gallery is in the east (X over 1680), the way in with its three stairs in the south (Y under -360).
 Bool Function Lost(Actor who)
 	Return who.IsBleedingOut() || OffTheFloor(who)
 EndFunction
 
 
 Bool Function OffTheFloor(Actor who)
-	If who.Z > 250.0 || (who.Z > -30.0 && who.Z < 40.0 && who.Y < 820.0)
-		Return False
+	If who.Z < -30.0
+		Return True
 	EndIf
-	; The stair.
-	Return who.X > 1120.0 || who.Y < 480.0 || who.Y > 800.0
+	; Between the floors: on a stair, or on top of a shelf or a table.
+	Return who.Z > 40.0 && who.Z < 250.0 && who.X < 1680.0 && who.Y > -360.0
 EndFunction
 
 
@@ -273,7 +273,7 @@ EndFunction
 Function BringJodanya()
 	Actor keeper = Jodanya.GetActorReference()
 	If !Here(keeper) && Here(Game.GetPlayer())
-		; A marker on the open floor of the upper level, found by form ID, because a save keeps the properties this
+		; A marker on the open floor of the hall, found by form ID, because a save keeps the properties this
 		; script had when the quest began. On the bed itself she would stand on top of it.
 		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
 		If !spot
@@ -300,6 +300,10 @@ Function LookNight()
 	EndIf
 	Actor player = Game.GetPlayer()
 	If !Here(player) || Utility.IsInMenuMode() || player.IsInCombat() || player.GetSleepState() != 0
+		Return
+	EndIf
+	If player.GetPositionY() < -360.0
+		; Still on the way down: they come once the player is in the hall.
 		Return
 	EndIf
 	BringJodanya()

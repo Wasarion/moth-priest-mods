@@ -41,9 +41,9 @@ Data:
     MutagenObjectType: PackageDataLocation
     Location:
       Target:
-        MutagenObjectType: LocationFallback
-        Type: NearSelf
-      Radius: 100
+        MutagenObjectType: LocationTarget
+        Link: 000014:Skyrim.esm
+      Radius: 300
 - Key: 1
   Value:
     MutagenObjectType: PackageDataBool

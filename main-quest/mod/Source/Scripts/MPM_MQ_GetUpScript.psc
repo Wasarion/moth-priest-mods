@@ -37,12 +37,12 @@ Event OnLoad()
 	Actor who = GetActorReference()
 	Int i = 0
 	While who && InAWrongPlace(who) && i < 3
-		; Two places on the upper floor beside Jodanya's bed, so that the two never stand in each other.
-		ObjectReference bed = Game.GetFormFromFile(0x00000168, "Moth Priest - Main Quest.esp") as ObjectReference
+		; Two places in the middle of the hall, so that the two never stand in each other.
+		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
 		If who.GetActorBase() == Game.GetFormFromFile(0x000000F8, "Moth Priest - Main Quest.esp")
-			who.MoveTo(bed, 14.0, -149.0, 0.0, False)
+			who.MoveTo(spot, -60.0, 0.0, 0.0, False)
 		Else
-			who.MoveTo(bed, 68.0, -179.0, 0.0, False)
+			who.MoveTo(spot, 60.0, 0.0, 0.0, False)
 		EndIf
 		Utility.Wait(1.0)
 		i += 1
@@ -50,12 +50,19 @@ Event OnLoad()
 EndEvent
 
 
-; The library's upper floor is 288 high, the lower one 0: whoever is between them is on the stairs, and
-; whoever stands higher than the upper one is on a bed. (Found by form ID, not by properties, because a save
-; keeps the properties this script had when the quest began.)
+; The library's floors lie 288 above each other: the hall 0, its gallery 288, the landings up to 864. Whoever is
+; between two of them is on a stair, or on top of a bed if they aren't asleep. (Found by form ID, not by
+; properties, because a save keeps the properties this script had when the quest began.)
 Bool Function InAWrongPlace(Actor who)
 	If who.GetParentCell() != Game.GetFormFromFile(0x00000118, "Moth Priest - Main Quest.esp")
 		Return False
 	EndIf
-	Return (who.Z > 15.0 && who.Z < 285.0) || (who.Z > 305.0 && who.GetSleepState() == 0)
+	Float high = who.GetPositionZ()
+	If high < -30.0
+		Return True
+	EndIf
+	; 10 more, so that a foot a little under the floor doesn't count as the top of the floor below.
+	high += 10.0
+	high -= 288.0 * Math.Floor(high / 288.0)
+	Return high > 25.0 && who.GetSleepState() == 0
 EndFunction
