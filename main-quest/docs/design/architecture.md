@@ -24,8 +24,9 @@ Draft, 4 Dec 2026. The story decides; this file follows it. Open points are mark
 
 - The EditorIDs are the same as before, and so are the files (meshes, textures, one script).
 - **The small mods stay** for players who only want the book or the moths. A change to one of them has to be made here too.
-- **Players who have the small mods should switch them off** when they install the main quest. With both on, two books lie in the same place, and only ours starts the quest.
-- A save made with the two small mods still loads without them, but a book or a wing that the player picked up is gone from the pack.
+- **Players who have the small mods should switch them off** when they install the main quest. With both on, two books lie in the same place and only ours starts the quest, and there are twice as many moths.
+- **Start a new game after the change.** A save made with the two small mods still loads without them, but a book or a wing in the pack is gone. If the quest was running in that save, a moth or a wing can be missing later, because the save remembers the old records.
+- **USSEP's repairs are kept:** USSEP gives two cells by Movarth's Lair their location, and the Ancestor Glade its climate. The Duskwing Moth plugin copies these places without the repairs, ours has them.
 
 ## Names
 
@@ -46,9 +47,9 @@ Splitting it like this keeps each quest small and lets parts start and stop on t
 
 ## The way in (how the quest starts)
 
-Reading *What the Lamp Saw* starts the quest. The book lives in the lamp-book plugin, so our plugin **overrides that BOOK record** and gives it the game's own book script, `DefaultOnReadSetQuestStageNotAlias`, set to stage 10 (it does nothing once the quest has got that far, so reading it again does nothing). Only the script line changes; the text and look stay as published. (Vanilla does the same: a script on the book.) The lamp-book plugin is a master of ours for this.
+Reading *What the Lamp Saw* starts the quest. The book is a record of our own (0xF3D, see "The book and the moths are inside") with the game's own book script, `DefaultOnReadSetQuestStageNotAlias`, set to stage 10 (it does nothing once the quest has got that far, so reading it again does nothing). The text and look are the same as in the lamp-book mod. (Vanilla does the same: a script on the book.)
 
-This is set up in the Creation Kit (7 Dec 2026). Before that, the dev kit's `dialogue build` wrote our own script for it, `MPM_MQ_Quest_SetStageOnRead`, now removed. Copy the book's text in again after changing it in lamp-book, so our override has the new text. The quest itself is `Start: when a stage is set, once` (it waits for the book and never runs twice) and `Type: main` (the journal's main tab), and its alias `Luna` makes her essential while it runs; all in the same file.
+This is set up in the Creation Kit (7 Dec 2026). Before that, the dev kit's `dialogue build` wrote our own script for it, `MPM_MQ_Quest_SetStageOnRead`, now removed. Copy the book's text in again after changing it in lamp-book, so our book has the new text. The quest itself is `Start: when a stage is set, once` (it waits for the book and never runs twice) and `Type: main` (the journal's main tab), and its alias `Luna` makes her essential while it runs; all in the same file.
 
 Then three ways lead to Luna, so nobody gets stuck (decided 4 Dec 2026):
 1. **Moth Whisper:** the next night, a Duskwing Moth near the player, a whisper, a dream with the clues (marsh, mill, moons in still water). Morthal becomes the objective.

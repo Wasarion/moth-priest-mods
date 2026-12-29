@@ -68,7 +68,7 @@ New scripts keep the scripts already in the test saves unchanged (rule 4).
 - **`MPM_MQ_SolvigNightScript`** (Solvig alias): `GetUp()` stops her fight, ends her bleedout (`SetNoBleedoutRecovery(False)`, health back), takes the herb knife away, puts the game's arm and head bandages on her, and re-evaluates her packages.
 - **`MPM_MQ_LunaNightScript`** (Luna alias): `StartNightWait()` waits for 20:00 (at once if it is already dark). Then, once the player, Luna and Solvig are in the same cell (the house), nobody fights and Solvig is up, a moth is placed 300 units behind Luna at head height (`MothFrom`) and flies to her face, the `WhisperMarker` moves to her head, and the scene starts. (A window marker was the first plan; starting behind Luna needs no new reference and works in any room.) Otherwise it looks again a quarter of an hour later (since 29 Dec sooner, see "No silent wait"). `MothFliesOff()` sends the moth away and removes it.
 
-Properties: `MPM_MQ_NightScene`, `WhisperMarker`, `Solvig`, `MPM_CritterMothDuskwing` (Moth Priest - Duskwing Moth), `GameHour`; and `IronDagger`, `ClothesArmBandages`, `ClothesHeadBandages` on the Solvig script.
+Properties: `MPM_MQ_NightScene`, `WhisperMarker`, `Solvig`, `MPM_CritterMothDuskwing` (0xEF6), `GameHour`; and `IronDagger`, `ClothesArmBandages`, `ClothesHeadBandages` on the Solvig script.
 
 ## Question 7, and why inside only
 

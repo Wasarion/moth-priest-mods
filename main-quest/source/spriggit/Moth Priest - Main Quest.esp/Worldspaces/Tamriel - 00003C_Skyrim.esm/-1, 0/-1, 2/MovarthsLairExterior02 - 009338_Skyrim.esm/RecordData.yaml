@@ -48,6 +48,7 @@ Regions:
 - 08FE40:Skyrim.esm
 - 0C5855:Skyrim.esm
 - 0C5859:Skyrim.esm
+Location: 01BDFC:Skyrim.esm
 Water: 001232:Update.esm
 Temporary:
 - MutagenObjectType: PlacedObject
