@@ -1,0 +1,8 @@
+FormKey: 000EEF:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_JodanyaEarlyLamp
+Name:
+  TargetLanguage: English
+  Value: Who is the lamp for?
+Branch: 000EEE:Moth Priest - Main Quest.esp
+Quest: 000EE4:Moth Priest - Main Quest.esp
+SubtypeName: CUST
