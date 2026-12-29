@@ -43,6 +43,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 83 | Quiet: Calixto was talked down to 200 gold | his answer to the Persuade line, if the player's Speech is at least 50 (`MPM_MQ_CalixtoPersuade`) | no | | G3 |
 | 85 | The player has the Dwemer lexicon | buying it from Calixto (500, or 200 after 83), taking it from his shelf, or Scouts giving it when Calixto is dead (`MPM_MQ_LexiconAliasScript`) | yes | 85 *Find the Dwemer door where the water falls, south of Windhelm* (alias `Waterfall`: for now Broken Helm Hollow's map marker). Stops the song (`MPM_MQ_DockSong`) and switches the shelf's copy off | G3 |
 | 87 | The player has the Elders' reply, from Ulpius on Windhelm's bridge, or from Severan's body | Ulpius gives it after he yields, or the player takes it from dead Severan (`MPM_MQ_BridgeScript`, quest `MPM_MQ_Bridge`, started at 85) | yes | none of its own: 85 stays. Three journal texts: Ulpius on the bridge, Ulpius below the waterfall, and one if he is dead | G5, H7 |
+| 88 | Brother Ulpius gave the letter, and the player killed him all the same | his death in the last fight (`MPM_MQ_BridgeScript`); not once stage 90 is done | yes | none of its own | G5, H7 (29 Dec) |
 | 90 | The player stands at the door below the waterfall with the lexicon | the box before the door (`MPM_MQ_KagrDoorTrigger`) | yes | 90 *Open the door with the lexicon* | H1 |
 | 91 | The player is in Kota-Wasseek's room | the box in her doorway, or reading her journal | yes | 91 *Read Kota-Wasseek's journal* | H2 |
 | 93 | The player has read her journal | closing the journal | yes | 93 *Find the Scroll in the deepest room* (`Waterfall`, moved to the deepest room) | H2 |
@@ -77,7 +78,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 82 to 84 | If Calixto is alive, the lexicon and its card stand on his shelf in the House of Curiosities |
 | 85 to 87 | Once the bridge's court is out of sight, Ulpius (or Severan) and three Lay Brothers wait there (`MPM_MQ_Bridge`). Not while the civil war's siege of Windhelm runs |
 | 85 | `MPM_MQ_KagrBthar` runs. If 87 isn't done and the player comes near the falls, the men of the bridge wait there instead (its own stage 20, `MPM_MQ_WaterfallCultScript`) |
-| 87 | If Ulpius gave the letter: he lives in Morthal, in front of Solvig's house from 8 to 20 and at Moorside Inn the rest of the time (`MPM_MQ_UlpiusMorthal`), until Part I |
+| 87 | If Ulpius gave the letter and the player let him go: he lives in Morthal, in front of Solvig's house from 8 to 20 and at Moorside Inn the rest of the time (`MPM_MQ_UlpiusMorthal`), until Part I |
 | 90 | The door at the falls opens with the lexicon, and stays open |
 | 95 | The Centurion is down, or a dial was touched |
 | 97 | The Scroll and the casing are in the pack, as quest items. The Scroll can be read there |

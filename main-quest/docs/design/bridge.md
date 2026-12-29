@@ -64,7 +64,7 @@ Placed by the console in the test, all five stood calm in daylight on the bridge
    - "The writ said alive, and quietly. I believed in quietly. Now they want the house burned, with the girl and her mother inside."
    - "I'm done with them. I'm going to Morthal. Someone should stand at that door who knows what's coming."
 
-   The player has the letter, and 87 is set with its first journal text. He walks off south.
+   The player has the letter, and 87 is set with its first journal text. He walks off south. (Since 29 Dec the player decides that, see "He gives up, and the player decides".)
 5. **Severan:** fights to the death. Taking the letter from his body sets 87 with its second journal text.
 
 **Objective 85 stays** as it is: 87 has none of its own. Until the player has Severan's letter, an extra marker points at his body, as with the writ in C7.
@@ -88,6 +88,24 @@ How it runs, in states of the script: **Setup** (waits while the civil war's sie
 
 Instead of a trigger box across the court, the script measures the player's distance from the marker: the same in any place Part H puts the marker. Stand-in voices on the PC only.
 
+## He gives up, and the player decides (29 Dec)
+
+In the first play-through Ulpius went down, didn't die, and walked away after a while. That looked like a fault. He kept his mace, spoke from wherever he was, and could not be killed. Now, on the bridge and at the falls:
+
+1. Beaten, or alone after his men, he gets up, **drops his mace on the ground** and comes to the player (stage 10 of `MPM_MQ_Bridge`, package `MPM_MQ_BridgeToPlayer`: a copy of Luna's follow on the road, between 130 and 200 units away). He starts to speak within 350 units of the player, or after 20 seconds.
+2. He says his three lines and gives the letter: stage 87, as before. From here on the player can kill him.
+3. He opens a talk: "My mace is on the ground. If you want me dead, you won't get an easier chance."
+
+| The player says | He says | Then |
+|---|---|---|
+| Then go to Morthal, and stand at that door. | I will. Every day, for as long as they need me. | He goes to Morthal, as before |
+| No. You came to kill me. You don't walk away twice. | Then let me pick up my mace. I won't die with empty hands. | He has his mace again and fights to the death, as at Solvig's door. His death sets stage 88 with a journal text |
+
+- **Struck without an answer,** he fights in the same way.
+- **No answer:** after a minute he goes to Morthal. He does that at once if the player leaves (more than 4,000 units, or the place is no longer loaded). While he waits, E on him opens the talk again (a Blocking branch).
+- **The player runs from the last fight:** it stops, and he goes to Morthal.
+- Stage 20 of `MPM_MQ_Bridge` says that it is decided. The script got no new properties, because they would stay empty in a save that already knows it. The three new lines have stand-in voices, on the PC only and not in the repo.
+
 ## Ulpius in Morthal (G6)
 
 After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). One greeting: "No letters for this house today. None that arrived, at any rate."
@@ -105,7 +123,7 @@ How it runs: when Ulpius has handed over the letter (state Turning), the bridge 
 
 **He sleeps sitting up.** Moorside Inn has three beds, all taken: Jonna's, Lurbuk's, and the room the player rents. The game's own Eisa has no bed there either. A bed of his own would mean placing one in a vanilla cell that USSEP changes, so we leave it.
 
-**Still in the bridge quest:** his alias `Guard` there is essential and stays filled, so he stays essential. Part I (he leaves by ship) stops both quests.
+**Essential:** until 29 Dec his alias `Guard` in the bridge quest stayed filled, so nobody could kill him. Now it is cleared once he has given the letter, and the player can. Part I (he leaves by ship) stops both quests.
 
 C7's tests and G5's run again after G6.
 

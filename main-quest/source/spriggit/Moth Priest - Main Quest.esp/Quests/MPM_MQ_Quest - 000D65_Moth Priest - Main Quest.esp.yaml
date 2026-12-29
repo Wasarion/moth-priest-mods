@@ -961,6 +961,12 @@ Stages:
     Entry:
       TargetLanguage: English
       Value: "Brother Ulpius was waiting below the waterfall with new men. In the middle of the fight he stopped, and gave me the Elders' answer to the Moth Priest's report: the girl is not to be brought to the Tower, and the house by the mill is to burn, with what is in it. He said he believed in \"quietly\". He is going to Morthal, to stand at Solvig's door."
+- Index: 88
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: I killed Brother Ulpius. He had given me the letter and thrown down his mace, and he wanted to go to Morthal. Nobody will stand at Solvig's door now.
 - Index: 90
   LogEntries:
   - Flags: []

@@ -8,9 +8,12 @@ Stage 85 of the Main Quest starts this quest and calls Begin(). Then, one step a
 - Waiting: they wait calmly (the package MPM_MQ_BridgeWait) until the player comes near.
 - Meeting: his first line (the scene MPM_MQ_BridgeMeetScene), then the fight.
 - Ulpius: he is essential here (the alias Guard). When his men are down, or he is beaten, the fight
-  stops as in MPM_MQ_UlpiusYieldScript; he says his three lines (MPM_MQ_BridgeTurnScene), gives the
-  player the letter, stage 87 is set, and he walks off toward Morthal (MPM_MQ_BridgeToMorthal; from G6
-  on the quest MPM_MQ_UlpiusMorthal takes him there and keeps him).
+  stops as in MPM_MQ_UlpiusYieldScript. He throws down his mace and comes to the player (this quest's
+  stage 10, the package MPM_MQ_BridgeToPlayer), says his three lines (MPM_MQ_BridgeTurnScene) and gives
+  the player the letter: stage 87. From then on the player can kill him, and he opens a talk: go, or
+  fight (stage 20). Without an answer he goes after a minute, or when the player leaves.
+  Let go, he walks off toward Morthal (MPM_MQ_BridgeToMorthal; from G6 on the quest
+  MPM_MQ_UlpiusMorthal takes him there and keeps him). Killed: stage 88 of the Main Quest.
   His men, if alive, are taken out of the world once the place is out of sight.
 - Severan fights to the death. A marker points at his body until the player has the letter: then 87.
 The place is only the alias Marker, so the same quest can wait elsewhere later (Part H's waterfall).
@@ -65,6 +68,12 @@ Float Property OutOfSight = 4000.0 Auto
 
 Float Property ManRange = 4000.0 Auto
 {A living man farther from the speaker than this has left the fight.}
+
+ObjectReference mace
+; Ulpius's mace, on the ground
+Int looks = 0
+Bool asked = False
+; No new properties here: in a save that knows this script they would stay empty.
 
 
 ; Stage 85's fragment calls this, right after Start().
@@ -157,6 +166,25 @@ State Fighting
 	EndEvent
 EndState
 
+; He has thrown down his mace and comes to the player.
+State Coming
+	Event OnUpdate()
+		Actor man = Speaker.GetActorReference()
+		looks += 1
+		If man.IsBleedingOut()
+			; Somebody who is down with full health only gets up when it changes once more.
+			man.DamageActorValue("Health", 1.0)
+			man.RestoreActorValue("Health", 1000.0)
+		ElseIf looks > 20 || (looks > 2 && man.GetDistance(Game.GetPlayer()) < 350.0)
+			GotoState("Turning")
+			MPM_MQ_BridgeTurnScene.Start()
+			RegisterForSingleUpdate(2.0)
+			Return
+		EndIf
+		RegisterForSingleUpdate(1.0)
+	EndEvent
+EndState
+
 State Turning
 	Event OnUpdate()
 		If MPM_MQ_BridgeTurnScene.IsPlaying()
@@ -164,18 +192,63 @@ State Turning
 			Return
 		EndIf
 		Actor man = Speaker.GetActorReference()
-		Actor player = Game.GetPlayer()
 		If man.GetItemCount(MPM_MQ_EldersReply) > 0
-			man.RemoveItem(MPM_MQ_EldersReply, 1, False, player)
+			man.RemoveItem(MPM_MQ_EldersReply, 1, False, Game.GetPlayer())
 		EndIf
 		If MPM_MQ_Quest.IsObjectiveDisplayed(DecideObjective) && !MPM_MQ_Quest.IsObjectiveCompleted(DecideObjective)
 			MPM_MQ_Quest.SetObjectiveCompleted(DecideObjective)
 		EndIf
 		MPM_MQ_Quest.SetStage(BridgeStage)
-		StartMorthal()
-		man.EvaluatePackage()
-		GotoState("Leaving")
-		RegisterForSingleUpdate(10.0)
+		; the player has the letter: from here on he can be killed
+		Guard.Clear()
+		looks = 0
+		asked = False
+		GotoState("Deciding")
+		RegisterForSingleUpdate(1.0)
+	EndEvent
+EndState
+
+; He stands by the player and waits for an answer.
+State Deciding
+	Event OnUpdate()
+		Actor man = Speaker.GetActorReference()
+		Actor player = Game.GetPlayer()
+		looks += 1
+		If man.IsDead()
+			Killed()
+			Return
+		ElseIf man.IsInDialogueWithPlayer()
+			looks = 0
+		ElseIf man.IsInCombat() && man.GetCombatTarget() == player
+			LastFight()		; struck without an answer
+			Return
+		ElseIf looks > 60 || !man.Is3DLoaded() || man.GetDistance(player) > OutOfSight
+			LetGo()
+			Return
+		ElseIf !asked && looks > 1 && !player.IsInCombat() && man.GetDistance(player) < 500.0
+			asked = True
+			man.Activate(player)		; he opens the talk, as if the player had pressed E on him
+		EndIf
+		RegisterForSingleUpdate(1.0)
+	EndEvent
+EndState
+
+; The player won't let him go: he has his mace again and fights to the death.
+State LastStand
+	Event OnUpdate()
+		Actor man = Speaker.GetActorReference()
+		If man.IsDead()
+			Killed()
+		ElseIf !man.Is3DLoaded() || man.GetDistance(Game.GetPlayer()) > OutOfSight
+			; the player left the fight
+			Peace(man)
+			StartMorthal()
+			man.EvaluatePackage()
+			GotoState("Leaving")
+			RegisterForSingleUpdate(10.0)
+		Else
+			RegisterForSingleUpdate(1.0)
+		EndIf
 	EndEvent
 EndState
 
@@ -263,23 +336,76 @@ Bool Function Beaten(ReferenceAlias who)
 	Return !person || person.IsDead() || person.GetDistance(Speaker.GetReference()) > ManRange
 EndFunction
 
-; Ulpius stops the fight: neutral again, the alarm off, and he gets up.
+; Ulpius stops the fight: neutral again, the alarm off, he gets up and throws down his mace.
 Function Yield(Actor man)
-	GotoState("Turning")
-	Actor player = Game.GetPlayer()
-	; True, True: neutral to each other again
+	GotoState("Coming")
+	Peace(man)
+	man.RestoreActorValue("Health", 1000.0)
+	SetStage(10)
+	Form his = Game.GetFormFromFile(0x013982, "Skyrim.esm")		; the game's Iron Mace
+	If man.GetItemCount(his) > 0
+		mace = man.DropObject(his, 1)
+	EndIf
+	man.EvaluatePackage()
+	looks = 0
+	RegisterForSingleUpdate(1.0)
+EndFunction
+
+; Everybody is neutral to each other again.
+Function Peace(Actor man)
 	MPM_MQ_CultAmbushFaction.SetEnemy(PlayerFaction, True, True)
 	man.StopCombatAlarm()
-	player.StopCombatAlarm()
+	Game.GetPlayer().StopCombatAlarm()
 	Calm(Man1)
 	Calm(Man2)
 	Calm(Man3)
 	man.StopCombat()
-	man.RestoreActorValue("Health", 1000.0)
-	man.EvaluatePackage()
-	Utility.Wait(2.0)
-	MPM_MQ_BridgeTurnScene.Start()
-	RegisterForSingleUpdate(2.0)
+EndFunction
+
+; "Then go to Morthal, and stand at that door." Also without an answer.
+Function LetGo()
+	If GetState() != "Deciding"
+		Return
+	EndIf
+	GotoState("Leaving")
+	SetStage(20)
+	StartMorthal()
+	Speaker.GetActorReference().EvaluatePackage()
+	RegisterForSingleUpdate(10.0)
+EndFunction
+
+; "No. You came to kill me." Also when the player strikes him.
+Function LastFight()
+	If GetState() != "Deciding"
+		Return
+	EndIf
+	GotoState("LastStand")
+	SetStage(20)
+	Actor man = Speaker.GetActorReference()
+	Form his = Game.GetFormFromFile(0x013982, "Skyrim.esm")
+	If mace
+		mace.Disable()
+		mace.Delete()
+	EndIf
+	mace = None
+	If man.GetItemCount(his) == 0
+		man.AddItem(his, 1, True)
+	EndIf
+	man.EquipItem(his)
+	MPM_MQ_CultAmbushFaction.SetEnemy(PlayerFaction)
+	man.StartCombat(Game.GetPlayer())
+	RegisterForSingleUpdate(1.0)
+EndFunction
+
+; Ulpius is dead after he gave the letter.
+Function Killed()
+	GotoState("Leaving")
+	SetStage(20)
+	Peace(Speaker.GetActorReference())
+	If !MPM_MQ_Quest.GetStageDone(90)
+		MPM_MQ_Quest.SetStage(88)
+	EndIf
+	RegisterForSingleUpdate(10.0)
 EndFunction
 
 ; G6: Ulpius goes to live in Morthal (the quest MPM_MQ_UlpiusMorthal, 0x300). Found by its form ID, not
