@@ -1,0 +1,8 @@
+FormKey: 0008EE:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_IndexCopy
+ObjectBounds:
+  First: -9, -12, -4
+  Second: 9, 11, 2
+Model:
+  File: Clutter\Books\Book02\DLC2BlackBook01.nif
+  Data: 0x020000000000000000000000

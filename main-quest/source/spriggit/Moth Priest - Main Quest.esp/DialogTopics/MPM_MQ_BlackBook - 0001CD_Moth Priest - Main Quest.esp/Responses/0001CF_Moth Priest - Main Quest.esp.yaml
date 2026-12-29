@@ -12,7 +12,7 @@ VirtualMachineAdapter:
 Flags:
   Flags:
   - Goodbye
-PreviousDialog: 0001CE:Moth Priest - Main Quest.esp
+PreviousDialog: 0008ED:Moth Priest - Main Quest.esp
 FavorLevel: None
 Responses:
 - EmotionValue: 50
@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: The black book? Good. Take it. I've thrown it into the Sea of Ghosts three times. Every morning it's back on the shelf. Dry.
+    Value: Keep your voice down. Yes, I have it. Urag sent it down from the College, because he can't get rid of it.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: I've never been so insulted by a book.
+    Value: He's thrown it into the Sea of Ghosts three times. Every morning it was back on his shelf, dry. Now it's on mine.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -45,14 +45,14 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Take it away. If you bring it back, I'll break your arm.
+    Value: I've seen what books like this do to people. Take it, and don't read it under this roof.
   ScriptNotes: ''
   Edits: ''
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:
     MutagenObjectType: GetIsIDConditionData
-    Object: 01C193:Skyrim.esm
+    Object: 01E7D5:Skyrim.esm
   ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Data:

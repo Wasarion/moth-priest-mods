@@ -33,8 +33,8 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 61 | Quiet: the talk at the door is over. It sets 62 at once | the end of either answer | | | E4 |
 | 62 | Quiet: Luna and Jodanya go in | stage 61 | | | E4 |
 | 63 | Quiet: Luna and Jodanya have had their talk in the library | the end of `MPM_MQ_LibraryScene` | | | E5 |
-| 65 | Jodanya tells the player what she won't send by moth: a black book in the Arcanaeum | the end of her last line | yes | 65 *Ask Urag gro-Shub about the black book* (Urag) | E6 |
-| 70 | Urag gives the player the black book, *Index of Lost Things* | the end of his answer | yes | 70 *Read Index of Lost Things* (no marker: it is in the pack) | F1 |
+| 65 | Jodanya tells the player what she won't send by moth: a black book from the College, now with Nelacar at the inn in Winterhold | the end of her last line | yes | 65 *Ask Nelacar about the black book* (Nelacar) | E6 |
+| 70 | Nelacar gives the player the black book, *Index of Lost Things* | the end of Nelacar's answer | yes | 70 *Read Index of Lost Things* (no marker: it is in the pack) | F1 |
 | 72 | The player is in the Hall of Pinned Moths, in Apocrypha | the book's quest `MPM_MQ_Index`, as the player arrives | yes | 72 *Find the keeper of the index* (no marker: the Hall has one way to go) | F3 |
 | 73 (quiet) | The talk with Hermaeus Mora is over: the player has agreed | the end of his last line (`MPM_MQ_Mora`) | | 73 *Read the book again to leave Apocrypha* (no marker: the book is in the pack) | F5 |
 | 75 | Back from Apocrypha, the player has heard Luna's whisper: "Swamp-folk sing in the cold city." | the end of the whisper (`MPM_MQ_WakingScene`) | yes | 75 *Ask the Argonians of Windhelm about Black Marsh* (Scouts-Many-Marshes) | F6 |
@@ -71,7 +71,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 58 to 62 | Luna follows the player |
 | 60 | Solvig is up from her bed again. The door by the lighthouse is unlocked, and stays so |
 | 62 | Luna lives in the library |
-| 65 to 70 | A copy of the black book lies on Urag's counter in the Arcanaeum, to look at only |
+| 65 to 70 | A copy of the black book lies on the counter in Nelacar's room in the Frozen Hearth, to look at only |
 | 70 to 74 | Reading the black book pulls the player into the Hall. From 75 on it does nothing outside. Read in the Hall, it brings the player back, at any stage |
 | 75 to 84 | Between 9 and 19 the Argonian dockworkers sing on Windhelm's docks while the player is there (`MPM_MQ_DockSong`, started by the box over the docks; stage 85 stops it) |
 | 82 to 84 | If Calixto is alive, the lexicon and its card stand on his shelf in the House of Curiosities |

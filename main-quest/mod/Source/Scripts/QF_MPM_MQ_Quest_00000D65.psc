@@ -97,9 +97,9 @@ ReferenceAlias Property Alias_Ulpius Auto
 ReferenceAlias Property Alias_SeveranBody Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Urag
+;BEGIN ALIAS PROPERTY Nelacar
 ;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Urag Auto
+ReferenceAlias Property Alias_Nelacar Auto
 ;END ALIAS PROPERTY
 
 ;BEGIN ALIAS PROPERTY MorthalMarker
@@ -619,8 +619,12 @@ EndFunction
 Function Fragment_46()
 ;BEGIN CODE
 SetObjectiveCompleted(60)
-Alias_Urag.ForceRefTo(UraggroShubRef)
+Alias_Nelacar.ForceRefTo(NelacarREF)
 SetObjectiveDisplayed(65)
+; The black book to look at goes to Nelacar's counter in the Frozen Hearth. It is moved there, so that
+; the inn's own cell stays out of our plugin (many mods change that inn).
+MPM_MQ_IndexDeskRef.MoveTo(WinterholdNelacarRoomMarker, -271.0, -27.0, 82.0, False)
+MPM_MQ_IndexDeskRef.SetAngle(0.0, 0.0, 345.0)
 MPM_MQ_IndexDeskRef.Enable()
 ;END CODE
 EndFunction
@@ -728,7 +732,9 @@ Cell Property MPM_MQ_LibraryCell  Auto
 
 Scene Property MPM_MQ_DoorScene  Auto
 
-Actor Property UraggroShubRef  Auto  
+Actor Property NelacarREF  Auto  
+
+ObjectReference Property WinterholdNelacarRoomMarker  Auto  
 
 ObjectReference Property MPM_MQ_IndexDeskRef  Auto  
 

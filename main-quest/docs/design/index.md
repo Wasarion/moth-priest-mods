@@ -1,14 +1,22 @@
 # F0/F1/F3: *Index of Lost Things* (stages 70 to 75)
 
-Build sheet, 18 Dec 2026 (plan t47, Part F). F1 and F3 were built on 19 Dec (see "Built (F1" and "Built (F3"), F6 on 20 Dec ("Luna's whisper on waking"). The story (`quest.md`, "Stage 70 to 75: Index of Lost Things"): Urag gro-Shub gives the player a black book that keeps coming back to his shelf. Reading it pulls the player into Hermaeus Mora's Hall of Pinned Moths. The Hall itself is in [hall.md](hall.md).
+Build sheet, 18 Dec 2026 (plan t47, Part F). F1 and F3 were built on 19 Dec (see "Built (F1" and "Built (F3"), F6 on 20 Dec ("Luna's whisper on waking"). The story (`quest.md`, "Stage 70 to 75: Index of Lost Things"): a mage at the inn in Winterhold, Nelacar, gives the player a black book that Urag gro-Shub couldn't get rid of. Reading it pulls the player into Hermaeus Mora's Hall of Pinned Moths. The Hall itself is in [hall.md](hall.md).
+
+## Changed on 29 Dec: the book is at the inn
+
+In the first play-through (28 Dec) the quest stopped here: only students may enter the College, so most players never reach Urag in the Arcanaeum. Our tests had moved the player straight to Urag, so they never met the gate. Wasarion's decision: the player gets the book at the inn, the Frozen Hearth.
+
+**Nelacar** (`01E7D5:Skyrim.esm`) hands it over. Nelacar is the game's own mage who lives there: once at the College, essential, and always in the inn (every everyday package is for the inn). Urag stays in the Arcanaeum, because the game's own main quest needs him there. A player who does get in and asks Urag is sent on to Nelacar.
+
+While the game's quest *The Black Star* has Nelacar in the middle of a talk of its own, that talk comes first. Ours is there again afterwards.
 
 ## The stages
 
 | Stage | What happens | Set by | Piece |
 |---|---|---|---|
 | 26 (quiet) | It was Urag who answered at stage 25 | the end of his stage 25 answer | F1 |
-| 65 (built) | Jodanya has told the player about the book. From F1 on, the book also lies on Urag's counter | her last line | E6, F1 |
-| 70 | Urag gives the player the book | the end of his talk | F1 |
+| 65 (built) | Jodanya has told the player about the book. The book lies on the counter in Nelacar's room | her last line | E6, F1 |
+| 70 | Nelacar gives the player the book | the end of his talk | F1 |
 | 72 | The player is in the Hall | arriving there | F3 |
 | 73 (quiet) | The talk with Mora is over, the way out opens | his last line | F5 |
 | 75 | Back again, and Luna's whisper has been heard | the end of the whisper | F6 |
@@ -19,28 +27,30 @@ Build sheet, 18 Dec 2026 (plan t47, Part F). F1 and F3 were built on 19 Dec (see
 - It gets **none** of Dragonborn's Black Book script (see "What F0 found"), and not the flag *Can't Be Taken*.
 - It is a quest item through a new alias, `IndexBook` (**Optional**, **Quest Object**), so it can't be sold, dropped or lost. Stage 70 makes the book, puts it in the alias, then in the pack. That is how Solvig's letter to the Moth Priest is given in this quest, and it also works in a running save, where a new alias is empty.
 
-**The book on the counter**, `MPM_MQ_IndexDeskRef`: the game's own *static* of the same book, `HighPolyDLC02BlackBook` (Dragonborn.esm 025A36). A static can be seen but not picked up, read, stolen or knocked over, so nobody can open it before Urag hands it over. One new reference, no new record.
-- **Where:** on the empty stretch of Urag's counter, to the right of his hands as the player faces him: x 55, y 417, z 81.8, turned 345 degrees, in `WinterholdCollegeArcanaeum`. The height is set by hand: the static has no collision, so the Creation Kit's *F* (fall) sinks it into the wood.
-- **When:** *Initially Disabled*. Stage 65 switches it on, stage 70 switches it off.
-- If another mod hides it, nothing breaks: Urag still gives the book.
+**The book on the counter**, `MPM_MQ_IndexDeskRef`: a book to look at only, so nobody can open it before Nelacar hands it over. It can't be picked up, read, stolen or knocked over.
+- **Its base** is our own movable static `MPM_MQ_IndexCopy` (0x8EE), with the game's Black Book model. The game's own static of that book (`HighPolyDLC02BlackBook`) was used first, but a script can't move a static: "cannot be moved", says the Papyrus log.
+- **Where:** it stands in the Arcanaeum, *Initially Disabled*. Stage 65 moves it to the counter in Nelacar's room, 271 west, 27 south and 82 up from the game's own marker `WinterholdNelacarRoomMarker` (024B7F), and switches it on. Stage 70 switches it off.
+- **Why it is moved there:** a new reference in the inn would put the inn's cell into our plugin, and with it the inn's light and music. Many mods change those.
+- If another mod hides it, nothing breaks: Nelacar still gives the book.
 
 **Dragonborn.esm** becomes a master of the plugin. Every Special Edition has it.
 
-## Urag's talk (F1)
+## The talk (F1)
 
-A top-level topic in our quest, as his stage 25 answer is. His own records aren't changed.
+One top-level topic in our quest, `MPM_MQ_BlackBook`, for both Nelacar and Urag. The game's own records aren't changed.
 
 - **The player:** "I've heard a black book turned up here."
-- **Conditions:** the speaker is Urag, stage 65 is done, stage 70 isn't.
+- **Conditions:** the speaker, stage 65 is done, stage 70 isn't.
 
-| Who hears it | Urag's responses (at most 150 characters each) |
+| Who answers | Responses (at most 150 characters each) |
 |---|---|
-| Only if stage 26 is done | "You again. First the herb-woman's heretics, now this. You keep strange reading." |
-| Everyone | 1. "The black book? Good. Take it. I've thrown it into the Sea of Ghosts three times. Every morning it's back on the shelf. Dry." 2. "I've never been so insulted by a book." 3. "Take it away. If you bring it back, I'll break your arm." |
+| Nelacar | 1. "Keep your voice down. Yes, I have it. Urag sent it down from the College, because he can't get rid of it." 2. "He's thrown it into the Sea of Ghosts three times. Every morning it was back on his shelf, dry. Now it's on mine." 3. "I've seen what books like this do to people. Take it, and don't read it under this roof." Then stage 70 |
+| Urag, if stage 26 is done | 1. "You again. First the herb-woman's heretics, now this. You keep strange reading." 2. "It's not here anymore. Nelacar has it, down at the inn." |
+| Urag otherwise | "It's not here anymore. Nelacar has it, down at the inn." |
 
-Two versions of the answer: the one with the extra line stands **first**, because the game takes the first whose conditions fit. Both end the talk and set stage 70. Not *Say Once*: the stage is what stops them, as everywhere in this quest.
+Only Nelacar's answer sets a stage. None is *Say Once*: the stage is what stops them, as everywhere in this quest.
 
-**Stage 26:** Urag's old answer (0x00E) now also sets 26. A save where he answered before F1 has no 26, and he skips the extra line.
+**Stage 26:** Urag's answer about Velenne (0x00E) also sets 26. A save where he answered before F1 has no 26, and he skips the extra line.
 
 **Stage 70** has the story's journal text and the objective *Read Index of Lost Things*, with no marker: the book is in the pack. Its fragment completes objective 65, gives the book, and switches the counter's copy off. Jodanya's "The book will wait" stops at 70 already (E6).
 
@@ -50,13 +60,15 @@ Two versions of the answer: the one with the extra line stands **first**, becaus
 |---|---|
 | The book `MPM_MQ_IndexOfLostThings` | 0x1CA |
 | The counter's copy `MPM_MQ_IndexDeskRef` | 0x1CB |
-| Urag's branch `MPM_MQ_UragIndexBranch` (Top-Level) and topic `MPM_MQ_UragIndex` | 0x1CC, 0x1CD |
-| His answer with "You again" (needs 26), then the one for everyone | 0x1CE, 0x1CF |
+| The movable static of the copy, `MPM_MQ_IndexCopy` (29 Dec) | 0x8EE |
+| The branch `MPM_MQ_BlackBookBranch` (Top-Level) and topic `MPM_MQ_BlackBook` (29 Dec: before, `MPM_MQ_UragIndexBranch` and `MPM_MQ_UragIndex`) | 0x1CC, 0x1CD |
+| Urag's pointer with "You again" (needs 26), Urag's pointer, Nelacar's answer | 0x1CE, 0x8ED, 0x1CF |
+| The alias `Nelacar` (before 29 Dec: `Urag`) | 23 in `MPM_MQ_Quest` |
 | The alias `IndexBook` (Optional, Quest Object) | 24 in `MPM_MQ_Quest` |
 
-The fragments: stage 65 switches the copy on; stage 70 completes objective 65, gives the book, switches the copy off and shows objective 70. Urag's answer about Velenne (0x00E) sets 25, then 26; only its script changed. The Arcanaeum's own cell record in our plugin is the same as the game's and USSEP's.
+The fragments: stage 65 moves the copy to the inn and switches it on; stage 70 completes objective 65, gives the book, switches the copy off and shows objective 70. Urag's answer about Velenne (0x00E) sets 25, then 26; only its script changed. The Arcanaeum's own cell record in our plugin is the same as the game's and USSEP's.
 
-**A game already past 65 when F1 comes in** never sees the copy on the counter. Urag gives the book all the same.
+**A game already at 65 when this comes in** never sees the copy at the inn, and its marker still points at Urag, who sends the player on to Nelacar. Nelacar gives the book all the same.
 
 ## The pull (F3)
 
@@ -100,7 +112,7 @@ It all lives in a small quest of our own, `MPM_MQ_Index`, with new scripts.
 
 **Choices made while building:**
 - **The quest isn't Start Game Enabled.** The book starts it the first time it is read, so it works in a game that is already running.
-- **The return marker starts beside Urag's counter.** Someone who gets into the Hall without the book (the console) still has a way out.
+- **The return marker starts beside Urag's counter in the Arcanaeum.** Someone who gets into the Hall without the book (the console) still has a way out.
 - **It refuses inside Dragonborn's own Apocrypha.** Otherwise our book could take the player out of the middle of one of the game's Black Books.
 - **Switched-off fast travel doesn't count as "without control"**, as it does in Dragonborn outside Solstheim. Survival Mode keeps it off all the time.
 - **A second reading while the first is handled does nothing.**
@@ -147,18 +159,18 @@ The player can't get stuck. It wasn't tried live because of that autosave: our t
 
 ## The test save
 
-`MPM_F-Arcanaeum` (in `mod.json`): stage 65, beside Urag, by day. Made once, from `MPM_E-Library` and Jodanya's warning. It was made **before** F1, so stage 65 ran without the counter's copy: tests that need to see the copy start from `MPM_E-Library`, or switch it on first.
+`MPM_F-Arcanaeum` (in `mod.json`): stage 65, beside Urag, by day. Made once, from `MPM_E-Library` and Jodanya's warning. It was made **before** F1, so stage 65 ran without the counter's copy: tests that need to see the copy start from `MPM_E-Library`, or switch it on first. The tests of F3 to F6 still begin beside Urag: they are about the book, not about where it was given.
 
 ## Tests for F1
 
-1. **The counter:** from `MPM_E-Library`, after Jodanya's warning the copy is on the counter (picture), and can't be activated.
-2. **The talk without 26:** his three responses in order; stage 70; objective 65 completed, 70 shown; the book in the pack, held by `IndexBook`; the counter's copy gone.
-3. **The talk with 26:** "You again" comes first, then the same.
+1. **In through the inn's door** (29 Dec): from `MPM_E-Library`, after Jodanya's warning, the player goes in from the street. Objective 65 points at Nelacar, the copy is on the counter (picture) and can't be activated.
+2. **Nelacar's talk:** three responses in order; stage 70; objective 65 completed, 70 shown; the book in the pack, held by `IndexBook`; the copy gone.
+3. **Urag's pointer**, without and with 26: Nelacar has it. No book, no stage.
 4. **Only once:** the topic is gone after stage 70.
-5. **His stage 25 answer** sets 25 and 26.
+5. **Urag's stage 25 answer** sets 25 and 26.
 6. **Jodanya** no longer says "The book will wait" after 70.
 
-All six pass (19 Dec). They are in `mod.json`, with (F1) in their names.
+All six passed on 19 Dec, when Urag still gave the book. The first four are new since 29 Dec. They are in `mod.json`, with (F1) in their names.
 
 ## Tests for F3
 
@@ -189,4 +201,4 @@ Catching the moth during the whisper was tried by hand.
 
 ## The whole of Part F (F7)
 
-One more test in `mod.json`, with (F7) in its name, plays Part F from `MPM_F-Arcanaeum` without a single `setstage`: Urag's talk (70), the pull (72), the run past the cases, Mora's talk (73), the way out, Luna's whisper (75). On 20 Dec it passed, with all the tests of F1 to F6 and E6, and a new test of the first whisper (A2), which had only been tried by hand before.
+One more test in `mod.json`, with (F7) in its name, plays Part F from `MPM_F-Arcanaeum` without a single `setstage`: Nelacar's talk (70; Urag's until 29 Dec), the pull (72), the run past the cases, Mora's talk (73), the way out, Luna's whisper (75). On 20 Dec it passed, with all the tests of F1 to F6 and E6, and a new test of the first whisper (A2), which had only been tried by hand before.
