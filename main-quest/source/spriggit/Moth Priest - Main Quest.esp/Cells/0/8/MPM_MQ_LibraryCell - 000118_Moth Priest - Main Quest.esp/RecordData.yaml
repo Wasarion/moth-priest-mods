@@ -10056,12 +10056,12 @@ Temporary:
     Position: 960, -60, 1
 - MutagenObjectType: PlacedObject
   FormKey: 000EA8:Moth Priest - Main Quest.esp
-  Base: 000804:Moth Priest - Duskwing Moth.esp
+  Base: 000EF8:Moth Priest - Main Quest.esp
   Placement:
     Position: 1104, 540, 200
 - MutagenObjectType: PlacedObject
   FormKey: 000EA9:Moth Priest - Main Quest.esp
-  Base: 000804:Moth Priest - Duskwing Moth.esp
+  Base: 000EF8:Moth Priest - Main Quest.esp
   Placement:
     Position: 1104, 160, 220
 MajorFlags:

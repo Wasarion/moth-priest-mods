@@ -1,0 +1,31 @@
+FormKey: 000EF5:Moth Priest - Main Quest.esp
+EditorID: MPM_DuskwingMothWing
+ObjectBounds:
+  First: -8, -11, 0
+  Second: 0, 7, 0
+Name:
+  TargetLanguage: English
+  Value: Duskwing Moth Wing
+Keywords:
+- 08CDEB:Skyrim.esm
+- 0A248C:Skyrim.esm
+Model:
+  File: MothPriest\Duskwing\MothWingDuskwing.nif
+Value: 10
+Weight: 0.1
+IngredientValue: 74
+Effects:
+- BaseEffect: 000EF4:Moth Priest - Main Quest.esp
+  Data:
+    Duration: 10
+- BaseEffect: 03EB3D:Skyrim.esm
+  Data:
+    Duration: 4
+- BaseEffect: 03EB27:Skyrim.esm
+  Data:
+    Magnitude: 4
+    Duration: 60
+- BaseEffect: 073F20:Skyrim.esm
+  Data:
+    Magnitude: 1
+    Duration: 30

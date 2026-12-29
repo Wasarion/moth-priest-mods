@@ -2069,13 +2069,13 @@ Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 000ED3:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LighthouseMoths01
-  Base: 000804:Moth Priest - Duskwing Moth.esp
+  Base: 000EF8:Moth Priest - Main Quest.esp
   Placement:
     Position: -48450, 128600, -13520
 - MutagenObjectType: PlacedObject
   FormKey: 000ED4:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LighthouseMoths02
-  Base: 000804:Moth Priest - Duskwing Moth.esp
+  Base: 000EF8:Moth Priest - Main Quest.esp
   Placement:
     Position: -48110, 128590, -13440
 - MutagenObjectType: PlacedObject

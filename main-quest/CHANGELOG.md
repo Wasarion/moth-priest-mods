@@ -217,3 +217,4 @@ Not released yet.
 - **Luna talks by herself on the road to Solitude** (29 Dec): 17 lines about the way, the night, the weather and the places, with at least half a game hour between two. `road.md`.
 - **Duskwing Moths outside the lighthouse** (29 Dec): eight, by the lamp post and the steps, from 20:00 to 5:00. `library.md`.
 - **Jodanya talks to players who come to the lighthouse before the quest** (29 Dec): a greeting, and three questions. She tells them of *What the Lamp Saw* and where a copy lies. New: the quest `MPM_MQ_JodanyaEarly` and a `Seq` file. `jodanya.md`.
+- **One mod to install** (29 Dec): *What the Lamp Saw* and *Duskwing Moths* are now inside the main quest's plugin, so players no longer need them as mods of their own. If you have them, switch them off. `architecture.md`.

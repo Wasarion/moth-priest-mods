@@ -459,7 +459,7 @@ Temporary:
   VirtualMachineAdapter:
     Scripts:
     - Name: defaultDisableHavokOnLoad
-  Base: 000800:Moth Priest - What the Lamp Saw.esp
+  Base: 000F3D:Moth Priest - Main Quest.esp
   Placement:
     Position: 192060, -106734, 8227
     Rotation: 0, 0, 0.34906584

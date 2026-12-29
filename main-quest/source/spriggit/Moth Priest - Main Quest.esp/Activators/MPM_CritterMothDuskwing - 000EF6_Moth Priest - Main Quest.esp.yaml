@@ -1,0 +1,43 @@
+FormKey: 000EF6:Moth Priest - Main Quest.esp
+EditorID: MPM_CritterMothDuskwing
+VirtualMachineAdapter:
+  Scripts:
+  - Name: critterMoth
+    Properties:
+    - MutagenObjectType: ScriptBoolProperty
+      Name: bIncrementsWingPluckStat
+      Data: True
+    - MutagenObjectType: ScriptFloatProperty
+      Name: fTranslationSpeedMean
+      Data: 100
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LandingMarkerForm
+      Object: 0C2D47:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: lootable
+      Object: 000EF5:Moth Priest - Main Quest.esp
+    - MutagenObjectType: ScriptIntProperty
+      Name: lootableCount
+      Data: 2
+    - MutagenObjectType: ScriptStringProperty
+      Name: PathEndGraphEvent
+      Data: land
+    - MutagenObjectType: ScriptStringProperty
+      Name: PathStartGraphEvent
+      Data: takeoff
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PlantTypes
+      Object: 06F3F7:Skyrim.esm
+ObjectBounds:
+  First: -11, -13, 0
+  Second: 10, 8, 1
+Name:
+  TargetLanguage: English
+  Value: Duskwing Moth
+Model:
+  File: MothPriest\Duskwing\CritterMothDuskwing.nif
+MarkerColor: '#00CC4C33'
+ActivateTextOverride:
+  TargetLanguage: English
+  Value: Catch
+Flags: []
