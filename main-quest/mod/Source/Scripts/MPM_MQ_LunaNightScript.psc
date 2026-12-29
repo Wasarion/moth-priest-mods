@@ -48,12 +48,9 @@ Float Property MothFrom = 300.0 Auto
 Float Property MothFlight = 3.0 Auto
 {Seconds between the moth coming in and the whisper.}
 
-Float Property BusyWait = 5.0 Auto
-{Seconds to wait when the player is in the house, but someone is busy.}
-
 ObjectReference moth
-Bool starting = False
-; the moth is on its way and the scene hasn't begun yet
+Bool looking = False
+; a look is going on (or the moth is on its way): a second one at the same moment does nothing
 Float fromX
 Float fromY
 Float fromZ
@@ -92,10 +89,18 @@ Function TryStart()
 		RegisterForSingleUpdate(2.0)
 		Return
 	EndIf
-	If starting
+	If looking
 		Return
 	EndIf
+	looking = True
+	Look()
+	looking = False
+EndFunction
 
+
+; One look: is it dark, and is everybody in the house and free? If not, it says when to look again.
+; (The 5 seconds are written here and not in a property: a save that knows this script would have it at 0.)
+Function Look()
 	Actor luna = GetActorReference()
 	Actor mother = Solvig.GetActorReference()
 	Bool dark = IsDark()
@@ -103,14 +108,17 @@ Function TryStart()
 		RegisterForSingleUpdateGameTime(DarkStarts - GameHour.GetValue())
 	EndIf
 	If !luna || !mother || !InHouse(luna, mother)
-		; The scene waits for the player to come into the house.
-		If dark
+		If InWithOne(luna, mother)
+			; The player walked in before one of them: she is on her way.
+			RegisterForSingleUpdate(5.0)
+		ElseIf dark
+			; The scene waits for the player to come into the house.
 			RegisterForSingleUpdateGameTime(RetryHours)
 		EndIf
 		Return
 	EndIf
 	If Busy(luna, mother)
-		RegisterForSingleUpdate(BusyWait)
+		RegisterForSingleUpdate(5.0)
 		Return
 	EndIf
 
@@ -120,14 +128,12 @@ Function TryStart()
 		Return
 	EndIf
 
-	starting = True
 	coming.StopAsking()
 	MothToLuna(luna)
 	; Let the moth reach her before the whisper.
 	Utility.Wait(MothFlight)
 	WhisperMarker.GetReference().MoveTo(luna, 0.0, 0.0, 110.0)
 	MPM_MQ_NightScene.Start()
-	starting = False
 EndFunction
 
 
@@ -135,6 +141,13 @@ EndFunction
 Bool Function InHouse(Actor luna, Actor mother)
 	Cell here = Game.GetPlayer().GetParentCell()
 	Return here && here.IsInterior() && luna.GetParentCell() == here && mother.GetParentCell() == here
+EndFunction
+
+
+; The player is indoors with one of them.
+Bool Function InWithOne(Actor luna, Actor mother)
+	Cell here = Game.GetPlayer().GetParentCell()
+	Return here && here.IsInterior() && ((luna && luna.GetParentCell() == here) || (mother && mother.GetParentCell() == here))
 EndFunction
 
 

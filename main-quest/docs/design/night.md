@@ -55,9 +55,10 @@ Actors: WhisperMarker, Luna, Solvig. Flags: none (not Begin on quest start). Its
 | 3 | Solvig | You have to go, Luna. They know where you live now. I'll be here when you come back, like I always am. |
 | 4 | Luna | Mother... |
 | 5 | Solvig | Take your cloak, it's cold by the sea. And go with our friend here. They know the roads, and they've already fought for you once. |
+| 6 (29 Dec) | Luna, to the player | I'm ready. You go first, and I'll follow the sound of your boots. It's a long way to Solitude. |
 
 - Phase 1's end fragment: `(GetOwningQuest().GetAlias(0) as MPM_MQ_LunaNightScript).MothFliesOff()` (alias 0 is Luna, as in C6's Wing Dust scene).
-- Luna: package action `MPM_MQ_LunaNightStand`, phases 1 to 5. Solvig: package action `MPM_MQ_SolvigRest`, phases 1 to 5.
+- Luna: package action `MPM_MQ_LunaNightStand`, all phases. Solvig: package action `MPM_MQ_SolvigRest`, all phases.
 - Luna's lines head-track Solvig, and Solvig's Luna.
 
 ## Scripts (new, on the aliases next to the old ones)
@@ -77,14 +78,14 @@ Question 7's answer was: stage 58 also starts if the player is near the house, n
 
 In the first play-through the player stood in the house after dark and nothing happened. The quest looked only once in a quarter of a game hour, which is about 45 seconds. It wasn't clear either what to do before the scene and after it. Now:
 
-- **Coming in:** Luna's `OnLoad` (the game loads her when the player comes into the house) has the wait look 3 seconds later. The moth then needs 3 seconds to reach her. If someone is busy (a fight, a talk with the player, Solvig still down), it looks again after 5 seconds. The quarter of a game hour stays as the safety net.
+- **Coming in:** Luna's `OnLoad` (the game loads her when the player comes into the house) has the wait look 3 seconds later. The moth then needs 3 seconds to reach her. If someone is busy (a fight, a talk with the player, Solvig still down), it looks again after 5 seconds. It does the same if the player is in before one of them, for example right after the fight. The quarter of a game hour stays as the safety net.
 - **Before dark:** the first time the player is in the house with them, a small scene, `MPM_MQ_NightComingScene`, plays once:
   - Solvig: "Come in and shut the door. Would you stay with us until it's dark? I'd rest easier."
   - Luna: "Please stay. The moths are restless, and I think something is coming tonight."
 - **After Solvig's last line:** `MPM_MQ_NightScene` has a sixth phase. Luna turns to the player: "I'm ready. You go first, and I'll follow the sound of your boots. It's a long way to Solitude." Then stage 58 comes, as before, and she follows.
 - **Only inside:** the scene needs all three in the same *interior*. Before, it could have begun outside at the door, if the writ was read there at night while Luna and Solvig were still out.
 
-The new script is `MPM_MQ_LunaNightComingScript` on the Luna alias. It holds the property for the new scene, because a property added to a script that a save already knows stays empty in that save. The new lines have stand-in voices.
+The new script is `MPM_MQ_LunaNightComingScript` on the Luna alias. It holds the property for the new scene, because a property added to a script that a save already knows stays empty in that save. The new lines have stand-in voices, on the PC only and not in the repo.
 
 ## The test save `MPM_C-Night`
 
@@ -96,7 +97,9 @@ Made once with `mpm test-save` (question 1 allows it): from `MPM_C-Glade`, the q
 - Solvig is up (not bleeding out).
 - `setstage 55`: a few seconds later stage 58 is still not done (it isn't dark).
 - Time passes to 21:00 with the game's Wait menu (the kit's `"time"` step presses T, Right and Enter). Not with DevBench's own wait, which froze the game here (see below).
-- The five lines are heard, in order; stage 58 is done; objectives 58 and 59 show; screenshots of the moth and of the talk.
+- The whisper and the five lines are heard, in order (before dark, since 29 Dec, also the two that ask the player to stay); stage 58 is done; objectives 58 and 59 show; screenshots of the moth and of the talk.
+
+"That night, come in after dark: the moth comes within seconds (C8)" (29 Dec), from the same save: outside at 22:00 nothing happens; then the player comes in by the door, the whisper is heard within 15 seconds, and Luna's last line and stage 58 follow.
 
 ## What the test found (15 Dec), and what's left for the Creation Kit
 
