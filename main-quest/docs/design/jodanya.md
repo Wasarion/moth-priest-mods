@@ -45,13 +45,14 @@ A player can come to the lighthouse first. Until 29 Dec Jodanya stood at her doo
 |---|---|
 | the book not read (before stage 10) | "Good evening. If you're lost, the city is up the hill." or "You can stand in the light, if you like. That is what it's for." |
 | the book read (10), before 58 | "Somebody else needs you first. The moths are quite clear about it." |
-| 58, without Luna | "You came without her. This lamp is lit for two. Go back and fetch her." |
+| 58, Luna more than 1,500 units away | "You came without her. This lamp is lit for two. Go back and fetch her." |
+| 58, Luna near, but the lamp's trigger hasn't set stage 60 yet (rare: it reaches the steps) | "Come closer, both of you. I can't hear the moths from there." |
 
 Questions the player can ask:
 
 - "What are you doing out here?": "Keeping a lamp lit. The big one up there is for ships. This one is for people."
 - "What's behind that door?": "Oil, wicks and an old woman's bed. It stays locked."
-- "Which people?", only while the book isn't read: she names *What the Lamp Saw* and says where one copy lies, "at a shrine of Talos, in the pines south-west of the Guardian Stones".
+- "Who is the lamp for?", only while the book isn't read: she names *What the Lamp Saw* and says where one copy lies, "at a shrine of Talos, in the pines south-west of the Guardian Stones".
 
 **She doesn't start the quest.** Only reading the book does.
 

@@ -1,7 +1,5 @@
 FormKey: 000EE8:Moth Priest - Main Quest.esp
-Flags:
-  Flags:
-  - Random
+Flags: {}
 PreviousDialog: 000EE7:Moth Priest - Main Quest.esp
 FavorLevel: None
 Responses:
@@ -13,7 +11,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Good evening. If you're lost, the city is up the hill.
+    Value: Somebody else needs you first. The moths are quite clear about it.
   ScriptNotes: ''
   Edits: ''
 Conditions:
@@ -27,6 +25,7 @@ Conditions:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
     Stage: 10
+  ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Data:
     MutagenObjectType: GetStageDoneConditionData

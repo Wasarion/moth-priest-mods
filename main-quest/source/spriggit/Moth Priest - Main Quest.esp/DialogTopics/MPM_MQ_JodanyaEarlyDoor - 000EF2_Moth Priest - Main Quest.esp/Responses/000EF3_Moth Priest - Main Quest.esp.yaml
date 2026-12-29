@@ -1,4 +1,4 @@
-FormKey: 000EEC:Moth Priest - Main Quest.esp
+FormKey: 000EF3:Moth Priest - Main Quest.esp
 Flags: {}
 PreviousDialog: Null
 FavorLevel: None
@@ -11,7 +11,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Keeping a lamp lit. The big one up there is for ships. This one is for people.
+    Value: Oil, wicks and an old woman's bed. It stays locked.
   ScriptNotes: ''
   Edits: ''
 Conditions:

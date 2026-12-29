@@ -1,6 +1,9 @@
-FormKey: 000EEF:Moth Priest - Main Quest.esp
-Flags: {}
-PreviousDialog: Null
+FormKey: 000EEA:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - Random
+  - RandomEnd
+PreviousDialog: 000EE9:Moth Priest - Main Quest.esp
 FavorLevel: None
 Responses:
 - EmotionValue: 50
@@ -11,18 +14,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Read What the Lamp Saw, and you won't have to ask. There are a few copies about, left along the roads.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: One lies at a shrine of Talos, in the pines south-west of the Guardian Stones. Watch out for the moths. They like that book.
+    Value: You can stand in the light, if you like. That is what it's for.
   ScriptNotes: ''
   Edits: ''
 Conditions:

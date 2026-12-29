@@ -2,7 +2,6 @@ FormKey: 000EE9:Moth Priest - Main Quest.esp
 Flags:
   Flags:
   - Random
-  - RandomEnd
 PreviousDialog: 000EE8:Moth Priest - Main Quest.esp
 FavorLevel: None
 Responses:
@@ -14,7 +13,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: You can stand in the light, if you like. That is what it's for.
+    Value: Good evening. If you're lost, the city is up the hill.
   ScriptNotes: ''
   Edits: ''
 Conditions:

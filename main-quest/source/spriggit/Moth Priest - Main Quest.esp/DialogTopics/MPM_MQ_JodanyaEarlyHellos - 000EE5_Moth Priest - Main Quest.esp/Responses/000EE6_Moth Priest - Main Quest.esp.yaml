@@ -31,3 +31,9 @@ Conditions:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
     Stage: 60
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThanOrEqualTo
+  Data:
+    MutagenObjectType: GetDistanceConditionData
+    Target: 000D64:Moth Priest - Main Quest.esp
+  ComparisonValue: 1500

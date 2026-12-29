@@ -11,7 +11,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Somebody else needs you first. The moths are quite clear about it.
+    Value: Come closer, both of you. I can't hear the moths from there.
   ScriptNotes: ''
   Edits: ''
 Conditions:
@@ -24,13 +24,8 @@ Conditions:
   Data:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
-    Stage: 10
-  ComparisonValue: 1
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetStageDoneConditionData
-    Quest: 000D65:Moth Priest - Main Quest.esp
     Stage: 58
+  ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Data:
     MutagenObjectType: GetStageDoneConditionData

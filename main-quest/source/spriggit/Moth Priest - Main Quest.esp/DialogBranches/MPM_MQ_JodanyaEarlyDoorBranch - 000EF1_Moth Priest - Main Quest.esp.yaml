@@ -1,7 +1,7 @@
-FormKey: 000EF0:Moth Priest - Main Quest.esp
+FormKey: 000EF1:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_JodanyaEarlyDoorBranch
 Quest: 000EE4:Moth Priest - Main Quest.esp
 Category: Player
 Flags:
 - TopLevel
-StartingTopic: 000EF1:Moth Priest - Main Quest.esp
+StartingTopic: 000EF2:Moth Priest - Main Quest.esp

@@ -2,5 +2,6 @@ FormKey: 000EE4:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_JodanyaEarly
 Flags:
 - StartGameEnabled
+- 0x10
 Priority: 50
 NextAliasID: 0
