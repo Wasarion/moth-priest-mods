@@ -25,6 +25,10 @@ Why the fragment fills the alias too: an alias added to a quest that is already 
 
 Her packages, top first: the scene (none on the road), the `Luna` alias (`MPM_MQ_LunaFollowRoad`, then 0AA, then 0E0), then her NPC record's `MPM_MQ_LunaMillEvening18x6`. The follow is valid at every hour from stage 58 until 60, so the mill evening, the mill force-greet (stage 30 to 32 only) and StayHome never run. Stage 60 is Part E's: until it exists, Luna keeps following.
 
+## What she says on the way (t54, 28 Dec)
+
+"You came back" (0xD68) ends at stage 58. On the road she has eight greetings (0x8C8 to 0x8CF, stage 58 to 60; the ones about her mother and the socks go on until 63, while they are at the lamp), and in the library three more (0x8D0 to 0x8D2, from stage 63). Two of those go on until the greetings of ending B or C take over. "Is there any news of the Scroll?" is only for stage 70 to 97: the player has been away, and does not have it yet. They are Random (not *Do all before repeating*: tried on 28 Dec, and with it the voice type's stock greetings, "What can I do for you?", came in between). Four are only for outdoors or for the day, and "The ground is dry here" only for outside Hjaalmarch, where the marsh is. The ones that can always be said come last, so there is always one.
+
 ## Not in this piece
 
 - Stage 60 (the lamp, the cellar door): Part E.

@@ -21,7 +21,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: The Cult sent a Moth Priest to the Ancestor Glade. Aurelian Sevo. The moths have watched him for weeks. He reads a lot and sleeps badly.
+    Value: The Cult sent a Moth Priest called Aurelian Sevo to the Ancestor Glade. The moths have watched him for weeks. He reads a lot and sleeps badly.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -32,7 +32,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: If anyone knows where a lost Elder Scroll is, it's him.
+    Value: If anyone knows where to look for a lost Elder Scroll, he does.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -43,6 +43,6 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Mother says never trust the Cult. Mother says a lot of things.
+    Value: Mother says we should never trust the Cult. But then, Mother says a lot of things.
   ScriptNotes: ''
   Edits: ''

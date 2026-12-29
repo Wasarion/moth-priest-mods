@@ -27,7 +27,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Bring it to me, and I will do for the girl what the Cult did for her teacher.
+    Value: Bring me the Scroll, and I will do for the girl what the Cult once did for her teacher.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -38,7 +38,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Her name struck from every writ and every memory of the Cult. No one hunts what no one remembers.
+    Value: Her name will be struck from every writ and every memory of the Cult. No one hunts what no one remembers.
   ScriptNotes: ''
   Edits: ''
 Conditions:

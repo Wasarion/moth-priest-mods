@@ -37,7 +37,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: You don't know what she is. The unlit woman's words are a sickness.
+    Value: You don't know what she is. The unlit woman's words are a sickness, and they travel by moth.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -48,7 +48,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: They travel by moth. Every blind child who hears them is another wound.
+    Value: Every blind child who hears them is another wound.
   ScriptNotes: ''
   Edits: ''
 Conditions:

@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: You're the second person to ask me that. The first was a woman from Morthal, Solvig.
+    Value: You're the second person to ask me that. The first was a woman from Morthal called Solvig.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: "Herbs on her hands, worry on her face. I told her what I'll tell you: nothing useful."
+    Value: "She had herbs on her hands and worry on her face. I'll tell you what I told her: I know nothing that would help."
   ScriptNotes: ''
   Edits: ''
 Conditions:

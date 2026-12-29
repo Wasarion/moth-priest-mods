@@ -13,19 +13,19 @@ story's own quest.md wins when it's written.
 
 ## MPM_MQ_LunaHellos (greeting)
 
-Luna: Someone's there. You walk like you've come a long way. (head turned toward the sound, not the player)
+Luna: Is someone there? You walk like you've come a long way. (head turned toward the sound, not the player)
 when: stage 30
 
-Luna: You came back. I know your step now.
-when: stage >= 40
+Luna: It's you! I know your step by now.
+when: stage >= 40, stage < 58
 
-Solvig: You came. She said you would. She'll be at the mill when the saw stops. Every evening, since her father. Supper after, if she lets you go.
+Solvig: You came! She said you would. She goes to the mill when the saw stops, every evening since her father died. Come and have supper afterwards.
 when: stage done 30, stage < 32
 
-Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is not closed to visitors, but I would prefer it were. What do you want?
+Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is open to visitors, though I would rather it were not. What do you want?
 
 ## MPM_MQ_LunaSafe
 > Player: Is it safe for you, out here alone?
 
-Luna: Nothing in Morthal is safe. That's why I know every step of it. (a small smile)
+Luna: Nothing in Morthal is safe. That's why I've learned every step of it. (a small smile)
 when: stage >= 40, stage < 58, global MPM_MQ_ActiveCompanion = 0

@@ -148,7 +148,7 @@ Function Yielded()
 	UlpiusGuard.Clear()
 EndFunction
 
-; "Read it. It's older than both of us."
+; "Here, read it yourself. It's older than the two of us put together."
 Function GiveWrit()
 	ObjectReference writ = CultWrit.GetReference()
 	Actor man = GetActorReference()

@@ -11,9 +11,9 @@ Build sheet, 18 Dec 2026. The story (`quest.md`, "Stage 60 and 65: the lamp lit 
 | Phase | Who | Line |
 |---|---|---|
 | 1 | Luna (to Jodanya) | "You sound like the moths." |
-| 2 | Jodanya | "I've talked to them since before your grandmother was born. One picks up an accent." |
-| 3 | Jodanya (to the player, about Luna) | "Velenne teaches her the old things. Someone has to teach her where the privy is." |
-| 4 | Luna (to the player) | "Come back. I'll be listening to the moths. Not all of them are mine, she says." |
+| 2 | Jodanya | "I have been talking to them since before your grandmother was born, child. One picks up the accent." |
+| 3 | Jodanya (to the player, about Luna) | "Velenne can teach her the old wisdom. I shall teach her everything else, starting with where the privy is." |
+| 4 | Luna (to the player) | "Come back to us, please. I'll be listening to the moths for news of you. Jodanya says not all of them are ours." |
 
 - **Scene packages** (B5, C8): both actors get `MPM_MQ_LunaNightStand` (a quiet stand near where they are, radius 100: no sitting, no furniture, no chatter) from phase 1 to phase 4, as E4's door scene does. So nobody sits down or wanders off between lines.
 - **The last phase ends on a condition** (C8): phase 4's completion is `IsSceneActionComplete MPM_MQ_LibraryScene <Luna's last line> == 1`, because the stand packages never end.

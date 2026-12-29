@@ -15,7 +15,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: One entry in my index is incomplete. That offends me. The Scroll of the Last Dusk.
+    Value: One entry in my index is incomplete, and that offends me. The Scroll of the Last Dusk.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -26,7 +26,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: I had a merchant once. He took the Scroll from the tower and ran south and east, into the swamp.
+    Value: I had a merchant once. He took the Scroll from the tower and fled south and east, into the swamps of Black Marsh.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -37,7 +37,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: The swamp kept him. What the swamp keeps, those who come from the swamp remember. Ask them.
+    Value: The swamp kept him. But what the swamp keeps, its people remember. Ask them.
   ScriptNotes: ''
   Edits: ''
 Conditions:

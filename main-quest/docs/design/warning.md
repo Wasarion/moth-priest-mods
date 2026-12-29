@@ -12,9 +12,9 @@ A **Blocking** branch, `MPM_MQ_JodanyaWarningBranch`: its first topic takes the 
 
 | Topic | Jodanya's responses (at most 150 characters each) | Then |
 |---|---|---|
-| `MPM_MQ_JodanyaWarningMoths` (start) | 1. "There are things I won't whisper. Something has always listened to the moths. Lately it answers. Something patient." | goes on to the next |
+| `MPM_MQ_JodanyaWarningMoths` (start) | 1. "There are things I won't trust to a whisper. Something patient has always listened in on the moths, and lately it has begun to answer." | goes on to the next |
 | `MPM_MQ_JodanyaWarningBook` | 1. "My moths go where lamps burn. Libraries burn a great many. A book has come to the Arcanaeum in Winterhold. Black." 2. "No one put it there, and no one remembers it arriving. Urag thinks a student is playing a joke on him. Urag is wrong." | goes on to the next |
-| `MPM_MQ_JodanyaWarningDoors` | 1. "Books like that are doors. Don't open it until you know who is on the other side." 2. "You'll open it anyway. Everyone does." | **Goodbye**; end fragment: stage 65 |
+| `MPM_MQ_JodanyaWarningDoors` | 1. "Books like that one are doors. Don't open it until you know who is waiting on the other side." 2. "You are going to open it anyway, of course. Everyone does." | **Goodbye**; end fragment: stage 65 |
 
 - **Conditions** on all three: `GetIsID MPM_MQ_Jodanya`, `GetStageDone 63 == 1`, `GetStageDone 65 == 0`. The first also has `IsInDialogueWithPlayer == 1`, so she doesn't begin it at a player who only walks past (a Blocking start is also the Hello).
 - **The pause** before "You'll open it anyway" is the gap between two responses. A longer one belongs in the recording.
@@ -35,8 +35,8 @@ A **Blocking** branch, `MPM_MQ_JodanyaWarningBranch`: its first topic takes the 
 - **The door stays open** (question 5): stage 60 unlocked it and made the library public. Nothing locks it again.
 - **Jodanya's greetings**, approved by Wasarion on 18 Dec. Her voice type is our own, so the game has no greeting for her. Both are in the quest's greetings topic (`MPM_MQ_LunaHellos`, which all our people share), for Jodanya once stage 65 is done; the game picks one at random:
   - "Winterhold is a long walk. The book will wait. That is what worries me." Only before stage 70, because the player has the book after that.
-  - "Mind the lamps. Luna is learning which ones are for people." No end.
-- Luna has the game's own greetings.
+  - "Mind the lamps. Luna is still learning which ones are for people." No end.
+- Luna has greetings of her own since 28 Dec (road.md, "What she says on the way").
 
 ## Tests (mod.json), from `MPM_E-Library`
 

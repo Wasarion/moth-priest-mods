@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Books like that are doors. Don't open it until you know who is on the other side.
+    Value: Books like that one are doors. Don't open it until you know who is waiting on the other side.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: You'll open it anyway. Everyone does.
+    Value: You are going to open it anyway, of course. Everyone does.
   ScriptNotes: ''
   Edits: ''
 Conditions:

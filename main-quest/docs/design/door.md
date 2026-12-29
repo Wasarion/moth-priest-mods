@@ -4,7 +4,7 @@ Build sheet, 18 Dec 2026. The story (`quest.md`, "Stage 60 and 65: the lamp lit 
 
 ## Luna's hint (question 1) and the lamp's marker
 
-**Luna's line (new, Wasarion chose it 18 Dec):** "The moths say the lamp is by the sea. Under the tallest light."
+**Luna's line (new, Wasarion chose it 18 Dec):** "The moths say the lamp is down by the sea, under the tallest light of all."
 
 - **When:** the first time the player comes into `SolitudeLocation` (the city, or a place in it) or the lighthouse's own location (0x10FE44: it belongs to Haafingar Hold, not to Solitude, so the script has a `LighthouseLocation` property and checks it on its own; found in the E4 test) after stage 58 and before 60, with Luna within 1,500 units and no fight on. The vanilla way: an `OnLocationChange` on the player alias, as our own Morthal check (`MPM_MQ_PlayerAliasScript`, stage 30) does it, with `IsChild` for places inside the city. A **new** script, `MPM_MQ_PlayerSolitudeScript`, on the `Player` alias (rule 4: the test saves hold the old script). If Luna isn't close yet (after fast travel she comes a moment later), it looks again every 3 seconds while the player is in Solitude.
 - **Stage 59** (quiet, no journal) is the "done" flag (never Say Once). Its fragment fills the new alias `LampMarker` with the lamp (`MPM_MQ_Lamp`, 0x10C) and starts the one-line scene `MPM_MQ_LunaHintScene` (Luna's line).
@@ -29,9 +29,9 @@ Jodanya force-greets the player (B4/C7's way: a ForceGreet package on her alias,
 
 | Topic | Who | Line | Then |
 |---|---|---|---|
-| `MPM_MQ_JodanyaDoorLate` (force-greet) | Jodanya | "You're late. The moths said noon." | the two answers below |
-| `MPM_MQ_JodanyaDoorFast` | player: "We came as fast as we could." | Jodanya: "Everyone says that. Only the moths mean it." then, to Luna, gently: "Little moth. Come in. Mind the third step. It's older than I am, and I am very old." | **Goodbye**; end fragment: stage 61 |
-| `MPM_MQ_JodanyaDoorWho` | player: "Who are you?" | Jodanya: "Jodanya. I light the lamps. Some of them for people." then the same "Little moth. Come in…" line | **Goodbye**; end fragment: stage 61 |
+| `MPM_MQ_JodanyaDoorLate` (force-greet) | Jodanya | "You're late. The moths told me noon." | the two answers below |
+| `MPM_MQ_JodanyaDoorFast` | player: "We came as fast as we could." | Jodanya: "Everyone says that. Only the moths ever mean it." then, to Luna, gently: "And you must be the little moth. Come in, come in. Mind the third step. It's even older than I am, and I am very old." | **Goodbye**; end fragment: stage 61 |
+| `MPM_MQ_JodanyaDoorWho` | player: "Who are you?" | Jodanya: "I am Jodanya. I light the lamps in this city. Some of them are even for people." then the same "And you must be the little moth…" line | **Goodbye**; end fragment: stage 61 |
 
 All three in a branch `MPM_MQ_JodanyaDoorBranch`. Conditions on every info: `GetIsID MPM_MQ_Jodanya`, stage 60 done, stage 61 not done.
 

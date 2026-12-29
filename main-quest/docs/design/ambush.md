@@ -20,7 +20,7 @@ Not in this piece: Ulpius yielding at low health, the talk and the writ (C7), an
 | 52 (quiet) | Solvig going into bleedout (her fight script) | starts `MPM_MQ_WingDustScene` |
 
 The journal and objective text for stage 50 is the story's own:
-- Journal: "When I came back to Morthal, armed strangers were at Luna's door, and a man in grey was giving the orders. The Moth Priest's letter had found a reader faster than I had."
+- Journal: "When I came back to Morthal, armed strangers were at Luna's door, and a man in grey was giving the orders. The Moth Priest's letter had reached the Cult before I could reach her."
 - Objective 50: "Defend Luna and Solvig".
 
 ## New references (Morthal)
@@ -42,7 +42,7 @@ No new markers: Luna's walk out goes to the house's own outer door (`MPM_MQ_Solv
 ## Scenes
 
 **`MPM_MQ_AmbushScene`** (aliases Ulpius and Solvig; ends by setting stage 51):
-1. Ulpius: "Step aside, mother. The Cult only wants the girl. Quietly."
+1. Ulpius: "Step aside, mother. The Cult only wants the girl. We can do this quietly."
 2. Solvig: "Then you should have knocked quietly."
 
 **`MPM_MQ_WingDustScene`** (alias Luna):

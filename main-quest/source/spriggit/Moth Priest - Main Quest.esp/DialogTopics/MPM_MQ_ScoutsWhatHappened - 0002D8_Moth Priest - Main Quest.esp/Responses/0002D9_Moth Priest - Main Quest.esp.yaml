@@ -23,7 +23,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: When the Butcher's things were sold off, I saw it on the table. Three Septims. It looked lonely.
+    Value: When they sold off the Butcher's things, I saw it lying on the table for three septims. It looked lonely, so I bought it.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -34,7 +34,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: A reader came. That's what she said to wait for.
+    Value: And now a reader has come, just as she said.
   ScriptNotes: ''
   Edits: ''
 Conditions:

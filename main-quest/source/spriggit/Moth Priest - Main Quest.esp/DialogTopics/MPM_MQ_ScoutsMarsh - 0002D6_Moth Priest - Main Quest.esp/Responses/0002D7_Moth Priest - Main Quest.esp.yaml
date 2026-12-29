@@ -24,7 +24,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: The song? Old as the docks. Older. A blind one came off a boat from the south, before the Oblivion gates.
+    Value: There is a song about her, as old as the docks. A blind girl came off a boat from the south, long before the Oblivion gates.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -35,7 +35,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Kota-Wasseek. Blind from the egg, they say. She never asked the way. The moths flew in front of her.
+    Value: Kota-Wasseek was her name. Blind from the egg, they say. She never asked the way, because the moths flew ahead of her.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -46,7 +46,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Later a trader of ours came up the road from the south with a speaking-thing from her. Dwarven, all brass and little wheels.
+    Value: Later she sent us a speaking-thing with one of our traders. It was Dwarven, all brass and little wheels.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -57,7 +57,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: "'Keep it until a reader comes,' she told him to tell us. We kept it for a long time."
+    Value: "'Keep it until a reader comes,' she told him to tell us. So we kept it, for a long, long time."
   ScriptNotes: ''
   Edits: ''
 Conditions:

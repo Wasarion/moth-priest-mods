@@ -18,16 +18,16 @@ The first two give the CK the two voice types (MaleEvenToned and DLC1MaleUniqueD
 
 | Topic | Player says | He says | Links to |
 |---|---|---|---|
-| MPM_MQ_PriestLetter | I have a letter for you, from Morthal. *(new)* | An honest hand. Not a scholar's. / The Cult keeps very good records. Velenne the Unlit is not in them. / A woman who is not in the records founded no order, and an order that was never founded has no Scroll. | the other four |
-| MPM_MQ_PriestVoices | Luna hears her voice. | Many people hear voices in the marshes. Most of them are the marsh. | Hunt, Look, Keep |
+| MPM_MQ_PriestLetter | I have a letter for you, from Morthal. *(new)* | An honest hand, if not a scholar's. / The Cult keeps very good records, and there is no Velenne the Unlit in them. / If she never lived, she founded no order. And an order that never was cannot have lost a Scroll. | the other four |
+| MPM_MQ_PriestVoices | Luna hears her voice. | Many people hear voices in the marshes. Most of the time, it is only the marsh. | Hunt, Look, Keep |
 | MPM_MQ_PriestHunt | Something is hunting that Scroll. | Then it will be disappointed. There is nothing to find. | Voices, Look, Keep |
-| MPM_MQ_PriestLook | You could at least look. | I have looked. I have read Elder Scrolls until my eyes bled light. I know what is real. | Voices, Hunt, Keep |
-| MPM_MQ_PriestKeep | That's all I came to say. *(new)* | May I keep this? For the records. / Tell the girl I am sorry. I am. Good day. | (Goodbye) |
+| MPM_MQ_PriestLook | You could at least look. | Believe me, I have looked. I have read the Elder Scrolls until my eyes bled light. I know what is real. | Voices, Hunt, Keep |
+| MPM_MQ_PriestKeep | That's all I came to say. *(new)* | May I keep this letter? For the records. / Tell the girl that I am sorry. I truly am. Good day. | (Goodbye) |
 
 The three answers loop back to each other and to the last one, so the player can try all three; *That's all I came to say* ends it. A response holds at most 150 characters, so the story's reply to the letter is three responses here (the "/" marks). MPM_MQ_PriestKeep has two infos, the first for Dexion once he is blind:
 
-- **Dexion, after Unseen Visions** (`GetIsID DLC1Dexion == 1` and `GetQuestCompleted DLC1VQ06 == 1`, on top of the five): May I keep this? For the records. / I am blind now. The Scrolls take their tax. Please do not tell me how she sees. I would rather not know. / Tell the girl I am sorry. I am. Good day.
-- **Everyone else:** May I keep this? For the records. / Tell the girl I am sorry. I am. Good day.
+- **Dexion, after Unseen Visions** (`GetIsID DLC1Dexion == 1` and `GetQuestCompleted DLC1VQ06 == 1`, on top of the five): May I keep this letter? For the records. / I am blind now. The Scrolls take their tribute. Please do not tell me how she sees. I would rather not know. / Tell the girl that I am sorry. I truly am. Good day.
+- **Everyone else:** May I keep this letter? For the records. / Tell the girl that I am sorry. I truly am. Good day.
 
 Both end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodbye*.
 
@@ -36,7 +36,7 @@ Both end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodby
 | Stage | Journal | Fragment | Objective |
 |---|---|---|---|
 | 40 | The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it. | `(Alias_MothPriest as MPM_MQ_MothPriestAliasScript).Refused()` | 40 *Return to Luna in Morthal* (target: Luna) |
-| 45 | Before his ink was dry on the refusal, the Moth Priest had written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her. | if the quest is below stage 50 (the ambush): hide objective 40, show 45 | 45 *Warn Luna in Morthal* (target: Luna) |
+| 45 | The Moth Priest has already written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her before someone reads that letter. | if the quest is below stage 50 (the ambush): hide objective 40, show 45 | 45 *Warn Luna in Morthal* (target: Luna) |
 
 `Refused()` (MPM_MQ_MothPriestAliasScript, on the MothPriest alias): he keeps Luna's letter (it goes into his inventory, with the game's "removed" note), objective 35 or 36 is done, 40 shows, and his sealed letter appears (below).
 

@@ -190,3 +190,9 @@ Not released yet.
 - Fixed (26 Dec): when the player came to the lamp with Luna between 19:00 and 22:00, Jodanya's talk mostly broke off after her first line, or never began, and she stayed silent. The quest moved her to her door just as she began to speak; now it moves her first, and only if she isn't there. If she still says nothing, she begins the talk herself after about 15 seconds. One new test.
 - Fixed (26 Dec): after the fight at Solvig's door, Brother Ulpius sometimes (about 1 time in 20) walked up to the player and then said nothing. Now he begins the talk himself after about 15 seconds.
 - Fixed (26 Dec, from Wasarion's first play-through): a player who went to bed before the moth had come got no dream, and had to sleep a second time. Now one sleep is enough: if the sleep touches the night (20:00 to 5:00), the whisper comes in the dark and the dream right after it. A nap by day still brings nothing before the moth has come, and a moth met awake works as before. Two new tests.
+- Better texts and speech (28 Dec, plan t54, after the first play-through):
+  - 119 lines, objectives and journal texts read more naturally, and each person has a way of talking. The songs, letters, dream and whispers are as they were.
+  - Luna no longer greets with "You came back" for the rest of the game: she has eight lines on the road to Solitude, three in the library while the player looks for the Scroll, and her own after each ending. Jodanya and Solvig have new ones after the endings too.
+  - After endings B and C the player can ask Luna two new questions.
+  - New objective 97, *Leave the ruin with the Scroll*: before, nothing said what to do until the player was outside.
+  - In *What the Lamp Saw* the Scrolls take light "like a tribute", not "like a tax".
