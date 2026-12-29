@@ -2,6 +2,8 @@
 
 Build sheet, 18 Dec 2026. The story (`quest.md`, "Stage 60 and 65: the lamp lit at noon"): Luna and the player reach Solitude; at the lamp by a cellar door at the foot of the lighthouse the door opens before the player knocks, and Jodanya, the blind old lamplighter, is there. The door talk, then she takes them down into the hidden library. E1 built the library, E2 the door and the lamp, E3 Jodanya. E4 joins them into stage 60.
 
+**Since 29 Dec the door and the lamp are in the lighthouse's porch, across from the keeper's door** (`library.md`, "The new entrance"). Where this page says cellar door, it means that door. Everything else here still holds.
+
 ## Luna's hint (question 1) and the lamp's marker
 
 **Luna's line (new, Wasarion chose it 18 Dec):** "The moths say the lamp is down by the sea, under the tallest light of all."
@@ -21,7 +23,7 @@ Build sheet, 18 Dec 2026. The story (`quest.md`, "Stage 60 and 65: the lamp lit 
   4. `Alias_Jodanya.ForceRefTo(MPM_MQ_JodanyaRef)` (the alias is empty in the test saves: rule 4), then `EvaluatePackage()` (her force-greet). **The move comes before the alias** (26 Dec 2026): the alias brings the greeting, and in the evening, when she is at her door already, the talk began at once and the move broke it off. In 11 of 14 evening rounds the talk failed and didn't come back within 40 seconds; with this order 0 of 14;
   5. the library cell `SetPublic(True)`: the player is her guest now. In E3 the player was a trespasser in it, and the game wouldn't Wait there. Public, the cell's things still belong to Jodanya, so taking them is still stealing (unlike adding the player to a household faction, which would make them the player's to take).
   6. objective 60 "Speak with Jodanya" on the `Jodanya` alias.
-- **Journal 60** (the story's): "The lamp lit at noon burned by a cellar door at the foot of Solitude's lighthouse. The lamplighter, Jodanya, an old High Elf and blind, opened it before I knocked. Under the rock there is a library, and Luna is safe in it."
+- **Journal 60** (the story's): "The lamp lit at noon hung in the porch of Solitude's lighthouse, by a door across from the keeper's. The lamplighter, Jodanya, an old High Elf and blind, opened it before I knocked. Down in the rock there is a library, and Luna is safe in it."
 
 ## The door talk
 

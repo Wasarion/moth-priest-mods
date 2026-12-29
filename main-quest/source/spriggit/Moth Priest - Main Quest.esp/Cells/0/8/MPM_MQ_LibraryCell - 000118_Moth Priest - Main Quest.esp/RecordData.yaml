@@ -760,13 +760,13 @@ Persistent:
 - MutagenObjectType: PlacedObject
   FormKey: 000167:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_LibraryDoorInside
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 0368CE:Skyrim.esm
   TeleportDestination:
     Door: 000109:Moth Priest - Main Quest.esp
-    Position: -48069, 127996, -13605
-    Rotation: 0, 0, 5.061455
+    Position: -47830, 128490, -13530
   NavigationDoorLink:
     NavMesh: 000112:Moth Priest - Main Quest.esp
     TeleportMarkerTriangle: 23
