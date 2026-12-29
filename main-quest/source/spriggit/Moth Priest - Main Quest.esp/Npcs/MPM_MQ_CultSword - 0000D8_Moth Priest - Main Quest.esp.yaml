@@ -25,7 +25,7 @@ Configuration:
 Factions:
 - Faction: 0000D6:Moth Priest - Main Quest.esp
   Fluff: 0x000000
-Template: 03DF17:Skyrim.esm
+Template: 01E79C:Skyrim.esm
 Race: 109C7C:Skyrim.esm
 AIData:
   Confidence: Brave
