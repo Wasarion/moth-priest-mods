@@ -99,25 +99,43 @@ Everybody but the player has forgotten Luna. Four older lines about her stop (co
 | 10 | The player said *I brought you the Scroll.* to Jodanya or Luna (`MPM_MQ_BroughtScroll`, in the Main Quest). They have the Scroll and the casing, open or closed: stage 115 |
 | 15 | Jodanya has said her line in the talk already, so the scene leaves it out |
 | 20 | The two lines are said (`MPM_MQ_HandOverScene`). Now it waits for the night, 20:00 to 5:00, with the player in the library. If the eye was ever turned, it doesn't wait |
-| 30 | Stage 120, the books open by themselves (`MPM_MQ_OpenBooks` switches them on), and three waves come out: two Seekers, three Seekers, a Lurker with two Seekers. If the eye was turned the Lurker comes first. Nothing new comes while the player is outside |
+| 30 | Stage 120, the books open by themselves (`MPM_MQ_OpenBooks` switches them on), and three waves come out, with about eight seconds of rest between them ("The fight" below). If the eye was turned the Lurker comes first. Nothing new comes while the player is outside |
 | 40 | The last one is dead, objective 120 is done |
 | 50 | `MPM_MQ_FarewellScene`: Velenne's three lines through Luna, the moths lift, Luna, Jodanya. Then stage 125, *Moth Sight*, the bed, and the quest is complete (200) |
 
 Luna and Jodanya can't die. They throw Wing Dust in turn, at the foe nearest to them.
 
+### The fight (29 Dec)
+
+In the first play-through the player, level 20, died very fast. There were eight foes in a small room with no pause, and Dragonborn's lists (`DLC2LvlSeeker`, `DLC2LvlLurker`) only grow upwards: a Seeker is never below level 21 (550 health), a Lurker never below level 24 (818 health). At half health every Seeker also makes a double of itself; that is the game's own script (`DLC2LvlSeekerMirrorScript`), and we keep it.
+
+| Wave | Below level 30 | From level 30 |
+|---|---|---|
+| 1 | one Seeker | two Seekers |
+| 2 | two Seekers | three Seekers |
+| 3 | a Lurker | a Lurker and a Seeker |
+
+- They come out at the place farthest from the player, never at the player's back. The Lurker comes out in the middle of the open floor, where it has room, unless the player stands there.
+- They are placed switched on. `PlaceAtMe` puts somebody exactly on the marker, but `Enable()` moves them up to 300 units away (measured), and then the Lurker stood stuck in a side aisle.
+- The Lurker stays on the open floor: every walking triangle outside it is marked *No Large Creatures* in the navmesh, because it got stuck under the low arches of the aisles. In the aisles, the corridor and the living quarters it can't follow the player.
+- The second Seeker of a wave goes for Jodanya or Luna first.
+- Jodanya stands her ground while the fight lasts (her Confidence is raised to 4, and put back afterwards). Luna runs, and comes back. Without this both ran up the stairs, too far away for their Wing Dust.
+- One of them who is down gets up again when it is their turn to throw, and both do between two waves. If one can't throw, the other does.
+- The numbers to change are the properties `StrongFrom` (30) and `Rest` (4 looks of two seconds) of `MPM_MQ_EndingBScript`.
+
 **After the fight they must get up again,** or the farewell never comes (it hung in the first tests):
 - Somebody essential who is down stays down, even with full health, until their health changes once more. So the script takes one point and gives it back (`GetUp`).
-- A blow can throw somebody through the floor or onto a shelf of this small room. If one of them still isn't on a floor about twelve seconds later, the screen goes dark for a moment and both stand on the lower floor (`PutRight`).
+- A blow can throw somebody through the floor or onto a shelf of this small room. If one of them still isn't on a floor about twelve seconds later, the screen goes dark for a moment and both stand in the middle of the hall (`PutRight`).
 
 | Record | ID | What it is |
 |---|---|---|
 | `MPM_MQ_EndingB` | 0x8A8 | the quest, priority 80. Packages keep Luna and Jodanya inside from the handing over to the end, and standing for the two scenes |
 | `MPM_MQ_MothSight` *Moth Sight* | 0x89F | a lesser power: everyone nearby glows for 30 seconds, undead, machines and Daedra too. The two effects are the game's *Aura Whisper* (outdoors 500 feet, indoors 300), with our name. Only the outdoors one has the description, so the magic menu can't show it twice |
 | `MPM_MQ_WingDustApocrypha` | 0x8A1 | Wing Dust that works on them: the game's Calm leaves Daedra alone. 6 seconds |
-| `MPM_MQ_BookMarker1` to `3` | 0x8A4 to 0x8A6 | where they come out |
+| `MPM_MQ_BookMarker1` to `3` | 0x8A4 to 0x8A6 | where they come out: one on each side of the reading table, and the middle of the open floor |
 | `MPM_MQ_LibraryGuestBedRef` | 0x8A7 | a bed for the player in the reading gallery, from 125 on |
 
-The foes are Dragonborn's own (`DLC2LvlSeeker`, `DLC2LvlLurker`), which grow with the player.
+The foes are Dragonborn's own (`DLC2LvlSeeker`, `DLC2LvlLurker`).
 
 ## I5: after every ending (stage 200)
 

@@ -177,7 +177,7 @@ E2's table above shows the old places. These are the new ones, with the same ref
 
 ## The larger library (29 Dec)
 
-Wasarion asked for it after the first play-through and approved the plan, then the empty rooms from ten pictures. The cell is still `MPM_MQ_LibraryCell`, and the quest's own references keep their form IDs; they have only moved. All other furniture is new. Ending B's fight gets its own pull request, for the open floor.
+Wasarion asked for it after the first play-through and approved the plan, then the empty rooms from ten pictures. The cell is still `MPM_MQ_LibraryCell`, and the quest's own references keep their form IDs; they have only moved. All other furniture is new. Ending B's fight was set up for the open floor afterwards (`endings.md`, "The fight").
 
 ### The rooms, as the player comes in
 
@@ -205,7 +205,7 @@ Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One ba
 
 ### Navmesh
 
-569 triangles in one piece: all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 243. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
+569 triangles in one piece: all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 243. Everything but the hall's open floor is marked *No Large Creatures*, for ending B's Lurker. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
 
 ### Older saves and the scripts
 
