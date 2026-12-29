@@ -13,7 +13,7 @@ VirtualMachineAdapter:
       Data: True
     - MutagenObjectType: ScriptObjectProperty
       Name: CritterTypes
-      Object: 000803:Moth Priest - Duskwing Moth.esp
+      Object: 000EF7:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptFloatProperty
       Name: fEndSpawnTime
       Data: 24

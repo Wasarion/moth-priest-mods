@@ -62,5 +62,13 @@ Persistent:
   Base: 000034:Skyrim.esm
   Placement:
     Position: 30, 330, 0
+Temporary:
+- MutagenObjectType: PlacedObject
+  FormKey: 000F40:Moth Priest - Main Quest.esp
+  VersionControl: 13693
+  Base: 000F3D:Moth Priest - Main Quest.esp
+  Owner: 000DB1:Skyrim.esm
+  Placement:
+    Position: 308.04626, 260.23608, 10.805588
 MajorFlags:
 - 0x40000

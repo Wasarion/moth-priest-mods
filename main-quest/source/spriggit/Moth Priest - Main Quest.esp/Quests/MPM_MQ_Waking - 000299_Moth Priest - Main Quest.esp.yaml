@@ -6,7 +6,7 @@ VirtualMachineAdapter:
     Properties:
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_CritterMothDuskwing
-      Object: 000802:Moth Priest - Duskwing Moth.esp
+      Object: 000EF6:Moth Priest - Main Quest.esp
     - MutagenObjectType: ScriptObjectProperty
       Name: MPM_MQ_PinnedHallLocation
       Object: 0001FB:Moth Priest - Main Quest.esp

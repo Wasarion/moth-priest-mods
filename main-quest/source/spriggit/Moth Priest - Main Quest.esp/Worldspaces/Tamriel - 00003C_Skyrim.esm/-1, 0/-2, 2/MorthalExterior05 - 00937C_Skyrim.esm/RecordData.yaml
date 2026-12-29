@@ -4547,5 +4547,60 @@ Temporary:
     Type: Box
   Placement:
     Position: -40500, 72000, -13700
+- MutagenObjectType: PlacedObject
+  FormKey: 000F1E:Moth Priest - Main Quest.esp
+  Base: 000EF8:Moth Priest - Main Quest.esp
+  Placement:
+    Position: -39822.6, 71851.3, -13733.5
+- MutagenObjectType: PlacedObject
+  FormKey: 000F1F:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -39444.6, 71862.3, -13761.8
+- MutagenObjectType: PlacedObject
+  FormKey: 000F20:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -39240.5, 72385.6, -13639.8
+- MutagenObjectType: PlacedObject
+  FormKey: 000F21:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -39736.1, 72527.9, -13619.8
+- MutagenObjectType: PlacedObject
+  FormKey: 000F22:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -40014, 72372.6, -13673
+- MutagenObjectType: PlacedObject
+  FormKey: 000F23:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -40359.3, 72023.5, -13717.9
+- MutagenObjectType: PlacedObject
+  FormKey: 000F24:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -40552.8, 71579.7, -13773.1
+- MutagenObjectType: PlacedObject
+  FormKey: 000F25:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -40002.7, 71677.3, -13804.6
+- MutagenObjectType: PlacedObject
+  FormKey: 000F26:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -39832.2, 71525.6, -13833
+- MutagenObjectType: PlacedObject
+  FormKey: 000F27:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -39607.5, 71197.3, -13864.3
+- MutagenObjectType: PlacedObject
+  FormKey: 000F28:Moth Priest - Main Quest.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: -39106.6, 71621.5, -13816.7
 MajorFlags:
 - 0x40000

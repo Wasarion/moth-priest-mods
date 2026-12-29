@@ -8,9 +8,24 @@ Draft, 4 Dec 2026. The story decides; this file follows it. Open points are mark
 - **Working name:** `Moth Priest - Main Quest.esp` (**Open**: the real name).
 - **Masters:** start with `Skyrim.esm`. The Creation Kit adds a master by itself when we use a record from another file:
   - `Update.esm`, `Dawnguard.esm` (the Ancestor Glade, Dexion Evicus, the Moth Priest outfit);
-  - `Moth Priest - What the Lamp Saw.esp` (the book that starts the quest);
-  - `Moth Priest - Duskwing Moth.esp` (the moths that carry Luna's whisper).
+  - `Dragonborn.esm` (Apocrypha, for the Hall).
 - **Never change vanilla records** for places many mods touch (Morthal, the Arcanaeum, Solitude, Old Hroldan): add new references, markers and notes instead.
+
+## The book and the moths are inside (29 Dec)
+
+*What the Lamp Saw* and *Duskwing Moths* are small mods of their own. Until 29 Dec the main quest needed both. Wasarion's decision: players install one mod, so everything the two hold is now in `Moth Priest - Main Quest.esp`.
+
+| What | In the small mod | Here |
+|---|---|---|
+| the dream effect, the wing, the moth, the moth list, the spawner | Duskwing Moth 0x800 to 0x804 | 0xEF4 to 0xEF8 |
+| the placed spawners and their landing markers | Duskwing Moth 0x810 and up | 0xEF9 to 0xF3C |
+| the book | What the Lamp Saw 0x800 | 0xF3D |
+| its copies in the Glade, at the Talos shrine, in the Arcanaeum | What the Lamp Saw 0x801 to 0x803 | 0xF3E to 0xF40 |
+
+- The EditorIDs are the same as before, and so are the files (meshes, textures, one script).
+- **The small mods stay** for players who only want the book or the moths. A change to one of them has to be made here too.
+- **Players who have the small mods should switch them off** when they install the main quest. With both on, two books lie in the same place, and only ours starts the quest.
+- A save made with the two small mods still loads without them, but a book or a wing that the player picked up is gone from the pack.
 
 ## Names
 
