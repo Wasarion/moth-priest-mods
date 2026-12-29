@@ -59,47 +59,32 @@ Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 0000BB:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_AurelianFire
-  Base: 0A9230:Skyrim.esm
+  Base: 04318B:Skyrim.esm
   Placement:
-    Position: -13230, -95900, 9480
+    Position: -12600, -95367, 9481
 - MutagenObjectType: PlacedObject
   FormKey: 0000BC:Moth Priest - Main Quest.esp
   Base: 03010B:Skyrim.esm
   Owner: 0000B8:Moth Priest - Main Quest.esp
   Placement:
-    Position: -13305, -96050, 9544
+    Position: -12665, -95150, 9537
     Rotation: 0, 0, 0.43633232
 - MutagenObjectType: PlacedObject
   FormKey: 0000BD:Moth Priest - Main Quest.esp
   Base: 03010A:Skyrim.esm
   Owner: 0000B8:Moth Priest - Main Quest.esp
   Placement:
-    Position: -13335, -96065, 9544
-- MutagenObjectType: PlacedObject
-  FormKey: 0000BF:Moth Priest - Main Quest.esp
-  EditorID: MPM_MQ_AurelianChest
-  Base: 0F8476:Skyrim.esm
-  Owner: 0000B8:Moth Priest - Main Quest.esp
-  Placement:
-    Position: -13370, -95770, 9478
-    Rotation: 0, 0, 3.1415927
+    Position: -12695, -95165, 9537
 - MutagenObjectType: PlacedObject
   FormKey: 0000C0:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_AurelianTable
   Base: 02F239:Skyrim.esm
   Placement:
-    Position: -13320, -96060, 9480
+    Position: -12680, -95160, 9473
 - MutagenObjectType: PlacedObject
   FormKey: 0000C1:Moth Priest - Main Quest.esp
   Base: 0AF8BA:Skyrim.esm
   Placement:
-    Position: -13230, -95900, 9587
-- MutagenObjectType: PlacedObject
-  FormKey: 0000C2:Moth Priest - Main Quest.esp
-  EditorID: MPM_MQ_AurelianTent
-  Base: 0BE2A2:Skyrim.esm
-  Placement:
-    Position: -13440, -95930, 9466
-    Rotation: 0, 0, 1.5707964
+    Position: -12596, -95362, 9588
 MajorFlags:
 - 0x40000
