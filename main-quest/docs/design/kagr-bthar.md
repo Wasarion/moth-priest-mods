@@ -99,7 +99,7 @@ From the trap corridor to the large west room: 36 more wall pieces from the layo
 | South side room (`sr`) | Nchuand-Zel (`NchuandZel05`): tables with scrap metal |
 | Large west room (`wr`) | Bthardamz (`Bthardamz01b`): the pipes, the wall with the arch |
 
-- **Left out** on purpose: their enemies, chests and bodies. Enemies come in H5. The spider pipes in the large west room (`DwePipeCapSpiderExVert`, `DwePipeCapSpiderExHorz`) stand ready for them.
+- **Left out** on purpose: their enemies, chests and bodies. Enemies come in H5. Two of the chests came back on 29 Dec, and one in the last halls (see "Loot" below). The spider pipes in the large west room (`DwePipeCapSpiderExVert`, `DwePipeCapSpiderExHorz`) stand ready for them.
 - **Doors:** eight `DweDoorLarge01`, one at each place where two hall ends meet. `MPM_KB_smDoorN`, the way out, got its bar in H4a. `MPM_KB_wrDoorN` leads down to the last halls (H4a).
 - **Lights** have their own radius and fade, as in the vanilla rooms. A `DwarvenOmniLight` left as it is (radius 256) hardly shows.
 - No navmesh yet (H4). Room markers and portals are not made yet either.
@@ -159,7 +159,7 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 | `MPM_MQ_KagrSpheresChest` (new) | spheres' room, on the ledge behind the pillar at the west wall; lock Apprentice | `TreasDwarvenChestBoss` |
 | `MPM_MQ_KagrBossChest` | treasure room, Location Ref Type *BossContainer* | `TreasDwarvenChestBoss` |
 
-  The three new ones stand where the rooms we copied have theirs (Mzinchaleft's bedroom, Raldbthar's machine hall), outside the navmesh, so it stays as it is. Raldbthar has a `TreasDwarvenChestLarge` behind the pillar; ours is the better kind, since the large one gives everything only by chance. `TreasDwarvenChestBoss` has its origin in the middle: it stands 22 units above the floor's height (the one in the treasure room was sunk by that until 29 Dec).
+  The three new ones stand where the rooms we copied have theirs (Mzinchaleft's bedroom, Raldbthar's machine hall), outside the navmesh, so it stays as it is. The player gets to them; a follower probably stops short of the bedroom corner. Raldbthar has a `TreasDwarvenChestLarge` behind the pillar; ours is the better kind, since the large one gives everything only by chance. `TreasDwarvenChestBoss` has its origin in the middle: it stands 22 units above the floor's height (the one in the treasure room was sunk by that until 29 Dec).
 - **Stage 95** comes from `MPM_MQ_CenturionAliasScript` on the new alias `Centurion` of `MPM_MQ_KagrBthar`. It has two journal texts: one when he is dead, one when he lives (the casing touched, H6).
 - **Followers and calm spells** need nothing from us. *Harmony* does nothing to them without the perk *Master of the Mind*, and calms them with it.
 - The navmesh goes round the frame, the ports and the chests. The Centurion climbs both stairs of the stage; coming down again he may take his time.
