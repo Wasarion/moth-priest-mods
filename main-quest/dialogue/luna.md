@@ -22,7 +22,7 @@ when: stage >= 40, stage < 58
 Solvig: You came! She said you would. She goes to the mill when the saw stops, every evening since her father died. Come and have supper afterwards.
 when: stage done 30, stage < 32
 
-Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is open to visitors, though I would rather it were not. What do you want?
+Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is open to everyone, I'm afraid. What is it you want?
 
 ## MPM_MQ_LunaSafe
 > Player: Is it safe for you, out here alone?

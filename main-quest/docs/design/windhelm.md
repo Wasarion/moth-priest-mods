@@ -64,7 +64,7 @@ Built 20 Dec. His vanilla record, favour and training stay as they are. What is 
 
 | Player says (topic) | He says | Then |
 |---|---|---|
-| "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "It's an old song, as old as the docks…", "Kota-Wasseek was her name…", "Later she sent us a speaking-thing…", "'Keep it until a reader comes,'…" | offers the two questions below |
+| "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "It's an old song, as old as the docks…", "Kota-Wasseek was her name…", "Later she sent us a speaking-thing…", "The trader gave us her words along with it: 'Keep it until a reader comes.'…" | offers the two questions below |
 | "Do your people know of a blind girl from Black Marsh?" (`MPM_MQ_ScoutsMarsh`, branch `MPM_MQ_ScoutsMarshBranch`): stage 75 done, 80 not done | the same story; only the first line is another: "There is a song about her, as old as the docks…" | sets 80 (`TIF__060002D7`), offers the two questions |
 | "What happened to it?" (`MPM_MQ_ScoutsWhatHappened`) | Calixto dead (`GetDeadCount Calixto > 0`, the first answer): "When they sold off the Butcher's things…", "And now a reader has come…" / alive: "Someone was hungry…", "Now it sits in that Imperial's house of curiosities…" | sets 82 if it isn't (`TIF__060002D9`, `TIF__060002DA`); offers "Where did she go?" |
 | "Where did she go?" (`MPM_MQ_ScoutsWhereWent`) | "South, to the stone-folk's door, where the water falls…" | offers "What happened to it?" |

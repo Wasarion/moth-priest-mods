@@ -44,3 +44,8 @@ Conditions:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
     Stage: 125
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsAliasRefConditionData
+    ReferenceAliasIndex: 11
+  ComparisonValue: 1

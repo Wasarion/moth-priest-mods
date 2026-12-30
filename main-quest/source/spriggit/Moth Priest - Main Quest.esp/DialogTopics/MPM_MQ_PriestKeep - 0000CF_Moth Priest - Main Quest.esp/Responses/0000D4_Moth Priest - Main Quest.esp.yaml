@@ -68,8 +68,9 @@ Conditions:
   ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Data:
-    MutagenObjectType: GetQuestCompletedConditionData
+    MutagenObjectType: GetStageDoneConditionData
     Quest: 002852:Dawnguard.esm
+    Stage: 10
   ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Data:

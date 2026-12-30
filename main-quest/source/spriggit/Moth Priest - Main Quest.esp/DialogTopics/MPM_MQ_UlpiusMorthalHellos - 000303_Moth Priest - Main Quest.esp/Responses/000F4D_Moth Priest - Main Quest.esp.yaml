@@ -31,14 +31,6 @@ Conditions:
     Quest: 000D65:Moth Priest - Main Quest.esp
     Stage: 110
 - MutagenObjectType: ConditionFloat
-  CompareOperator: GreaterThanOrEqualTo
-  Flags:
-  - OR
   Data:
-    MutagenObjectType: GetCurrentTimeConditionData
-  ComparisonValue: 20
-- MutagenObjectType: ConditionFloat
-  CompareOperator: LessThan
-  Data:
-    MutagenObjectType: GetCurrentTimeConditionData
-  ComparisonValue: 8
+    MutagenObjectType: IsInInteriorConditionData
+  ComparisonValue: 1

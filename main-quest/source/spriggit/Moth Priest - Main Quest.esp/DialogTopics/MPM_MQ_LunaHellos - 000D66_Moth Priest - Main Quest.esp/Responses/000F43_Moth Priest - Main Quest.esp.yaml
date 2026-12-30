@@ -23,17 +23,17 @@ Conditions:
     Object: 0000B8:Moth Priest - Main Quest.esp
   ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
+  Flags:
+  - OR
   Data:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
     Stage: 40
 - MutagenObjectType: ConditionFloat
   Data:
-    MutagenObjectType: GetStageDoneConditionData
-    Quest: 000D65:Moth Priest - Main Quest.esp
-    Stage: 110
+    MutagenObjectType: GetIsAliasRefConditionData
+    ReferenceAliasIndex: 11
 - MutagenObjectType: ConditionFloat
   Data:
-    MutagenObjectType: GetStageDoneConditionData
-    Quest: 000D65:Moth Priest - Main Quest.esp
-    Stage: 130
+    MutagenObjectType: IsInDialogueWithPlayerConditionData
+  ComparisonValue: 1

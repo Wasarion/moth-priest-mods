@@ -19,21 +19,24 @@ The first two give the CK the two voice types (MaleEvenToned and DLC1MaleUniqueD
 | Topic | Player says | He says | Links to |
 |---|---|---|---|
 | MPM_MQ_PriestLetter | I have a letter for you, from Morthal. *(new)* | An honest hand, if not a scholar's. She hopes my eyes are well. It's a long time since anyone asked. / The Cult keeps careful records, and I know them. There is no Velenne the Unlit in them. / If she never lived, she had no followers. And if there were no followers, nobody has lost a Scroll. | the other four |
-| MPM_MQ_PriestVoices | Luna hears Velenne's voice. | Many people hear voices in the marshes. Most of the time, it's only the marsh. / She asks if my moths talk to me. They don't. They never have. I stopped waiting for it years ago. *(29 Dec, his answer to the question in her letter)* | Hunt, Look, Keep |
+| MPM_MQ_PriestVoices | Luna hears Velenne's voice. | Many people hear voices in the marshes. Most of the time, it's only the marsh. / She asks if my moths talk to me. They don't. They never have. I stopped waiting for it years ago. / And does it make me sad? Tell her... No. Don't tell her anything. *(29 Dec, his answer to the question in her letter)* | Hunt, Look, Keep |
 | MPM_MQ_PriestHunt | Something else is looking for that Scroll. | Then I feel sorry for it. It will look for a very long time. | Voices, Look, Keep |
 | MPM_MQ_PriestLook | You could at least look for it. | I have looked. I've read Elder Scrolls until my eyes bled. If there were a Last Dusk, I would have seen it coming. | Voices, Hunt, Keep |
 | MPM_MQ_PriestKeep | That's all I came to say. *(new)* | May I keep this letter? For the records. / Tell the girl I'm sorry. I do mean it. Good day to you. | (Goodbye) |
 
-The three answers loop back to each other and to the last one, so the player can try all three; *That's all I came to say* ends it. A response holds at most 150 characters, so the story's reply to the letter is three responses here (the "/" marks). Two topics have an info of their own for Dexion once he is blind, and it comes first:
+The three answers loop back to each other and to the last one, so the player can try all three; *That's all I came to say* ends it. A response holds at most 150 characters, so the story's reply to the letter is three responses here (the "/" marks). Two topics have an info of their own for Dexion once he is blind. It comes first, and besides the conditions above it needs `GetIsID DLC1Dexion == 1` and `GetStageDone DLC1VQ06 10 == 1`: he is blind from the start of *Unseen Visions*, as in the game's own lines. (Until 30 Dec it asked for the end of that quest.)
 
-- **MPM_MQ_PriestLetter** (30 Dec: a blind man can't judge her handwriting): I can't read it, friend. Not anymore. Read it to me, would you? All of it, and slowly. / She hopes my eyes are well. That is kind of her. I'm afraid they are not. / The Cult keeps careful records, and I know them by heart. There is no Velenne the Unlit in them. / If she never lived, she had no followers. And if there were no followers, nobody has lost a Scroll.
-- **MPM_MQ_PriestKeep**, with these two infos:
+**MPM_MQ_PriestLetter** (new on 30 Dec: a blind man can't judge her handwriting):
 
+- **Dexion, blind:** I can't read it, friend. Not anymore. Read it to me, would you? All of it, and slowly. / She hopes my eyes are well. That is kind of her. I'm afraid they are not. / The Cult keeps careful records, and I know them by heart. There is no Velenne the Unlit in them. / If she never lived, she had no followers. And if there were no followers, nobody has lost a Scroll.
+- **Everyone else:** the lines in the table.
 
-  - **Dexion, after Unseen Visions** (`GetIsID DLC1Dexion == 1` and `GetQuestCompleted DLC1VQ06 == 1`, on top of the five): May I keep this letter? For the records. / I am blind now myself. The Scrolls take their tribute. Please don't tell me how she sees. I would rather not know. / Tell the girl I'm sorry. I do mean it. Good day to you.
-  - **Everyone else:** May I keep this letter? For the records. / Tell the girl I'm sorry. I do mean it. Good day to you.
+**MPM_MQ_PriestKeep:**
 
-Both end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodbye*.
+- **Dexion, blind:** May I keep this letter? For the records. / I am blind now myself. The Scrolls take their tribute. Please don't tell me how she sees. I would rather not know. / Tell the girl I'm sorry. I do mean it. Good day to you.
+- **Everyone else:** May I keep this letter? For the records. / Tell the girl I'm sorry. I do mean it. Good day to you.
+
+Both infos of MPM_MQ_PriestKeep end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodbye*.
 
 ## The quest
 
@@ -48,7 +51,7 @@ Both end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodby
 
 ## The sealed letters (C4)
 
-Two Book records, copied from `MPM_MQ_LunaLetter` (renamed alone and saved first), both named **Sealed Letter to the Cult**, text from `books/dexion-letter.md` (Dexion's says since 30 Dec that another hand writes it for him, because he is blind by then):
+Two Book records, copied from `MPM_MQ_LunaLetter` (renamed alone and saved first), both named **Sealed Letter to the Cult**, text from `books/dexion-letter.md` (Dexion's says since 30 Dec that his eyes tire quickly and another hand writes for him: there is one letter for both times, before and after he goes blind):
 
 - **MPM_MQ_SealedLetterAurelian**, signed *Aurelian Sevo / Moth Priest, Keeper of the Glade*. One reference, **MPM_MQ_AurelianSealedLetterRef**, on his camp table, *Initially Disabled*: `Refused()` enables it.
 - **MPM_MQ_SealedLetterDexion**, signed *Dexion Evicus / Moth Priest*. No reference: `Refused()` places it by Dexion.

@@ -112,8 +112,8 @@ In the first play-through Ulpius went down, didn't die, and walked away after a 
 
 After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). His greetings, since 30 Dec:
 
-- By day (8:00 to 20:00), one of three at random: "No letters for this house today. None that arrived, at any rate." / "Solvig brought me soup. She didn't say a word. She put the bowl down and went in again." / "I stand here all day, and nothing happens. It's the best work I've ever had."
-- In the evening and at night, at the inn: "Nobody in here has asked me who I am. I'm grateful for that."
+- Outdoors, one of three at random: "No letters for this house today. None that arrived, at any rate." / "Solvig brought me soup. She didn't say a word. She put the bowl down and went in again." / "I stand here all day, and nothing happens. It's the best work I've ever had."
+- Indoors, at the inn: "Nobody in here has asked me who I am. I'm grateful for that."
 
 ### What G6 built (21 Dec)
 
