@@ -52,6 +52,40 @@ Regions:
 Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 000EF9:Moth Priest - Main Quest.esp
+  VirtualMachineAdapter:
+    Scripts:
+    - Name: critterspawn
+      Properties:
+      - MutagenObjectType: ScriptBoolProperty
+        Name: bSpawnInPrecipitation
+        Data: True
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CritterTypes
+        Object: 000EF7:Moth Priest - Main Quest.esp
+      - MutagenObjectType: ScriptFloatProperty
+        Name: fEndSpawnTime
+        Data: 5
+      - MutagenObjectType: ScriptFloatProperty
+        Name: fFastSpawnInterval
+        Data: 0.1
+      - MutagenObjectType: ScriptFloatProperty
+        Name: fLeashLength
+        Data: 350
+      - MutagenObjectType: ScriptFloatProperty
+        Name: fMaxPlayerDistance
+        Data: 4000
+      - MutagenObjectType: ScriptFloatProperty
+        Name: fSlowSpawnInterval
+        Data: 5
+      - MutagenObjectType: ScriptFloatProperty
+        Name: fStartSpawnTime
+        Data: 20
+      - MutagenObjectType: ScriptObjectProperty
+        Name: GameHour
+        Object: 000038:Skyrim.esm
+      - MutagenObjectType: ScriptIntProperty
+        Name: iMaxCritterCount
+        Data: 4
   Base: 000EF8:Moth Priest - Main Quest.esp
   Placement:
     Position: -2900, -68380, 3520

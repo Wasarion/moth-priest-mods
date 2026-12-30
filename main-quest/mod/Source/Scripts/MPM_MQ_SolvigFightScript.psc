@@ -10,9 +10,6 @@ Vanilla only (no SKSE).}
 WEAPON Property IronDagger Auto
 {The game's own Iron Dagger: her herb knife.}
 
-ReferenceAlias Property Ulpius Auto
-{Brother Ulpius, whom she faces in the door.}
-
 Int Property DownStage = 52 Auto
 {The quiet stage that says Solvig went down.}
 
@@ -28,9 +25,10 @@ Function Fight()
 	EndIf
 	solvig.EquipItem(IronDagger, False, True)
 	solvig.SetNoBleedoutRecovery(True)
-	Actor zealot = Ulpius.GetActorReference()
-	If zealot && !zealot.IsBleedingOut() && solvig.Is3DLoaded()
-		solvig.StartCombat(zealot)
+	; The first hired sword (alias CultSword1), not Brother Ulpius: he hides from the fight (30 Dec).
+	Actor sword = (GetOwningQuest().GetAlias(15) as ReferenceAlias).GetActorReference()
+	If sword && !sword.IsDead() && solvig.Is3DLoaded()
+		solvig.StartCombat(sword)
 	EndIf
 	RegisterForSingleUpdate(FallAfter)
 EndFunction

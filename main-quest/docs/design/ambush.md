@@ -16,7 +16,7 @@ Not in this piece: Ulpius yielding at low health, the talk and the writ (C7), an
 | Stage | Set by | Fragment |
 |---|---|---|
 | 50 | the trigger, once stage 40 is done | objectives 40 and 45 done; objective 50 shown (target: the Solvig alias); starts `MPM_MQ_AmbushScene` |
-| 51 (quiet) | the end of `MPM_MQ_AmbushScene` | the fight: `MPM_MQ_CultAmbushFaction.SetEnemy(PlayerFaction)`; Ulpius and the swords `StartCombat(player)`; Solvig's `Fight()` |
+| 51 (quiet) | the end of `MPM_MQ_AmbushScene` | the fight: `MPM_MQ_CultAmbushFaction.SetEnemy(PlayerFaction)`; the swords `StartCombat(player)`; Solvig's `Fight()`; Ulpius runs off and hides (since 30 Dec, [yield](yield.md)) |
 | 52 (quiet) | Solvig going into bleedout (her fight script) | starts `MPM_MQ_WingDustScene` |
 
 The journal and objective text for stage 50 is the story's own:
@@ -55,7 +55,7 @@ When the scene ends, her stay-home package takes her back inside.
 
 New scripts keep the scripts already in the test save unchanged (rule 4).
 
-- **`MPM_MQ_SolvigFightScript`** (Solvig alias): `Fight()` gives her an Iron Dagger (her herb knife) and equips it, calls `SetNoBleedoutRecovery(True)`, and starts combat with Ulpius. If she is still standing after 8 seconds, she goes down then (her health to 0): she "falls early". `OnEnterBleedout` sets stage 52, once.
+- **`MPM_MQ_SolvigFightScript`** (Solvig alias): `Fight()` gives her an Iron Dagger (her herb knife) and equips it, calls `SetNoBleedoutRecovery(True)`, and starts combat with the first hired sword (with Ulpius until 30 Dec). If she is still standing after 8 seconds, she goes down then (her health to 0): she "falls early". `OnEnterBleedout` sets stage 52, once.
 - **`MPM_MQ_LunaWingDustScript`** (Luna alias): `ThrowWingDust()` casts `MPM_MQ_WingDust` from Luna at the nearest living sword.
 
 ## Wing Dust

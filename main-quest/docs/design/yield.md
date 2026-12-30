@@ -7,12 +7,22 @@ Build sheet, 9 Dec 2026 (plan t44, piece C7). The lines are the story's own (`qu
 - **The yield:** in the brawls (`DGIntimidateQuest`) the loser's `OnEnterBleedout` sets a stage, and a force-greet package follows. A Jarl's surrender in the civil war does the same, then stops the fight for everyone (`CWScript.pacifyAliasForSurrender`: `StopCombatAlarm`, `StopCombat`).
 - **He can't die before he yields:** the Essential flag of a quest alias, not of the NPC. Since an alias's flag can't be changed in the game, it sits on an alias of its own, `UlpiusGuard`, which is filled at stage 40 and cleared once he has said he yields.
 
+## He hides from the fight (30 Dec)
+
+Wasarion's play-through: "The fight in Morthal, can we make coward Lupius a bit more passive?" Until then he fought like his swords. Now:
+
+- **When the fight starts (stage 51)** he doesn't attack. His new package `MPM_MQ_UlpiusCower` (0xF56, above his other packages, stage 51 done and 53 not) sends him running to `MPM_MQ_UlpiusCowerMarker` (0xF57), off the west end of the porch. It has the flag *Ignore Combat*, so he draws nothing and hits nobody. The spot he stops at differs from fight to fight, by up to about 900 units.
+- **Where he stops, he cowers:** `Cower()` in `MPM_MQ_UlpiusYieldScript` plays the game's own `IdleCoweringLoose` once he has stood still for two seconds. Pushed away from there, he does it again.
+- **He yields when the three swords are beaten,** touched or not. Until then the player had to beat him down too. Beaten down all the same, he stays down until the swords are beaten, as before.
+
+On the bridge at Windhelm he is as he was: [bridge](bridge.md).
+
 ## Stages
 
 | Stage | Set by | Fragment |
 |---|---|---|
 | 40 (already there) | the Moth Priest's refusal | new last line: `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Guard()` |
-| 53 | he is down, and the swords are dead or gone | objective 50 done, 53 shown; `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()` |
+| 53 | the swords are dead or gone (until 30 Dec he had to be down too) | objective 50 done, 53 shown; `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()` |
 | 54 (quiet) | the player lets him go | `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).LetGo()` |
 | 55 | reading the writ: the game's `DefaultOnReadSetQuestStageNotAlias` on the book (myQuest `MPM_MQ_Quest`, myStage 55) | none |
 

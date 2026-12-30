@@ -587,10 +587,6 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: IronDagger
         Object: 01397E:Skyrim.esm
-      - MutagenObjectType: ScriptObjectProperty
-        Name: Ulpius
-        Object: 000D65:Moth Priest - Main Quest.esp
-        Alias: 14
     - Name: mpm_mq_solvigupscript
       Properties:
       - MutagenObjectType: ScriptObjectProperty
@@ -1447,6 +1443,7 @@ Aliases:
     Object: 0000D9:Moth Priest - Main Quest.esp
     AliasID: 13
   PackageData:
+  - 000F56:Moth Priest - Main Quest.esp
   - 0000F6:Moth Priest - Main Quest.esp
   - 0000F7:Moth Priest - Main Quest.esp
   - 0000DB:Moth Priest - Main Quest.esp

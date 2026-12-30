@@ -62,6 +62,8 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 
 **The plans used older numbers.** t46 says "stage 61" for the end of the library scene. The door talk took 61 and 62, so the library scene ends on **63**, and Jodanya's warning waits for 63.
 
+**No "You feel rested" before the dream** (30 Dec, Wasarion's play-through). The notice and the bonus come from the game's own quest `PlayerSleepQuest` as a sleep ends, so the notice showed before the dream. In the dream's sleep `RestedNotice(False)` in `MPM_MQ_PlayerAliasScript` has that quest not hear the sleep; on waking from the dream, or from a sleep cut short, it hears the next ones again. So a dream sleep that is cut short gives no rested bonus either.
+
 ## What each stage changes in the world
 
 | From stage | What |

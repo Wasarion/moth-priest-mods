@@ -1,8 +1,9 @@
 Scriptname MPM_MQ_UlpiusYieldScript extends ReferenceAlias
 {Brother Ulpius yields (The Last Dusk, piece C7, stages 53 and 54), on the Ulpius alias.
 From stage 40 he is also in the alias UlpiusGuard, which is Essential, so he can't die before he
-has yielded. Beaten down in the fight, he stays down until his hired swords are beaten too; then
-stage 53 ends the fight, he gets up and walks to the player to talk (the package
+has yielded. He doesn't fight (since 30 Dec: he is a coward). While his hired swords do, he runs off
+past the porch and cowers there (the package MPM_MQ_UlpiusCower, which ignores combat, and Cower()). Beaten down all the same, he stays down.
+Once the swords are beaten, stage 53 ends the fight, he gets up and walks to the player to talk (the package
 MPM_MQ_UlpiusForceGreet). Once he has said that he yields, the guard alias is cleared: from then
 on the player, and only the player (his NPC is Protected), can kill him.
 The way vanilla does it: OnEnterBleedout sets a stage (DGIntimidateAliasScript, the brawls), and
@@ -41,18 +42,28 @@ Float Property GoneDistance = 6000.0 Auto
 Int quietLooks = 0
 ; how often he was seen near the player and silent, before he has said that he yields
 
+Bool cowering = False
+Float lastX
+Float lastY
+Int stillLooks = 0
+; in the fight: he cowers, where he was a second ago, and for how many looks he has stood still
+
 
 ; Stage 40's fragment calls this: he can't die before he yields.
 Function Guard()
 	UlpiusGuard.ForceRefTo(GetReference())
 EndFunction
 
-; Stage 51's fragment calls this: shot from afar before the fight, he may be down already.
+; Stage 51's fragment calls this. He runs off, and from now on the script looks whether the swords are beaten.
 Function FightBegins()
-	If GetActorReference().IsBleedingOut()
-		GetActorReference().SetNoBleedoutRecovery(True)
-		RegisterForSingleUpdate(1.0)
+	Actor man = GetActorReference()
+	; Shot from afar before the fight, he may be down already.
+	If man.IsBleedingOut()
+		man.SetNoBleedoutRecovery(True)
+	Else
+		man.EvaluatePackage()
 	EndIf
+	RegisterForSingleUpdate(1.0)
 EndFunction
 
 ; Beaten down in the fight: he stays down until the swords are beaten.
@@ -71,6 +82,7 @@ Event OnUpdate()
 		If SwordsBeaten()
 			q.SetStage(YieldStage)
 		Else
+			Cower()
 			RegisterForSingleUpdate(1.0)
 		EndIf
 	ElseIf GetActorReference().IsDead()
@@ -116,6 +128,32 @@ Function SpeakIfQuiet(Actor man)
 	EndIf
 EndFunction
 
+; Where he comes to a stop he cowers (the game's own IdleCoweringLoose, found by its ID, not by a property: a save
+; keeps the properties this script had when the quest began). Pushed or chased away from there, he does it again.
+Function Cower()
+	Actor man = GetActorReference()
+	Bool still = Math.Abs(man.X - lastX) + Math.Abs(man.Y - lastY) < 10.0
+	lastX = man.X
+	lastY = man.Y
+	If !still
+		stillLooks = 0
+		cowering = False
+	ElseIf !cowering && !man.IsBleedingOut()
+		stillLooks += 1
+		If stillLooks >= 2
+			cowering = man.PlayIdle(Game.GetFormFromFile(0x000EFC68, "Skyrim.esm") as Idle)
+		EndIf
+	EndIf
+EndFunction
+
+; The fight is over: up from his knees.
+Function StopCowering()
+	If cowering
+		cowering = False
+		Debug.SendAnimationEvent(GetReference(), "IdleForceDefaultState")
+	EndIf
+EndFunction
+
 Bool Function SwordsBeaten()
 	Return Beaten(CultSword1) && Beaten(CultSword2) && Beaten(CultSword3)
 EndFunction
@@ -135,6 +173,7 @@ Function Yield()
 	player.StopCombatAlarm()
 	man.StopCombat()
 	Solvig.GetActorReference().StopCombat()
+	StopCowering()
 	man.SetNoBleedoutRecovery(False)
 	; Somebody who is down with full health only gets up when it changes once more.
 	man.DamageActorValue("Health", 1.0)
