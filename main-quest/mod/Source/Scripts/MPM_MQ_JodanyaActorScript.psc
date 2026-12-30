@@ -35,14 +35,14 @@ Event OnUpdate()
 		EvaluatePackage()
 	Else
 		SpeakIfQuiet()
-		RegisterForSingleUpdate(5.0)
+		RegisterForSingleUpdate(2.0)
 	EndIf
 EndEvent
 
 ; In the evening she stands at her door already when stage 60 comes, so OnLoad doesn't start the looks: this does.
 Event OnPackageStart(Package akNewPackage)
 	If ShouldGreet()
-		RegisterForSingleUpdate(5.0)
+		RegisterForSingleUpdate(2.0)
 	EndIf
 EndEvent
 
@@ -53,7 +53,7 @@ Bool Function ShouldGreet()
 EndFunction
 
 ; Now and then her package doesn't begin the talk, though the player stands right before her.
-; The third time she is seen near the player and silent, she opens it herself, as if the player had pressed E on her.
+; The third time she is seen near the player and silent (about 6 seconds), she opens it herself, as if the player had pressed E on her.
 Function SpeakIfQuiet()
 	Actor player = Game.GetPlayer()
 	Actor luna = Game.GetFormFromFile(0x00000D64, "Moth Priest - Main Quest.esp") as Actor

@@ -101,6 +101,9 @@ Int iRest = 0
 Float fCourage = 0.0
 Bool bBrave = False
 
+; Looks so far while somebody is too far away for the two lines (Fetch).
+Int iFar = 0
+
 
 ; The end of the player's talk calls this, right after Start(). True if Jodanya has said her line in it.
 Function Begin(Bool jodanyaSpoke)
@@ -180,6 +183,8 @@ Function LookScene(Scene what)
 		Nudge()
 		If what == MPM_MQ_FarewellScene
 			NotYet()
+		Else
+			Fetch()
 		EndIf
 	EndIf
 EndFunction
@@ -203,8 +208,9 @@ Function NotYet()
 EndFunction
 
 
-; Down, or standing where no floor is. The hall's floor is 0 high, its gallery 288, and nothing is below. The
-; stair to the gallery is in the east (X over 1680), the way in with its three stairs in the south (Y under -360).
+; Down, or standing where no floor is. The hall's floor is 0 high, its gallery 288, and nothing is below. Three
+; ways lead up: the open stairs by the hall's north wall (X 800 to 1220, Y 870 to 1050), the stair in the east
+; (X over 1680), and the way in with its three stairs in the south (Y under -360).
 Bool Function Lost(Actor who)
 	Return who.IsBleedingOut() || OffTheFloor(who)
 EndFunction
@@ -214,7 +220,11 @@ Bool Function OffTheFloor(Actor who)
 	If who.Z < -30.0
 		Return True
 	EndIf
-	; Between the floors: on a stair, or on top of a shelf or a table.
+	; On the open stairs (30 Dec 2026).
+	If who.X > 800.0 && who.X < 1220.0 && who.Y > 870.0 && who.Y < 1050.0
+		Return False
+	EndIf
+	; Between the floors: on top of a shelf or a table.
 	Return who.Z > 40.0 && who.Z < 250.0 && who.X < 1680.0 && who.Y > -360.0
 EndFunction
 
@@ -264,6 +274,36 @@ Function GetUp(Actor who)
 	If who.IsBleedingOut()
 		who.DamageActorValue("Health", 1.0)
 		who.RestoreActorValue("Health", 1000.0)
+	EndIf
+EndFunction
+
+
+; The Scroll is handed over, but one of the two is far away, on another floor or in the bedrooms, and doesn't
+; always come (seen 30 Dec 2026: the scene then waited forever). After five looks, about ten seconds, whoever is
+; still far off and out of the player's sight is put in the hall.
+Function Fetch()
+	If !Here(Game.GetPlayer()) || Game.GetPlayer().IsInCombat() || Utility.IsInMenuMode()
+		Return
+	EndIf
+	iFar += 1
+	If iFar < 5
+		Return
+	EndIf
+	iFar = 0
+	FetchOne(Luna.GetActorReference(), -60.0)
+	FetchOne(Jodanya.GetActorReference(), 60.0)
+EndFunction
+
+
+Function FetchOne(Actor who, Float side)
+	Actor player = Game.GetPlayer()
+	If !Here(who) || who.IsInDialogueWithPlayer() || who.GetDistance(player) <= Near || player.HasLOS(who)
+		Return
+	EndIf
+	ObjectReference hall = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
+	; In the hall already: then the way to the player is short, and they walk it.
+	If hall && who.GetDistance(hall) > 400.0
+		who.MoveTo(hall, side, 0.0, 0.0, False)
 	EndIf
 EndFunction
 
