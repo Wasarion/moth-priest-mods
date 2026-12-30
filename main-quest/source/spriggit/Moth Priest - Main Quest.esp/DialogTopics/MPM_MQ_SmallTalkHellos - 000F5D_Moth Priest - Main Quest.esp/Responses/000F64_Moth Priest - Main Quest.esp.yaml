@@ -1,0 +1,35 @@
+FormKey: 000F64:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - Random
+PreviousDialog: 000F63:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: It's only a scratch. Don't tell Luna I needed to sit down.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000091:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 53
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 58

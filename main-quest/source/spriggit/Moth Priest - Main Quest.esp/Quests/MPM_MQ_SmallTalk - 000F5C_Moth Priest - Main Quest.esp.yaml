@@ -1,0 +1,7 @@
+FormKey: 000F5C:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_SmallTalk
+Flags:
+- StartGameEnabled
+- 0x10
+Priority: 55
+NextAliasID: 0

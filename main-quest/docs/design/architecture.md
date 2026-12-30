@@ -41,6 +41,7 @@ Every record we make starts with **`MPM_MQ_`** (Moth Priest Mods, Main Quest), f
 | `MPM_MQ_Quest` | The main quest: stages, journal, objectives, the story's aliases | when the book is read |
 | `MPM_MQ_Whisper` | Luna's call: at night a Duskwing Moth comes to the player and a dream gives the clues | at stage 10, runs until the player reaches Morthal |
 | `MPM_MQ_Trail` | Asking about the Dusk Wing: lines for Urag gro-Shub, the court wizards and Lami that lead to Solvig | at stage 10 |
+| `MPM_MQ_SmallTalk` (0xF5C) | One greeting topic with 20 short lines, picked at random: Solvig and Luna before stage 30, Solvig at the mill's hour (32), both while the letter is on its way (39) and after the fight (53 to 58), Solvig while Luna is in Solitude (60 until an ending), Aurelian before the quest. Its priority (55) is below the main quest's (60), so the quest's own lines come first | always (*Start Game Enabled*, so it is in the `.seq` file, see jodanya.md) |
 | `MPM_MQ_Courier` | The fallback: Solvig's letter through the vanilla courier, some days after the start | at stage 10, if the player has not reached Morthal |
 | `MPM_MQ_Luna` | Luna herself: her home life, her follower handling, her comments on the way | game start (in the SEQ file) |
 | `MPM_MQ_Shelur` | Shelur: meeting her at Old Hroldan, her story, her follower handling | game start (in the SEQ file) |
@@ -84,7 +85,7 @@ All tunable numbers (days before the courier, hours of the night) are global var
 
 ## Voice and sound
 
-- Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne each have a voice type of their own (`MPM_LunaVoice` and so on, 30 Dec). With a vanilla voice type, a shout in a fight or small talk would come in a game actor's voice in between. The price: they have no such generic lines at all, only the ones we write. Where none of ours fits, E on them brings no answer: Solvig before stage 30 and mostly from stage 32 until an ending, Luna before stage 30, Aurelian before stage 10.
+- Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne each have a voice type of their own (`MPM_LunaVoice` and so on, 30 Dec). With a vanilla voice type, a shout in a fight or small talk would come in a game actor's voice in between. The price: they have no such generic lines at all, only the ones we write. So Solvig, Luna and Aurelian have small talk for the times when none of the quest's lines fits: the quest `MPM_MQ_SmallTalk` below.
 - Their lines are AI voices (Artlist), chosen by Wasarion. The `.fuz` files are in `mod/Sound/Voice/`. Everybody else's lines still have stand-in voices (Windows' own speech), on the PC only and not in the repo.
 - Shelur starts with a vanilla voice type, so generic lines work. Story lines are new: recorded or generated (marked as AI), turned into `.fuz` with `mpm voice`.
 - Whispers and moth echoes: the menu music's whisper style, short, subtitled.
