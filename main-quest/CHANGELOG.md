@@ -230,3 +230,6 @@ Not released yet.
   - Asked about the black book, Urag gives a slip of paper that says where it is. His "You again" is gone. Nelacar says two short lines and hands over the book.
   - Calixto's four answers about the lexicon are new, with the same prices and the same persuasion.
   - Lami answers until the player is invited to Solvig's house (stage 35). Before, she did until stage 110.
+- Shahvee tells the dockworkers' story (30 Dec), with the game's own lines, instead of Scouts-Many-Marshes with a stand-in voice.
+  - Asked about the song, she gives the song sheet. The story is on its back now, with where the speaking-thing is. Reading the sheet from its crate is enough too.
+  - If Calixto is dead she has the lexicon and gives it. If Shahvee is dead, Scouts, Neetrenaza or Stands-In-Shallows gives the sheet (and the lexicon, if Calixto is dead as well). `windhelm.md`.

@@ -1,55 +1,21 @@
 FormKey: 0002D5:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060002D5
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060002D5
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060002D5
+      FragmentName: Fragment_0
 Flags: {}
 PreviousDialog: Null
 FavorLevel: None
 LinkTo:
 - 0002D8:Moth Priest - Main Quest.esp
 - 0002DB:Moth Priest - Main Quest.esp
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: It's an old song, as old as the docks. A blind girl came off a boat from the south, long before the Oblivion gates.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Kota-Wasseek was her name. Blind from the egg, they say. She never asked the way, because the moths flew ahead of her.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 3
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Later she sent us a speaking-thing with one of our traders. It was Dwarven, all brass and little wheels.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 4
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: "The trader gave us her words along with it: 'Keep it until a reader comes.' So we kept it, for a long, long time."
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 0DBA27:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   CompareOperator: LessThan
@@ -57,6 +23,13 @@ Conditions:
     MutagenObjectType: GetStageConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
   ComparisonValue: 85
+- MutagenObjectType: ConditionFloat
+  Flags:
+  - OR
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 01411A:Skyrim.esm
+  ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Flags:
   - OR

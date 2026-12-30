@@ -14,48 +14,12 @@ PreviousDialog: Null
 FavorLevel: None
 LinkTo:
 - 0002DB:Moth Priest - Main Quest.esp
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: When they sold off the Butcher's things, I saw it lying on the table for three septims. It looked lonely, so I bought it.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: And now a reader has come, just as she said.
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 0DBA22:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
-  Flags:
-  - OR
   Data:
     MutagenObjectType: GetIsIDConditionData
-    Object: 01412E:Skyrim.esm
-  ComparisonValue: 1
-- MutagenObjectType: ConditionFloat
-  Flags:
-  - OR
-  Data:
-    MutagenObjectType: GetIsIDConditionData
-    Object: 01412F:Skyrim.esm
-  ComparisonValue: 1
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetIsIDConditionData
-    Object: 014130:Skyrim.esm
+    Object: 01411A:Skyrim.esm
   ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Data:

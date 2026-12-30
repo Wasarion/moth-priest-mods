@@ -1,4 +1,4 @@
-# G0 to G3: the song, Scouts-Many-Marshes and the lexicon (stages 80 to 85)
+# G0 to G3: the song, Shahvee and the lexicon (stages 80 to 85)
 
 Build sheet, 20 Dec 2026 (plan t48, Part G); G1 to G3 are built (see each section). "What G0 found" was checked in the game's files and in the running game. The story is `quest.md`, "Stage 80 to 87: Windhelm", and `books/the-blind-one-who-walked.md`, both in dusk-wing-writer. The fight on the bridge (stage 87) has its own sheet, [bridge](bridge.md).
 
@@ -6,9 +6,9 @@ Build sheet, 20 Dec 2026 (plan t48, Part G); G1 to G3 are built (see each sectio
 
 | Stage | What happens | Set by | Piece |
 |---|---|---|---|
-| 75 (built) | Luna's whisper. Objective 75 points at Scouts-Many-Marshes | the end of the whisper | F6 |
-| 80 | The Argonians sing about a blind girl off a boat | the end of the first verse and chorus, or Scouts's talk if the player asks first | G1, G2 |
-| 82 | Scouts tells Kota-Wasseek's story | his answer about the speaking-thing | G2 |
+| 75 (built) | Luna's whisper. Objective 75 points at Shahvee | the end of the whisper | F6 |
+| 80 | The Argonians sing about a blind girl off a boat | the end of the first verse and chorus, or Shahvee's answer or the song sheet if one of them comes first | G1, G2 |
+| 82 | The player learns Kota-Wasseek's story | Shahvee's answer, or reading the song sheet | G2 |
 | 85 | The player has the lexicon | getting it, whichever way | G3 |
 
 ## What G0 found
@@ -48,43 +48,49 @@ Built 20 Dec. What is in the plugin:
 
 **The scenes** `MPM_MQ_DockSongScene1` to `3`, one per verse: dialogue actions only, no packages, so the men go on hauling while they sing (checked in the game). The leader's lines have a forced subtitle; the answers "Ho!" don't. The end of verse 1 sets stage 80 (its last line's end fragment). Then verses 2 and 3. If the player walks off, fights or stage 85 comes, the verse stops; next time the song begins again at verse 1. After the whole song it rests 3 game hours.
 
-**Stage 80:** journal entry, objective 75 completed, objective 80 *Ask Scouts-Many-Marshes about the song* on his alias.
+**Stage 80:** journal entry, objective 75 completed, objective 80 *Ask Shahvee about the song* on her alias.
 
-**The sheet** `MPM_MQ_DockSongSheet` (*The Blind One Who Walked*): a book with the story's full text, on a crate at 140795, 33690. Nobody owns it: free to take.
+**The sheet** `MPM_MQ_DockSongSheet` (*The Blind One Who Walked*): a book with the song, and since 30 Dec the story on its back, on a crate at 140795, 33690. Nobody owns it: free to take.
 
 **Voices:** chanted stand-ins (Windows' voice) on the PC only. A sung recording can replace them later.
 
 **Tested in the game** (`mod.json`, from `MPM_G-Docks`): the song by day with stage 80, no song at night, walking off and back, another leader when Neetrenaza is dead, no song when all three men are dead. By hand also: a talk with Scouts pauses the song; nothing more after the whole song (the rest); nothing at the gate. Stage 85 stopping the song is tested in G3's tests. Known: a "Ho!" from far away may show no subtitle.
 
-## Scouts-Many-Marshes (G2)
+## Shahvee tells the story (G2)
 
-Built 20 Dec. His vanilla record, favour and training stay as they are. What is in the plugin:
+Built 20 Dec with Scouts-Many-Marshes and stand-in voices. Changed 30 Dec: now **Shahvee** tells it, with lines the game already has in her voice, and the story itself is on the back of the song sheet. Her vanilla record and her own favour stay as they are.
 
-**The talk**, in `MPM_MQ_Quest` (Player Dialogue tab), two Top-Level branches:
+**The talk**, in `MPM_MQ_Quest` (Player Dialogue tab), two Top-Level branches. The records keep their first names (`MPM_MQ_Scouts…`):
 
-| Player says (topic) | He says | Then |
+| Player says (topic) | She says (the game's own line) | Then |
 |---|---|---|
-| "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "It's an old song, as old as the docks…", "Kota-Wasseek was her name…", "Later she sent us a speaking-thing…", "The trader gave us her words along with it: 'Keep it until a reader comes.'…" | offers the two questions below |
-| "Do your people know of a blind girl from Black Marsh?" (`MPM_MQ_ScoutsMarsh`, branch `MPM_MQ_ScoutsMarshBranch`): stage 75 done, 80 not done | the same story; only the first line is another: "There is a song about her, as old as the docks…" | sets 80 (`TIF__060002D7`), offers the two questions |
-| "What happened to it?" (`MPM_MQ_ScoutsWhatHappened`) | Calixto dead (`GetDeadCount Calixto > 0`, the first answer): "When they sold off the Butcher's things…", "And now a reader has come…" / alive: "Someone was hungry…", "Now it sits in that Imperial's house of curiosities…" | sets 82 if it isn't (`TIF__060002D9`, `TIF__060002DA`); offers "Where did she go?" |
-| "Where did she go?" (`MPM_MQ_ScoutsWhereWent`) | "South, to the stone-folk's door, where the water falls…" | offers "What happened to it?" |
+| "What is that song about?" (`MPM_MQ_ScoutsSong`): stage 80 done, stage below 85 | "It's all in this note." (0DBA27) | gives the sheet, if the player hasn't got one, and sets 82 (`TIF__060002D5`); offers the two questions below |
+| "Do your people know of a blind girl from Black Marsh?" (`MPM_MQ_ScoutsMarsh`): stage 75 done, 80 not done | the same | the same, and sets 80 first (`TIF__060002D7`) |
+| "I'm going south, to the stone-folk's door." (`MPM_MQ_ScoutsWhereWent`): only Shahvee | "Be careful!" (06CB2C) | nothing |
+| "Do you still have the speaking-thing?" (`MPM_MQ_ScoutsWhatHappened`): only Shahvee, and only if Calixto is dead (`GetDeadCount Calixto > 0`) | "Of course." (0DBA22) | gives the lexicon, which sets 85 (`TIF__060002D9`) |
 
-- The follow-up questions are only offered after the story (links), as in the game's own talks. After stage 82 the story stays on offer ("What is that song about?") until 85, so the player can hear it and ask again.
-- Each answer has these conditions: `GetIsID` Scouts-Many-Marshes OR Neetrenaza OR Stands-In-Shallows (so the CK knows their voice type, `MaleArgonian` for all three), AND `GetIsAliasRef Teller`. One set of recordings serves whoever tells it.
-- **Calixto dead:** Scouts gives his other answer and stage 82 is set. Since G3 he also gives the lexicon, which sets 85.
+- **The sheet's back** has the story in Shahvee's hand: Kota-Wasseek's name, where the stone-folk's door is, what the speaking-thing is, that Calixto has it now, and that she will buy it back if anything happens to him.
+- **Reading the sheet is enough.** It lies on a crate by the pier, so a player may read it without asking anybody. From stage 75 on, reading it sets 80 and 82 too (`MPM_MQ_DockSongSheetScript`). Both ways go through `KnowStory` in `MPM_MQ_LexiconAliasScript`.
+- **If Calixto is dead already**, asking or reading sets only 80. Objective 80 keeps pointing at Shahvee and the Assemblage stays open, until she (or one of the men) gives the lexicon. That sets 82 and 85 together.
+- **If Shahvee is dead**, Scouts-Many-Marshes, Neetrenaza or Stands-In-Shallows answers. "It's all in this note." is recorded for their voice too (`MaleArgonian`). The other two lines aren't, so they don't have those questions. If Calixto is dead as well, they give the lexicon together with the sheet (`TellStory`).
+- After stage 82 "What is that song about?" stays on offer until 85, so the player can come back when Calixto is dead.
+- Three lines that fit better don't work: 056551 (about a Dwemer ruin), 02B99E ("Free me of my burden") and 02266A ("Please take the Lexicon."). The question isn't offered. All three belong to *Unfathomable Depths* (`MS04`). See [hall.md](hall.md), "Which lines can be borrowed".
+- Every answer has `GetIsID` for who may say it, AND `GetIsAliasRef Teller`.
 
-**The teller**, the alias `Teller` (26) of `MPM_MQ_Quest`: Optional and **Protected** (only the player can kill him), empty at first. A new alias in a quest that is already running stays empty in old saves, so a script fills it, not the quest's start.
+**The teller**, the alias `Teller` (26) of `MPM_MQ_Quest`: Optional and **Protected** (only the player can kill her), empty at first. A new alias in a quest that is already running stays empty in old saves, so a script fills it, not the quest's start.
 
-**The box** `MPM_MQ_DocksTrigger` has a second script, `MPM_MQ_DocksTellerScript` (beside G1's `MPM_MQ_DocksTriggerScript`). Each time the player comes onto the docks, from stage 75 until 82:
-- it picks the teller from the song quest's aliases: Scouts-Many-Marshes, or if he is dead Neetrenaza, or else Stands-In-Shallows (a living teller is kept);
-- it makes the Argonian Assemblage public and unlocks its door (`0x0A17DE`), so the player can find Scouts there at night without trespassing. The door locks itself again later, so this is done each time.
-After stage 82 the next arrival on the docks makes the Assemblage private again. Objective 80 now also points at the teller, beside the old `ScoutsManyMarshes` alias.
+**The box** `MPM_MQ_DocksTrigger` has a second script, `MPM_MQ_DocksTellerScript` (beside G1's `MPM_MQ_DocksTriggerScript`). Each time the player comes onto the docks:
+- from stage 75 until 85 it picks the teller from the song quest's aliases: Shahvee, or if she is dead Scouts-Many-Marshes, Neetrenaza, or else Stands-In-Shallows. In a save from before 30 Dec Shahvee takes over from Scouts here;
+- from stage 75 until 82 it makes the Argonian Assemblage public and unlocks its door (`0x0A17DE`), so the player can find her there at night without trespassing. The door locks itself again later, so this is done each time.
+After stage 82 the next arrival on the docks makes the Assemblage private again.
 
-**Objective 82** *Get the Dwemer lexicon from Calixto's House of Curiosities*: since G3 its marker is the lexicon on display (alias `Lexicon`). Journal entry 82: Scouts's story, and that the song says she went south, to where the water falls.
+**The markers** of objectives 75 and 80 are the alias `ScoutsManyMarshes` (25) and the teller. Alias 25 holds Shahvee now. It keeps its old name, because a running save would lose a renamed one. In a save from before 30 Dec it still holds Scouts, so the marker points at him too, until the lexicon is found.
 
-**Voices:** stand-ins (Windows' voice, made lower) on the PC only, as `MaleArgonian`.
+**Objective 82** *Get the Dwemer lexicon from Calixto's House of Curiosities*: since G3 its marker is the lexicon on display (alias `Lexicon`). Journal entry 82: Kota-Wasseek's story, and that the song says she went south, to where the water falls.
 
-**Tested in the game** (`mod.json`, from `MPM_G-Docks`): by day with the song (story, both questions, stage 82, objectives; the teller doesn't die from a deadly blow); at night in the Assemblage without the song (door unlocked, the question without the song, 80 then 82, no bounty); Calixto dead (the other answer, 82); Scouts dead (Neetrenaza tells it, and is Protected); leaving after the story and asking again. G1's five tests pass with the new script on the box. **Not tested:** Stands-In-Shallows as teller (Scouts and Neetrenaza both dead). The Assemblage becoming private again after 82 is tested in G3.
+**Voices:** the game's own lines, borrowed, not copied ([architecture.md](architecture.md), "Voice and sound"). Scouts's recorded story went with this change.
+
+**Tested in the game** (`mod.json`, from `MPM_G-Docks`): Shahvee by day (the sheet, the door, stage 82, no second sheet, a deadly blow doesn't kill her); Calixto dead (she gives the lexicon); Shahvee and Calixto dead (Scouts gives both); the sheet read from its crate, with Calixto alive and dead; at night in the Assemblage (no bounty). **Not tested:** Neetrenaza and Stands-In-Shallows as tellers.
 
 ## The lexicon (G3)
 
@@ -97,7 +103,7 @@ Built 21 Dec. What is in the plugin:
 **The alias `Lexicon`** (27) of `MPM_MQ_Quest`: *Optional* and *Quest Object* (it can't be sold or dropped), empty at first, with the script `MPM_MQ_LexiconAliasScript` (its properties auto-filled):
 - **Stage 82** calls `Show()` before objective 82 is shown: if Calixto is alive, the lexicon and its card are switched on and the alias holds the lexicon, so objective 82's marker points at the shelf.
 - **Taken from the shelf** (stolen, seen or not): the alias's `OnContainerChanged` sets stage 85. The lexicon in the pack is the shelf's own.
-- **Bought** (`Sell`) or **given by Scouts** (`Give`): a new lexicon is placed, held by the alias and put in the pack, and stage 85 is set. Stage 85 then switches the shelf's copy and its card off (`Finish`). So there is only ever one.
+- **Bought** (`Sell`) or **given by the Argonians** (`Give`): a new lexicon is placed, held by the alias and put in the pack, and stage 85 is set. Stage 85 then switches the shelf's copy and its card off (`Finish`). So there is only ever one.
 
 **Calixto's talk**, in `MPM_MQ_Quest`, branch `MPM_MQ_CalixtoBranch` (Top-Level). Every answer has `GetIsID Calixto`:
 
@@ -111,9 +117,9 @@ Built 21 Dec. What is in the plugin:
 | the same | 83 not done; less Speech | "Very well, just let me know when you have the necessary funds." (0C6E2A) | offers the 500 gold answer again; the player may try again |
 | "Another time." (`MPM_MQ_CalixtoLeave`) | | (nothing) | ends the talk |
 
-**Calixto dead.** Scouts's dead-Calixto answer to *What happened to it?* (`TIF__060002D9`, G2) now also gives the lexicon (`Give`) and so sets 85. It is on offer whenever the story is, so it covers both cases: Calixto dead before 82, and Calixto dying while the lexicon is still on the shelf (then the player can also just take it there).
+**Calixto dead.** Shahvee's answer to *Do you still have the speaking-thing?* (`TIF__060002D9`, G2) gives the lexicon (`Give`) and so sets 85. It is on offer after *What is that song about?*, so it covers both cases: Calixto dead before 82, and Calixto dying while the lexicon is still on the shelf (then the player can also just take it there).
 
-**Stage 85** (journal "I have the speaking-thing: a Dwemer lexicon. The song says Kota-Wasseek went south from Windhelm, to the stone-folk's door where the water falls."): objective 82 done, objective 85 *Find the Dwarven door where the water falls, south of Windhelm* shown. Its marker is the alias `Waterfall` (28), filled here with Broken Helm Hollow's map marker (`016219`, the game's own, persistent), about 1,100 units from the waterfall; Part H can point it at the door. The marker is found with `Game.GetFormFromFile`, so no property points at a vanilla reference. Stage 85 also stops the song's quest (G1), and clears the teller (Scouts is no longer Protected).
+**Stage 85** (journal "I have the speaking-thing: a Dwemer lexicon. The song says Kota-Wasseek went south from Windhelm, to the stone-folk's door where the water falls."): objective 82 done, objective 85 *Find the Dwarven door where the water falls, south of Windhelm* shown. Its marker is the alias `Waterfall` (28), filled here with Broken Helm Hollow's map marker (`016219`, the game's own, persistent), about 1,100 units from the waterfall; Part H can point it at the door. The marker is found with `Game.GetFormFromFile`, so no property points at a vanilla reference. Stage 85 also stops the song's quest (G1), and clears the teller (whoever it was is no longer Protected).
 
 **Quiet stage 83:** Calixto was talked down to 200 gold.
 
@@ -121,7 +127,7 @@ Built 21 Dec. What is in the plugin:
 
 **Calixto is essential** in the game until *Blood on the Ice* (`MS11PreEssentializing`); the tests that kill him stop that quest first, as G2's did.
 
-**Tested in the game** (`mod.json`, from `MPM_G-Docks`), nine tests: bought for 500 (gold taken, the shelf's copy and card gone, the song stopped, objectives 82 done and 85 shown); not enough gold, and *Another time*; persuaded, then 200; persuasion refused; taken from the shelf with Calixto away, and with him beside the player; Calixto dying after 82 (Scouts gives it); Calixto's own museum tour still works; the Assemblage is private again after 82 (door locked, trespassing). G2's Calixto-dead test now also checks the lexicon and 85. **Not tested:** the bounty for a theft Calixto sees (the test picks the lexicon up by script, and the game gave no bounty for that; a pick-up by hand wasn't tried); the voices (stand-ins only).
+**Tested in the game** (`mod.json`, from `MPM_G-Docks`), nine tests: bought for 500 (gold taken, the shelf's copy and card gone, the song stopped, objectives 82 done and 85 shown); not enough gold, and *Another time*; persuaded, then 200; persuasion refused; taken from the shelf with Calixto away, and with him beside the player; Calixto dying after 82 (Shahvee gives it); Calixto's own museum tour still works; the Assemblage is private again after 82 (door locked, trespassing). G2's Calixto-dead test now also checks the lexicon and 85. **Not tested:** the bounty for a theft Calixto sees (the test picks the lexicon up by script, and the game gave no bounty for that; a pick-up by hand wasn't tried); the voices (stand-ins only).
 
 ## The test save
 

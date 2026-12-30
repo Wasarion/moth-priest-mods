@@ -27,8 +27,9 @@ Quest Property MPM_MQ_TalkCheck Auto
 {A small quest whose one alias (Talker) finds whoever is talking with the player.}
 
 ReferenceAlias Property ScoutsManyMarshes Auto
-{This quest's own alias (Unique Actor), filled when the quest starts. A property that points straight at
-him would make the CK copy him into our plugin.}
+{This quest's own alias (Unique Actor), filled when the quest starts. It holds Shahvee since 30 Dec; the name
+is from when Scouts-Many-Marshes told the story, and stays so that running saves keep working. A property that
+points straight at her would make the CK copy her into our plugin.}
 
 Int Property WokeStage = 75 Auto
 {The whisper has been heard.}
@@ -119,7 +120,7 @@ Function ShowMoth(Actor player)
 EndFunction
 
 
-; Stage 75 calls this: Scouts-Many-Marshes for the Main Quest's alias, which is empty in a game that was
+; Stage 75 calls this: Shahvee (see ScoutsManyMarshes above) for the Main Quest's alias, which is empty in a game that was
 ; running before that alias was made.
 Function FindScouts(ReferenceAlias questAlias)
 	ObjectReference scouts = ScoutsManyMarshes.GetReference()

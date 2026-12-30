@@ -1,12 +1,12 @@
 Scriptname MPM_MQ_DocksTellerScript extends ObjectReference
 {The box over Windhelm's docks (The Last Dusk, piece G2), a second script beside MPM_MQ_DocksTriggerScript.
-From stage 75 until stage 82, each time the player comes onto the docks:
-- it picks who tells Kota-Wasseek's story (the alias Teller of the Main Quest, which is Protected):
-  Scouts-Many-Marshes, or if he is dead Neetrenaza, or else Stands-In-Shallows;
-- it lets the player into the Argonian Assemblage, where they sleep at night: the cell is made public and its
+Each time the player comes onto the docks, from stage 75:
+- until stage 85 it picks who tells Kota-Wasseek's story (the alias Teller of the Main Quest, which is
+  Protected): Shahvee, or if she is dead Scouts-Many-Marshes, Neetrenaza, or else Stands-In-Shallows;
+- until stage 82 it lets the player into the Argonian Assemblage, where they sleep at night: the cell is made public and its
   door unlocked (the door locks itself again later, so this is done each time).
 After stage 82 the cell is made private again, the next time the player comes onto the docks.
-The three men come from the song's quest (MPM_MQ_DockSong), which the other script starts: no property points at
+The four come from the song's quest (MPM_MQ_DockSong), which the other script starts: no property points at
 a vanilla person. Vanilla only (no SKSE).}
 
 Quest Property MPM_MQ_Quest Auto
@@ -33,22 +33,28 @@ Int Property FromStage = 75 Auto
 {Luna's whisper sent the player to Windhelm.}
 
 Int Property ToldStage = 82 Auto
-{Scouts has told the story.}
+{The player knows the story.}
+
+Int Property HasItStage = 85 Auto
+{The player has the lexicon: nothing more to tell.}
 
 
 Event OnTriggerEnter(ObjectReference akActionRef)
 	If akActionRef != Game.GetPlayer()
 		Return
 	EndIf
-	If MPM_MQ_Quest.GetStageDone(ToldStage)
-		AssemblageCell.SetPublic(False)
-		Return
-	EndIf
 	If !MPM_MQ_Quest.GetStageDone(FromStage)
 		Return
 	EndIf
-	AssemblageCell.SetPublic(True)
-	AssemblageDoor.Lock(False)
+	If MPM_MQ_Quest.GetStageDone(ToldStage)
+		AssemblageCell.SetPublic(False)
+	Else
+		AssemblageCell.SetPublic(True)
+		AssemblageDoor.Lock(False)
+	EndIf
+	If MPM_MQ_Quest.GetStageDone(HasItStage)
+		Return
+	EndIf
 	Int waited = 0
 	While !MPM_MQ_DockSong.IsRunning() && waited < 20		; the other script starts it
 		Utility.Wait(0.5)
@@ -59,11 +65,11 @@ EndEvent
 
 
 Function PickTeller()
-	Actor now = Teller.GetActorRef()
-	If now && !now.IsDead()
-		Return
+	; Shahvee is the song quest's alias 4. No property: a running save would not fill a new one.
+	Actor next = Living(MPM_MQ_DockSong.GetAlias(4) as ReferenceAlias)
+	If !next
+		next = Living(ScoutsManyMarshes)
 	EndIf
-	Actor next = Living(ScoutsManyMarshes)
 	If !next
 		next = Living(Neetrenaza)
 	EndIf
@@ -71,7 +77,9 @@ Function PickTeller()
 		next = Living(StandsInShallows)
 	EndIf
 	If next
-		Teller.ForceRefTo(next)
+		If Teller.GetActorRef() != next
+			Teller.ForceRefTo(next)
+		EndIf
 	Else
 		Teller.Clear()
 	EndIf
