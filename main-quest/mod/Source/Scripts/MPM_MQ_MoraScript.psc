@@ -162,6 +162,8 @@ Function Offer()
 	EndIf
 	bOffering = True
 	SetStage(20)
+	; So the talk can't be opened again in the meantime.
+	MPM_MQ_MoraTalkRef.Disable()
 	; Until the talk's menu is closed.
 	Utility.Wait(0.5)
 	Message offer = Game.GetFormFromFile(0x00000F79, "Moth Priest - Main Quest.esp") as Message
