@@ -1,7 +1,7 @@
 Scriptname MPM_MQ_SolvigNightScript extends ReferenceAlias
 {Solvig after the fight at her house (The Last Dusk, piece C8).
 Once Brother Ulpius yields (stage 53), she gets up from her wound: no more bleedout, her herb knife
-put away, the game's own bandages on her arms and head, and her rest package (on this alias) takes her inside to lie in her bed, bandaged, until
+put away, the game's own bandages on her arms and head, and her rest package (on this alias) takes her inside to sit in the chair by the table, until
 the night's scene (stage 58).
 A script of its own next to MPM_MQ_SolvigAliasScript and MPM_MQ_SolvigFightScript, so those stay as
 test saves know them. Vanilla only (no SKSE).}

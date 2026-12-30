@@ -120,6 +120,8 @@ Function TryStart()
 
 	CoverWithMoths(luna)
 	WhisperMarker.GetReference().MoveTo(luna, 0.0, 0.0, 110.0)
+	; She turns to the player and stays so while Velenne speaks (MothsFlyOff ends it).
+	luna.SetLookAt(player, True)
 	MPM_MQ_DuskScene.Start()
 	RegisterForSingleUpdateGameTime(RetryHours)
 EndFunction
@@ -150,6 +152,7 @@ EndFunction
 
 ; Velenne's last line calls this: the moths lift and scatter, then are removed.
 Function MothsFlyOff()
+	GetActorReference().ClearLookAt()
 	If !moths
 		Return
 	EndIf

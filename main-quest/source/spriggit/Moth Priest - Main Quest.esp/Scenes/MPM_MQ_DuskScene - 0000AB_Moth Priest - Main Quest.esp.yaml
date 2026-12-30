@@ -45,6 +45,9 @@ Actions:
 - Name: ''
   ActorID: 0
   Index: 2
+  Flags:
+  - FaceTarget
+  - HeadtrackPlayer
   StartPhase: 1
   EndPhase: 1
   Topic: 0000AF:Moth Priest - Main Quest.esp
@@ -56,6 +59,9 @@ Actions:
 - Name: ''
   ActorID: 0
   Index: 3
+  Flags:
+  - FaceTarget
+  - HeadtrackPlayer
   StartPhase: 2
   EndPhase: 2
   Topic: 0000B1:Moth Priest - Main Quest.esp

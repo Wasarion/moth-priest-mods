@@ -2,7 +2,7 @@
 
 Build sheet, 14 Dec 2026 (plan t44, piece C8). The lines are the story's own (`quest.md`, "Stage 58, that night", and the Stages table row 58), in dusk-wing-writer.
 
-After the fight, once Brother Ulpius yields, Solvig gets up from her wound and goes to lie in her bed. When the player has read the writ (stage 55), the quest waits for full dark (20:00) and for the player to be in the house. Then a Duskwing Moth comes in out of the dark behind Luna and flies to her face. A woman's voice that nobody here knows whispers through it (Jodanya, Solitude's lamplighter, by Moth Whisper). Luna and Solvig talk, and Solvig sends Luna away with the player. The scene's end sets stage 58.
+After the fight, once Brother Ulpius yields, Solvig gets up from her wound, goes in and sits down in the chair by the table (in her bed until 30 Dec). When the player has read the writ (stage 55), the quest waits for full dark (20:00) and for the player to be in the house. Then a Duskwing Moth comes in out of the dark behind Luna and flies to her face. A woman's voice that nobody here knows whispers through it (Jodanya, Solitude's lamplighter, by Moth Whisper). Luna and Solvig talk, and Solvig sends Luna away with the player. The scene's end sets stage 58.
 
 Not in this piece: Luna following the player to Solitude, and the objective's marker on Solitude (C9).
 
@@ -37,7 +37,13 @@ Not in this piece: Luna following the player to Solitude, and the objective's ma
 | `MPM_MQ_SolvigBed` | not a new record: the editor ID given to the double bed already in the house (ref 0x069 in `MPM_MQ_SolvigHouse`), so the package can point at it |
 | `MPM_MQ_LunaNightStand` | scene package for Luna: a copy of `MPM_MQ_LunaDuskStand`, sandbox near her editor location (home), radius 150, with sitting, furniture, idle markers, eating, sleeping and conversation off |
 
-## Solvig in bed
+## Solvig in the chair (30 Dec)
+
+Wasarion's play-through: "Solvig talks to player while laying down sleeping." In her bed she was asleep for the game (`GetSleepState` 3), eyes shut, and talked all the same. So `MPM_MQ_SolvigRest` now points at the chair by the table, `MPM_MQ_SolvigChair` (ref 0x041, already in the house, now persistent so that a package can point at it). She sits there awake through the night's scene, and gets up at stage 60 as before. A save from between stages 53 and 60 keeps her in bed: the package it holds doesn't look at the new place.
+
+What follows is how she lay in bed; the package and its fragment are the same.
+
+## Solvig in bed (until 30 Dec)
 
 - `MPM_MQ_SolvigRest`, on the Solvig alias, above her other packages: she lies in her bed in the house, awake, conditions: stage 53 done, stage 200 not done. (200 for now, as `MPM_MQ_LunaStayHome` does: she stays in bed while Luna is away; Part E may change it.)
 - A copy of `WhiterunTempleWoundedSoldierRestingPackage` (Sit), with Sit Location and Search Criteria set to her own bed in the house.
@@ -86,6 +92,12 @@ In the first play-through the player stood in the house after dark and nothing h
 - **Only inside:** the scene needs all three in the same *interior*. Before, it could have begun outside at the door, if the writ was read there at night while Luna and Solvig were still out.
 
 The new script is `MPM_MQ_LunaNightComingScript` on the Luna alias. It holds the property for the new scene, because a property added to a script that a save already knows stays empty in that save. The new lines have stand-in voices, on the PC only and not in the repo.
+
+## Solvig's house and the mill, after the play-through (30 Dec)
+
+- **Asleep is asleep** ("Could wake Solveig up in the middle of the night to get the supper."). The game lets the player press E on somebody in bed and talk to them where they lie. `MPM_MQ_SolvigAsleepScript` on the Solvig alias blocks her own activation, so every E on her comes to the script first. If she sleeps, `MPM_MQ_SolvigAsleepMessage` (0xF55) says "Solvig is fast asleep. Come back in the morning." If she is up, the talk opens as always. She sleeps from 22:00 to 5:00. Only Solvig has this, nobody else.
+- **The alchemy table is behind the house** ("Cramped around the alchemy table in Solveigs hut."). The one inside (ref 0x07D) is gone. The new one, 0xF54, stands at -40630, 72846, -13743 against the back wall, where the walking paths have a gap anyway, so they needed no change.
+- **Luna faces the player at the mill** ("Luna turns away from the player. A bit weird."). `MPM_MQ_LunaAliasScript` calls `SetLookAt(player, True)` as the moths come: she stands up, turns to the player and stays so while Velenne speaks. `MothsFlyOff` ends it. Luna's own two lines in `MPM_MQ_DuskScene` have the scene flags *Face Target* and *Headtrack Player*.
 
 ## The test save `MPM_C-Night`
 

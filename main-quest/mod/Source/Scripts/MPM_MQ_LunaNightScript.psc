@@ -16,7 +16,7 @@ ReferenceAlias Property WhisperMarker Auto
 {The quest's XMarker that speaks Jodanya's line. It is moved to Luna's head first.}
 
 ReferenceAlias Property Solvig Auto
-{Solvig, in her bed.}
+{Solvig, in the chair by the table.}
 
 Activator Property MPM_CritterMothDuskwing Auto
 {The moth (from Moth Priest - Duskwing Moth).}

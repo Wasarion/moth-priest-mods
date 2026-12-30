@@ -596,6 +596,11 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_SolvigRest
         Object: 000103:Moth Priest - Main Quest.esp
+    - Name: MPM_MQ_SolvigAsleepScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SolvigAsleepMessage
+        Object: 000F55:Moth Priest - Main Quest.esp
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
