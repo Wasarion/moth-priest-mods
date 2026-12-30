@@ -1,0 +1,30 @@
+FormKey: 000F71:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - Random
+  - RandomEnd
+PreviousDialog: 000F70:Moth Priest - Main Quest.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I was reading. I'm always reading. It's better than lying awake.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000B8:Moth Priest - Main Quest.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - Main Quest.esp
+    Stage: 10
