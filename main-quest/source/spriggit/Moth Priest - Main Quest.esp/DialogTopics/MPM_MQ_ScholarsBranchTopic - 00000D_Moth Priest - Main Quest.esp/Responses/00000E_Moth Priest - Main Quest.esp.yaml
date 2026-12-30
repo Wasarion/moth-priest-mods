@@ -2,6 +2,10 @@ FormKey: 00000E:Moth Priest - Main Quest.esp
 VirtualMachineAdapter:
   Scripts:
   - Name: TIF__0500000E
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_SolvigNote
+      Object: 000F74:Moth Priest - Main Quest.esp
   ScriptFragments:
     MutagenObjectType: ScriptFragments
     FileName: TIF__0500000E
@@ -12,53 +16,12 @@ VirtualMachineAdapter:
 Flags:
   Flags:
   - SayOnce
+  - InvisibleContinue
 PreviousDialog: Null
 FavorLevel: None
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Velenne's lot? The old books call them the Dusk Wing Cult. Heretics.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: They went blind, scattered, and died out centuries ago. Or so the books say.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 3
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Odd thing, though. A herb-woman from Morthal comes and asks me the same question every year or two.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 4
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Solvig, her name is. Never buys a book, but she always brings snowberries.
-  ScriptNotes: ''
-  Edits: ''
+LinkTo:
+- 000F72:Moth Priest - Main Quest.esp
+ResponseData: 0E3025:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

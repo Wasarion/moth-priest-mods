@@ -1,0 +1,13 @@
+FormKey: 000F77:Moth Priest - Main Quest.esp
+Flags:
+  Flags:
+  - Goodbye
+PreviousDialog: Null
+FavorLevel: None
+ResponseData: 0B823F:Skyrim.esm
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 01E7D5:Skyrim.esm
+  ComparisonValue: 1

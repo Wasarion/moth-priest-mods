@@ -11,43 +11,12 @@ VirtualMachineAdapter:
       FragmentName: Fragment_0
 Flags:
   Flags:
-  - Goodbye
+  - InvisibleContinue
 PreviousDialog: 0008ED:Moth Priest - Main Quest.esp
 FavorLevel: None
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Keep your voice down. Yes, I have it. Urag sent it down from the College, because he can't get rid of it.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: He's thrown it into the Sea of Ghosts three times. Every morning it was back on his shelf, dry. Now it's my turn.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 3
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: I've seen what books like this do to people. Take it, and don't read it under this roof.
-  ScriptNotes: ''
-  Edits: ''
+LinkTo:
+- 000F76:Moth Priest - Main Quest.esp
+ResponseData: 03DD2D:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

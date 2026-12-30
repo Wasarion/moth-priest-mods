@@ -1,0 +1,31 @@
+FormKey: 000F74:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_SolvigNote
+Name:
+  TargetLanguage: English
+  Value: Solvig's Note
+Model:
+  File: Clutter\Books\Note01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <font face='$HandwrittenFont'>
+
+    To anybody who asks about Velenne the Unlit.
+
+
+    The old books say her followers went blind, scattered, and died out centuries ago. I don't think the books know.
+
+
+    If you know more than they do, come and see me in Morthal. I sell herbs. Ask for Solvig. There will be soup.
+
+    </font>
+PickUpSound: 0C7A54:Skyrim.esm
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+InventoryArt: 097788:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''

@@ -44,13 +44,14 @@ One top-level topic in our quest, `MPM_MQ_BlackBook`, for both Nelacar and Urag.
 
 | Who answers | Responses (at most 150 characters each) |
 |---|---|
-| Nelacar | 1. "Keep your voice down. Yes, I have it. Urag sent it down from the College, because he can't get rid of it." 2. "He's thrown it into the Sea of Ghosts three times. Every morning it was back on his shelf, dry. Now it's my turn." 3. "I've seen what books like this do to people. Take it, and don't read it under this roof." Then stage 70 |
-| Urag, if stage 26 is done | 1. "You again. First the herb-woman's heretics, now this. You keep strange reading." 2. "It's not here anymore. Nelacar has it, down at the inn." |
-| Urag otherwise | "It's not here anymore. Nelacar has it, down at the inn." |
+| Nelacar | "It's about time someone arrived. Here, make sure this is handled properly." (03DD2D) Then, in the topic `MPM_MQ_BlackBookCareful`: "Careful with that." (0B823F) Then stage 70 |
+| Urag | "Well all right. Here, I scribbled down the last place I'd heard about. Check it out, but be careful." (028A06) Then the player gets his slip of paper, once (`MPM_MQ_UragSlip`): "The black book: Nelacar has it, at the Frozen Hearth. / I threw it in the sea three times. It came back." |
 
-Only Nelacar's answer sets a stage. None is *Say Once*: the stage is what stops them, as everywhere in this quest.
+Since 30 Dec these are the game's own lines, in the people's own voices ([architecture.md](architecture.md), "Voice and sound"). The numbers are the lines' form IDs in `Skyrim.esm`. What the old lines told is on Urag's slip and in the journal.
 
-**Stage 26:** Urag's answer about Velenne (0x00E) also sets 26. A save where he answered before F1 has no 26, and he skips the extra line.
+Only Nelacar's answer sets a stage: his first line carries the script, and it runs when that line ends. None is *Say Once*: the stage is what stops them, as everywhere in this quest.
+
+**Stage 26:** Urag's answer about Velenne (0x00E) also sets 26. Nothing reads it since 30 Dec: his "You again" (0x1CE) is gone, because the game has no recorded line for it. The stage stays, for games already begun.
 
 **Stage 70** has the story's journal text and the objective *Read Index of Lost Things*, with no marker: the book is in the pack. Its fragment completes objective 65, gives the book, and switches the counter's copy off. Jodanya's "The book will wait" stops at 70 already (E6).
 
@@ -62,7 +63,8 @@ Only Nelacar's answer sets a stage. None is *Say Once*: the stage is what stops 
 | The counter's copy `MPM_MQ_IndexDeskRef` | 0x1CB |
 | The movable static of the copy, `MPM_MQ_IndexCopy` (29 Dec) | 0x8EE |
 | The branch `MPM_MQ_BlackBookBranch` (Top-Level) and topic `MPM_MQ_BlackBook` (29 Dec: before, `MPM_MQ_UragIndexBranch` and `MPM_MQ_UragIndex`) | 0x1CC, 0x1CD |
-| Urag's pointer with "You again" (needs 26), Urag's pointer, Nelacar's answer | 0x1CE, 0x8ED, 0x1CF |
+| Urag's pointer, Nelacar's answer, Nelacar's second line (topic, line) | 0x8ED, 0x1CF, 0xF76, 0xF77 |
+| Urag's slip `MPM_MQ_UragSlip` | 0xF75 |
 | The alias `Nelacar` (before 29 Dec: `Urag`) | 23 in `MPM_MQ_Quest` |
 | The alias `IndexBook` (Optional, Quest Object) | 24 in `MPM_MQ_Quest` |
 
@@ -164,10 +166,10 @@ The player can't get stuck. It wasn't tried live because of that autosave: our t
 ## Tests for F1
 
 1. **In through the inn's door** (29 Dec): from `MPM_E-Library`, after Jodanya's warning, the player goes in from the street. Objective 65 points at Nelacar, the copy is on the counter (picture) and can't be activated.
-2. **Nelacar's talk:** three responses in order; stage 70; objective 65 completed, 70 shown; the book in the pack, held by `IndexBook`; the copy gone.
-3. **Urag's pointer**, without and with 26: Nelacar has it. No book, no stage.
+2. **Nelacar's talk:** both lines in order; stage 70; objective 65 completed, 70 shown; the book in the pack, held by `IndexBook`; the copy gone.
+3. **Urag's pointer:** his line, and his slip in the pack. No book, no stage.
 4. **Only once:** the topic is gone after stage 70.
-5. **Urag's stage 25 answer** sets 25 and 26.
+5. **Urag, Farengar and Lami on Velenne:** each gives the answer and the note, but the player gets only one note. Urag's sets 25 and 26.
 6. **Jodanya** no longer says "The book will wait" after 70.
 
 All six passed on 19 Dec, when Urag still gave the book. The first four are new since 29 Dec. They are in `mod.json`, with (F1) in their names.

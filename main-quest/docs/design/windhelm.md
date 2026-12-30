@@ -103,12 +103,12 @@ Built 21 Dec. What is in the plugin:
 
 | Player says (topic) | Conditions | Calixto says | Then |
 |---|---|---|---|
-| "I'm looking for a Dwemer lexicon." (`MPM_MQ_CalixtoLexicon`) | stage 82 done, 85 not done | "Ah, the Dwarven piece! No one knows what it does, and that is what makes it priceless. Well, almost priceless." | offers the four below |
-| "I'll take it. (500 gold)" (`MPM_MQ_CalixtoBuy`) | 83 not done; the player has 500 gold | "A pleasure doing business with you. Do tell me if it ever says anything!" | takes 500 gold, gives the lexicon (`TIF__060002EA`) |
+| "I'm looking for a Dwemer lexicon." (`MPM_MQ_CalixtoLexicon`) | stage 82 done, 85 not done | "Feast your eyes on my strange and wondrous collection of curiosities." (0E14D3) | offers the four below |
+| "I'll take it. (500 gold)" (`MPM_MQ_CalixtoBuy`) | 83 not done; the player has 500 gold | "Gold solves most problems, doesn't it?" (0E0CC1) | takes 500 gold, gives the lexicon (`TIF__060002EA`) |
 | the same | 83 not done; less gold | the game's own "I'm sorry, but you don't seem to have enough gold to pay for that." (shared from `PlayerHouseDecorateBroke`, recorded for his voice, `MaleOldKindly`) | nothing |
-| "I'll take it. (200 gold)" (`MPM_MQ_CalixtoBuyLow`) | 83 done; 200 gold, or the same "not enough gold" | the same two | 200 gold (`TIF__060002EC`) |
-| "It was meant for a reader, and I'm the reader. (Persuade)" (`MPM_MQ_CalixtoPersuade`) | 83 not done; the player's Speech ≥ `SpeechAverage` (50) | "Now that is a much better story than the one on the card. Very well, two hundred." | quiet stage 83, Speech XP through the game's `DialogueFavorGeneric` (`TIF__060002EE`); offers the 200 gold answer |
-| the same | 83 not done; less Speech | "Everyone who comes in here has a story. The price is still five hundred." | offers the 500 gold answer again; the player may try again |
+| "I'll take it. (200 gold)" (`MPM_MQ_CalixtoBuyLow`) | 83 done; 200 gold, or the same "not enough gold" | "For that price? Sure." (0E0CC2), or the same "not enough gold" | 200 gold (`TIF__060002EC`) |
+| "It was meant for a reader, and I'm the reader. (Persuade)" (`MPM_MQ_CalixtoPersuade`) | 83 not done; the player's Speech ≥ `SpeechAverage` (50) | "Persistent, aren't you? Oh, very well. Who am I to stand in the way of curiosity?" (053324) | quiet stage 83, Speech XP through the game's `DialogueFavorGeneric` (`TIF__060002EE`); offers the 200 gold answer |
+| the same | 83 not done; less Speech | "Very well, just let me know when you have the necessary funds." (0C6E2A) | offers the 500 gold answer again; the player may try again |
 | "Another time." (`MPM_MQ_CalixtoLeave`) | | (nothing) | ends the talk |
 
 **Calixto dead.** Scouts's dead-Calixto answer to *What happened to it?* (`TIF__060002D9`, G2) now also gives the lexicon (`Give`) and so sets 85. It is on offer whenever the story is, so it covers both cases: Calixto dead before 82, and Calixto dying while the lexicon is still on the shelf (then the player can also just take it there).
@@ -117,7 +117,7 @@ Built 21 Dec. What is in the plugin:
 
 **Quiet stage 83:** Calixto was talked down to 200 gold.
 
-**Voices:** Calixto's four new lines are stand-ins (Windows' voice) on the PC only, as `MaleOldKindly`. "Another time." has no answer, and "not enough gold" is the game's own recording.
+**Voices:** since 30 Dec all of Calixto's lines are the game's own, recorded for his voice `MaleOldKindly` ([architecture.md](architecture.md), "Voice and sound"; the numbers above are their form IDs in `Skyrim.esm`). "Another time." has no answer.
 
 **Calixto is essential** in the game until *Blood on the Ice* (`MS11PreEssentializing`); the tests that kill him stop that quest first, as G2's did.
 

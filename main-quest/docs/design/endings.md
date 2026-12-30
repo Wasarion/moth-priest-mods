@@ -76,7 +76,7 @@ If the scene breaks off (the player leaves, a fight), the script sends the moths
 | 2 | The end of his last line starts `MPM_MQ_EndingA` and calls `Begin()`, while the player is still in the Hall, so nobody sees what changes: the Scroll is gone (the empty casing stays, and is no quest item any more), stage 110, the black book has Luna on its first page, the writ is blank, the power *Look It Up*, Luna is in Morthal, the quest is complete (200) |
 | 3 | The player reads the way out with the new book, which has the old one's script |
 
-Everybody but the player has forgotten Luna. Four older lines about her stop (condition "110 not done"): Jodanya's (0x1C9), the townspeople's (0x15), Lami's (0x10) and Ulpius's (0x304).
+Everybody but the player has forgotten Luna. Three older lines about her stop (condition "110 not done"): Jodanya's (0x1C9), the townspeople's (0x15) and Ulpius's (0x304).
 
 | Record | ID | What it is |
 |---|---|---|
