@@ -221,7 +221,7 @@ Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One ba
 
 - `MPM_MQ_LibraryPlacesScript`, on `MPM_MQ_LibraryPlaces` in the hall, puts the inside door, the three beds and the markers right when the room loads, as the porch's script does outside.
 - `MPM_MQ_GetUpScript`: Luna or Jodanya between two floors, on top of a bed or under the floor when the room loads (an older save) comes to the middle of the hall.
-- `MPM_MQ_EndingBScript`: "off the floor" knows the new floors, and Luna and Jodanya wait with the attack until the player is in the hall, not on the stairs.
+- `MPM_MQ_EndingBScript`: "off the floor" knows the new floors and, since 30 Dec, the open stairs (a Seeker on them isn't brought back), and Luna and Jodanya wait with the attack until the player is in the hall, not on the stairs.
 - `MPM_MQ_LibraryTalkHall` (000EAA), a new package for Luna and Jodanya between stages 62 and 63: they come in and stay in the hall (within 250 of the floor marker; 500 until 30 Dec, and then one of them could sit too far from the player for the talk to begin), so the first talk can begin. `MPM_MQ_EndingBStand` and `MPM_MQ_EndingCStand` now bring them to the player (within 300), who may just as well be in the living quarters. Before, they said "stand where you are". In the small room everyone was near anyway; in the large one the talks, which want both within 1000 units of the player, never began.
 - `MPM_MQ_LibraryFloorMarker` (000D82) is now the middle of the hall's open floor (1104, 420 since 30 Dec).
 - The room's `coc` marker is in the hall, not in the lobby, so that a test that uses `coc` starts near Luna and Jodanya.

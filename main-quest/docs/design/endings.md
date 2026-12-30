@@ -98,7 +98,7 @@ Everybody but the player has forgotten Luna. Four older lines about her stop (co
 |---|---|
 | 10 | The player said *I brought you the Scroll.* to Jodanya or Luna (`MPM_MQ_BroughtScroll`, in the Main Quest). They have the Scroll and the casing, open or closed: stage 115 |
 | 15 | Jodanya has said her line in the talk already, so the scene leaves it out |
-| 20 | The two lines are said (`MPM_MQ_HandOverScene`). Now it waits for the night, 20:00 to 5:00, with the player in the library. If the eye was ever turned, it doesn't wait |
+| 20 | The two lines are said (`MPM_MQ_HandOverScene`). (Since 30 Dec: if Luna or Jodanya is still more than 1,000 units from the player after about ten seconds, and the player doesn't see them, they are put in the hall. Before, the lines could wait forever while one was on the gallery and the other in the bedrooms.) Now it waits for the night, 20:00 to 5:00, with the player in the library. If the eye was ever turned, it doesn't wait |
 | 30 | Stage 120, the books open by themselves (`MPM_MQ_OpenBooks` switches them on), and three waves come out, with about eight seconds of rest between them ("The fight" below). If the eye was turned the Lurker comes first. Nothing new comes while the player is outside |
 | 40 | The last one is dead, objective 120 is done |
 | 50 | `MPM_MQ_FarewellScene`: Velenne's three lines through Luna, the moths lift, Luna, Jodanya. Then stage 125, *Moth Sight*, the bed, and the quest is complete (200) |
