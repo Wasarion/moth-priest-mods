@@ -65,10 +65,6 @@ EndEvent
 
 
 Function PickTeller()
-	Actor now = Teller.GetActorRef()
-	If now && !now.IsDead()
-		Return
-	EndIf
 	; Shahvee is the song quest's alias 4. No property: a running save would not fill a new one.
 	Actor next = Living(MPM_MQ_DockSong.GetAlias(4) as ReferenceAlias)
 	If !next
@@ -81,7 +77,9 @@ Function PickTeller()
 		next = Living(StandsInShallows)
 	EndIf
 	If next
-		Teller.ForceRefTo(next)
+		If Teller.GetActorRef() != next
+			Teller.ForceRefTo(next)
+		EndIf
 	Else
 		Teller.Clear()
 	EndIf

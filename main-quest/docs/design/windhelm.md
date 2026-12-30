@@ -71,6 +71,7 @@ Built 20 Dec with Scouts-Many-Marshes and stand-in voices. Changed 30 Dec: now *
 
 - **The sheet's back** has the story in Shahvee's hand: Kota-Wasseek's name, where the stone-folk's door is, what the speaking-thing is, that Calixto has it now, and that she will buy it back if anything happens to him.
 - **Reading the sheet is enough.** It lies on a crate by the pier, so a player may read it without asking anybody. From stage 75 on, reading it sets 80 and 82 too (`MPM_MQ_DockSongSheetScript`). Both ways go through `KnowStory` in `MPM_MQ_LexiconAliasScript`.
+- **If Calixto is dead already**, asking or reading sets only 80. Objective 80 keeps pointing at Shahvee and the Assemblage stays open, until she (or one of the men) gives the lexicon. That sets 82 and 85 together.
 - **If Shahvee is dead**, Scouts-Many-Marshes, Neetrenaza or Stands-In-Shallows answers. "It's all in this note." is recorded for their voice too (`MaleArgonian`). The other two lines aren't, so they don't have those questions. If Calixto is dead as well, they give the lexicon together with the sheet (`TellStory`).
 - After stage 82 "What is that song about?" stays on offer until 85, so the player can come back when Calixto is dead.
 - Three lines that fit better don't work: 056551 (about a Dwemer ruin), 02B99E ("Free me of my burden") and 02266A ("Please take the Lexicon."). The question isn't offered. All three belong to *Unfathomable Depths* (`MS04`). See [hall.md](hall.md), "Which lines can be borrowed".
@@ -79,17 +80,17 @@ Built 20 Dec with Scouts-Many-Marshes and stand-in voices. Changed 30 Dec: now *
 **The teller**, the alias `Teller` (26) of `MPM_MQ_Quest`: Optional and **Protected** (only the player can kill her), empty at first. A new alias in a quest that is already running stays empty in old saves, so a script fills it, not the quest's start.
 
 **The box** `MPM_MQ_DocksTrigger` has a second script, `MPM_MQ_DocksTellerScript` (beside G1's `MPM_MQ_DocksTriggerScript`). Each time the player comes onto the docks:
-- from stage 75 until 85 it picks the teller from the song quest's aliases: Shahvee, or if she is dead Scouts-Many-Marshes, Neetrenaza, or else Stands-In-Shallows (a living teller is kept);
+- from stage 75 until 85 it picks the teller from the song quest's aliases: Shahvee, or if she is dead Scouts-Many-Marshes, Neetrenaza, or else Stands-In-Shallows. In a save from before 30 Dec Shahvee takes over from Scouts here;
 - from stage 75 until 82 it makes the Argonian Assemblage public and unlocks its door (`0x0A17DE`), so the player can find her there at night without trespassing. The door locks itself again later, so this is done each time.
 After stage 82 the next arrival on the docks makes the Assemblage private again.
 
-**The markers** of objectives 75 and 80 are the alias `ScoutsManyMarshes` (25) and the teller. Alias 25 holds Shahvee now. It keeps its old name, because a running save would lose a renamed one. In a save from before 30 Dec it still holds Scouts, so the marker points at him too.
+**The markers** of objectives 75 and 80 are the alias `ScoutsManyMarshes` (25) and the teller. Alias 25 holds Shahvee now. It keeps its old name, because a running save would lose a renamed one. In a save from before 30 Dec it still holds Scouts, so the marker points at him too, until the lexicon is found.
 
 **Objective 82** *Get the Dwemer lexicon from Calixto's House of Curiosities*: since G3 its marker is the lexicon on display (alias `Lexicon`). Journal entry 82: Kota-Wasseek's story, and that the song says she went south, to where the water falls.
 
 **Voices:** the game's own lines, borrowed, not copied ([architecture.md](architecture.md), "Voice and sound"). Scouts's recorded story went with this change.
 
-**Tested in the game** (`mod.json`, from `MPM_G-Docks`): Shahvee by day (the sheet, the door, stage 82, no second sheet, a deadly blow doesn't kill her); Calixto dead (she gives the lexicon); Shahvee and Calixto dead (Scouts gives both); the sheet read from its crate; at night in the Assemblage (no bounty). **Not tested:** Neetrenaza and Stands-In-Shallows as tellers.
+**Tested in the game** (`mod.json`, from `MPM_G-Docks`): Shahvee by day (the sheet, the door, stage 82, no second sheet, a deadly blow doesn't kill her); Calixto dead (she gives the lexicon); Shahvee and Calixto dead (Scouts gives both); the sheet read from its crate, with Calixto alive and dead; at night in the Assemblage (no bounty). **Not tested:** Neetrenaza and Stands-In-Shallows as tellers.
 
 ## The lexicon (G3)
 
