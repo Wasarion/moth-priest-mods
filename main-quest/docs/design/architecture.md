@@ -84,7 +84,9 @@ All tunable numbers (days before the courier, hours of the night) are global var
 
 ## Voice and sound
 
-- Luna and Shelur start with vanilla voice types, so generic lines work. Story lines are new: recorded or generated (marked as AI), turned into `.fuz` with `mpm voice`.
+- Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne each have a voice type of their own (`MPM_LunaVoice` and so on, 30 Dec). With a vanilla voice type, a shout in a fight or small talk would come in a game actor's voice in between. The price: they have no such generic lines at all, only the ones we write.
+- Their lines are AI voices (Artlist), chosen by Wasarion. The `.fuz` files are in `mod/Sound/Voice/`. Everybody else's lines still have stand-in voices (Windows' own speech), on the PC only and not in the repo.
+- Shelur starts with a vanilla voice type, so generic lines work. Story lines are new: recorded or generated (marked as AI), turned into `.fuz` with `mpm voice`.
 - Whispers and moth echoes: the menu music's whisper style, short, subtitled.
 
 ## From the writing workspace to the mod
@@ -101,7 +103,7 @@ Each story in `dusk-wing-writer/stories/<nn>-<slug>/` gives `quest.md` (stages, 
 ## Open points
 
 - The mod's real name.
-- Luna's and Shelur's voice types; Solvig and Mani alive or not.
+- Shelur's voice type; Solvig and Mani alive or not.
 - The dungeon: a new one or a vanilla one with our additions.
 - Whether the outfit (t16) and the spells (t25) are separate mods (masters) or part of this one.
 - Shelur's place in the story: how the player meets her, and her role.

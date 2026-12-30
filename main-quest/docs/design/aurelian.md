@@ -8,7 +8,7 @@ Build sheet, 9 Dec 2026. Who he is comes from the story's notes (`kb/characters/
 |---|---|---|
 | Name | Aurelian Sevo | the story |
 | Race | ImperialRace, male | the story |
-| Voice type | MaleEvenToned | t44 question 3, until the voices are decided |
+| Voice type | `MPM_AurelianVoice` (F59) | his own (30 Dec; MaleEvenToned until then), so nothing he says is in a game actor's voice |
 | Outfit | `DLC1MothPriestNoBlindfoldOutfit` (Dawnguard) | vanilla: Dexion's own robes and sandals, without the blindfold (Aurelian can see) |
 | Class | `CombatSpellsword` | as Dexion |
 | Level | as Dexion: PC level mult, 10–40 | as Dexion |

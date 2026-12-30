@@ -22,7 +22,7 @@ Only one reference is new in Morthal's cell: the marker.
 |---|---|---|
 | Name | Brother Ulpius | what the player sees before he gives his name. The journal uses his full name from stage 53 |
 | Race | ImperialRace, male | the story |
-| Voice type | MaleCommoner | t44 question 3 |
+| Voice type | `MPM_UlpiusVoice` (F5A) | his own (30 Dec; MaleCommoner until then), so nothing he says is in a game actor's voice |
 | Outfit | `MPM_MQ_UlpiusOutfit`: `ClothesMonkRobesColorGrey` and `ClothesMonkBoots`; an `IronMace` in his inventory | the story; vanilla first |
 | Class, level | `CombatWarrior1H`, level scaled to the player, from 4 to 40 (from 10 until 29 Dec) | he fights until he yields (C7) |
 | Flags | Unique, Protected | he yields in C7; Protected (kept from the copy of Aurelian) means only the player can kill him |

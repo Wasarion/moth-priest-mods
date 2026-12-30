@@ -2,14 +2,14 @@
 
 DRAFT (6 Dec 2026, plan step 11): Luna's first lines (the book and eyes topics were drafts, taken out of the plugin on 9 Dec 2026, plan t44 C0), from the stages doc (stage 30 to 40: the
 player finds her in Morthal and gives her the book). Solvig's greeting at stage 30 was added in plan t42
-piece B2 (7 Dec 2026), and Aurelian Sevo's (the story's own line) in plan t44 piece C2 (9 Dec 2026); their voices are the game's own (in the table) until the voices are decided. The words are for Wasarion to change; the
+piece B2 (7 Dec 2026), and Aurelian Sevo's (the story's own line) in plan t44 piece C2 (9 Dec 2026); since 30 Dec 2026 each has a voice of their own (in the table). The words are for Wasarion to change; the
 story's own quest.md wins when it's written.
 
 | Speaker | Editor ID | Voice type |
 |---|---|---|
-| Luna | MPM_MQ_Luna | FemaleYoungEager |
-| Solvig | MPM_MQ_Solvig | FemaleCommoner |
-| Aurelian | MPM_MQ_Aurelian | MaleEvenToned |
+| Luna | MPM_MQ_Luna | MPM_LunaVoice |
+| Solvig | MPM_MQ_Solvig | MPM_SolvigVoice |
+| Aurelian | MPM_MQ_Aurelian | MPM_AurelianVoice |
 
 ## MPM_MQ_LunaHellos (greeting)
 

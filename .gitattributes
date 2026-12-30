@@ -7,5 +7,6 @@
 *.esl binary
 *.pex binary
 *.xwm binary
+*.fuz binary
 *.mp3 binary
 *.wav binary

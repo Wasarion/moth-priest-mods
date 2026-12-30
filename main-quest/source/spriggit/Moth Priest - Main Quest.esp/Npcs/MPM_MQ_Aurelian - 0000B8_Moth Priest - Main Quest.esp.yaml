@@ -19,7 +19,7 @@ Configuration:
   CalcMaxLevel: 40
   SpeedMultiplier: 100
   DispositionBase: 35
-Voice: 013AD2:Skyrim.esm
+Voice: 000F59:Moth Priest - Main Quest.esp
 Race: 013744:Skyrim.esm
 AIData:
   Confidence: Cautious
