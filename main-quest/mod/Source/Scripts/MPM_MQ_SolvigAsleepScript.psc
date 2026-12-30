@@ -14,11 +14,17 @@ Message Property MPM_MQ_SolvigAsleepMessage Auto
 
 ; Everywhere, not only indoors: OnLoad doesn't come again when she walks in while the player is already inside.
 Event OnLoad()
+	Guard()
+EndEvent
+
+
+; Stage 35 calls this too (MPM_MQ_LunaAliasScript): if she was loaded already, OnLoad didn't come.
+Function Guard()
 	Actor solvig = GetActorReference()
 	If solvig
 		solvig.BlockActivation(True)
 	EndIf
-EndEvent
+EndFunction
 
 
 Event OnActivate(ObjectReference akActionRef)
@@ -26,8 +32,10 @@ Event OnActivate(ObjectReference akActionRef)
 	If akActionRef != Game.GetPlayer() || !solvig.IsActivationBlocked()
 		Return
 	EndIf
-	; 3 is asleep. On her way into bed or out of it she still answers.
-	If solvig.GetSleepState() == 3
+	; 3 is asleep. On her way into bed or out of it she still answers. A save made between stages 53 and 60 before
+	; 30 Dec keeps her in bed all day: there she answers too, or nobody could speak to her until stage 60.
+	Quest q = GetOwningQuest()
+	If solvig.GetSleepState() == 3 && !(q.GetStageDone(53) && !q.GetStageDone(60))
 		MPM_MQ_SolvigAsleepMessage.Show()
 	Else
 		solvig.Activate(akActionRef, True)

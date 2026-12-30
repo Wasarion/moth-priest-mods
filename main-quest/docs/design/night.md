@@ -34,14 +34,14 @@ Not in this piece: Luna following the player to Solitude, and the objective's ma
 | `MPM_MQ_Jodanya` | NPC, a copy of `MPM_MQ_Velenne`: female, Unique, voice `MPM_JodanyaVoice`, name "Jodanya". Never placed: only the Speaker of the whisper. Part E finishes this same record. |
 | `MPM_MQ_NightScene` | the scene (below) |
 | `MPM_MQ_SolvigRest` | package on the Solvig alias (below) |
-| `MPM_MQ_SolvigBed` | not a new record: the editor ID given to the double bed already in the house (ref 0x069 in `MPM_MQ_SolvigHouse`), so the package can point at it |
+| `MPM_MQ_SolvigBed` | not a new record: the editor ID given to the double bed already in the house (ref 0x069 in `MPM_MQ_SolvigHouse`), so the package could point at it (until 30 Dec; now it points at `MPM_MQ_SolvigChair`) |
 | `MPM_MQ_LunaNightStand` | scene package for Luna: a copy of `MPM_MQ_LunaDuskStand`, sandbox near her editor location (home), radius 150, with sitting, furniture, idle markers, eating, sleeping and conversation off |
 
 ## Solvig in the chair (30 Dec)
 
 Wasarion's play-through: "Solvig talks to player while laying down sleeping." In her bed she was asleep for the game (`GetSleepState` 3), eyes shut, and talked all the same. So `MPM_MQ_SolvigRest` now points at the chair by the table, `MPM_MQ_SolvigChair` (ref 0x041, already in the house, now persistent so that a package can point at it). She sits there awake through the night's scene, and gets up at stage 60 as before. A save from between stages 53 and 60 keeps her in bed: the package it holds doesn't look at the new place.
 
-What follows is how she lay in bed; the package and its fragment are the same.
+What follows is how she lay in bed; the package is the same but for its place. (Its fragment runs when the package ends, not when it starts: `library-scene.md`.)
 
 ## Solvig in bed (until 30 Dec)
 
@@ -95,9 +95,9 @@ The new script is `MPM_MQ_LunaNightComingScript` on the Luna alias. It holds the
 
 ## Solvig's house and the mill, after the play-through (30 Dec)
 
-- **Asleep is asleep** ("Could wake Solveig up in the middle of the night to get the supper."). The game lets the player press E on somebody in bed and talk to them where they lie. `MPM_MQ_SolvigAsleepScript` on the Solvig alias blocks her own activation, so every E on her comes to the script first. If she sleeps, `MPM_MQ_SolvigAsleepMessage` (0xF55) says "Solvig is fast asleep. Come back in the morning." If she is up, the talk opens as always. She sleeps from 22:00 to 5:00. Only Solvig has this, nobody else.
+- **Asleep is asleep** ("Could wake Solveig up in the middle of the night to get the supper."). The game lets the player press E on somebody in bed and talk to them where they lie. `MPM_MQ_SolvigAsleepScript` on the Solvig alias blocks her own activation, so every E on her comes to the script first. If she sleeps, `MPM_MQ_SolvigAsleepMessage` (0xF55) says "Solvig is fast asleep. Come back in the morning." If she is up, the talk opens as always. A save from between stages 53 and 60, where she still lies in bed all day, is let through. She sleeps from 22:00 to 5:00. Only Solvig has this, nobody else.
 - **The alchemy table is behind the house** ("Cramped around the alchemy table in Solveigs hut."). The one inside (ref 0x07D) is gone. The new one, 0xF54, stands at -40630, 72846, -13743 against the back wall, where the walking paths have a gap anyway, so they needed no change.
-- **Luna faces the player at the mill** ("Luna turns away from the player. A bit weird."). `MPM_MQ_LunaAliasScript` calls `SetLookAt(player, True)` as the moths come: she stands up, turns to the player and stays so while Velenne speaks. `MothsFlyOff` ends it. Luna's own two lines in `MPM_MQ_DuskScene` have the scene flags *Face Target* and *Headtrack Player*.
+- **Luna faces the player at the mill** ("Luna turns away from the player. A bit weird."). `MPM_MQ_LunaAliasScript` calls `SetLookAt(player, True)` as the moths come: she stands up, turns to the player and stays so while Velenne speaks. `MothsFlyOff` ends it, or the next look if a fight broke the scene off. Luna's own two lines in `MPM_MQ_DuskScene` have the scene flags *Face Target* and *Headtrack Player*.
 
 ## The test save `MPM_C-Night`
 
