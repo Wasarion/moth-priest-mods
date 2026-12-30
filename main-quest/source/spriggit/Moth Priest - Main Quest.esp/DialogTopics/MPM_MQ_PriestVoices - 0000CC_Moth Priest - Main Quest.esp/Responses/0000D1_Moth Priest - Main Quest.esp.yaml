@@ -15,7 +15,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Many people hear voices in the marshes. Most of the time, it is only the marsh.
+    Value: Many people hear voices in the marshes. Most of the time, it's only the marsh.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -26,7 +26,18 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: She asks if my moths talk to me. No. They never have. I stopped waiting for it a long time ago.
+    Value: She asks if my moths talk to me. They don't. They never have. I stopped waiting for it years ago.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: And does it make me sad? Tell her... No. Don't tell her anything.
   ScriptNotes: ''
   Edits: ''
 Conditions:

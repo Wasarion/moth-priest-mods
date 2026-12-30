@@ -42,7 +42,7 @@ No new markers: Luna's walk out goes to the house's own outer door (`MPM_MQ_Solv
 ## Scenes
 
 **`MPM_MQ_AmbushScene`** (aliases Ulpius and Solvig; ends by setting stage 51):
-1. Ulpius: "Step aside, mother. The Cult only wants the girl. We can do this quietly."
+1. Ulpius: "Please, mother, step aside. We only want the girl. Nobody has to get hurt. We can do this quietly."
 2. Solvig: "Then you should have knocked quietly."
 
 **`MPM_MQ_WingDustScene`** (alias Luna):

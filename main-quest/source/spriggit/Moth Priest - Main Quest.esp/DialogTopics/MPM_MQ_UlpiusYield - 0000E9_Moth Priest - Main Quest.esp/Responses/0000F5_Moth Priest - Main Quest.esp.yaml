@@ -26,7 +26,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Enough! Enough. I yield.
+    Value: Enough! Please, enough. I yield.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -37,7 +37,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: You don't know what she is. The unlit woman's words are a sickness, and they travel by moth.
+    Value: You don't know what she is. What the unlit woman taught is a sickness, and the moths carry it.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -48,7 +48,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: Every blind child who hears them is another wound.
+    Value: Every child who hears it goes on hearing it. I wanted to stop it before it spread. That's all I wanted.
   ScriptNotes: ''
   Edits: ''
 Conditions:

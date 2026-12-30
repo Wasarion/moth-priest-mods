@@ -819,7 +819,7 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it.
+      Value: The Moth Priest took in every word of Luna's letter and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it.
 - Index: 45
   LogEntries:
   - Flags: []
@@ -852,7 +852,7 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: "The Cult has a standing writ against anyone who follows \"the one whose name has been struck\": five hundred Septims, alive and quietly. Someone had written Luna's name at the bottom."
+      Value: "The Cult has a standing writ against anyone who follows \"the one whose name has been struck\": five hundred septims, alive and quietly. Someone had written Luna's name at the bottom."
 - Index: 58
   LogEntries:
   - Flags: []
@@ -1281,7 +1281,7 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Find the Dwemer door where the water falls, south of Windhelm
+    Value: Find the Dwarven door where the water falls, south of Windhelm
   Targets:
   - AliasID: 28
   - AliasID: 29

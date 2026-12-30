@@ -64,7 +64,7 @@ Built 20 Dec. His vanilla record, favour and training stay as they are. What is 
 
 | Player says (topic) | He says | Then |
 |---|---|---|
-| "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "It's an old song, as old as the docks…", "Kota-Wasseek was her name…", "Later she sent us a speaking-thing…", "'Keep it until a reader comes,'…" | offers the two questions below |
+| "What is that song about?" (`MPM_MQ_ScoutsSong`, branch `MPM_MQ_ScoutsSongBranch`): stage 80 done, stage below 85 | the story, four responses: "It's an old song, as old as the docks…", "Kota-Wasseek was her name…", "Later she sent us a speaking-thing…", "The trader gave us her words along with it: 'Keep it until a reader comes.'…" | offers the two questions below |
 | "Do your people know of a blind girl from Black Marsh?" (`MPM_MQ_ScoutsMarsh`, branch `MPM_MQ_ScoutsMarshBranch`): stage 75 done, 80 not done | the same story; only the first line is another: "There is a song about her, as old as the docks…" | sets 80 (`TIF__060002D7`), offers the two questions |
 | "What happened to it?" (`MPM_MQ_ScoutsWhatHappened`) | Calixto dead (`GetDeadCount Calixto > 0`, the first answer): "When they sold off the Butcher's things…", "And now a reader has come…" / alive: "Someone was hungry…", "Now it sits in that Imperial's house of curiosities…" | sets 82 if it isn't (`TIF__060002D9`, `TIF__060002DA`); offers "Where did she go?" |
 | "Where did she go?" (`MPM_MQ_ScoutsWhereWent`) | "South, to the stone-folk's door, where the water falls…" | offers "What happened to it?" |
@@ -113,7 +113,7 @@ Built 21 Dec. What is in the plugin:
 
 **Calixto dead.** Scouts's dead-Calixto answer to *What happened to it?* (`TIF__060002D9`, G2) now also gives the lexicon (`Give`) and so sets 85. It is on offer whenever the story is, so it covers both cases: Calixto dead before 82, and Calixto dying while the lexicon is still on the shelf (then the player can also just take it there).
 
-**Stage 85** (journal "I have the speaking-thing: a Dwemer lexicon. The song says Kota-Wasseek went south from Windhelm, to the stone-folk's door where the water falls."): objective 82 done, objective 85 *Find the Dwemer door where the water falls, south of Windhelm* shown. Its marker is the alias `Waterfall` (28), filled here with Broken Helm Hollow's map marker (`016219`, the game's own, persistent), about 1,100 units from the waterfall; Part H can point it at the door. The marker is found with `Game.GetFormFromFile`, so no property points at a vanilla reference. Stage 85 also stops the song's quest (G1), and clears the teller (Scouts is no longer Protected).
+**Stage 85** (journal "I have the speaking-thing: a Dwemer lexicon. The song says Kota-Wasseek went south from Windhelm, to the stone-folk's door where the water falls."): objective 82 done, objective 85 *Find the Dwarven door where the water falls, south of Windhelm* shown. Its marker is the alias `Waterfall` (28), filled here with Broken Helm Hollow's map marker (`016219`, the game's own, persistent), about 1,100 units from the waterfall; Part H can point it at the door. The marker is found with `Game.GetFormFromFile`, so no property points at a vanilla reference. Stage 85 also stops the song's quest (G1), and clears the teller (Scouts is no longer Protected).
 
 **Quiet stage 83:** Calixto was talked down to 200 gold.
 
