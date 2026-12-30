@@ -132,7 +132,7 @@ In the first play-through the player, level 20, died very fast. There were eight
 | `MPM_MQ_EndingB` | 0x8A8 | the quest, priority 80. Packages keep Luna and Jodanya inside from the handing over to the end, and standing for the two scenes |
 | `MPM_MQ_MothSight` *Moth Sight* | 0x89F | a lesser power: everyone nearby glows for 30 seconds, undead, machines and Daedra too. The two effects are the game's *Aura Whisper* (outdoors 500 feet, indoors 300), with our name. Only the outdoors one has the description, so the magic menu can't show it twice |
 | `MPM_MQ_WingDustApocrypha` | 0x8A1 | Wing Dust that works on them: the game's Calm leaves Daedra alone. 6 seconds |
-| `MPM_MQ_BookMarker1` to `3` | 0x8A4 to 0x8A6 | where they come out: one on each side of the reading table, and the middle of the open floor |
+| `MPM_MQ_BookMarker1` to `3` | 0x8A4 to 0x8A6 | where they come out: three places on the open floor, at 930, 450, at 1278, 450 and at 1104, 240. Until 30 Dec the first two were beside the reading table; the table has moved for the open stairs (`library.md`) |
 | `MPM_MQ_LibraryGuestBedRef` | 0x8A7 | a bed for the player in the reading gallery, from 125 on |
 
 The foes are Dragonborn's own (`DLC2LvlSeeker`, `DLC2LvlLurker`).

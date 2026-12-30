@@ -47,7 +47,7 @@ Data:
       Target:
         MutagenObjectType: LocationTarget
         Link: 000D82:Moth Priest - Main Quest.esp
-      Radius: 500
+      Radius: 250
 - Key: 1
   Value:
     MutagenObjectType: PackageDataBool

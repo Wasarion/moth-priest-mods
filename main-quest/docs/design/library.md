@@ -199,7 +199,8 @@ Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One ba
 | Corridor | 960, -800 to -512, 0 | a runner on the floor |
 | Hall | x 672 to 1536, y -224 to 928, 0 | the open floor in the middle (the fight's place), ten open shelves with books in the aisles, closed bookcases, a reading table, a desk, the moths' table |
 | Gallery | the same, 288 | closed bookcases along the walls, low cupboards as the railing, a desk, a bench to sit and read. Nothing over the north end of the hall |
-| Gallery's stair | 1824, 352 up to 1216 | in a bay of its own in the east |
+| Open stairs | along the hall's north wall, foot at 1194, top at 844, y 890 to 1035 | up to the west gallery (30 Dec, below) |
+| Gallery's stair | 1824, 352 up to 1216 | the second way up, in a bay of its own in the east |
 | Living quarters | x 672 to 1536, y 1216 and 1504, 0 | behind the door at the hall's north end: hearth, dining table, writing table. Jodanya's room in the north-west, Luna's in the north-east, the guest's in the south-west, the lamp workshop in the south-east |
 
 - **Stone:** the same F set. The hall's high vaults are Castle Dour's own (the Emperor's Tower), piece by piece. Underground we use only wall pieces without windows.
@@ -214,16 +215,29 @@ Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One ba
 
 ### Navmesh
 
-569 triangles in one piece: all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 243. Everything but the hall's open floor is marked *No Large Creatures*, for ending B's Lurker. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
+572 triangles in one piece (569 before the open stairs): all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 232. Everything but the hall's open floor (up to y 560, where the reading table begins) is marked *No Large Creatures*, for ending B's Lurker. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
 
 ### Older saves and the scripts
 
 - `MPM_MQ_LibraryPlacesScript`, on `MPM_MQ_LibraryPlaces` in the hall, puts the inside door, the three beds and the markers right when the room loads, as the porch's script does outside.
 - `MPM_MQ_GetUpScript`: Luna or Jodanya between two floors, on top of a bed or under the floor when the room loads (an older save) comes to the middle of the hall.
 - `MPM_MQ_EndingBScript`: "off the floor" knows the new floors, and Luna and Jodanya wait with the attack until the player is in the hall, not on the stairs.
-- `MPM_MQ_LibraryTalkHall` (000EAA), a new package for Luna and Jodanya between stages 62 and 63: they come in and stay in the hall (within 500 of the floor marker), so the first talk can begin. `MPM_MQ_EndingBStand` and `MPM_MQ_EndingCStand` now bring them to the player (within 300), who may just as well be in the living quarters. Before, they said "stand where you are". In the small room everyone was near anyway; in the large one the talks, which want both within 1000 units of the player, never began.
-- `MPM_MQ_LibraryFloorMarker` (000D82) is now the middle of the hall's open floor.
+- `MPM_MQ_LibraryTalkHall` (000EAA), a new package for Luna and Jodanya between stages 62 and 63: they come in and stay in the hall (within 250 of the floor marker; 500 until 30 Dec, and then one of them could sit too far from the player for the talk to begin), so the first talk can begin. `MPM_MQ_EndingBStand` and `MPM_MQ_EndingCStand` now bring them to the player (within 300), who may just as well be in the living quarters. Before, they said "stand where you are". In the small room everyone was near anyway; in the large one the talks, which want both within 1000 units of the player, never began.
+- `MPM_MQ_LibraryFloorMarker` (000D82) is now the middle of the hall's open floor (1104, 420 since 30 Dec).
 - The room's `coc` marker is in the hall, not in the lobby, so that a test that uses `coc` starts near Luna and Jodanya.
+
+### The open stairs (30 Dec)
+
+Wasarion: "No staircase to upper part of library. Build one." There was one, but in the side room in the east, where he never saw it.
+
+- **The piece** is the game's own `SMdEStaSol03` (06D68F), the open wooden stairs from the houses in Solitude: one reference, 0xF53, at 1064, 895, turned 90°. It climbs 288, exactly one floor, from the hall to the west gallery. Its landing lies in the gallery's floor and its railing closes the gallery's edge, so two of the low cupboards there (0xE09, 0xE0A) are gone.
+- **Moved to make room:** the reading table with everything on it now stands across the hall (middle 1182, 630) instead of along it. The open book over the old table's north end, and its light, are at 1104, 830. The moths' table moved 12 to the west and stands as a nook under the stairs.
+- **The place is exact.** The stairs' steps are 24 high, and people climb 24, not 26. A stone beam runs along the gallery's edge (`SLgFTraConMid01`, x 796 to 836), and its top is level with the gallery. With the stairs 2 units lower, or with their top step beyond the beam, the player walked up but everyone else stopped at the last step.
+- **The walking paths** lead to the foot of the stairs from the east aisle and past the west end of the table, then up and out on the gallery. Luna followed the player up and down seven times out of seven.
+
+### Less waiting on the first visit (30 Dec)
+
+Wasarion: "Took long time until Luna entered the library after me. Took also long time until I could speak with Jodanya." The first talk began at the top of the stairs, two seconds after the player had come in. A player who went on down missed it and then waited: the talk held the two up there for half a minute, and after that they mostly didn't walk down the stairs at all, but stood where they were (measured from `MPM_E-Lamp`). Now the talk begins in the hall, and `MPM_MQ_LunaLibraryScript` puts Luna and Jodanya there while the player is still on the stairs and isn't looking at them. The same if they are still outside. If they are in sight all the way down, they come ten seconds after the player.
 
 ## The new navmesh (25 Dec)
 

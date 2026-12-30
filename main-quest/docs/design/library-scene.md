@@ -25,7 +25,7 @@ Build sheet, 18 Dec 2026. The story (`quest.md`, "Stage 60 and 65: the lamp lit 
 
 A scene can't play across a load door (C8, E4), so it waits until everyone is inside, the way C8's night scene waits for the house.
 
-- **`MPM_MQ_LunaLibraryScript`**, a **new** script on the `Luna` alias (rule 4: the test saves hold her other scripts). Stage 62's fragment calls `StartLibraryWait()`. Every 2 real seconds it looks: the player, Luna and Jodanya all in `MPM_MQ_LibraryCell`, Luna and Jodanya within 1,000 units of the player, nobody fighting or in a talk with the player, no menu open. Then `MPM_MQ_LibraryScene.Start()`. No fade, no teleport.
+- **`MPM_MQ_LunaLibraryScript`**, a **new** script on the `Luna` alias (rule 4: the test saves hold her other scripts). Stage 62's fragment calls `StartLibraryWait()`. Every 2 real seconds it looks: the player, Luna and Jodanya all in `MPM_MQ_LibraryCell`, Luna and Jodanya within 1,000 units of the player, nobody fighting or in a talk with the player, no menu open. Then `MPM_MQ_LibraryScene.Start()`. No fade. Since 30 Dec all three must be down in the hall, and the script helps Luna and Jodanya down the stairs (`library.md`, "Less waiting on the first visit").
 - It stops looking once the scene plays or stage 63 is done.
 - Properties: `MPM_MQ_LibraryScene`, `Jodanya` (the alias), `MPM_MQ_LibraryCell`.
 - Stage 62's fragment gets one line: `(Alias_Luna as MPM_MQ_LunaLibraryScript).StartLibraryWait()`.
