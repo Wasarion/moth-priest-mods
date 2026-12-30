@@ -44,8 +44,8 @@ One top-level topic in our quest, `MPM_MQ_BlackBook`, for both Nelacar and Urag.
 
 | Who answers | Responses (at most 150 characters each) |
 |---|---|
-| Nelacar | "It's about time someone arrived. Here, make sure this is handled properly." (03DD2D) Then, in the topic `MPM_MQ_BlackBookCareful`: "Careful with that." (0B823F) Then stage 70 |
-| Urag | "Well all right. Here, I scribbled down the last place I'd heard about. Check it out, but be careful." (028A06) Then the player gets his slip of paper, once (`MPM_MQ_UragSlip`): "The black book: Nelacar has it, at the Frozen Hearth. / I threw it in the sea three times. It came back." |
+| Nelacar | "It's about time someone arrived. Here, make sure this is handled properly." (03DD2D) Then stage 70, and in the topic `MPM_MQ_BlackBookCareful`: "Careful with that." (0B823F) |
+| Urag | "Well all right. Here, I scribbled down the last place I'd heard about. Check it out, but be careful." (028A06) Then the player gets his slip of paper, if it isn't in the pack already (`MPM_MQ_UragSlip`): "The black book: Nelacar has it, at the Frozen Hearth. / I threw it in the sea three times. It came back." |
 
 Since 30 Dec these are the game's own lines, in the people's own voices ([architecture.md](architecture.md), "Voice and sound"). The numbers are the lines' form IDs in `Skyrim.esm`. What the old lines told is on Urag's slip and in the journal.
 

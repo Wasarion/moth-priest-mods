@@ -228,4 +228,4 @@ Not released yet.
   - Asked about Velenne, Urag, Farengar and Lami hand over a note that Solvig left for anybody who asks. It tells what they used to tell, and where to find her.
   - Asked about the black book, Urag gives a slip of paper that says where it is. His "You again" is gone. Nelacar says two short lines and hands over the book.
   - Calixto's four answers about the lexicon are new, with the same prices and the same persuasion.
-  - Lami answers until the player has met Solvig (stage 30), like the other two. Before, she still did until stage 110.
+  - Lami answers until the player is invited to Solvig's house (stage 35). Before, she did until stage 110.
