@@ -19,73 +19,7 @@ Flags:
   - AudioOutputOverride
 PreviousDialog: Null
 FavorLevel: None
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: The Scroll of the Last Dusk. Acquired.
-  ScriptNotes: sure of himself
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Brass.
-  ScriptNotes: after a long silence
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 3
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Dwarven brass. You have brought me a box I cannot see into, locked by a moth I cannot turn.
-  ScriptNotes: then he laughs, a sound like many pages
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 4
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Well read, reader. I keep my bargains to the letter. The Cult will forget the girl. The Cult, and no one else.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 5
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: I will remember you.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 6
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: I watched you close it. Moth, then water. I can wait for someone who will turn it.
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 038A71:Dragonborn.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:
@@ -118,10 +52,5 @@ Conditions:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000319:Moth Priest - Main Quest.esp
     Stage: 30
-  ComparisonValue: 1
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetGlobalValueConditionData
-    Global: 00083E:Moth Priest - Main Quest.esp
   ComparisonValue: 1
 AudioOutputOverride: 0B5183:Skyrim.esm

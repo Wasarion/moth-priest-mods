@@ -2,22 +2,11 @@ FormKey: 000292:Moth Priest - Main Quest.esp
 Flags:
   Flags:
   - AudioOutputOverride
-PreviousDialog: 000291:Moth Priest - Main Quest.esp
+PreviousDialog: Null
 FavorLevel: None
 LinkTo:
 - 000288:Moth Priest - Main Quest.esp
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: "You heard the girl's call: who reads the Lamp? I could have kept it. Instead I let it reach you, every word. You are welcome."
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 03277E:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

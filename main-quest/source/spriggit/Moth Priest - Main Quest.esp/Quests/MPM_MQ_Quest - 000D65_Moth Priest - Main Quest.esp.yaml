@@ -1107,7 +1107,7 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: 'I gave Hermaeus Mora the Scroll, sealed in its Dwarven casing. Brass is blind to him, and he cannot turn the moth. He laughed, and kept his word: the Cult has forgotten Luna. No one else has.'
+      Value: 'I gave Hermaeus Mora the Scroll, sealed in its Dwarven casing. Brass is blind to him, and he cannot turn the moth. But he kept his word: the Cult has forgotten Luna. No one else has.'
 - Index: 135
   LogEntries:
   - Flags: []

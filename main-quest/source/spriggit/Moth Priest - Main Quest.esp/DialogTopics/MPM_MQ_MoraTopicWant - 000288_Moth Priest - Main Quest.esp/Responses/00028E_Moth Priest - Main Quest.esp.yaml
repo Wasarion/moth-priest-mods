@@ -1,45 +1,21 @@
 FormKey: 00028E:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__0600028E
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__0600028E
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__0600028E
+      FragmentName: Fragment_0
 Flags:
   Flags:
+  - Goodbye
   - AudioOutputOverride
 PreviousDialog: Null
 FavorLevel: None
-LinkTo:
-- 000289:Moth Priest - Main Quest.esp
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: One entry in my index is incomplete, and that offends me. The Scroll of the Last Dusk.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: I had a merchant once. He took the Scroll from the tower and fled south and east, into the swamps of Black Marsh.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 3
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: The swamp kept him. But what the swamp keeps, its people remember. Ask them.
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 032780:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

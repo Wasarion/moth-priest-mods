@@ -52,8 +52,8 @@ New records: `MPM_MQ_CloseCasingMessage` (0x86D), `MPM_MQ_CultWritBlank` (0x86E)
 
 | Step | What happens |
 |---|---|
-| 1 | In the Hall, with the casing closed, the player can say *The Scroll is in here. Take it.* (`MPM_MQ_MoraGiveSealed`, in `MPM_MQ_Mora`). Five lines; a sixth if the eye was ever turned (`MPM_MQ_EyeTurned_Bool`) |
-| 2 | The end of his last line starts `MPM_MQ_EndingC` and calls `Begin()`: the casing is gone, stage 130, the writ is blank, the player has his gift, he leaves |
+| 1 | In the Hall, with the casing closed, the player can say *The Scroll is in here. Take it.* (`MPM_MQ_MoraGiveSealed`, in `MPM_MQ_Mora`). He says one line, and the black book opens with his answer ([hall.md](hall.md), "His words"); one sentence more if the eye was ever turned (`MPM_MQ_EyeTurned_Bool`) |
+| 2 | The end of his last line starts `MPM_MQ_EndingC` and calls `Begin()`: the casing is gone, stage 130, the black book tells of the brass box, the writ is blank, the player has his gift, he leaves |
 | 3 | Luna's two lines by themselves, when the player talks to her in the library (`MPM_MQ_LunaForgotten`, blocking). They set the quest's own stage 10 |
 | 4 | Luna and Jodanya stand (`MPM_MQ_EndingCStand`), near the player. If Jodanya is at her door outside, she is put in the library, unseen. Then `MPM_MQ_EndingCScene`: Jodanya's two lines, the moths come to Luna, Velenne's line |
 | 5 | Own stage 20: five *Wing Dust*, stage 135, the quest is complete (200) |
@@ -66,13 +66,14 @@ If the scene breaks off (the player leaves, a fight), the script sends the moths
 |---|---|---|
 | `MPM_MQ_MoraRemembers` *I Will Remember You* | 0x871 | an ability with one effect (0x870) that gives the perk 0x86F: 10% better prices with fences (`JobFenceFaction`), court wizards (`JobCourtWizardFaction`) and Urag gro-Shub, the one book seller of the game. Built like the game's *Allure* and the Blades' *Dragon Infusion* |
 | `MPM_MQ_WingDustItem` *Wing Dust* | 0x872 | a scroll item in a small pouch, to throw at somebody: the same Calm as Luna's own Wing Dust (magnitude 100, 8 seconds). Made after USSEP's version of the *Scroll of Calm* |
+| `MPM_MQ_IndexOfLostThingsBrass` | 0xF78 | the black book after ending C: "Location: here, in a box of Dwarven brass", and what the bargain gave (*V. Things Paid For*) |
 | `MPM_MQ_EndingC` | 0x873 | the quest, priority 80, own stages 10 and 20; Luna, Jodanya and the whisper's marker come from the Main Quest's aliases |
 
 ## I3: ending A, the open Scroll (stage 110)
 
 | Step | What happens |
 |---|---|
-| 1 | In the Hall, with the casing open, the player can say *I have the Scroll of the Last Dusk.* (`MPM_MQ_MoraGiveOpen`). Five lines |
+| 1 | In the Hall, with the casing open, the player can say *I have the Scroll of the Last Dusk.* (`MPM_MQ_MoraGiveOpen`). He says one line, and the black book opens with his answer ([hall.md](hall.md), "His words") |
 | 2 | The end of his last line starts `MPM_MQ_EndingA` and calls `Begin()`, while the player is still in the Hall, so nobody sees what changes: the Scroll is gone (the empty casing stays, and is no quest item any more), stage 110, the black book has Luna on its first page, the writ is blank, the power *Look It Up*, Luna is in Morthal, the quest is complete (200) |
 | 3 | The player reads the way out with the new book, which has the old one's script |
 
@@ -82,7 +83,7 @@ Everybody but the player has forgotten Luna. Three older lines about her stop (c
 |---|---|---|
 | `MPM_MQ_EndingA` | 0x88A | the quest, priority 80. Luna: at the mill 18 to 24 and 8 to 18, at Moorside Inn 0 to 8. Solvig: beside her with soup from 19 to 20. Luna's two greetings |
 | `MPM_MQ_StewBowlRef`, `MPM_MQ_SecondBowlRef` | 0x888, 0x889 | a bowl of stew by the mill, and a second bowl on Solvig's table. Statics of our own from the game's meshes, switched on by the ending |
-| `MPM_MQ_IndexOfLostThingsHeld` | 0x881 | the black book with Luna's entry, and "Location: here." |
+| `MPM_MQ_IndexOfLostThingsHeld` | 0x881 | the black book with Luna's entry, "Location: here.", and *V. Things Paid For*: that everyone but the player has forgotten her |
 | `MPM_MQ_LookItUpPower` *Look It Up* | 0x885 | a power, once a day. Its effect tells the small quest `MPM_MQ_LookItUp` (0x883), which points a quest marker at the nearest hidden chest the player hasn't been led to |
 | `MPM_MQ_Treasure01` to `08` | 0x892 to 0x899 | markers beside eight chests that always stand outdoors: seven of the game's explorers' chests (`TreasExplorerLootChest`) and the treasure hunter's. The chests themselves aren't changed |
 

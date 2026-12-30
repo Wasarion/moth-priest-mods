@@ -58,9 +58,46 @@ Function Begin()
 	EndIf
 	MPM_MQ_KagrBthar.HandOver(True)
 	MPM_MQ_Quest.SetStage(TellStage)
+	NewPage()
+	ShowPage()
 	MPM_MQ_KagrBthar.BlankWrit()
 	Game.GetPlayer().AddSpell(MPM_MQ_MoraRemembers)
 	MPM_MQ_Mora.Leave()
+EndFunction
+
+
+; The book in the pack is changed for the one that tells of the brass box. It has the same script, so it still
+; leads the player out of the Hall. Found by form ID, because a save keeps the properties this script had when
+; the quest began.
+Function NewPage()
+	Book old = Game.GetFormFromFile(0x000001CA, "Moth Priest - Main Quest.esp") as Book
+	Book brass = Game.GetFormFromFile(0x00000F78, "Moth Priest - Main Quest.esp") as Book
+	If !old || !brass
+		Return
+	EndIf
+	; The Main Quest's alias IndexBook.
+	ReferenceAlias held = MPM_MQ_Quest.GetAlias(24) as ReferenceAlias
+	If held
+		held.Clear()
+	EndIf
+	Actor player = Game.GetPlayer()
+	Int n = player.GetItemCount(old)
+	If n > 0
+		player.RemoveItem(old, n, True)
+	EndIf
+	player.AddItem(brass, 1, True)
+EndFunction
+
+
+; What he says about the box, written in the book: a message box, once the talk's menu is closed. One sentence
+; more if the eye on the casing was ever turned (MPM_MQ_EyeTurned_Bool).
+Function ShowPage()
+	Utility.Wait(0.5)
+	Int page = 0x00000F7C
+	If (Game.GetFormFromFile(0x0000083E, "Moth Priest - Main Quest.esp") as GlobalVariable).GetValueInt() == 1
+		page = 0x00000F7D
+	EndIf
+	(Game.GetFormFromFile(page, "Moth Priest - Main Quest.esp") as Message).Show()
 EndFunction
 
 

@@ -5,17 +5,6 @@ Flags:
   - AudioOutputOverride
 PreviousDialog: Null
 FavorLevel: None
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: There you are.
-  ScriptNotes: Whispered, pleased, close to the ear.
-  Edits: ''
+ResponseData: 03277E:Skyrim.esm
 Speaker: 01FF3A:Dragonborn.esm
 AudioOutputOverride: 10F216:Skyrim.esm

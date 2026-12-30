@@ -22,7 +22,7 @@ One script on the casing remembers how far the player is (0 or 1). A dial tells 
 | Wavy lines | 1 | **the casing opens: stage 97**, both items to the player, the plinth is empty |
 | Winged shape | 1 | "The dials turn back with a click.", back to 0 |
 | Wavy lines | 0 | the same, stays 0 |
-| Eye | any | "The casing locks." 5 seconds, back to 0, the whisper "There you are." every time. The first time `MPM_MQ_EyeTurned_Bool` becomes 1 |
+| Eye | any | "The casing locks." 5 seconds, back to 0, the whisper "Come closer. Bask in my presence." every time. The first time `MPM_MQ_EyeTurned_Bool` becomes 1 |
 
 While it is locked, a dial does nothing. The lock always ends: a timer (`RegisterForSingleUpdate`), and also looked at when the cell loads, so leaving in those 5 seconds can't leave it locked.
 

@@ -85,35 +85,56 @@ They are 512 units apart. Walking, a whisper has time to end before the next cas
 
 ## Built (F5, 20 Dec)
 
-Hermaeus Mora, at the end of the Hall: the model is Dragonborn's *The Gardener of Men* (`DLC2MQ05`).
+Hermaeus Mora, at the end of the Hall (his words are new since 30 Dec): the model is Dragonborn's *The Gardener of Men* (`DLC2MQ05`).
 
 | What | Record |
 |---|---|
-| The quest `MPM_MQ_Mora`, with `MPM_MQ_MoraScript`. Its own stages: 10 his first two lines are heard, 20 he has made his offer | 0x285 |
-| The scene `MPM_MQ_MoraScene`, his first two lines (one info) | 0x296, 0x297 |
-| The talk: branch `MPM_MQ_MoraBranch` (Blocking), seven topics, eight infos | 0x286; 0x287 to 28D; 0x28E to 295 |
+| The quest `MPM_MQ_Mora`, with `MPM_MQ_MoraScript`. Its own stages: 10 his first line is heard, 20 he has made his offer | 0x285 |
+| The scene `MPM_MQ_MoraScene`, his first line | 0x296, 0x297 |
+| The talk: branch `MPM_MQ_MoraBranch` (Blocking), two topics, two infos (five topics went on 30 Dec) | 0x286; 0x287, 0x288; 0x28E, 0x292 |
 | His voice: the talking activator `MPM_MQ_MoraVoice`, placed as `MPM_MQ_MoraRef` | 0x1F7, 0x1F8 |
 | His eyes and tentacles, seven pieces, all Dragonborn's own (`MPM_MQ_MoraFace..Ref`) | 0x1F9, 0x1FA, 0x27B to 27F |
 | Three green lights on them, on only while he is there | 0x281, 0x282, 0x284 |
 | The trigger box where the hall meets the platform, `MPM_MQ_MoraTriggerRef`, with `MPM_MQ_MoraTriggerScript` and Dragonborn's own script for his face | 0x280 |
 | The invisible box at the railing to talk to, `MPM_MQ_MoraTalkRef` (Dragonborn's *Hermaeus Mora* activator with the game's `DA04HMActivatorShuntScript`, which passes the click on to his voice) | 0x283 |
 
-**How it goes.** The player steps onto the platform: the eyes open at once, but he waits until no case whispers (45 seconds at most). Then his two lines, and the talk opens by itself. *Agreed.* leads to his last line. Its end sets stage 73 of the main quest, and he fades.
+**How it goes.** The player steps onto the platform: the eyes open at once, but he waits until no case whispers (45 seconds at most). Then his first line, and the talk opens by itself (see "His words"). The player asks *What do you want from me?*, and his offer appears in the black book. Either answer to it sets stage 73 of the main quest, and he fades.
 
 **How it behaves:**
-- **A player who leaves the talk** can look at his eyes from the railing and press E. He then starts at his offer, without the boast, once he has made it.
-- **A player who walks away from his first lines** gets the talk on coming back to the platform.
-- **Leaving the Hall with the book in the middle** is fine: he is there again on the next visit. His first two lines aren't said twice.
+- **A player who leaves the talk** can look at his eyes from the railing and press E. The talk starts again.
+- **A player who walks away from his first line** gets the talk on coming back to the platform.
+- **Leaving the Hall with the book in the middle** is fine: he is there again on the next visit. His first line isn't said twice.
 - **After the deal** the platform stays empty.
 - **His face only fades.** The pieces stay enabled, unseen, also on the next visit (looked at in the game). The game's own script works that way.
 
 **The talk box must not stand at exactly 0 degrees.** With no rotation at all, the game doesn't see it: no name, no E. Turned 180 degrees, the same box works. It also has to stand in front of the invisible wall at the railing (y 4054), so it is at y 4036, 380 x 16 x 300.
 
-**For the voices:** he speaks with the game's own voice type `MaleUniqueHermaeusMora`. The lines are new, so they need recordings; until then there are stand-ins on the PC only.
+**His words** (30 Dec). Every line he says is a whole line of the game's own, in his own voice (*Share Response Data From Info* in the CK), so our mod holds no file of Bethesda's:
+
+| When | Line, with its form ID |
+|---|---|
+| The player steps onto the platform (0x297) | "I am Hermaeus Mora. I am the guardian of the unseen, and knower of the unknown. I have been watching you, mortal. Most impressive." (03277D in `Skyrim.esm`) |
+| The talk opens (0x292) | "Come closer. Bask in my presence." (03277E in `Skyrim.esm`) |
+| *What do you want from me?* (0x28E) | "Come, my champion." (032780 in `Skyrim.esm`), then the black book opens with his offer |
+| Ending A, *I have the Scroll of the Last Dusk.* (0x89A), and ending C, *The Scroll is in here. Take it.* (0x87A) | "I am Hermaeus Mora. I have been watching you since we last spoke, and I am pleased with your progress." (038A71 in `Dragonborn.esm`), then the black book opens |
+| The eye on the casing in Kagr-Bthar (0x866, [casing.md](casing.md)) | "Come closer. Bask in my presence." |
+
+**What he can't say is in his book.** Right after the line, a message box shows what the black book writes, in the words he used to say:
+
+| Message | ID | When |
+|---|---|---|
+| `MPM_MQ_MoraOfferMessage` | 0xF79 | his offer, with the answers *I'll bring you the Scroll.* and *And if I refuse?* (`MPM_MQ_MoraScript.Offer()`) |
+| `MPM_MQ_MoraRefuseMessage` | 0xF7A | after *And if I refuse?* |
+| `MPM_MQ_MoraPaidMessage` | 0xF7B | ending A |
+| `MPM_MQ_MoraBrassMessage`, `MPM_MQ_MoraBrassEyeMessage` | 0xF7C, 0xF7D | ending C; the second, with one sentence more, if the eye on the casing was ever turned |
+
+After endings A and C the player holds another copy of the book, with a chapter *V. Things Paid For* ([endings.md](endings.md)).
+
+**Which lines can be borrowed** (tried in the game, 30 Dec). Most of his lines from *The Gardener of Men* can't. If the game's line ends the talk (*Goodbye*) or has an *Audio Output Override* of its own, nothing is said, and in a talk the player's question isn't even offered. The same goes for lines from scenes. Our own answer may have both.
 
 **For F6:** `MPM_MQ_Mora` keeps running after stage 73. Objective 73 has no marker: the way out is the book in the player's pack.
 
-**Tests:** five in `mod.json`, with (F5) in their names, all from `MPM_F-Hall`: at a run to *Agreed*, refusing first, leaving the talk and opening it again, leaving the Hall in the middle and after the deal, and walking away from his first lines.
+**Tests:** five in `mod.json`, with (F5) in their names, all from `MPM_F-Hall`: at a run to the offer, refusing, leaving the talk and opening it again, leaving the Hall in the middle and after the deal, and walking away from his first line.
 
 ## Light, sky and sound
 
