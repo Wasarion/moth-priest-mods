@@ -34,7 +34,7 @@ Int Property DecideObjective = 53 Auto
 {Decide what to do with Brother Ulpius.}
 
 Float Property SwordRange = 4000.0 Auto
-{A living sword farther from him than this has left the fight and doesn't hold up the yield.}
+{A living sword that no longer fights, farther than this from him and from the player, has left the fight and doesn't hold up the yield.}
 
 Float Property GoneDistance = 6000.0 Auto
 {Let go, he is taken out of the world once he is this far from the player.}
@@ -68,6 +68,7 @@ EndFunction
 
 ; Beaten down in the fight: he stays down until the swords are beaten.
 Event OnEnterBleedout()
+	cowering = False
 	Quest q = GetOwningQuest()
 	If q.GetStageDone(FightStage) && !q.GetStageDone(YieldStage)
 		GetActorReference().SetNoBleedoutRecovery(True)
@@ -160,7 +161,11 @@ EndFunction
 
 Bool Function Beaten(ReferenceAlias swordAlias)
 	Actor sword = swordAlias.GetActorReference()
-	Return !sword || sword.IsDead() || sword.GetDistance(GetReference()) > SwordRange
+	If !sword || sword.IsDead()
+		Return True
+	EndIf
+	; Far from Ulpius alone isn't gone: the player may have run off with the swords behind.
+	Return !sword.IsInCombat() && sword.GetDistance(GetReference()) > SwordRange && sword.GetDistance(Game.GetPlayer()) > SwordRange
 EndFunction
 
 ; Stage 53's fragment calls this: the fight is over and he gets up.
