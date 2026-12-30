@@ -64,9 +64,9 @@ Luna's bed and night (sleep in her bed, never walk to Morthal) are E5's, with th
 
 **She begins the talk herself when her package doesn't** (25 Dec 2026, seen in the game). From 19:00 to 22:00 she stands at her door already when the player and Luna arrive. She gets the greeting package at once, but sometimes it doesn't begin the talk (1 of 8 rounds; with stage 60's new order 3 of 8 with Luna beside the player, 0 of 8 with her on the player, and 0 of 14 after the real Wait; by day 0 of 16). E on her always opened it. The cause isn't known: a new `EvaluatePackage` didn't help (so the script leaves it out while she should greet), nor did taking RandomConversations, AllowIdleChatter and GreetCorpseBehavior out of the package. So from stage 60 to 61 the same script looks every 2 seconds (every 5 until 30 Dec: the player waited about 15 seconds). If she stands within 500 units of the player and says nothing three looks in a row, she opens the talk herself (`Activate`, as if the player had pressed E on her). Not in a fight, and not while the player talks to Luna. `OnPackageStart` starts the looks, because in the evening no `OnLoad` comes after stage 60.
 
-## Stand-in voices
+## Voices
 
-Six lines: Luna's hint, Jodanya's four, and the door scene's line (`mpm stand-in`, PC only).
+Six lines: Luna's hint, Jodanya's four, and the door scene's line. Real voices since 30 Dec (`architecture.md`, "Voice and sound").
 
 ## Tests (mod.json), from `MPM_E-Lamp`
 

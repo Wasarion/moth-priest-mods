@@ -86,7 +86,7 @@ The main quest has a new alias 29 `SeveranBody` (objective 85 points at it too),
 
 How it runs, in states of the script: **Setup** (waits while the civil war's siege `CWSiege` runs; picks the speaker; puts the letter in Severan's pack), **Arriving** (waits until the court is out of sight, then moves the four to the marker and switches them on), **Waiting** (calm; a fight started by the player, or the player within 700 of the marker on the same level, close enough to hear the priest, goes on), **Meeting** (the first line), **Fighting**, then for Ulpius **Turning** (the fight stops, his three lines, the letter, 87; objective 53 is completed if it still shows) and **Leaving** (his men, if alive, are switched off once the court is out of sight); for Severan **Letter** (87 when the player has the letter).
 
-Instead of a trigger box across the court, the script measures the player's distance from the marker: the same in any place Part H puts the marker. Stand-in voices on the PC only.
+Instead of a trigger box across the court, the script measures the player's distance from the marker: the same in any place Part H puts the marker. Severan's line has a stand-in voice, on the PC only; Ulpius's lines have real voices since 30 Dec.
 
 ## He gives up, and the player decides (29 Dec)
 
@@ -106,7 +106,7 @@ In the first play-through Ulpius went down, didn't die, and walked away after a 
 - **Let go, and killed on his way** while the place is still loaded: stage 88 too. Killed later in Morthal, nothing changes in the journal.
 - **The player runs from the last fight:** it stops, and he goes to Morthal.
 - The script's new states: Coming (after Fighting), then Turning as before, Deciding, and LastStand if he fights. Then Leaving.
-- Stage 20 of `MPM_MQ_Bridge` says that it is decided. The script got no new properties, because they would stay empty in a save that already knows it. The three new lines have stand-in voices, on the PC only and not in the repo.
+- Stage 20 of `MPM_MQ_Bridge` says that it is decided. The script got no new properties, because they would stay empty in a save that already knows it. Real voices since 30 Dec (`architecture.md`, "Voice and sound").
 
 ## Ulpius in Morthal (G6)
 

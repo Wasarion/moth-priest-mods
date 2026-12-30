@@ -77,7 +77,7 @@ They are 512 units apart. Walking, a whisper has time to end before the next cas
 
 **The names** are set the way the game names Miraak's voice at the pillars: each case's alias has a *Display Name* message.
 
-**For the voices:** Luna's line uses the recording of stage 20 (line 0x002). Jodanya's uses the one of stage 58 (line 0x0FA) without its last sentence, "Find the one lit at noon." The same whisper, kept. Until then all five have stand-ins on the PC only.
+**For the voices:** Luna's line uses the recording of stage 20 (line 0x002). Jodanya's uses the one of stage 58 (line 0x0FA) without its last sentence, "Find the one lit at noon." The same whisper, kept. Those two have real voices since 30 Dec. The other three still have stand-ins, on the PC only.
 
 **For F5:** running straight through, the fifth whisper ends about 30 seconds after the first began. Mora's scene must wait for `MPM_MQ_Whispers` to be quiet, or it talks over them.
 

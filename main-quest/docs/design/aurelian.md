@@ -74,7 +74,7 @@ He says this once, at the first talk. His other greetings follow the quest (30 D
 | After ending B | The Elders want another report. I've told them there is nothing to write about. |
 | After endings A and C (he has forgotten) | Have we met? I feel I owe you an answer to something. No, it's gone. |
 
-Dexion can be the priest who refuses. Then Aurelian never saw the letter, so every line from "After he has refused" on also needs him to be in the alias `MothPriest`. Where there is more than one line, the game picks one at random. All voices are stand-ins from `mpm stand-in`.
+Dexion can be the priest who refuses. Then Aurelian never saw the letter, so every line from "After he has refused" on also needs him to be in the alias `MothPriest`. Where there is more than one line, the game picks one at random. His voice is real since 30 Dec; Dexion's lines still have stand-ins.
 
 ## Tests (mod.json)
 
@@ -87,5 +87,5 @@ Dexion can be the priest who refuses. Then Aurelian never saw the letter, so eve
 
 ## Open
 
-- What he says before the quest runs (the greeting lives in the quest, so before stage 10 he has only the game's generic lines).
+- What he says before the quest runs (the greeting lives in the quest, so before stage 10 he says nothing; until 30 Dec he had the game's generic lines).
 - What becomes of him after the quest, and whether he stays once Dexion is free (the story's open question).

@@ -91,7 +91,7 @@ In the first play-through the player stood in the house after dark and nothing h
 - **After Solvig's last line:** `MPM_MQ_NightScene` has a sixth phase. Luna turns to the player: "I'm ready. You go first, and I'll follow the sound of your boots. It's a long way to Solitude." Then stage 58 comes, as before, and she follows.
 - **Only inside:** the scene needs all three in the same *interior*. Before, it could have begun outside at the door, if the writ was read there at night while Luna and Solvig were still out.
 
-The new script is `MPM_MQ_LunaNightComingScript` on the Luna alias. It holds the property for the new scene, because a property added to a script that a save already knows stays empty in that save. The new lines have stand-in voices, on the PC only and not in the repo.
+The new script is `MPM_MQ_LunaNightComingScript` on the Luna alias. It holds the property for the new scene, because a property added to a script that a save already knows stays empty in that save. Real voices since 30 Dec (`architecture.md`, "Voice and sound").
 
 ## Solvig's house and the mill, after the play-through (30 Dec)
 

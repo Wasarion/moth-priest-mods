@@ -62,7 +62,7 @@ Then three ways lead to Luna, so nobody gets stuck (decided 4 Dec 2026):
 
 | Who | Record | Notes |
 |---|---|---|
-| Luna | `MPM_MQ_Luna` (NPC_) | Nord woman, 16, blind, with a blindfold (29 Dec: the game's `DLC1ClothesMothPriestBlindfold`, put on by `MPM_MQ_LunaBlindfoldScript`; not in her outfit, because a changed outfit leaves her without clothes in a save that already knows her); Morthal; protected, unique; vanilla voice type at first (**Open**: which), new lines later |
+| Luna | `MPM_MQ_Luna` (NPC_) | Nord woman, 16, blind, with a blindfold (29 Dec: the game's `DLC1ClothesMothPriestBlindfold`, put on by `MPM_MQ_LunaBlindfoldScript`; not in her outfit, because a changed outfit leaves her without clothes in a save that already knows her); Morthal; protected, unique; her own voice type, `MPM_LunaVoice` (30 Dec) |
 | Solvig, Mani | `MPM_MQ_Solvig`, `MPM_MQ_Mani` | Luna's parents in Morthal (**Open**: are they alive in 4E 201) |
 | Shelur gra-Bagrakh | `MPM_MQ_Shelur` | old Orc woman, two one-handed axes; Old Hroldan; old Orc female voice type, so every vanilla follower line works |
 
@@ -84,7 +84,7 @@ All tunable numbers (days before the courier, hours of the night) are global var
 
 ## Voice and sound
 
-- Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne each have a voice type of their own (`MPM_LunaVoice` and so on, 30 Dec). With a vanilla voice type, a shout in a fight or small talk would come in a game actor's voice in between. The price: they have no such generic lines at all, only the ones we write.
+- Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne each have a voice type of their own (`MPM_LunaVoice` and so on, 30 Dec). With a vanilla voice type, a shout in a fight or small talk would come in a game actor's voice in between. The price: they have no such generic lines at all, only the ones we write. Where none of ours fits, E on them brings no answer: Solvig before stage 30 and mostly from stage 32 until an ending, Luna before stage 30, Aurelian before stage 10.
 - Their lines are AI voices (Artlist), chosen by Wasarion. The `.fuz` files are in `mod/Sound/Voice/`. Everybody else's lines still have stand-in voices (Windows' own speech), on the PC only and not in the repo.
 - Shelur starts with a vanilla voice type, so generic lines work. Story lines are new: recorded or generated (marked as AI), turned into `.fuz` with `mpm voice`.
 - Whispers and moth echoes: the menu music's whisper style, short, subtitled.

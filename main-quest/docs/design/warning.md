@@ -46,9 +46,9 @@ A **Blocking** branch, `MPM_MQ_JodanyaWarningBranch`: its first topic takes the 
 3. **The marker:** the player walks into the inn through its street door, and the objective's marker points at Nelacar (picture).
 4. **The greetings:** neither is said before stage 65; after it, both are heard in ten talks.
 
-## Stand-in voices
+## Voices
 
-The five responses and the two greetings, `mpm stand-in`, PC only.
+The five responses and the two greetings. Real voices since 30 Dec (`architecture.md`, "Voice and sound").
 
 ## Not in E6
 
