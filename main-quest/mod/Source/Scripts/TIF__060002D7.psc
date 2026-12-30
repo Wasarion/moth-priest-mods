@@ -6,9 +6,7 @@ Scriptname TIF__060002D7 Extends TopicInfo Hidden
 Function Fragment_0(ObjectReference akSpeakerRef)
 Actor akSpeaker = akSpeakerRef as Actor
 ;BEGIN CODE
-If !GetOwningQuest().GetStageDone(80)
-  GetOwningQuest().SetStage(80)
-EndIf
+((GetOwningQuest() as QF_MPM_MQ_Quest_00000D65).Alias_Lexicon as MPM_MQ_LexiconAliasScript).TellStory(akSpeaker)
 ;END CODE
 EndFunction
 ;END FRAGMENT

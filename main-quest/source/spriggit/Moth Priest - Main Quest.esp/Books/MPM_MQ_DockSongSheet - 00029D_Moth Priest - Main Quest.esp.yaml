@@ -1,5 +1,12 @@
 FormKey: 00029D:Moth Priest - Main Quest.esp
 EditorID: MPM_MQ_DockSongSheet
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_DockSongSheetScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - Main Quest.esp
 ObjectBounds:
   First: -8, -5, 0
   Second: 8, 5, 0
@@ -64,6 +71,27 @@ BookText:
     Haul, and haul, and haul it in,
 
     a reader never came.
+
+
+    [pagebreak]
+
+
+    <font face='$HandwrittenFont'>(On the back:)
+
+
+    Her name was Kota-Wasseek. Blind from the egg, they say.
+
+
+    The stone-folk's door is south of here, by the waterfall. It is an old Dwarven place. We stay clear of it.
+
+
+    Her speaking-thing is Dwarven, all brass and little wheels. Calixto Corrium has it now, in his House of Curiosities. He put a card under it.
+
+
+    If anything happens to that man, I am buying it back. She said a reader would come.
+
+
+    Shahvee</font>
 PickUpSound: 0C7A54:Skyrim.esm
 Keywords:
 - 0937A2:Skyrim.esm

@@ -132,7 +132,7 @@ The player has made the deal (73) and reads the way out. A few quiet seconds lat
 |---|---|
 | The quest `MPM_MQ_Waking`, with `MPM_MQ_WakingScript` | 0x299 |
 | The scene `MPM_MQ_WakingScene` (in `MPM_MQ_Quest`), its topic and line | 0x29A, 0x29C, 0x29B |
-| Stage 75, its journal text, objective 75, the alias `ScoutsManyMarshes` (25) | in `MPM_MQ_Quest` |
+| Stage 75, its journal text, objective 75, the alias `ScoutsManyMarshes` (25; since 30 Dec it holds Shahvee, and keeps its name for running saves) | in `MPM_MQ_Quest` |
 
 **How it goes.** Stage 73 starts `MPM_MQ_Waking`. It looks at the player every 1.5 seconds, and whispers after three quiet looks in a row: out of the Hall, not fighting, in control, and in no talk (`MPM_MQ_TalkCheck`, as for the first whisper, A2). If something stops the whisper, it comes again at the next quiet moment. Stage 75 sends the moth away, and the quest stops.
 
@@ -140,7 +140,7 @@ The player has made the deal (73) and reads the way out. A few quiet seconds lat
 
 **Choices made while building:**
 - **A new quest and script**, not more code in the first whisper's. A running save keeps the old script's state.
-- **Scouts-Many-Marshes isn't changed.** A script property that points straight at him made the CK copy him and his cell (the Argonian Assemblage) into our plugin: he isn't persistent in the game, and the CK makes him so. Instead `MPM_MQ_Waking` has an alias, Unique Actor, which the game fills when the quest starts. Stage 75 passes him on to the Main Quest's own alias, which is empty in a game that was already running.
+- **Scouts-Many-Marshes isn't changed**, nor Shahvee, who took his place on 30 Dec. A script property that points straight at him made the CK copy him and his cell (the Argonian Assemblage) into our plugin: he isn't persistent in the game, and the CK makes him so. Instead `MPM_MQ_Waking` has an alias, Unique Actor, which the game fills when the quest starts. Stage 75 passes him on to the Main Quest's own alias, which is empty in a game that was already running.
 - **If he is dead, the alias stays empty:** objective 75 shows without a marker. What happens then is for Part G.
 - **The book always works in the Hall** (`BookWorks` in `MPM_MQ_IndexScript`). Outside, it pulls at stages 70 to 74 only. A player who goes back in just as the whisper ends must still get out.
 - **The player can catch the moth** while Luna whispers, and gets its wings. Stage 75 comes all the same.
@@ -193,7 +193,7 @@ Tried by hand as well (19 Dec), with the book **read from the pack**: the pull a
 
 Five tests in `mod.json`, with (F6) in their names, from `MPM_F-Hall` with stage 73 set by the console:
 
-1. **Back in the Arcanaeum:** nothing is heard while the player is still in the Hall. Outside, the whisper, stage 75 and its objectives, Scouts-Many-Marshes in the alias, and the quest has stopped. The book does nothing more.
+1. **Back in the Arcanaeum:** nothing is heard while the player is still in the Hall. Outside, the whisper, stage 75 and its objectives, Shahvee in the alias, and the quest has stopped. The book does nothing more.
 2. **Outdoors**, in Morthal.
 3. **In a fight** with a frost troll: no whisper until the troll is dead.
 4. **In a talk** with Urag: no whisper until the talk is over.

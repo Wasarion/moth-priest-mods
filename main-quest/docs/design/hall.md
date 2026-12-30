@@ -130,7 +130,7 @@ Hermaeus Mora, at the end of the Hall (his words are new since 30 Dec): the mode
 
 After endings A and C the player holds another copy of the book, with a chapter *V. Things Paid For* ([endings.md](endings.md)).
 
-**Which lines can be borrowed** (tried in the game, 30 Dec). Most of his lines from *The Gardener of Men* can't. If the game's line ends the talk (*Goodbye*) or has an *Audio Output Override* of its own, nothing is said, and in a talk the player's question isn't even offered. The same goes for lines from scenes. Our own answer may have both.
+**Which lines can be borrowed** (tried in the game, 30 Dec). Most of his lines from *The Gardener of Men* can't. If the game's line ends the talk (*Goodbye*) or has an *Audio Output Override* of its own, nothing is said, and in a talk the player's question isn't even offered. The same goes for lines from scenes. Three lines from *Unfathomable Depths* (`MS04`) failed in the same way when Shahvee was to say them ([windhelm.md](windhelm.md)), and we don't know why: so try every borrowed line in the game. His own lines still work when their quest, *Discerning the Transmundane* (`DA04`), has been stopped. Our own answer may have both.
 
 **For F6:** `MPM_MQ_Mora` keeps running after stage 73. Objective 73 has no marker: the way out is the book in the player's pack.
 

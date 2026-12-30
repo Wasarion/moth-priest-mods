@@ -56,7 +56,7 @@ Placed by the console in the test, all five stood calm in daylight on the bridge
 
 `MPM_MQ_Bridge`, started by stage 85, **priority above 60** so that its packages win over those in `MPM_MQ_Quest`. From Part C Ulpius still has `MPM_MQ_UlpiusLeave`, which holds from stage 54 on and would walk him to Dragon Bridge. New scripts only; Part C's are in the players' saves.
 
-1. **At the start:** pick the version, create the men. They are switched on only while the court isn't in sight. After Calixto's house the player is in the city, another world, so that is at once. If Scouts gave the lexicon, the player is on the docks below.
+1. **At the start:** pick the version, create the men. They are switched on only while the court isn't in sight. After Calixto's house the player is in the city, another world, so that is at once. If Shahvee gave the lexicon, the player is on the docks below.
 2. **They wait** in the court, calm, until the player comes out of either arch (a trigger across the court).
 3. **The line, then the fight.** `MPM_MQ_CultAmbushFaction` turns on the player, as at stage 50.
 4. **Ulpius:** essential in this quest. When his three men are down, or he is beaten, the fight stops as in `MPM_MQ_UlpiusYieldScript` (both sides neutral, the combat alarm off). His three lines:

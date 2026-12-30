@@ -89,6 +89,7 @@ All tunable numbers (days before the courier, hours of the night) are global var
 - Their lines are AI voices (Artlist), chosen by Wasarion. The `.fuz` files are in `mod/Sound/Voice/`. Everybody else's lines, except those in the next point, still have stand-in voices (Windows' own speech), on the PC only and not in the repo.
 - Five of the game's own people speak **the game's own lines** in this quest (30 Dec): Urag, Farengar, Lami, Nelacar and Calixto. Each of our answers points at a whole line of the game's (*Share Response Data From Info* in the CK), so it has the person's own voice and our mod holds no file of Bethesda's. What such a line can't tell is on a piece of paper that the player gets: `MPM_MQ_SolvigNote` and `MPM_MQ_UragSlip`.
 - **Hermaeus Mora** speaks the game's own lines too (30 Dec), and his black book tells the rest: see [hall.md](hall.md), "His words".
+- **Shahvee** and the other Argonians on Windhelm's docks answer the player with the game's own lines (30 Dec), and the song sheet tells the story: see [windhelm.md](windhelm.md). Their song still has stand-in voices.
 - **Asked about Velenne** (branch `MPM_MQ_ScholarsBranch`, from stage 10, each person once; Urag and Farengar until 30, Lami until 35, because she lives in Morthal and 30 comes as soon as the player gets there), they give the player Solvig's note (0xF74), if it isn't in the pack already, and set stage 25:
 
 | Who | Line, with its form ID in `Skyrim.esm` |

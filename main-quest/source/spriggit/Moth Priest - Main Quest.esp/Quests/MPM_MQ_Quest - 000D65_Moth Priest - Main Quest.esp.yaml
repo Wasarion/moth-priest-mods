@@ -1267,7 +1267,7 @@ Objectives:
   Flags: []
   DisplayText:
     TargetLanguage: English
-    Value: Ask Scouts-Many-Marshes about the song
+    Value: Ask Shahvee about the song
   Targets:
   - AliasID: 25
   - AliasID: 26
@@ -1533,7 +1533,7 @@ Aliases:
   Flags:
   - Optional
   - AllowReserved
-  UniqueActor: 01412E:Skyrim.esm
+  UniqueActor: 01411A:Skyrim.esm
   VoiceTypes: Null
 - ID: 26
   Name: Teller
