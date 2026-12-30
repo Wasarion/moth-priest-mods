@@ -103,6 +103,7 @@ Function TryStart()
 	EndIf
 	If !IsDark()
 		; Day came (the player waited or slept past the night): wait for the next dark.
+		GetActorReference().ClearLookAt()
 		If moths && GetState() == ""
 			ClearMoths()
 		EndIf
@@ -114,12 +115,15 @@ Function TryStart()
 	Actor player = Game.GetPlayer()
 	If luna.GetDistance(player) > PlayerNear || luna.GetDistance(MillMarker.GetReference()) > AtTheMill || player.IsInCombat() || luna.IsInCombat()
 		; The scene waits for the player to come back to her at the mill.
+		luna.ClearLookAt()
 		RegisterForSingleUpdateGameTime(RetryHours)
 		Return
 	EndIf
 
 	CoverWithMoths(luna)
 	WhisperMarker.GetReference().MoveTo(luna, 0.0, 0.0, 110.0)
+	; She turns to the player and stays so while Velenne speaks (MothsFlyOff ends it, or the next look if the scene broke off).
+	luna.SetLookAt(player, True)
 	MPM_MQ_DuskScene.Start()
 	RegisterForSingleUpdateGameTime(RetryHours)
 EndFunction
@@ -150,6 +154,7 @@ EndFunction
 
 ; Velenne's last line calls this: the moths lift and scatter, then are removed.
 Function MothsFlyOff()
+	GetActorReference().ClearLookAt()
 	If !moths
 		Return
 	EndIf
@@ -201,6 +206,8 @@ Function ShowNextObjective()
 	; It is dark now and the supper waits (stage 37): the player is a guest in Solvig's house from here on, not a
 	; trespasser. Her house's faction is found by its form ID, because a save keeps the properties of this script.
 	Game.GetPlayer().AddToFaction(Game.GetFormFromFile(0x00000018, "Moth Priest - Main Quest.esp") as Faction)
+	; Solvig sleeps from 22:00: no supper from her bed.
+	(q.GetAlias(7) as MPM_MQ_SolvigAsleepScript).Guard()
 	If q.IsObjectiveDisplayed(32)
 		q.SetObjectiveCompleted(32)
 	EndIf

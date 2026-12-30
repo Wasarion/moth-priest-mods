@@ -4602,5 +4602,10 @@ Temporary:
   Base: 022201:Skyrim.esm
   Placement:
     Position: -39106.6, 71621.5, -13816.7
+- MutagenObjectType: PlacedObject
+  FormKey: 000F54:Moth Priest - Main Quest.esp
+  Base: 0BAD0C:Skyrim.esm
+  Placement:
+    Position: -40630, 72846, -13743
 MajorFlags:
 - 0x40000

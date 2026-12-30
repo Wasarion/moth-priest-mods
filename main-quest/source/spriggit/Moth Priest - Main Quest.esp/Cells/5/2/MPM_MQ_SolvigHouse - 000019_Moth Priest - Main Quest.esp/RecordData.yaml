@@ -488,6 +488,16 @@ Persistent:
   Placement:
     Position: 820.76416, -203.91486, 272
 - MutagenObjectType: PlacedObject
+  FormKey: 000041:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 1024
+  EditorID: MPM_MQ_SolvigChair
+  SkyrimMajorRecordFlags:
+  - 0x400
+  Base: 06E7A8:Skyrim.esm
+  Placement:
+    Position: 1040.1775, -338.80847, 273.85376
+    Rotation: 0, 0, 6.1269937
+- MutagenObjectType: PlacedObject
   FormKey: 000069:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 1024
   EditorID: MPM_MQ_SolvigBed
@@ -758,12 +768,6 @@ Temporary:
   Placement:
     Position: 690.3452, 4.6224365, 272.29803
     Rotation: 0.00080171897, 0.0007723858, 5.497638
-- MutagenObjectType: PlacedObject
-  FormKey: 000041:Moth Priest - Main Quest.esp
-  Base: 06E7A8:Skyrim.esm
-  Placement:
-    Position: 1040.1775, -338.80847, 273.85376
-    Rotation: 0, 0, 6.1269937
 - MutagenObjectType: PlacedObject
   FormKey: 000042:Moth Priest - Main Quest.esp
   Base: 03EB11:Skyrim.esm
@@ -1125,11 +1129,6 @@ Temporary:
   Placement:
     Position: 466.28757, -315.99466, 350.30838
     Rotation: 4.3066677E-05, 0.0016725238, 5.6098037
-- MutagenObjectType: PlacedObject
-  FormKey: 00007D:Moth Priest - Main Quest.esp
-  Base: 0BAD0C:Skyrim.esm
-  Placement:
-    Position: 948, -365, 272
 - MutagenObjectType: PlacedObject
   FormKey: 00007E:Moth Priest - Main Quest.esp
   Base: 059A93:Skyrim.esm

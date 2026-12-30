@@ -70,7 +70,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 35 | The player is welcome in Solvig's house at any hour |
 | 40 | Ulpius and three hired swords stand at Solvig's door |
 | 58 to 62 | Luna follows the player |
-| 60 | Solvig is up from her bed again. The door by the lighthouse is unlocked, and stays so |
+| 60 | Solvig is up from her chair again (her bed until 30 Dec). The door by the lighthouse is unlocked, and stays so |
 | 62 | Luna lives in the library |
 | 65 to 70 | A copy of the black book lies on the counter in Nelacar's room in the Frozen Hearth, to look at only |
 | 70 to 74 | Reading the black book pulls the player into the Hall. From 75 on it does nothing outside. Read in the Hall, it brings the player back, at any stage |

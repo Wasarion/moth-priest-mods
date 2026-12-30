@@ -1,0 +1,7 @@
+FormKey: 000F55:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_SolvigAsleepMessage
+Description:
+  TargetLanguage: English
+  Value: Solvig is fast asleep. Come back in the morning.
+INAM: 0x00000000
+DisplayTime: 4

@@ -1,6 +1,6 @@
 Scriptname MPM_MQ_SolvigUpScript extends ReferenceAlias
 {Solvig gets up again (The Last Dusk, piece E5, plan t46 question 2).
-After the fight (stage 53) her rest package MPM_MQ_SolvigRest keeps her in her bed, and its fragment
+After the fight (stage 53) her rest package MPM_MQ_SolvigRest keeps her in the chair by the table (in her bed until 30 Dec), and its fragment
 (the vanilla wounded soldier's) calls SetRestrained(True). Once Luna is safe with Jodanya (stage 60) the
 package's conditions end it, and this script lets her go: SetRestrained(False) and EvaluatePackage, so
 she goes back to her own day. She keeps the bandages for now.
@@ -12,7 +12,7 @@ A script of its own next to Solvig's other alias scripts, so those stay as test 
 Vanilla only (no SKSE).}
 
 Package Property MPM_MQ_SolvigRest Auto
-{Her rest package in bed (stage 53 to 60).}
+{Her rest package in the chair (stage 53 to 60).}
 
 Int Property UpStage = 60 Auto
 {The stage from which Solvig is up again: Luna is safe in Solitude.}

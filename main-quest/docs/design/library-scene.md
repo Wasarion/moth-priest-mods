@@ -41,7 +41,7 @@ Why not start it from the talk: E4 found that a scene started right after a talk
 
 ## Solvig gets up (question 2)
 
-Since the fight (stage 53) `MPM_MQ_SolvigRest` (on the Solvig alias, a copy of the vanilla `WhiterunTempleWoundedSoldierRestingPackage`) keeps her lying in her bed, and its fragment `PF_MPM_MQ_SolvigRest_07000103` calls `SetRestrained(True)`. The Spriggit text shows that fragment is the package's **On End** fragment, not On Begin.
+Since the fight (stage 53) `MPM_MQ_SolvigRest` (on the Solvig alias, a copy of the vanilla `WhiterunTempleWoundedSoldierRestingPackage`) keeps her sitting in the chair by the table (lying in her bed until 30 Dec), and its fragment `PF_MPM_MQ_SolvigRest_07000103` calls `SetRestrained(True)`. The Spriggit text shows that fragment is the package's **On End** fragment, not On Begin.
 
 - **`MPM_MQ_SolvigRest`'s conditions** gain `GetStageDone 60 == 0`.
 - **`MPM_MQ_SolvigUpScript`**, a **new** script on the `Solvig` alias (rule 4), with the property `MPM_MQ_SolvigRest`:

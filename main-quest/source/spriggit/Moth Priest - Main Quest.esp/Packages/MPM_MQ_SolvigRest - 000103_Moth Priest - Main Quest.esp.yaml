@@ -53,14 +53,14 @@ Data:
     Location:
       Target:
         MutagenObjectType: LocationTarget
-        Link: 000069:Moth Priest - Main Quest.esp
+        Link: 000041:Moth Priest - Main Quest.esp
       Radius: 500
 - Key: 1
   Value:
     MutagenObjectType: PackageDataTarget
     Target:
       MutagenObjectType: PackageTargetSpecificReference
-      Reference: 000069:Moth Priest - Main Quest.esp
+      Reference: 000041:Moth Priest - Main Quest.esp
 - Key: 2
   Value:
     MutagenObjectType: PackageDataObjectList
