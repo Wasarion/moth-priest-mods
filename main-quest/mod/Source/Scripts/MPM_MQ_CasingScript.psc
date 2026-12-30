@@ -20,7 +20,7 @@ Message Property MPM_MQ_CasingLocksMessage Auto
 {"The casing locks."}
 
 Scene Property MPM_MQ_EyeScene Auto
-{The whisper: "There you are."}
+{The whisper: "Come closer. Bask in my presence."}
 
 ReferenceAlias Property EyeVoice Auto
 {Who whispers, for the scene (alias of MPM_MQ_KagrBthar).}

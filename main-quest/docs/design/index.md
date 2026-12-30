@@ -18,7 +18,7 @@ While the game's quest *The Black Star* has Nelacar in the middle of a talk of i
 | 65 (built) | Jodanya has told the player about the book. The book lies on the counter in Nelacar's room | her last line | E6, F1 |
 | 70 | Nelacar gives the player the book | the end of his talk | F1 |
 | 72 | The player is in the Hall | arriving there | F3 |
-| 73 (quiet) | The talk with Mora is over, the way out opens | his last line | F5 |
+| 73 (quiet) | The talk with Mora is over, the way out opens | the answer to his offer in the black book | F5 |
 | 75 | Back again, and Luna's whisper has been heard | the end of the whisper | F6 |
 
 ## The book (F1)

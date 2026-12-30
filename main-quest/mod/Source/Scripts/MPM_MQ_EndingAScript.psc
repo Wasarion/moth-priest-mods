@@ -57,6 +57,9 @@ Function Begin()
 	MPM_MQ_KagrBthar.HandOver(False)
 	MPM_MQ_Quest.SetStage(HeldStage)
 	NewPage()
+	; What he pays, written in the book: a message box, once the talk's menu is closed.
+	Utility.Wait(0.5)
+	(Game.GetFormFromFile(0x00000F7B, "Moth Priest - Main Quest.esp") as Message).Show()
 	MPM_MQ_KagrBthar.BlankWrit()
 	Game.GetPlayer().AddSpell(MPM_MQ_LookItUpPower)
 

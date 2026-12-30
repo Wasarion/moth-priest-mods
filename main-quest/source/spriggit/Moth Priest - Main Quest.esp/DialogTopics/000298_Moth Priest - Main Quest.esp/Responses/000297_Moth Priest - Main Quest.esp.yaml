@@ -4,27 +4,5 @@ Flags:
   - AudioOutputOverride
 PreviousDialog: Null
 FavorLevel: None
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Ah, a reader. Do come in, and mind the cases. Some of them still whisper.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: This is my collection of things said in the dark. The little priests believe the moths belong to them. In the end, every moth is mine.
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 03277D:Skyrim.esm
 AudioOutputOverride: 0B5183:Skyrim.esm

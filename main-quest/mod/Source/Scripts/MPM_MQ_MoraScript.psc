@@ -1,14 +1,15 @@
 Scriptname MPM_MQ_MoraScript extends Quest
 {Hermaeus Mora in the Hall of Pinned Moths (The Last Dusk, piece F5, stage 73).
 As the player reaches the platform, his eyes and tentacles appear. He waits until the whispering cases
-are quiet, says his first two lines (MPM_MQ_MoraScene), and the talk opens. A player who leaves the talk
-can open it again at his eyes. His last line sets the Main Quest's stage 73, and he fades.
+are quiet, says his first line (MPM_MQ_MoraScene), and the talk opens. A player who leaves the talk
+can open it again at his eyes. After his last line the black book shows his offer (Offer);
+the answer to it sets the Main Quest's stage 73, and he fades.
 A player who leaves the Hall in the middle meets him again on the next visit.
 I1: from stage 100 (the player has the Scroll) until an ending begins he comes again. He says nothing first:
 the player speaks (MPM_MQ_MoraGiveOpen or MPM_MQ_MoraGiveSealed), and the ending's script calls Leave().
 Built like Dragonborn's The Gardener of Men (DLC2MQ05, DLC2MQ05Script). He has no body: a talking
 activator speaks, and an invisible box in front of him passes the player's click on to it.
-This quest's own stages: 10 his first two lines are heard, 20 he has made his offer.
+This quest's own stages: 10 his first line is heard, 20 he has made his offer.
 Vanilla only (no SKSE).}
 
 Quest Property MPM_MQ_Quest Auto
@@ -27,7 +28,7 @@ ObjectReference Property MPM_MQ_MoraTalkRef Auto
 {The invisible box to talk to.}
 
 Scene Property MPM_MQ_MoraScene Auto
-{His first two lines.}
+{His first line.}
 
 Scene Property MPM_MQ_WhisperScene1 Auto
 Scene Property MPM_MQ_WhisperScene2 Auto
@@ -58,6 +59,8 @@ Bool bAgain = False
 Bool bShown = False
 ; The talk has opened by itself on this visit.
 Bool bTalked = False
+; His offer is being shown.
+Bool bOffering = False
 
 
 ; The trigger box calls this: the player steps onto the platform.
@@ -70,7 +73,7 @@ Function PlayerCame()
 		Return
 	EndIf
 	If bShown
-		; The player walked away from his first lines and is back.
+		; The player walked away from his first line and is back.
 		PutRight()
 		OpenTalk()
 		Return
@@ -150,7 +153,29 @@ Function PlayerLeft()
 EndFunction
 
 
-; The end of his last line calls this.
+; The end of his last line calls this. The game has few lines in his voice that we can use, so his offer stands
+; in the black book: a message box, as if the book opened. Found by form ID, because a save keeps the properties
+; this script had when the quest began.
+Function Offer()
+	If bOffering || MPM_MQ_Quest.GetStageDone(DealStage)
+		Return
+	EndIf
+	bOffering = True
+	SetStage(20)
+	; So the talk can't be opened again in the meantime.
+	MPM_MQ_MoraTalkRef.Disable()
+	; Until the talk's menu is closed.
+	Utility.Wait(0.5)
+	Message offer = Game.GetFormFromFile(0x00000F79, "Moth Priest - Main Quest.esp") as Message
+	If offer.Show() == 1
+		(Game.GetFormFromFile(0x00000F7A, "Moth Priest - Main Quest.esp") as Message).Show()
+	EndIf
+	TalkOver()
+	bOffering = False
+EndFunction
+
+
+; Both answers to the offer lead here.
 Function TalkOver()
 	MPM_MQ_Quest.SetStage(DealStage)
 	Vanish()

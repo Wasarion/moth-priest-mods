@@ -1,12 +1,12 @@
 ;BEGIN FRAGMENT CODE - Do not edit anything between this and the end comment
 ;NEXT FRAGMENT INDEX 1
-Scriptname TIF__06000293 Extends TopicInfo Hidden
+Scriptname TIF__0600028E Extends TopicInfo Hidden
 
 ;BEGIN FRAGMENT Fragment_0
 Function Fragment_0(ObjectReference akSpeakerRef)
 Actor akSpeaker = akSpeakerRef as Actor
 ;BEGIN CODE
-GetOwningQuest().SetStage(20)
+(GetOwningQuest() as MPM_MQ_MoraScript).Offer()
 ;END CODE
 EndFunction
 ;END FRAGMENT
