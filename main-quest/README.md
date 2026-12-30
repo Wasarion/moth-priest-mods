@@ -15,7 +15,7 @@ The name is a working name. Choose the real one before the first release (plugin
 | `source/make_plugin.py` | Writes the empty starting plugin. After the first Creation Kit save, the plugin in `mod/` is the Creation Kit's file. |
 | `source/make_pinned_moth.py` | Makes the pinned moth for the Hall of Pinned Moths (`mod/Meshes/MothPriest/MainQuest/PinnedDuskwingMoth.nif`) from our own Duskwing Moth mesh. |
 | `dialogue/` | The quest's dialogue and stages as text: `luna.md` (Luna's lines), `stages.md` (the quest's start, the book that starts it, its aliases, stages, journal and objectives), `ids.json` (the form IDs the build gave, kept between builds). `py mpm.py dialogue build main-quest --apply` builds them into the plugin and compiles their scripts; then copy the build into `mod/`. `py mpm.py build main-quest --apply` checks the text (`mod.json` is the recipe). |
-| `mod/` | Exactly what goes into the release zip: the plugin, Luna's face (`Meshes/`, `Textures/`, exported by the CK), and the compiled scripts (`Scripts/`; their sources in `Source/Scripts/`, where the CK reads them: the stage and dialogue fragments and the book's script, all written by the dev kit). Her voice files are placeholders for now and are not in the repo. |
+| `mod/` | Exactly what goes into the release zip: the plugin, Luna's face (`Meshes/`, `Textures/`, exported by the CK), and the compiled scripts (`Scripts/`; their sources in `Source/Scripts/`, where the CK reads them: the stage and dialogue fragments and the book's script, all written by the dev kit). The voice files of the six main characters are in `Sound/Voice/`; the other people's lines have placeholders for now, which are not in the repo. |
 | `CHANGELOG.md` | One section per version. |
 
 ## How a big quest mod works (the short version)
@@ -41,3 +41,7 @@ Most of it is built in the **Creation Kit** (quests, dialogue, scenes, AI, placi
 ## Requirements (planned)
 
 Skyrim Special Edition with Dawnguard and Dragonborn, and nothing else: *What the Lamp Saw* (the quest starts when you read it) and the *Duskwing Moths* are inside this mod. If you have those two as mods of their own, switch them off. The outfit and the spells are planned as part of the family; whether they are separate mods or included is decided later.
+
+## AI disclosure
+
+The voices of Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne are AI voices, made with Artlist's AI voice generator. The author chose the voices. No voice of an actor from the game was copied.

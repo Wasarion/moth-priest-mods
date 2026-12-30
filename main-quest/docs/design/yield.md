@@ -57,9 +57,9 @@ A **Blocking** branch, `MPM_MQ_UlpiusBranch`. Every info: `GetIsID MPM_MQ_Ulpius
 
 | Topic | Player says | He says | End fragment | Links to |
 |---|---|---|---|---|
-| `MPM_MQ_UlpiusYield`, info 1: the player has the writ (`GetItemCount MPM_MQ_CultWrit >= 1` on the Target) | (force-greet) | Kill me or let me go. But if I don't come back, they'll send someone who doesn't yield. | | the four |
+| `MPM_MQ_UlpiusYield`, info 1: the player has the writ (`GetItemCount MPM_MQ_CultWrit >= 1` on the Target) | (force-greet) | Do what you want with me. But if I don't come back, they'll send someone who doesn't yield. | | the four |
 | `MPM_MQ_UlpiusYield`, info 2 | (force-greet) | Enough! Please, enough. I yield. / You don't know what she is. What the unlit woman taught is a sickness, and the moths carry it. / Every child who hears it goes on hearing it. I wanted to stop it before it spread. That's all I wanted. | `Yielded()` | Writ (Invisible Continue) |
-| `MPM_MQ_UlpiusWrit` | (none) | Here. Read it yourself. It's older than the two of us put together. / Kill me or let me go. But if I don't come back, they'll send someone who doesn't yield. | `GiveWrit()` | the four |
+| `MPM_MQ_UlpiusWrit` | (none) | Here. Read it yourself. It's older than the two of us put together. / Do what you want with me. But if I don't come back, they'll send someone who doesn't yield. | `GiveWrit()` | the four |
 | `MPM_MQ_UlpiusWho` | Who sent you? | Nobody. The Elders would have talked it over for a year. I read the priest's report, I hired three men, and I came. | | Fast, Go, Kill |
 | `MPM_MQ_UlpiusFast` | How did you get here so fast? | I carry the Cult's letters in Skyrim. I open them, too. I know I shouldn't. | | Who, Go, Kill |
 | `MPM_MQ_UlpiusGo` | Go. Tell them she isn't easy to find anymore. | Thank you. I won't come to this door again. Not like this. | `SetStage(54)` | (Goodbye) |

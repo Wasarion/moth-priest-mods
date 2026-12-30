@@ -71,9 +71,9 @@ From `MPM_E-Lamp`: E4's steps to stage 60 (Luna at the lamp), the first answer, 
 
 The CK made the 10 new records past the light range (0x351B–0x3524) although the header was right when it opened. *Compact Active File Form IDs* in the CK moved them to 0x1B7–0x1C0: `MPM_MQ_LunaSleepLibrary` 0x1B7, `MPM_MQ_LibraryScene` 0x1B8 (fragment `SF_MPM_MQ_LibraryScene_050001B8`), and the four scene lines 0x1B9, 0x1BB, 0x1BD, 0x1BF (topics 0x1BA, 0x1BC, 0x1BE, 0x1C0). The bed ref keeps 0x1A8.
 
-## Stand-in voices
+## Voices
 
-Four lines (Luna's two, Jodanya's two), `mpm stand-in`, PC only.
+Four lines (Luna's two, Jodanya's two). Real voices since 30 Dec (`architecture.md`, "Voice and sound").
 
 ## Not in E5
 

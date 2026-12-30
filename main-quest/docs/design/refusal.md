@@ -14,7 +14,7 @@ A new branch, **MPM_MQ_PriestBranch** (Player, Top-Level), with its starting top
 | GetStageDone MPM_MQ_Quest 35 | Subject | == 1 |
 | GetStage MPM_MQ_Quest | Subject | < 40 |
 
-The first two give the CK the two voice types (MaleEvenToned and DLC1MaleUniqueDexion); GetIsAliasRef picks the one the quest sent the player to. The starting topic also needs the letter: **GetItemCount MPM_MQ_LunaLetter >= 1, run on the Target** (the player).
+The first two give the CK the two voice types (`MPM_AurelianVoice`, MaleEvenToned until 30 Dec, and DLC1MaleUniqueDexion); GetIsAliasRef picks the one the quest sent the player to. The starting topic also needs the letter: **GetItemCount MPM_MQ_LunaLetter >= 1, run on the Target** (the player).
 
 | Topic | Player says | He says | Links to |
 |---|---|---|---|
