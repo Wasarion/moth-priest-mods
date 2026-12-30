@@ -2,6 +2,10 @@ FormKey: 00000F:Moth Priest - Main Quest.esp
 VirtualMachineAdapter:
   Scripts:
   - Name: TIF__0500000F
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_SolvigNote
+      Object: 000F74:Moth Priest - Main Quest.esp
   ScriptFragments:
     MutagenObjectType: ScriptFragments
     FileName: TIF__0500000F
@@ -12,31 +16,12 @@ VirtualMachineAdapter:
 Flags:
   Flags:
   - SayOnce
+  - InvisibleContinue
 PreviousDialog: 00000E:Moth Priest - Main Quest.esp
 FavorLevel: None
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: You're the second person to ask me that. The first was a woman from Morthal called Solvig.
-  ScriptNotes: ''
-  Edits: ''
-- EmotionValue: 50
-  ResponseNumber: 2
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: "She had herbs on her hands and worry on her face. I'll tell you what I told her: I know nothing that would help."
-  ScriptNotes: ''
-  Edits: ''
+LinkTo:
+- 000F72:Moth Priest - Main Quest.esp
+ResponseData: 03F520:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

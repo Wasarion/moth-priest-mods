@@ -5,18 +5,7 @@ FavorLevel: None
 LinkTo:
 - 0002E5:Moth Priest - Main Quest.esp
 - 0002E8:Moth Priest - Main Quest.esp
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Everyone who comes in here has a story. The price is still five hundred.
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 0C6E2A:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

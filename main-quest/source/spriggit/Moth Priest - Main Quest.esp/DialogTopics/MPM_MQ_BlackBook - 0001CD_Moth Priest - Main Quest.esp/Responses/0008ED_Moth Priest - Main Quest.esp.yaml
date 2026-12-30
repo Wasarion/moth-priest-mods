@@ -1,21 +1,24 @@
 FormKey: 0008ED:Moth Priest - Main Quest.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__040008ED
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_UragSlip
+      Object: 000F75:Moth Priest - Main Quest.esp
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__040008ED
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__040008ED
+      FragmentName: Fragment_0
 Flags:
   Flags:
   - Goodbye
-PreviousDialog: 0001CE:Moth Priest - Main Quest.esp
+PreviousDialog: Null
 FavorLevel: None
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: It's not here anymore. Nelacar has it, down at the inn.
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 028A06:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:

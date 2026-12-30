@@ -86,7 +86,17 @@ All tunable numbers (days before the courier, hours of the night) are global var
 ## Voice and sound
 
 - Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne each have a voice type of their own (`MPM_LunaVoice` and so on, 30 Dec). With a vanilla voice type, a shout in a fight or small talk would come in a game actor's voice in between. The price: they have no such generic lines at all, only the ones we write. So Solvig, Luna and Aurelian have small talk for most of the times when none of the quest's lines fits: the quest `MPM_MQ_SmallTalk` in the table of quests above. E still brings no answer from Solvig between 40 and 53 and between 58 and 60, from Luna between 32 and 35 outside her talks, and from both in the evening and at night while the letter is on its way.
-- Their lines are AI voices (Artlist), chosen by Wasarion. The `.fuz` files are in `mod/Sound/Voice/`. Everybody else's lines still have stand-in voices (Windows' own speech), on the PC only and not in the repo.
+- Their lines are AI voices (Artlist), chosen by Wasarion. The `.fuz` files are in `mod/Sound/Voice/`. Everybody else's lines, except those in the next point, still have stand-in voices (Windows' own speech), on the PC only and not in the repo.
+- Five of the game's own people speak **the game's own lines** in this quest (30 Dec): Urag, Farengar, Lami, Nelacar and Calixto. Each of our answers points at a whole line of the game's (*Share Response Data From Info* in the CK), so it has the person's own voice and our mod holds no file of Bethesda's. What such a line can't tell is on a piece of paper that the player gets: `MPM_MQ_SolvigNote` and `MPM_MQ_UragSlip`.
+- **Asked about Velenne** (branch `MPM_MQ_ScholarsBranch`, from stage 10, each person once; Urag and Farengar until 30, Lami until 35, because she lives in Morthal and 30 comes as soon as the player gets there), they give the player Solvig's note (0xF74), if it isn't in the pack already, and set stage 25:
+
+| Who | Line, with its form ID in `Skyrim.esm` |
+|---|---|
+| Urag | "I don't know who told you that, but I'll do what I can. What we do have are plenty of books." (0E3025), then "It's all in this note." (0DBA27) |
+| Farengar | "Yes, yes. What is it? We're all very busy here..." (03F520), then "It's all in this note." |
+| Lami | "It's all in this note." |
+
+- An answer borrows one line. For a second line, the first answer is an *Invisible Continue* that links to a small topic with the second one (`MPM_MQ_ScholarsNote`, 0xF72). Lines from the game's scenes can't be borrowed: we tried one, and the player's question was no longer offered.
 - Shelur starts with a vanilla voice type, so generic lines work. Story lines are new: recorded or generated (marked as AI), turned into `.fuz` with `mpm voice`.
 - Whispers and moth echoes: the menu music's whisper style, short, subtitled.
 

@@ -15,18 +15,7 @@ FavorLevel: None
 LinkTo:
 - 0002E6:Moth Priest - Main Quest.esp
 - 0002E8:Moth Priest - Main Quest.esp
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Now that is a much better story than the one on the card. Very well, two hundred.
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 053324:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionGlobal
   CompareOperator: GreaterThanOrEqualTo
