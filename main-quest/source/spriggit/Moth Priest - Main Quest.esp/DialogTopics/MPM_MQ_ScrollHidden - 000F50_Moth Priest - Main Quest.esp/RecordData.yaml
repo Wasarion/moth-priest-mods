@@ -1,0 +1,8 @@
+FormKey: 000F50:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_ScrollHidden
+Name:
+  TargetLanguage: English
+  Value: Where is the Scroll now?
+Branch: 000F4F:Moth Priest - Main Quest.esp
+Quest: 000D65:Moth Priest - Main Quest.esp
+SubtypeName: CUST

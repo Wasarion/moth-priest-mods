@@ -1,6 +1,6 @@
 FormKey: 0000D0:Moth Priest - Main Quest.esp
 Flags: {}
-PreviousDialog: Null
+PreviousDialog: 000F4E:Moth Priest - Main Quest.esp
 FavorLevel: None
 LinkTo:
 - 0000CC:Moth Priest - Main Quest.esp
@@ -16,7 +16,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: An honest hand, if not a scholar's.
+    Value: An honest hand, if not a scholar's. She hopes my eyes are well. It's a long time since anyone asked.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -27,7 +27,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: The Cult keeps very good records, and there is no Velenne the Unlit in them.
+    Value: The Cult keeps careful records, and I know them. There is no Velenne the Unlit in them.
   ScriptNotes: ''
   Edits: ''
 - EmotionValue: 50
@@ -38,7 +38,7 @@ Responses:
   Unknown3: 0x000000
   Text:
     TargetLanguage: English
-    Value: If she never lived, she founded no order. And an order that never was cannot have lost a Scroll.
+    Value: If she never lived, she had no followers. And if there were no followers, nobody has lost a Scroll.
   ScriptNotes: ''
   Edits: ''
 Conditions:

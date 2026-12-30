@@ -44,7 +44,7 @@ One top-level topic in our quest, `MPM_MQ_BlackBook`, for both Nelacar and Urag.
 
 | Who answers | Responses (at most 150 characters each) |
 |---|---|
-| Nelacar | 1. "Keep your voice down. Yes, I have it. Urag sent it down from the College, because he can't get rid of it." 2. "He's thrown it into the Sea of Ghosts three times. Every morning it was back on his shelf, dry. Now it's on mine." 3. "I've seen what books like this do to people. Take it, and don't read it under this roof." Then stage 70 |
+| Nelacar | 1. "Keep your voice down. Yes, I have it. Urag sent it down from the College, because he can't get rid of it." 2. "He's thrown it into the Sea of Ghosts three times. Every morning it was back on his shelf, dry. Now it's my turn." 3. "I've seen what books like this do to people. Take it, and don't read it under this roof." Then stage 70 |
 | Urag, if stage 26 is done | 1. "You again. First the herb-woman's heretics, now this. You keep strange reading." 2. "It's not here anymore. Nelacar has it, down at the inn." |
 | Urag otherwise | "It's not here anymore. Nelacar has it, down at the inn." |
 

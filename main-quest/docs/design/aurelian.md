@@ -61,9 +61,20 @@ Stage 35 (Luna's alias script, `ShowNextObjective`) fills `MothPriest` **before*
 
 ## His greeting (in `MPM_MQ_LunaHellos`, the quest's greeting topic)
 
-> Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is open to visitors, though I would rather it were not. What do you want?
+> Aurelian: Aurelian Sevo, Moth Priest of the Cult. The Glade is open to everyone, I'm afraid. What is it you want?
 
-The story's own line. Stand-in voice from `mpm stand-in`.
+He says this once, at the first talk. After that his greeting follows the quest (30 Dec, after the second play-through: until then he said the same words for the whole story):
+
+| When | He says |
+|---|---|
+| Before he has refused (stage 40) | Tread softly, please. The moths have only just settled. / You again. Have you come to look at the moths, or at me? / I was reading. I'm always reading. It's better than lying awake. |
+| After he has refused | I gave you my answer. I wish it had been a kinder one. / Is the girl well? No, don't tell me. I would have to write it down. |
+| The player has read his sealed letter (45), the Cult hasn't come yet | You've read my letter to the Elders. I can see it on your face. I only wrote down what happened. |
+| After the fight at Solvig's door (50) | They sent swords to a child's door. I wrote a letter. It was only a letter. / I sleep even less than I did. I used to blame the moths for it. |
+| After ending B | The Elders want another report. I've told them there is nothing to write about. |
+| After endings A and C (he has forgotten) | Have we met? I feel I owe you an answer to something. No, it's gone. |
+
+Where there is more than one line, the game picks one at random. All voices are stand-ins from `mpm stand-in`.
 
 ## Tests (mod.json)
 

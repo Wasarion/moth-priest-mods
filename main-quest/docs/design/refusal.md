@@ -18,16 +18,20 @@ The first two give the CK the two voice types (MaleEvenToned and DLC1MaleUniqueD
 
 | Topic | Player says | He says | Links to |
 |---|---|---|---|
-| MPM_MQ_PriestLetter | I have a letter for you, from Morthal. *(new)* | An honest hand, if not a scholar's. / The Cult keeps very good records, and there is no Velenne the Unlit in them. / If she never lived, she founded no order. And an order that never was cannot have lost a Scroll. | the other four |
-| MPM_MQ_PriestVoices | Luna hears her voice. | Many people hear voices in the marshes. Most of the time, it is only the marsh. / She asks if my moths talk to me. No. They never have. I stopped waiting for it a long time ago. *(29 Dec, his answer to the question in her letter)* | Hunt, Look, Keep |
-| MPM_MQ_PriestHunt | Something is hunting that Scroll. | Then it will be disappointed. There is nothing to find. | Voices, Look, Keep |
-| MPM_MQ_PriestLook | You could at least look. | Believe me, I have looked. I have read the Elder Scrolls until my eyes bled light. I know what is real. | Voices, Hunt, Keep |
-| MPM_MQ_PriestKeep | That's all I came to say. *(new)* | May I keep this letter? For the records. / Tell the girl that I am sorry. I truly am. Good day. | (Goodbye) |
+| MPM_MQ_PriestLetter | I have a letter for you, from Morthal. *(new)* | An honest hand, if not a scholar's. She hopes my eyes are well. It's a long time since anyone asked. / The Cult keeps careful records, and I know them. There is no Velenne the Unlit in them. / If she never lived, she had no followers. And if there were no followers, nobody has lost a Scroll. | the other four |
+| MPM_MQ_PriestVoices | Luna hears Velenne's voice. | Many people hear voices in the marshes. Most of the time, it's only the marsh. / She asks if my moths talk to me. They don't. They never have. I stopped waiting for it years ago. *(29 Dec, his answer to the question in her letter)* | Hunt, Look, Keep |
+| MPM_MQ_PriestHunt | Something else is looking for that Scroll. | Then I feel sorry for it. It will look for a very long time. | Voices, Look, Keep |
+| MPM_MQ_PriestLook | You could at least look for it. | I have looked. I've read Elder Scrolls until my eyes bled. If there were a Last Dusk, I would have seen it coming. | Voices, Hunt, Keep |
+| MPM_MQ_PriestKeep | That's all I came to say. *(new)* | May I keep this letter? For the records. / Tell the girl I'm sorry. I do mean it. Good day to you. | (Goodbye) |
 
-The three answers loop back to each other and to the last one, so the player can try all three; *That's all I came to say* ends it. A response holds at most 150 characters, so the story's reply to the letter is three responses here (the "/" marks). MPM_MQ_PriestKeep has two infos, the first for Dexion once he is blind:
+The three answers loop back to each other and to the last one, so the player can try all three; *That's all I came to say* ends it. A response holds at most 150 characters, so the story's reply to the letter is three responses here (the "/" marks). Two topics have an info of their own for Dexion once he is blind, and it comes first:
 
-- **Dexion, after Unseen Visions** (`GetIsID DLC1Dexion == 1` and `GetQuestCompleted DLC1VQ06 == 1`, on top of the five): May I keep this letter? For the records. / I am blind now. The Scrolls take their tribute. Please do not tell me how she sees. I would rather not know. / Tell the girl that I am sorry. I truly am. Good day.
-- **Everyone else:** May I keep this letter? For the records. / Tell the girl that I am sorry. I truly am. Good day.
+- **MPM_MQ_PriestLetter** (30 Dec: a blind man can't judge her handwriting): I can't read it, friend. Not anymore. Read it to me, would you? All of it, and slowly. / She hopes my eyes are well. That is kind of her. I'm afraid they are not. / The Cult keeps careful records, and I know them by heart. There is no Velenne the Unlit in them. / If she never lived, she had no followers. And if there were no followers, nobody has lost a Scroll.
+- **MPM_MQ_PriestKeep**, with these two infos:
+
+
+  - **Dexion, after Unseen Visions** (`GetIsID DLC1Dexion == 1` and `GetQuestCompleted DLC1VQ06 == 1`, on top of the five): May I keep this letter? For the records. / I am blind now myself. The Scrolls take their tribute. Please don't tell me how she sees. I would rather not know. / Tell the girl I'm sorry. I do mean it. Good day to you.
+  - **Everyone else:** May I keep this letter? For the records. / Tell the girl I'm sorry. I do mean it. Good day to you.
 
 Both end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodbye*.
 
@@ -35,7 +39,7 @@ Both end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodby
 
 | Stage | Journal | Fragment | Objective |
 |---|---|---|---|
-| 40 | The Moth Priest read Luna's letter to the end and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it. | `(Alias_MothPriest as MPM_MQ_MothPriestAliasScript).Refused()` | 40 *Return to Luna in Morthal* (target: Luna) |
+| 40 | The Moth Priest took in every word of Luna's letter and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it. | `(Alias_MothPriest as MPM_MQ_MothPriestAliasScript).Refused()` | 40 *Return to Luna in Morthal* (target: Luna) |
 | 45 | The Moth Priest has already written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her before someone reads that letter. | if the quest is below stage 50 (the ambush): hide objective 40, show 45 | 45 *Warn Luna in Morthal* (target: Luna) |
 
 `Refused()` (MPM_MQ_MothPriestAliasScript, on the MothPriest alias): he keeps Luna's letter (it goes into his inventory, with the game's "removed" note), objective 35 or 36 is done, 40 shows, and his sealed letter appears (below).
@@ -44,7 +48,7 @@ Both end with the fragment `GetOwningQuest().SetStage(40)`, and both are *Goodby
 
 ## The sealed letters (C4)
 
-Two Book records, copied from `MPM_MQ_LunaLetter` (renamed alone and saved first), both named **Sealed Letter to the Cult**, text from `books/dexion-letter.md`:
+Two Book records, copied from `MPM_MQ_LunaLetter` (renamed alone and saved first), both named **Sealed Letter to the Cult**, text from `books/dexion-letter.md` (Dexion's says since 30 Dec that another hand writes it for him, because he is blind by then):
 
 - **MPM_MQ_SealedLetterAurelian**, signed *Aurelian Sevo / Moth Priest, Keeper of the Glade*. One reference, **MPM_MQ_AurelianSealedLetterRef**, on his camp table, *Initially Disabled*: `Refused()` enables it.
 - **MPM_MQ_SealedLetterDexion**, signed *Dexion Evicus / Moth Priest*. No reference: `Refused()` places it by Dexion.

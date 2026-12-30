@@ -157,6 +157,11 @@ Each ending has greetings of its own, in its own quest, so they win over the old
 
 After B and C the player can ask Luna *How are you getting on, Luna?* (`MPM_MQ_LunaHowAreYou`, 0x8E7) and *Do you ever regret writing that letter?* (`MPM_MQ_LunaRegret`, 0x8EB).
 
+After ending B the player can also ask Luna or Jodanya *Where is the Scroll now?* (`MPM_MQ_ScrollHidden`, 0xF50; 30 Dec, because the story never said what became of it). They have hidden it in the rock under the lighthouse, and neither says where: Hermaeus Mora could learn it from the player.
+
+- Luna: "In the rock. Jodanya chose the place, and I carried it there myself. I won't tell you where. If he ever asks you, you can say you don't know, and it'll be true."
+- Jodanya: "Somewhere no one will look. That is all you will hear from me, and all he will ever hear from you."
+
 ## I7: what a second reading found
 
 All scripts of Parts H and I were read once more by somebody who hadn't written them. Fixed since:

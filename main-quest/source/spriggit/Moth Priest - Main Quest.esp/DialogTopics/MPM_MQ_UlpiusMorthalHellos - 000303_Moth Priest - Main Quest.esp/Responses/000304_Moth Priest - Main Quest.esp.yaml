@@ -1,5 +1,7 @@
 FormKey: 000304:Moth Priest - Main Quest.esp
-Flags: {}
+Flags:
+  Flags:
+  - Random
 PreviousDialog: Null
 FavorLevel: None
 Responses:
@@ -30,3 +32,13 @@ Conditions:
     MutagenObjectType: GetStageDoneConditionData
     Quest: 000D65:Moth Priest - Main Quest.esp
     Stage: 110
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThanOrEqualTo
+  Data:
+    MutagenObjectType: GetCurrentTimeConditionData
+  ComparisonValue: 8
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetCurrentTimeConditionData
+  ComparisonValue: 20

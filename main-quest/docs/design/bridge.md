@@ -28,7 +28,7 @@ The middle of the road is x 135020, at height −12565. Two guards walk on the g
 |---|---|---|
 | The speaker | Brother Ulpius Cato (`MPM_MQ_Ulpius`, switched off since he was let go) | Brother Severan Tullo (`MPM_MQ_Severan`, new) |
 | With him | three Cult men (`MPM_MQ_CultMan`, new) | the same |
-| First words | "I told them you would be easy to find, and here you are." | "Brother Ulpius yielded. They sent me because I never do." |
+| First words | "I told them you would come this way. I was hoping I was wrong." | "Brother Ulpius yielded. They sent me because I never do." |
 | The end | he stops, reads the letter, gives it to the player and goes to Morthal | he dies; the letter is on him |
 
 **Alive or dead** is read from Ulpius himself, not from a stage. A player who never decided about him counts as having spared him.
@@ -60,7 +60,7 @@ Placed by the console in the test, all five stood calm in daylight on the bridge
 2. **They wait** in the court, calm, until the player comes out of either arch (a trigger across the court).
 3. **The line, then the fight.** `MPM_MQ_CultAmbushFaction` turns on the player, as at stage 50.
 4. **Ulpius:** essential in this quest. When his three men are down, or he is beaten, the fight stops as in `MPM_MQ_UlpiusYieldScript` (both sides neutral, the combat alarm off). His three lines:
-   - "Enough! Read this. I carried it all the way from Cyrodiil, the only letter I never opened. I've opened it now."
+   - "Enough! Read this. It's the Elders' answer. I open every letter I carry, but I was afraid of this one. I opened it last night."
    - "The writ said alive, and quietly. I believed in quietly. Now they want the house burned, with the girl and her mother inside."
    - "I'm done with them. I'm going to Morthal. Someone should stand at that door who knows what's coming."
 
@@ -98,7 +98,7 @@ In the first play-through Ulpius went down, didn't die, and walked away after a 
 
 | The player says | He says | Then |
 |---|---|---|
-| Then go to Morthal, and stand at that door. | I will. Every day, for as long as they need me. | He goes to Morthal, as before |
+| Then go to Morthal, and stand at that door. | I will. Every day, for as long as they'll have me. | He goes to Morthal, as before |
 | No. You came to kill me. You don't walk away twice. | Then let me pick up my mace. I won't die with empty hands. | He has his mace again and fights to the death, as at Solvig's door. His men, if they are alive, fight again too. His death sets stage 88 with a journal text |
 
 - **Struck without an answer,** he fights in the same way.
@@ -110,7 +110,10 @@ In the first play-through Ulpius went down, didn't die, and walked away after a 
 
 ## Ulpius in Morthal (G6)
 
-After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). One greeting: "No letters for this house today. None that arrived, at any rate."
+After 87, once out of sight, he is moved to Morthal. By day he is outside near Solvig's house, by night at Moorside Inn (Wasarion, 20 Dec). His greetings, since 30 Dec:
+
+- By day (8:00 to 20:00), one of three at random: "No letters for this house today. None that arrived, at any rate." / "Solvig brought me soup. She didn't say a word. She put the bowl down and went in again." / "I stand here all day, and nothing happens. It's the best work I've ever had."
+- In the evening and at night, at the inn: "Nobody in here has asked me who I am. I'm grateful for that."
 
 ### What G6 built (21 Dec)
 
