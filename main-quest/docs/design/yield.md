@@ -7,12 +7,24 @@ Build sheet, 9 Dec 2026 (plan t44, piece C7). The lines are the story's own (`qu
 - **The yield:** in the brawls (`DGIntimidateQuest`) the loser's `OnEnterBleedout` sets a stage, and a force-greet package follows. A Jarl's surrender in the civil war does the same, then stops the fight for everyone (`CWScript.pacifyAliasForSurrender`: `StopCombatAlarm`, `StopCombat`).
 - **He can't die before he yields:** the Essential flag of a quest alias, not of the NPC. Since an alias's flag can't be changed in the game, it sits on an alias of its own, `UlpiusGuard`, which is filled at stage 40 and cleared once he has said he yields.
 
+## He hides from the fight (30 Dec)
+
+Wasarion's play-through: "The fight in Morthal, can we make coward Lupius a bit more passive?" Until then he fought like his swords. Now:
+
+- **When the fight starts (stage 51)** he doesn't attack. His new package `MPM_MQ_UlpiusCower` (0xF56, above his other packages, stage 51 done and 53 not) sends him running to `MPM_MQ_UlpiusCowerMarker` (0xF57), off the west end of the porch. It has the flag *Ignore Combat*, so he draws nothing and hits nobody. The spot he stops at differs from fight to fight, by up to about 900 units.
+- **Where he stops, he cowers:** `Cower()` in `MPM_MQ_UlpiusYieldScript` plays the game's own `IdleCoweringLoose` once he has stood still for two seconds. Pushed away from there, he does it again.
+- **He yields when the three swords are beaten,** touched or not: the script looks every second from the start of the fight. A living sword only counts as gone if it no longer fights and is over 4000 units from him and from the player, so running off with the swords behind doesn't end the fight. Until then the player had to beat him down too. Beaten down all the same, he stays down until the swords are beaten, as before.
+- **Tests:** "Brother Ulpius hides from the fight ..." and "Running off with the swords behind ..." (C7), next to the older ones below.
+- A test save made in the middle of the fight, before 30 Dec, keeps the old way: he has to be beaten down.
+
+On the bridge at Windhelm he is as he was: [bridge](bridge.md).
+
 ## Stages
 
 | Stage | Set by | Fragment |
 |---|---|---|
 | 40 (already there) | the Moth Priest's refusal | new last line: `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Guard()` |
-| 53 | he is down, and the swords are dead or gone | objective 50 done, 53 shown; `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()` |
+| 53 | the swords are dead or gone (until 30 Dec he had to be down too) | objective 50 done, 53 shown; `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()` |
 | 54 (quiet) | the player lets him go | `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).LetGo()` |
 | 55 | reading the writ: the game's `DefaultOnReadSetQuestStageNotAlias` on the book (myQuest `MPM_MQ_Quest`, myStage 55) | none |
 
@@ -33,6 +45,7 @@ Killed or spared is read later (stage 87) from whether he is dead. Stage 54 is o
 
 | Package | What | Conditions |
 |---|---|---|
+| `MPM_MQ_UlpiusCower` (30 Dec) | the game's Travel, *Ignore Combat*, to `MPM_MQ_UlpiusCowerMarker` | stage 51 done, 53 not done |
 | `MPM_MQ_UlpiusForceGreet` | a copy of `MPM_MQ_LunaMillForceGreet`: topic `MPM_MQ_UlpiusYield`, waits within 400 of the `AmbushMarker` alias, and greets the player anywhere within 4000 of it | stage 53 done, 54 not done |
 | `MPM_MQ_UlpiusLeave` | Travel, walking, toward Dragon Bridge (the game's own `DragonBridgeLocationCenterMarkerREF`, radius 500) | stage 54 done |
 
@@ -58,7 +71,7 @@ Info 1 is for a player who walked off in the middle and is greeted again. The pl
 
 ## What the script does (`MPM_MQ_UlpiusYieldScript`)
 
-- Down in the fight, he stays down until each sword is dead or more than 4000 units away.
+- Down in the fight, he stays down until each sword is dead or gone (no longer fighting, and over 4000 units from him and from the player).
 - `Yield()` makes the Cult neutral to the player again, stops the fight, and gets him up.
 - Until he has said that he yields, the script looks every 5 seconds: down, he is helped up; still in a fight, it is stopped. If he stands within 500 units of the player and says nothing three looks in a row, he opens the talk himself (`Activate`, as if the player had pressed E on him). While he talks, the script leaves him alone. The quest waits for those words.
   - Why (25 and 26 Dec 2026): in 5 of 105 rounds he walked up and then only stood there: the right package, no fight. Four times he had stopped at 303 to 312 units from the player, just outside the 300 in which his package greets (the distance vanilla uses most: 237 of its 395 greeting packages). The fifth time he stood at 86, so that isn't the whole cause. Without the net he stayed silent (2 of 2); with it he began after 15 to 17 seconds (3 of 3). No way was found to make it happen on purpose, so there is no test for it. Jodanya has the same trouble at the lamp.

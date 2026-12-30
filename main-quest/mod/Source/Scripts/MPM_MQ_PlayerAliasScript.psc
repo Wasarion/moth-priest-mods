@@ -228,6 +228,7 @@ Event OnSleepStart(Float afSleepStartTime, Float afDesiredSleepEndTime)
 		Return
 	EndIf
 	bDreamSleep = True
+	RestedNotice(False)
 	FadeToBlackHoldImod.Apply()
 	Silence(True)
 EndEvent
@@ -244,6 +245,7 @@ Event OnSleepStop(Bool abInterrupted)
 	If abInterrupted
 		; Woken early (an attack): no dream, wait for a whole sleep.
 		bDreamSleep = False
+		RestedNotice(True)
 		FadeToBlackHoldImod.Remove()
 		Silence(False)
 		If GetOwningQuest().GetStageDone(20)
@@ -256,8 +258,7 @@ Event OnSleepStop(Bool abInterrupted)
 	bInTheDark = True
 
 	Game.DisablePlayerControls()
-	; The game's own "rested" notice shows now. Let it pass: the player wakes
-	; into the dark and the quiet, unable to move, and then the whispers come.
+	; The player wakes into the dark and the quiet, unable to move, and then the whispers come.
 	Utility.Wait(DarkBeforeDream)
 	WhisperMarker.GetReference().MoveTo(GetActorReference(), 0.0, 0.0, 120.0)
 	If !GetOwningQuest().GetStageDone(20)
@@ -285,6 +286,22 @@ Function WhisperInSleep()
 		GetOwningQuest().SetStage(20)
 	EndIf
 	Utility.Wait(DarkAfterWhisper)
+EndFunction
+
+
+; The game's own "You feel rested" comes from PlayerSleepQuestScript (Skyrim.esm), as the sleep ends, so it would
+; show before the dream. For this one sleep its quest doesn't hear that the player sleeps; afterwards it does again.
+; Found by its form ID, not by a property: a save keeps the properties this script had when the quest began.
+Function RestedNotice(Bool on)
+	Quest sleepQuest = Game.GetFormFromFile(0x000FC1A2, "Skyrim.esm") as Quest
+	If !sleepQuest
+		Return
+	EndIf
+	If on
+		sleepQuest.RegisterForSleep()
+	Else
+		sleepQuest.UnregisterForSleep()
+	EndIf
 EndFunction
 
 
@@ -328,6 +345,9 @@ EndFunction
 Event OnPlayerLoadGame()
 	If !MPM_MQ_DreamScene.IsPlaying() && !bDreaming && !bInTheDark
 		Silence(False)
+		If bDreamSleep
+			RestedNotice(True)
+		EndIf
 		; Only while the dream is still to come: other scenes and mods use the same fade.
 		If GetOwningQuest().GetStageDone(10) && !DreamDone()
 			FadeToBlackHoldImod.Remove()
@@ -358,6 +378,7 @@ EndFunction
 Function WakeFromDream()
 	bDreamSleep = False
 	bInTheDark = False
+	RestedNotice(True)
 	FadeToBlackHoldImod.PopTo(FadeToBlackBackImod)
 	FadeToBlackHoldImod.Remove()
 	Silence(False)
