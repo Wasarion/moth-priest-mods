@@ -2,6 +2,8 @@ Scriptname MPM_MQ_PorchScript extends ObjectReference
 {29 Dec: puts the library's door, the lamp and Jodanya's marker in the lighthouse's porch
 in saves made before that day. A save keeps the place of a lasting (persistent) object
 the player has been near, so there they still stood at the old rock and the porch was empty.
+31 Dec: the door moved into its wall and the lamp 11 up, so this also helps saves made between
+those two days (that is why Place looks at the height too).
 In a new game they stand right already, and nothing happens. It sits on the lamp's trigger box.}
 
 ObjectReference Property MPM_MQ_LibraryDoorOutside Auto

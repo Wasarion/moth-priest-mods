@@ -214,7 +214,7 @@ Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One ba
 
 ### Navmesh
 
-498 triangles in one piece (made again on 31 Dec, when the furniture was moved): all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 219. Everything but the hall's open floor (up to y 560, where the reading table begins) is marked *No Large Creatures*, for ending B's Lurker. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
+498 triangles in one piece (made again on 31 Dec, when the furniture was moved): all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 219. Everything but the hall's open floor (up to y 608; the reading table stands north of that) is marked *No Large Creatures*, for ending B's Lurker. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
 
 ### Older saves and the scripts
 
@@ -230,8 +230,8 @@ Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One ba
 Wasarion walked through the library with a notepad: things stood in walls, hung in the air or were turned the wrong way. Every thing in the room is now measured against its real mesh, with the dev kit's `mpm measure`, instead of judged from pictures. About 280 of 817 things weren't right, most of them books.
 
 - **One way up is enough.** The open wooden stairs of 30 Dec (0xF53) are gone. The reading table stands along the hall again, with the open books over its two ends, and the gallery's west railing has its two low cupboards back (0xE09, 0xE0A). The markers for Luna and Jodanya stay where they were put on 30 Dec. So that players find the stair in the east, a candle burns on the pillar at each side of its opening, with a light behind them.
-- **Books** stand on their boards: about 270 of them were some units above the board, up to 12 on the third. The boards of `NobleShelf02` are 15.5, 61.0, 103.7 and 146.4 above its foot.
-- **Candles:** 18 tall candle stands were inside pillars. They are wall candles on those pillars now (`ImpWallSconceCandle02`, 150 up), each with its light in front of it. The three in the hall's corners stand on the floor beside their pillars.
+- **Books** stand on their boards: all 300 were some units above the board (2 to 12). The boards of `NobleShelf02` are 15.5, 61.0, 103.7 and 146.4 above its foot.
+- **Candles:** 17 tall candle stands were inside pillars or walls. They are wall candles on those pillars now (`ImpWallSconceCandle02`, 150 up), each with its light in front of it. The three in the hall's corners stand on the floor beside their pillars.
 - **Bedside tables:** the drawers face the room, and the lanterns stand on the tables.
 - **The two benches** were 240 wide, in niches of 175. They are `UpperBench02` now, 122 wide and with a back.
 - **The rest:** the end table beside the gallery's bench, the firewood, the workshop's table, shelf and chair stood partly in walls. The two brooms were halfway through the floor, and lean on a wall now.
