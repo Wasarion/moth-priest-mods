@@ -103,11 +103,11 @@ The new script is `MPM_MQ_LunaNightComingScript` on the Luna alias. It holds the
 
 Three more notes from the play-through, with pictures (4310 to 4312).
 
-- **The alchemy corner behind the house (4310).** The game puts the player on the south side of `CraftingAlchemyWorkbench` at turn 0, which was between the table and the wall. The table is turned round (180), with its back to the wall, and stands on a platform: one piece of the game's walkway (`Walkway01`, `MPM_MQ_AlchemyPlatform`), with a step (`WalkwayStairs1`) in the east, where the ground is highest. Beside it stands a side table with ingredients, two potions, a bowl with a pestle, a knife and a lit lantern. `MPM_MQ_Pestle` is our own record with the mesh the game's people hold when they grind.
+- **The alchemy corner behind the house (4310).** The game puts the player on the south side of `CraftingAlchemyWorkbench` at turn 0, which was between the table and the wall. The table is turned round (180), with its back to the wall, and stands on a platform: one piece of the game's walkway (`Walkway01`, `MPM_MQ_AlchemyPlatform`), with a step (`WalkwayStairs1`) in the east, where one comes round the corner from the porch. Beside it stands a side table with ingredients, two potions, a bowl with a pestle, a knife and a lit lantern. `MPM_MQ_Pestle` is our own record with the mesh the game's people hold when they grind.
 - **The porch (4311)** has a bench (`CommonBench01`, `MPM_MQ_PorchBench`) under the wall right of the door, a lantern on the post by the stairs, and a basket.
 - **Luna's table (4312).** Its alchemy things are the ones on the side table outside now, lying as they lay. In their place: *Pension of the Ancestor Moth* (a book of the game's, about the moths), ink, a quill and the game's *Moth in a Jar*. The purse stays.
 - **The things outside belong to Solvig's house** (`MPM_MQ_SolvigHouseFaction`), like those inside: taking them is stealing. Those on Luna's table belong to the house through the cell.
-- **The walking paths:** one corner (129) of the outside navmesh moved north, round the platform, and the lists of triangles in its grid were filled up to match. Nobody but the player needs the platform, so it has no paths of its own.
+- **The walking paths:** one corner (129) of the outside navmesh moved north and west, round the platform, and the lists of triangles in its grid were filled up to match. Nobody but the player needs the platform, so it has no paths of its own.
 
 ## The test save `MPM_C-Night`
 
