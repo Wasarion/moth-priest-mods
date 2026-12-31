@@ -42,11 +42,6 @@ ReferenceAlias Property Alias_ScoutsManyMarshes Auto
 ReferenceAlias Property Alias_Jodanya Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Dexion
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Dexion Auto
-;END ALIAS PROPERTY
-
 ;BEGIN ALIAS PROPERTY SolitudeMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_SolitudeMarker Auto

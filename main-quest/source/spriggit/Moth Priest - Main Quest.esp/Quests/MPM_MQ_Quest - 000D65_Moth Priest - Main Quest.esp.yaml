@@ -29,10 +29,6 @@ VirtualMachineAdapter:
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 18
     - MutagenObjectType: ScriptObjectProperty
-      Name: Alias_Dexion
-      Object: 000D65:Moth Priest - Main Quest.esp
-      Alias: 8
-    - MutagenObjectType: ScriptObjectProperty
       Name: Alias_IndexBook
       Object: 000D65:Moth Priest - Main Quest.esp
       Alias: 24
@@ -384,16 +380,6 @@ VirtualMachineAdapter:
         Object: 000D65:Moth Priest - Main Quest.esp
         Alias: 10
       - MutagenObjectType: ScriptObjectProperty
-        Name: Dexion
-        Object: 000D65:Moth Priest - Main Quest.esp
-        Alias: 8
-      - MutagenObjectType: ScriptObjectProperty
-        Name: DLC1VQ03Hunter
-        Object: 0098CB:Dawnguard.esm
-      - MutagenObjectType: ScriptObjectProperty
-        Name: DLC1VQ03Vampire
-        Object: 004C3D:Dawnguard.esm
-      - MutagenObjectType: ScriptObjectProperty
         Name: GameHour
         Object: 000038:Skyrim.esm
       - MutagenObjectType: ScriptObjectProperty
@@ -618,9 +604,6 @@ VirtualMachineAdapter:
       - MutagenObjectType: ScriptObjectProperty
         Name: MPM_MQ_LunaLetter
         Object: 0000B3:Moth Priest - Main Quest.esp
-      - MutagenObjectType: ScriptObjectProperty
-        Name: MPM_MQ_SealedLetterDexion
-        Object: 0000C8:Moth Priest - Main Quest.esp
   - Property:
       Name: ''
       Object: 000D65:Moth Priest - Main Quest.esp
@@ -778,32 +761,6 @@ Stages:
 - Index: 35
   LogEntries:
   - Flags: []
-    Conditions:
-    - MutagenObjectType: ConditionFloat
-      Flags:
-      - OR
-      Data:
-        MutagenObjectType: GetQuestCompletedConditionData
-        Quest: 0098CB:Dawnguard.esm
-      ComparisonValue: 1
-    - MutagenObjectType: ConditionFloat
-      Data:
-        MutagenObjectType: GetQuestCompletedConditionData
-        Quest: 004C3D:Dawnguard.esm
-      ComparisonValue: 1
-    Entry:
-      TargetLanguage: English
-      Value: "The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before \"the eye in the dark\" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Dexion Evicus, a Moth Priest of the Cult, may know where it is."
-  - Flags: []
-    Conditions:
-    - MutagenObjectType: ConditionFloat
-      Data:
-        MutagenObjectType: GetQuestCompletedConditionData
-        Quest: 0098CB:Dawnguard.esm
-    - MutagenObjectType: ConditionFloat
-      Data:
-        MutagenObjectType: GetQuestCompletedConditionData
-        Quest: 004C3D:Dawnguard.esm
     Entry:
       TargetLanguage: English
       Value: "The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before \"the eye in the dark\" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Aurelian Sevo, a Moth Priest of the Cult camped at the Ancestor Glade, may know where it is."
@@ -1157,13 +1114,6 @@ Objectives:
     Value: Wait with Luna until dark
   Targets:
   - {}
-- Index: 35
-  Flags: []
-  DisplayText:
-    TargetLanguage: English
-    Value: Ask Dexion Evicus about the Scroll of the Last Dusk
-  Targets:
-  - AliasID: 11
 - Index: 36
   Flags: []
   DisplayText:
@@ -1403,13 +1353,6 @@ Aliases:
   PackageData:
   - 000103:Moth Priest - Main Quest.esp
   - 0000E1:Moth Priest - Main Quest.esp
-  VoiceTypes: Null
-- ID: 8
-  Name: Dexion
-  Flags:
-  - Optional
-  - AllowDisabled
-  UniqueActor: 0058B0:Dawnguard.esm
   VoiceTypes: Null
 - ID: 10
   Name: Aurelian

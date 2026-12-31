@@ -12,7 +12,7 @@ VirtualMachineAdapter:
 Flags:
   Flags:
   - Goodbye
-PreviousDialog: 0000D4:Moth Priest - Main Quest.esp
+PreviousDialog: Null
 FavorLevel: None
 Responses:
 - EmotionValue: 50
@@ -39,21 +39,9 @@ Responses:
   Edits: ''
 Conditions:
 - MutagenObjectType: ConditionFloat
-  Flags:
-  - OR
   Data:
     MutagenObjectType: GetIsIDConditionData
     Object: 0000B8:Moth Priest - Main Quest.esp
-  ComparisonValue: 1
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetIsIDConditionData
-    Object: 0058B0:Dawnguard.esm
-  ComparisonValue: 1
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetIsAliasRefConditionData
-    ReferenceAliasIndex: 11
   ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Data:

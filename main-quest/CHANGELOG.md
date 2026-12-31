@@ -233,3 +233,6 @@ Not released yet.
 - Shahvee tells the dockworkers' story (30 Dec), with the game's own lines, instead of Scouts-Many-Marshes with a stand-in voice.
   - Asked about the song, she gives the song sheet. The story is on its back now, with where the speaking-thing is. Reading the sheet from its crate is enough too.
   - If Calixto is dead she has the lexicon and gives it. If Shahvee is dead, Scouts, Neetrenaza or Stands-In-Shallows gives the sheet (and the lexicon, if Calixto is dead as well). `windhelm.md`.
+- **The quest always sends the player to Aurelian Sevo** (31 Dec), also after the Dawnguard quest *Prophet*. Before, it was Dexion Evicus then, and his lines had stand-in voices.
+  - Objective 35, Dexion's lines about the letter and his sealed letter are gone.
+  - Nobody can kill Aurelian any more, not even the player before the quest starts. `aurelian.md`, "Always Aurelian".

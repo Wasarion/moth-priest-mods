@@ -716,7 +716,7 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [32]}, "expect": {"returned": true}}
    ]},
   {"name": "Velenne speaks through Luna at dusk (B5)",
-   "note": "after her talk at the mill (stage 32) the Luna alias script waits for dark (20:00), covers her with moths and starts MPM_MQ_DuskScene: Velenne, then Luna, whose last line sets stage 35. The Prophet quest is not done in the test save, so Luna names Aurelian Sevo (objective 36), not Dexion (35). Here the talk is after dark, so the scene starts right after it: the test's time steps (DevBench's wait) pass game time without the Wait menu, so a scene started during one has its lines cut short and stalls (8 Dec). The wait steps give the scene time to play",
+   "note": "after her talk at the mill (stage 32) the Luna alias script waits for dark (20:00), covers her with moths and starts MPM_MQ_DuskScene: Velenne, then Luna, whose last line sets stage 35. Luna names Aurelian Sevo (objective 36). Here the talk is after dark, so the scene starts right after it: the test's time steps (DevBench's wait) pass game time without the Wait menu, so a scene started during one has its lines cut short and stalls (8 Dec). The wait steps give the scene time to play",
    "steps": [
     {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
     {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
@@ -736,12 +736,11 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [32]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [36]}, "expect": {"returned": true}},
-    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": false}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [37]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [37]}, "expect": {"returned": false}}
    ]},
   {"name": "Velenne speaks through Luna at dusk, after Prophet (B5)",
-   "note": "the same, with the Dawnguard quest Prophet completed in this game session only (completequest; nothing is saved), so Luna names Dexion Evicus (objective 35). After stage 32 the Luna alias script waits for dark (20:00), covers her with moths and starts MPM_MQ_DuskScene: Velenne, then Luna, whose last line sets stage 35. The steps are the other B5 test's, talk and all: the player is at the mill from 16:00 and Waits there until dark, so Luna walks out of her house to the mill with the player nearby. Before (16 Dec) the test Waited from 22:48 to 20:49 with the player far from Morthal, then set stage 32 and moved to the mill: Luna had left her house during the Wait and stood frozen outside its door (no 3D, not moving), 2700 units from the mill, so the scene never started. Leaving Morthal and coming back didn't wake her. Prophet had nothing to do with it: without completequest the same happened. The wait steps give the scene time to play",
+   "note": "the same, with the Dawnguard quest Prophet completed in this game session only (completequest; nothing is saved), and Luna still names Aurelian Sevo (objective 36), not Dexion Evicus. After stage 32 the Luna alias script waits for dark (20:00), covers her with moths and starts MPM_MQ_DuskScene: Velenne, then Luna, whose last line sets stage 35. The steps are the other B5 test's, talk and all: the player is at the mill from 16:00 and Waits there until dark, so Luna walks out of her house to the mill with the player nearby. Before (16 Dec) the test Waited from 22:48 to 20:49 with the player far from Morthal, then set stage 32 and moved to the mill: Luna had left her house during the Wait and stood frozen outside its door (no 3D, not moving), 2700 units from the mill, so the scene never started. Leaving Morthal and coming back didn't wake her. Prophet had nothing to do with it: without completequest the same happened. The wait steps give the scene time to play",
    "steps": [
     {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
     {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
@@ -761,9 +760,8 @@
     {"tool": "wait", "args": {"ms": 25000}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveCompleted", "self": {"form": "MPM_MQ_Quest"}, "args": [32]}, "expect": {"returned": true}},
-    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": true}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [37]}, "expect": {"returned": true}},
-    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [36]}, "expect": {"returned": false}}
+    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [36]}, "expect": {"returned": true}}
    ]},
   {"name": "C-Glade: stage 39 done, the letter in the pack, by the Glade (C1)",
    "note": "the test save for Aurelian's pieces loads as it was made (plan t44, C1)",
@@ -780,7 +778,6 @@
     {"screenshot": "c2-camp"},
     {"greet": "MPM_MQ_AurelianRef", "says": "Aurelian Sevo, Moth Priest of the Cult. The Glade is open to everyone, I'm afraid. What is it you want?"},
     {"bye": true},
-    {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsEssential", "self": {"form": "MPM_MQ_AurelianRef"}}, "expect": {"returned": false}},
     {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
     {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
     {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 30", "capture": true}},
@@ -788,7 +785,6 @@
     {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 35", "capture": true}},
     {"stage": "MPM_MQ_Quest", "done": 35, "wait": 30},
     {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [36]}, "expect": {"returned": true}},
-    {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": false}},
     {"tool": "papyrus", "args": {"action": "call", "script": "Actor", "function": "IsEssential", "self": {"form": "MPM_MQ_AurelianRef"}}, "expect": {"returned": true}},
     {"tool": "console", "args": {"command": "player.moveto MPM_MQ_SolvigRef", "capture": true}},
     {"tool": "wait", "args": {"ms": 8000}},
@@ -798,7 +794,6 @@
     {"where": "MPM_MQ_AurelianRef", "near": "MPM_MQ_AurelianBedMarker", "within": 300, "asleep": true, "wait": 120},
     {"screenshot": "c2-asleep"}
    ]},
-  {"name": "Dexion was the priest: Aurelian doesn't speak of a refusal", "note": "30 Dec. Prophet is completed by the console, so stage 35 picks Dexion. After stages 40 and 50 Aurelian still introduces himself, and never speaks of a letter.", "save": "MPM_C-Glade", "steps": [{"tool": "console", "args": {"command": "completequest 020098CB", "capture": true}}, {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}}, {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}}, {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 30", "capture": true}}, {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 32", "capture": true}}, {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 35", "capture": true}}, {"tool": "wait", "args": {"ms": 3000}}, {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [35]}, "expect": {"returned": true}}, {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 40", "capture": true}}, {"tool": "console", "args": {"command": "setstage MPM_MQ_Quest 50", "capture": true}}, {"tool": "wait", "args": {"ms": 3000}}, {"listen": true}, {"greet": "MPM_MQ_AurelianRef", "says": "Aurelian Sevo, Moth Priest of the Cult. The Glade is open to everyone, I'm afraid. What is it you want?"}, {"bye": true}, {"activate": "MPM_MQ_AurelianRef"}, {"tool": "wait", "args": {"ms": 6000}}, {"activate": "MPM_MQ_AurelianRef"}, {"tool": "wait", "args": {"ms": 6000}}, {"activate": "MPM_MQ_AurelianRef"}, {"tool": "wait", "args": {"ms": 6000}}, {"heard": "I wrote a letter. It was only a letter.", "said": false}, {"heard": "I sleep even less than I did.", "said": false}]},
   {"name": "Aurelian says no, keeps Luna's letter, and his sealed letter sets stage 45 (C3, C4)",
    "note": "plan t44, C3 and C4. As in C2 the quest runs again to stage 35 (the save has no MothPriest alias). The save's letter came from supper before the LunaLetter alias existed, so Refused() finds it by its book. The lines have no voice files yet: they play silently, with subtitles",
    "save": "MPM_C-Glade",
@@ -820,7 +815,6 @@
     {"pick": "That's all I came to say."},
     {"bye": true},
     {"heard": "Tell the girl I'm sorry. I do mean it. Good day to you.", "wait": 30},
-    {"heard": "I am blind now myself. The Scrolls take their tribute. Please don't tell me how she sees. I would rather not know.", "said": false},
     {"stage": "MPM_MQ_Quest", "done": 40, "wait": 30},
     {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "0x14"}, "args": [{"form": "MPM_MQ_LunaLetter"}]}, "expect": {"returned": 0}},
     {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "MPM_MQ_AurelianRef"}, "args": [{"form": "MPM_MQ_LunaLetter"}]}, "expect": {"returned": 1}},

@@ -12,7 +12,7 @@ Build sheet, 9 Dec 2026. Who he is comes from the story's notes (`kb/characters/
 | Outfit | `DLC1MothPriestNoBlindfoldOutfit` (Dawnguard) | vanilla: Dexion's own robes and sandals, without the blindfold (Aurelian can see) |
 | Class | `CombatSpellsword` | as Dexion |
 | Level | as Dexion: PC level mult, 10–40 | as Dexion |
-| Flags | Unique; Protected (only the player can kill him) | the quest makes him Essential through its alias while it needs him |
+| Flags | Unique; Essential (nobody can kill him) | since 31 Dec he is the only Moth Priest the quest sends the player to, so he has to be alive, also before the quest starts |
 | AI Data | Unaggressive, Cautious, Helps Nobody, Morality No Crime, Energy 30 | a calm reader, not a fighter |
 | Face | made in the CK: grey hair (`HairColor14Grey`), beard `HumanBeard08`; no face-tint changes (the CK's tint slider took no input) | CK only; FaceGen in `000000B8.nif/.dds` |
 | Reference | `MPM_MQ_AurelianRef` | the kit's tests find speakers by `<EditorID>Ref` |
@@ -53,11 +53,12 @@ Our old camp stood around −13300, −95900. Its tent (0C2) and its chest (0BF)
 
 | Alias | Fill | Flags |
 |---|---|---|
-| `Dexion` | Unique Actor `DLC1Dexion` (as Dawnguard's own `DLC1DialogueDexionLore`) | Optional, Allow Disabled |
-| `Aurelian` | Specific Reference `MPM_MQ_AurelianRef` | Optional |
-| `MothPriest` | empty; at stage 35 `ForceRefTo` Dexion if "Prophet" is done (either side), else Aurelian | Optional, Essential |
+| `Aurelian` | Specific Reference `MPM_MQ_AurelianRef` | Optional, Essential |
+| `MothPriest` | empty; at stage 35 `ForceRefTo` Aurelian | Optional, Essential |
 
-Stage 35 (Luna's alias script, `ShowNextObjective`) fills `MothPriest` **before** it shows objective 35 or 36, and both objectives point at `MothPriest`. So the marker goes to whichever priest the player has to see, and stage 40's dialogue (C3) is written once, for the alias.
+Stage 35 (Luna's alias script, `ShowNextObjective`) fills `MothPriest` **before** it shows objective 36, which points at `MothPriest`.
+
+**Always Aurelian** (31 Dec). Until then a player who had finished the Dawnguard quest *Prophet* was sent to Dexion Evicus. Now everybody goes to Aurelian: he has a voice for every line, and Dexion had none for ours. Dawnguard's quests can't take Aurelian away. *Prophet* plays elsewhere. *Unseen Visions* plays inside the Glade; his camp is outside, about 1,150 units from the door, and nothing that Dawnguard placed near the camp comes or goes with a quest.
 
 ## His greeting (in `MPM_MQ_LunaHellos`, the quest's greeting topic)
 
@@ -67,25 +68,24 @@ He says this once, at the first talk. His other greetings follow the quest (30 D
 
 | When | He says |
 |---|---|
-| Before he has refused (stage 40), or when the player's priest is Dexion | Tread softly, please. The moths have only just settled. / You again. Have you come to look at the moths, or at me? / I was reading. I'm always reading. It's better than lying awake. |
+| Before he has refused (stage 40) | Tread softly, please. The moths have only just settled. / You again. Have you come to look at the moths, or at me? / I was reading. I'm always reading. It's better than lying awake. |
 | After he has refused | I gave you my answer. I wish it had been a kinder one. / Is the girl well? No, don't tell me. I would have to write it down. |
 | The player has read his sealed letter (45), the Cult hasn't come yet | You've read my letter to the Elders. I can see it on your face. I only wrote down what happened. |
 | After the fight at Solvig's door (50) | They sent swords to a child's door. I wrote a letter. It was only a letter. / I sleep even less than I did. I used to blame the moths for it. |
 | After ending B | The Elders want another report. I've told them there is nothing to write about. |
 | After endings A and C (he has forgotten) | Have we met? I feel I owe you an answer to something. No, it's gone. |
 
-Dexion can be the priest who refuses. Then Aurelian never saw the letter, so every line from "After he has refused" on also needs him to be in the alias `MothPriest`. Where there is more than one line, the game picks one at random. His voice is real since 30 Dec; Dexion's lines still have stand-ins.
+Every line from "After he has refused" on also needs him to be in the alias `MothPriest`: in an older save Dexion may have been the priest who refused, and then Aurelian never saw the letter. Where there is more than one line, the game picks one at random. His voice is real since 30 Dec.
 
 ## Tests (mod.json)
 
 "Aurelian at his camp: greeting, the marker, asleep at night (C2)", from `MPM_C-Glade` (stage 39, the player by the Glade at noon):
 - Aurelian is within 700 units of his fire (he may wander 512 from where he starts, and that is 146 from the fire).
 - He says his greeting.
-- Before stage 35 runs again he isn't Essential (only Protected).
-- The quest is started again and run to stage 35 (the save is older than the new aliases): objective 36 shows, 35 doesn't, and Aurelian is Essential now, so `MothPriest` holds him.
+- The quest is started again and run to stage 35 (the save is older than the new aliases): objective 36 shows, and Aurelian is Essential.
 - At 03:00 he is asleep within 300 units of the bedroll (`MPM_MQ_AurelianBedMarker`). The night passes in Morthal and the player comes back at 03:00: on this PC the game hangs when time passes 20:00 at the Glade, even with the whole camp disabled (9 Dec), so that hang isn't the camp's. It still needs finding out.
 
 ## Open
 
 - What he says before the quest runs (the greeting lives in the quest, so before stage 10 he says nothing; until 30 Dec he had the game's generic lines).
-- What becomes of him after the quest, and whether he stays once Dexion is free (the story's open question).
+- What becomes of him after the quest (the story's open question).
