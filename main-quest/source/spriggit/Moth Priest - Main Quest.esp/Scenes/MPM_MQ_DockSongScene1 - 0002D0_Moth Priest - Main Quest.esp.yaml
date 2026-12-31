@@ -47,8 +47,8 @@ Actions:
 - Name: ''
   ActorID: 7
   Index: 1
-  StartPhase: 1
-  EndPhase: 1
+  StartPhase: 2
+  EndPhase: 2
   Topic: 00029E:Moth Priest - Main Quest.esp
   HeadtrackActorID: -1
   LoopingMax: 10
@@ -58,8 +58,8 @@ Actions:
 - Name: ''
   ActorID: 7
   Index: 2
-  StartPhase: 3
-  EndPhase: 3
+  StartPhase: 4
+  EndPhase: 4
   Topic: 0002A0:Moth Priest - Main Quest.esp
   HeadtrackActorID: -1
   LoopingMax: 10
@@ -69,8 +69,8 @@ Actions:
 - Name: ''
   ActorID: 7
   Index: 3
-  StartPhase: 5
-  EndPhase: 5
+  StartPhase: 6
+  EndPhase: 6
   Topic: 0002A2:Moth Priest - Main Quest.esp
   HeadtrackActorID: -1
   LoopingMax: 10
@@ -80,8 +80,8 @@ Actions:
 - Name: ''
   ActorID: 6
   Index: 4
-  StartPhase: 1
-  EndPhase: 1
+  StartPhase: 2
+  EndPhase: 2
   Topic: 0002A4:Moth Priest - Main Quest.esp
   HeadtrackActorID: -1
   LoopingMax: 10
@@ -91,8 +91,8 @@ Actions:
 - Name: ''
   ActorID: 6
   Index: 5
-  StartPhase: 3
-  EndPhase: 3
+  StartPhase: 4
+  EndPhase: 4
   Topic: 0002A6:Moth Priest - Main Quest.esp
   HeadtrackActorID: -1
   LoopingMax: 10
@@ -102,8 +102,8 @@ Actions:
 - Name: ''
   ActorID: 6
   Index: 6
-  StartPhase: 5
-  EndPhase: 5
+  StartPhase: 6
+  EndPhase: 6
   Topic: 0002A8:Moth Priest - Main Quest.esp
   HeadtrackActorID: -1
   LoopingMax: 10

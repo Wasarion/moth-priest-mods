@@ -44,4 +44,4 @@ Skyrim Special Edition with Dawnguard and Dragonborn, and nothing else: *What th
 
 ## AI disclosure
 
-The voices of Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne are AI voices, made with Artlist's AI voice generator. The author chose the voices. No voice of an actor from the game was copied.
+The voices of Luna, Jodanya, Brother Ulpius, Aurelian, Solvig and Velenne are AI voices, made with Artlist's AI voice generator. The song on Windhelm's docks was made with Artlist too: a music model for the tune and the crew, and an AI voice for the singer. The author chose the voices and the song. No voice of an actor from the game was copied.
