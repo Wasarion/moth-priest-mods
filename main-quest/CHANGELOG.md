@@ -239,5 +239,6 @@ Not released yet.
 - **The dockworkers in Windhelm really sing** (31 Dec): a recorded song instead of the PC's own speech. One man sings the verses, the others answer "Ho!" and join in the choruses. `windhelm.md`, "The song (G1)".
   - The "Ho!" now falls on the beat right before the next line, instead of in a pause of its own.
   - One word more on the song sheet: "a bundle all wrapped in reeds".
-- **Voices for Brother Severan and the three strangers' moths** in the Hall of Pinned Moths (31 Dec), AI voices like the others. Now only one line has no voice: what Morthal's townspeople answer about Luna.
+- **Voices for Brother Severan and the three strangers' moths** in the Hall of Pinned Moths (31 Dec), AI voices like the others.
   - Severan has a voice type of his own, `MPM_SeveranVoice` (0xF7E), so he no longer shouts in a game actor's voice while he fights.
+- **Morthal's townspeople answer about Luna aloud** (31 Dec), each in their own voice, with a line of the game's ("Of course."). The old answer had no sound. The question is new: "The blind girl, Luna. Will I find her at the mill in the evening?" Now every line in the quest that the player can hear has a voice.
