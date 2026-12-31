@@ -1,0 +1,12 @@
+FormKey: 000FAF:Moth Priest - Main Quest.esp
+EditorID: MPM_MQ_LizardSkull
+ObjectBounds:
+  First: -43, -72, -75
+  Second: 43, 72, 75
+Model:
+  File: Clutter\DeadAnimals\DragonBonesSkull01.nif
+  Data: 0x020000000000000000000000
+MaxAngle: 90
+Unused: '[]'
+DNAMDataTypeState:
+- Break0

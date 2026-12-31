@@ -501,5 +501,49 @@ Temporary:
   Placement:
     Position: 192150, -106750, 8250
     Rotation: 0, 0, 5.2010813
+- MutagenObjectType: PlacedObject
+  FormKey: 000FA7:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrGateWallS
+  Base: 05CDEF:Skyrim.esm
+  Placement:
+    Position: 192029.6, -106771.6, 8204
+    Rotation: 0, 0, 5.2010813
+- MutagenObjectType: PlacedObject
+  FormKey: 000FA9:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrGateFootS
+  Base: 05CDEF:Skyrim.esm
+  Placement:
+    Position: 192029.6, -106771.6, 7779
+    Rotation: 0, 0, 5.2010813
+- MutagenObjectType: PlacedObject
+  FormKey: 000FAA:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrGateRoof1
+  Base: 05B096:Skyrim.esm
+  Scale: 0.8
+  Placement:
+    Position: 191919.1, -106502.3, 8628
+    Rotation: 0, 0, 5.2010813
+- MutagenObjectType: PlacedObject
+  FormKey: 000FAC:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrGateStones1
+  Base: 0AF177:Skyrim.esm
+  Scale: 0.8
+  Placement:
+    Position: 191919.8, -106547.9, 8644
+    Rotation: 0, 0, 6.0737457
+- MutagenObjectType: PlacedObject
+  FormKey: 000FAD:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrGateStones2
+  Base: 0BC545:Skyrim.esm
+  Placement:
+    Position: 191952.5, -106848.4, 8119
+    Rotation: 0, 0, 5.550147
+- MutagenObjectType: PlacedObject
+  FormKey: 000FAE:Moth Priest - Main Quest.esp
+  EditorID: MPM_MQ_KagrGateBack
+  Base: 059D5C:Skyrim.esm
+  Placement:
+    Position: 191959.7, -106741.3, 8204
+    Rotation: 0, 0, 5.2010813
 MajorFlags:
 - 0x40000
