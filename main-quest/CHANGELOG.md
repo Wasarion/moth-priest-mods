@@ -242,3 +242,4 @@ Not released yet.
 - **Voices for Brother Severan and the three strangers' moths** in the Hall of Pinned Moths (31 Dec), AI voices like the others.
   - Severan has a voice type of his own, `MPM_SeveranVoice` (0xF7E), so he no longer shouts in a game actor's voice while he fights.
 - **Morthal's townspeople answer about Luna aloud** (31 Dec), each in their own voice, with a line of the game's ("Of course."). The old answer had no sound. The question is new: "The blind girl, Luna. Will I find her at the mill in the evening?" Now every line in the quest that the player can hear has a voice.
+- **Everything in the library on its place** (31 Dec): books stand on their boards, candle stands no longer burn inside pillars, bedside tables face the room, and the benches fit their niches. The open wooden stairs of 30 Dec are gone; the stair in the east is lit, so that players find it. The door in the lighthouse stands in its wall. `library.md`.

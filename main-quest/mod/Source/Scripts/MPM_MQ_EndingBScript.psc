@@ -208,9 +208,8 @@ Function NotYet()
 EndFunction
 
 
-; Down, or standing where no floor is. The hall's floor is 0 high, its gallery 288, and nothing is below. Three
-; ways lead up: the open stairs by the hall's north wall (X 800 to 1220, Y 870 to 1050), the stair in the east
-; (X over 1680), and the way in with its three stairs in the south (Y under -360).
+; Down, or standing where no floor is. The hall's floor is 0 high, its gallery 288, and nothing is below. Two
+; ways lead up: the stair in the east (X over 1680), and the way in with its three stairs in the south (Y under -360).
 Bool Function Lost(Actor who)
 	Return who.IsBleedingOut() || OffTheFloor(who)
 EndFunction
@@ -219,10 +218,6 @@ EndFunction
 Bool Function OffTheFloor(Actor who)
 	If who.Z < -30.0
 		Return True
-	EndIf
-	; On the open stairs (30 Dec 2026).
-	If who.X > 800.0 && who.X < 1220.0 && who.Y > 870.0 && who.Y < 1050.0
-		Return False
 	EndIf
 	; Between the floors: on top of a shelf or a table.
 	Return who.Z > 40.0 && who.Z < 250.0 && who.X < 1680.0 && who.Y > -360.0

@@ -163,9 +163,9 @@ E2's table above shows the old places. These are the new ones, with the same ref
 
 | Ref | Base | Where |
 |---|---|---|
-| `MPM_MQ_LibraryDoorOutside` (0x109) | `SHouseDoor03` 05D7EA, the same door as the keeper's | -47826, 128402, -13534, turned 180°. Still locked at 255, still Jodanya's |
-| `MPM_MQ_Lamp` (0x10C) | the same lantern, scale 1.2, on a base of ours, `MPM_MQ_LampLantern` (0x8EF, a movable static: a script can't move the game's fixed one) | -47830, 128480, -13382: hangs from the vault in front of the door |
-| the lamp's light (0x113) | the same | -47830, 128480, -13392. The porch is dark by day, so its glow shows from the path at noon |
+| `MPM_MQ_LibraryDoorOutside` (0x109) | `SHouseDoor03` 05D7EA, the same door as the keeper's | -47824, 128363, -13534, turned 180° (y 128402 until 31 Dec: 36 in front of the wall). Still locked at 255, still Jodanya's |
+| `MPM_MQ_Lamp` (0x10C) | the same lantern, scale 1.2, on a base of ours, `MPM_MQ_LampLantern` (0x8EF, a movable static: a script can't move the game's fixed one) | -47830, 128480, -13371: hangs from the vault in front of the door |
+| the lamp's light (0x113) | the same | -47830, 128480, -13381. The porch is dark by day, so its glow shows from the path at noon |
 | `MPM_MQ_LampTrigger` (0x114) | the same box, 360×400×300, not turned | -47790, 128570, -13430: the middle of the porch, where the two niches are. Not the narrow passage from the steps (180 wide): a player who stopped there for Jodanya's talk stood in Luna's way, and she couldn't get to the door |
 | `MPM_MQ_JodanyaDoorMarker` (0x10A) | the same | -47775, 128515, -13533: beside her door, facing whoever comes in from the steps |
 | `MPM_MQ_LampPost` (0x10B) | | gone: the lantern doesn't need it |
@@ -199,8 +199,7 @@ Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One ba
 | Corridor | 960, -800 to -512, 0 | a runner on the floor |
 | Hall | x 672 to 1536, y -224 to 928, 0 | the open floor in the middle (the fight's place), ten open shelves with books in the aisles, closed bookcases, a reading table, a desk, the moths' table |
 | Gallery | the same, 288 | closed bookcases along the walls, low cupboards as the railing, a desk, a bench to sit and read. Nothing over the north end of the hall |
-| Open stairs | along the hall's north wall, foot at 1194, top at 844, y 890 to 1035 | up to the west gallery (30 Dec, below) |
-| Gallery's stair | 1824, 352 up to 1216 | the second way up, in a bay of its own in the east |
+| Gallery's stair | 1824, 352 up to 1216 | the way up, in a bay of its own in the east, with a candle at each side of its opening |
 | Living quarters | x 672 to 1536, y 1216 and 1504, 0 | behind the door at the hall's north end: hearth, dining table, writing table. Jodanya's room in the north-west, Luna's in the north-east, the guest's in the south-west, the lamp workshop in the south-east |
 
 - **Stone:** the same F set. The hall's high vaults are Castle Dour's own (the Emperor's Tower), piece by piece. Underground we use only wall pieces without windows.
@@ -215,25 +214,29 @@ Bays are 288 units apart, floors lie at 0, 288, 576 and 864. +y is north. One ba
 
 ### Navmesh
 
-572 triangles in one piece (569 before the open stairs): all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 232. Everything but the hall's open floor (up to y 560, where the reading table begins) is marked *No Large Creatures*, for ending B's Lurker. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
+498 triangles in one piece (made again on 31 Dec, when the furniture was moved): all four floors, the stairs, the gallery and every room. It is made as text, not in the CK: a grid of 16 units over the floors, minus everything solid, 32 units from walls and furniture and at least 48 wide, joined into rectangles and then triangles. The door links to triangle 219. Everything but the hall's open floor (up to y 608; the reading table stands north of that) is marked *No Large Creatures*, for ending B's Lurker. No cover data (Find Cover), which only matters for archers. **Move furniture here? Then the navmesh must change too.**
 
 ### Older saves and the scripts
 
 - `MPM_MQ_LibraryPlacesScript`, on `MPM_MQ_LibraryPlaces` in the hall, puts the inside door, the three beds and the markers right when the room loads, as the porch's script does outside.
 - `MPM_MQ_GetUpScript`: Luna or Jodanya between two floors, on top of a bed or under the floor when the room loads (an older save) comes to the middle of the hall.
-- `MPM_MQ_EndingBScript`: "off the floor" knows the new floors and, since 30 Dec, the open stairs (a Seeker on them isn't brought back), and Luna and Jodanya wait with the attack until the player is in the hall, not on the stairs.
+- `MPM_MQ_EndingBScript`: "off the floor" knows the new floors, and Luna and Jodanya wait with the attack until the player is in the hall, not on the stairs.
 - `MPM_MQ_LibraryTalkHall` (000EAA), a new package for Luna and Jodanya between stages 62 and 63: they come in and stay in the hall (within 250 of the floor marker; 500 until 30 Dec, and then one of them could sit too far from the player for the talk to begin), so the first talk can begin. `MPM_MQ_EndingBStand` and `MPM_MQ_EndingCStand` now bring them to the player (within 300), who may just as well be in the living quarters. Before, they said "stand where you are". In the small room everyone was near anyway; in the large one the talks, which want both within 1000 units of the player, never began.
 - `MPM_MQ_LibraryFloorMarker` (000D82) is now the middle of the hall's open floor (1104, 420 since 30 Dec).
 - The room's `coc` marker is in the hall, not in the lobby, so that a test that uses `coc` starts near Luna and Jodanya.
 
-### The open stairs (30 Dec)
+### Everything on its place (31 Dec)
 
-Wasarion: "No staircase to upper part of library. Build one." There was one, but in the side room in the east, where he never saw it.
+Wasarion walked through the library with a notepad: things stood in walls, hung in the air or were turned the wrong way. Every thing in the room is now measured against its real mesh, with the dev kit's `mpm measure`, instead of judged from pictures. About 280 of 817 things weren't right, most of them books.
 
-- **The piece** is the game's own `SMdEStaSol03` (06D68F), the open wooden stairs from the houses in Solitude: one reference, 0xF53, at 1064, 895, turned 90°. It climbs 288, exactly one floor, from the hall to the west gallery. Its landing lies in the gallery's floor and its railing closes the gallery's edge, so two of the low cupboards there (0xE09, 0xE0A) are gone.
-- **Moved to make room:** the reading table with everything on it now stands across the hall (middle 1182, 630) instead of along it. The open book over the old table's north end, and its light, are at 1104, 830. The moths' table moved 12 to the west and stands as a nook under the stairs.
-- **The place is exact.** The stairs' steps are 24 high, and people climb 24, not 26. A stone beam runs along the gallery's edge (`SLgFTraConMid01`, x 796 to 836), and its top is level with the gallery. With the stairs 2 units lower, or with their top step beyond the beam, the player walked up but everyone else stopped at the last step.
-- **The walking paths** lead to the foot of the stairs from the east aisle and past the west end of the table, then up and out on the gallery. Luna followed the player up and down seven times out of seven.
+- **One way up is enough.** The open wooden stairs of 30 Dec (0xF53) are gone. The reading table stands along the hall again, with the open books over its two ends, and the gallery's west railing has its two low cupboards back (0xE09, 0xE0A). The markers for Luna and Jodanya stay where they were put on 30 Dec. So that players find the stair in the east, a candle burns on the pillar at each side of its opening, with a light behind them.
+- **Books** stand on their boards: all 300 were some units above the board (2 to 12). The boards of `NobleShelf02` are 15.5, 61.0, 103.7 and 146.4 above its foot.
+- **Candles:** 17 tall candle stands were inside pillars or walls. They are wall candles on those pillars now (`ImpWallSconceCandle02`, 150 up), each with its light in front of it. The three in the hall's corners stand on the floor beside their pillars.
+- **Bedside tables:** the drawers face the room, and the lanterns stand on the tables.
+- **The two benches** were 240 wide, in niches of 175. They are `UpperBench02` now, 122 wide and with a back.
+- **The rest:** the end table beside the gallery's bench, the firewood, the workshop's table, shelf and chair stood partly in walls. The two brooms were halfway through the floor, and lean on a wall now.
+- **The door to the lighthouse** stood 36 in front of its niche's wall. It is in the wall now, and the lantern's chain reaches the vault ("The new entrance", above).
+- **Still in the air, on purpose:** the two open books over the hall, `MPM_MQ_OpenBookAir1` and `2`.
 
 ### Less waiting on the first visit (30 Dec)
 
