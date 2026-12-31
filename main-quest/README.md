@@ -4,7 +4,7 @@ A quest mod for Skyrim Special Edition about the Dusk Wing, a small order of Mot
 
 You find an old book, *What the Lamp Saw*. The night after you read it, a pale moth comes to you and a voice whispers: "Who reads the Lamp?" The trail leads to Morthal, to a blind girl called Luna who sees through her moths, and to a Scroll that Hermaeus Mora wants as well.
 
-**Status (31 Dec 2026):** the whole quest is built, from the book to three endings, and every line you can hear has a voice. It is **not released yet**. What is left: one more play-through by hand, the mod's real name, the Nexus page, and a try of the finished zip in a clean game.
+**Status (31 Dec 2026):** the whole quest is built, from the book to three endings, and every line you can hear has a voice. It is **not released yet**. What is left: one more play-through by hand, Artlist's written OK for the voices and the song, the mod's real name, the Nexus page, and a try of the finished zip in a clean game.
 
 The name is a working name. The real one must be chosen before the first release: saves remember a plugin by its file name, so that name can't change afterwards.
 
@@ -17,16 +17,16 @@ The name is a working name. The real one must be chosen before the first release
 ## What is in the mod
 
 - One long quest with its own journal, letters, books and three endings.
-- New people: Luna and her mother Solvig in Morthal, Jodanya the lamplighter in Solitude, the Moth Priest Aurelian Sevo at the Ancestor Glade, and Brother Ulpius and Brother Severan of the Cult of the Ancestor Moth.
+- New people: Luna and her mother Solvig in Morthal, Jodanya the lamplighter in Solitude, the Moth Priest Aurelian Sevo at the Ancestor Glade, and Brother Ulpius and Brother Severan of the Cult of the Ancestor Moth. And Velenne the Unlit, the Moth Priest the old book is about: you only hear her voice.
 - New places: Solvig's house in Morthal, a hidden library under Solitude's lighthouse, the Hall of Pinned Moths in Apocrypha, and the Dwarven ruin Kagr-Bthar south of Windhelm.
 - A song that the Argonian dockworkers sing in Windhelm.
 - Duskwing Moths that fly at night. Catch one, and you get a wing for alchemy.
 
-**Not in the mod:** Shelur gra-Bagrakh (an old Orc Moth Priest who could travel with you), the Dusk Wing's own outfit, and spells. They are ideas for later. Some older pages in `docs/design/` still speak of Shelur as if she were here.
+**Not in the mod:** Shelur gra-Bagrakh (an old Orc Moth Priest who could travel with you), the Dusk Wing's own outfit, and spells. They are ideas for later. The oldest page, `docs/design/architecture.md`, still speaks of Shelur as if she were here.
 
 ## The story in short (spoilers)
 
-1. **The book.** Its three copies lie in the Arcanaeum, at a Talos shrine in the pine forest near Riverwood, and in the Ancestor Glade. Reading one starts the quest. A dream, a note from a scholar or a letter by courier leads to Morthal.
+1. **The book.** Three copies can start you off: in the Arcanaeum, at a Talos shrine in the pine forest near Riverwood, and in the Ancestor Glade. (A fourth lies far along the way, by the falls south of Windhelm.) Reading one starts the quest. A dream, a note from a scholar or a letter by courier leads to Morthal.
 2. **Morthal.** Luna waits at the lumber mill at dusk. You take a letter from her to Aurelian Sevo. When you come back, the Cult is at her door.
 3. **Solitude.** Luna travels with you to a lamp that burns at noon, and to Jodanya's hidden library.
 4. **Winterhold.** Nelacar at the inn has a black book. Reading it takes you to Hermaeus Mora.
@@ -39,13 +39,13 @@ Every step, with what sets it off, is in [`stages.md`](docs/design/stages.md).
 
 | Path | What |
 |---|---|
-| `mod/` | Exactly what goes into the release zip: the plugin, the faces of our people, the moths' meshes and textures, the voice files of our own people and the dock song (`Sound/Voice/`), and the scripts (`Scripts/`, with their source in `Source/Scripts/`). |
+| `mod/` | Exactly what goes into the release zip: the plugin, the faces of our people, the moths' meshes and textures, the book's picture, the voice files of our own people and the dock song (`Sound/Voice/`), the scripts (`Scripts/`, with their source in `Source/Scripts/`), and the SEQ file (`Seq/`, explained below). |
 | `source/spriggit/` | The plugin as text, one file for each record, so a pull request shows what changed. |
 | `source/layouts/` | The plan of the ruin's walls, piece by piece. |
 | `source/make_pinned_moth.py` | Makes the pinned moth for the Hall from our own moth mesh. |
 | `source/make_plugin.py` | Made the empty plugin on the first day. Not needed any more. |
 | `docs/design/` | How it is built. Begin with [`stages.md`](docs/design/stages.md). Most other pages are about one piece of the quest, for example [`night.md`](docs/design/night.md) or [`library.md`](docs/design/library.md). [`architecture.md`](docs/design/architecture.md) has the plan from the first week, with newer notes added. |
-| `dialogue/` | The first dialogue and stages as text, from before the plugin was edited in the Creation Kit. Only for reading and checking: don't build the plugin from it. |
+| `dialogue/` | The first lines and stages as text, begun before the plugin was edited in the Creation Kit; some of it was kept up to date later. Only for reading and checking: don't build the plugin from it. |
 | `mod.json` | What the MPM dev kit needs to know: how the mod is checked, and its tests in the game. |
 | `CHANGELOG.md` | What changed, and when. |
 
@@ -64,24 +64,26 @@ A small mod like *What the Lamp Saw* is one record (a book) and three placed cop
 
 ## Working on it
 
-The checks and tests come from the [MPM dev kit](https://github.com/Wasarion/mpm-devkit). `<this repo>` is the folder where you have this repository:
+The checks and tests come from the [MPM dev kit](https://github.com/Wasarion/mpm-devkit), which is a repository of its own. You need Python and a copy of the kit. Open a terminal in the kit's folder (the one with `mpm.py`) and write the commands there. `<this repo>` is the folder where you have this repository:
 
 ```
 py mpm.py release <this repo>/main-quest --check
 py mpm.py test <this repo>/main-quest --list
 ```
 
-The first one checks the mod's files and changes nothing. The second one lists the tests; running them needs the game and our test saves.
+- **The first one** checks the mod's files and changes nothing. Right now it should end with `0 error(s), 5 warning(s).` The warnings are known: the changelog says "Not released yet", and four face textures have no mipmaps (smaller copies of a picture for looking at it from far away).
+- **The second one** only lists the tests. Running them needs the game and our test saves: saved games at certain points of the quest. They are on the author's PC and not in this repository; `mod.json` says how each one is made (`test_saves`).
 
 ## Voices
 
 - **Our own people**, and the whispers in the Hall of Pinned Moths, have AI voices (see below).
-- **The game's own people** (Urag, Farengar, Lami, Nelacar, Calixto, Shahvee, Hermaeus Mora and Morthal's townspeople) speak lines that are already in the game. The mod only points at those lines and holds no sound file of Bethesda's. What such a line can't say is on a note, a song sheet or a page of the black book.
+- **The game's own people** (Urag, Farengar, Lami, Nelacar, Calixto, Shahvee and the other Argonians on Windhelm's docks, Hermaeus Mora and Morthal's townspeople) speak lines that are already in the game. The mod only points at those lines and holds no sound file of Bethesda's. What such a line can't say is on a note, a song sheet or a page of the black book.
 
 ## AI disclosure
 
 - **Voices:** Luna, Solvig, Jodanya, Aurelian, Brother Ulpius, Brother Severan, Velenne and the whispers of the pinned moths have AI voices, made with Artlist's AI voice generator.
 - **The song** on Windhelm's docks was made with Artlist too: a music model for the tune and the crew, and an AI voice for the singer.
+- **Pictures:** the ink moth on the book's last page comes from an AI sketch. The Duskwing Moth's texture is painted by a script.
 - **Texts, scripts and places** were made with an AI (Claude, by Anthropic), from the author's story and choices and under the author's direction.
 
 The author chose the voices and the song. No voice of an actor from the game was copied.

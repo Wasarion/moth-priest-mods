@@ -2,11 +2,11 @@
 
 Draft, 4 Dec 2026. The story decides; this file follows it. Open points are marked **Open**.
 
-**Read this as the plan from the first week.** Parts with a later date were added when they were built. The rest can be out of date: some quests and scripts got other names, Mani and Shelur gra-Bagrakh were never built, and the ruin is a new one. What is in the plugin now: [stages.md](stages.md).
+**Read this as the plan from the first week.** Parts with a later date were added when they were built. The rest can be out of date. Mani (Luna's father, dead in the story as it is now) and Shelur gra-Bagrakh were never built, and the ruin is a new place. In the table of quests below, only `MPM_MQ_Quest` and `MPM_MQ_SmallTalk` are in the plugin; the real list is the folder `source/spriggit/Moth Priest - Main Quest.esp/Quests/`. What happens in the quest now: [stages.md](stages.md).
 
 ## The plugin
 
-- **One plugin**, light (ESL-flagged `.esp`): up to 2,048 new records (0x800 to 0xFFF). A quest mod of this size fits; if it ever grows past that, it becomes a full plugin before release.
+- **One plugin**, light (ESL-flagged `.esp`): up to 4,095 new records (0x001 to 0xFFF; before plugin version 1.71 it was 2,048, from 0x800). On 31 Dec 2026 it has 2,807. If it ever grows past the limit, it becomes a full plugin before release.
 - **Working name:** `Moth Priest - Main Quest.esp` (**Open**: the real name).
 - **Masters:** start with `Skyrim.esm`. The Creation Kit adds a master by itself when we use a record from another file:
   - `Update.esm`, `Dawnguard.esm` (the Ancestor Glade, the Moth Priest outfit);
