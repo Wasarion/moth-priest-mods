@@ -340,6 +340,37 @@ TopCell:
     Placement:
       Position: -40960, 71963, -13646
   - MutagenObjectType: PlacedObject
+    FormKey: 000FA6:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_KagrGateWallN
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 05CDEF:Skyrim.esm
+    Placement:
+      Position: 192204.2, -106443.2, 8204
+      Rotation: 0, 0, 5.2010813
+  - MutagenObjectType: PlacedObject
+    FormKey: 000FA8:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_KagrGateFootN
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 05CDEF:Skyrim.esm
+    Placement:
+      Position: 192204.2, -106443.2, 7779
+      Rotation: 0, 0, 5.2010813
+  - MutagenObjectType: PlacedObject
+    FormKey: 000FAB:Moth Priest - Main Quest.esp
+    MajorRecordFlagsRaw: 1024
+    EditorID: MPM_MQ_KagrGateRoof2
+    SkyrimMajorRecordFlags:
+    - 0x400
+    Base: 05B096:Skyrim.esm
+    Scale: 0.8
+    Placement:
+      Position: 191576.5, -106320.1, 8628
+      Rotation: 0, 0, 5.2010813
+  - MutagenObjectType: PlacedObject
     FormKey: 0177B4:Skyrim.esm
     MajorRecordFlagsRaw: 1024
     Version2: 10

@@ -65,7 +65,7 @@ The large rooms are 1,341 high and their openings 1,024, so the Centurion fits. 
 
 ## The door, as built (H1, 22 Dec)
 
-- **The door** `MPM_MQ_KagrDoorOutside` (`DweDoorLarge01Load`) at 192071, -106583, 8204, turned 298, in the thin Dwarven wall `DwePtnWallExBgFrame01`, whose opening fits it. The rock behind is not cut: the wall stands against it, and the player can't get behind it.
+- **The door** `MPM_MQ_KagrDoorOutside` (`DweDoorLarge01Load`) at 192071, -106583, 8204, turned 298, in the thin Dwarven wall `DwePtnWallExBgFrame01`, whose opening fits it. The rock behind is not cut. The wall stood free in front of it until 31 Dec; how it is joined to the rock now is in *Put right after the play-through*.
 - **The lock** is one no key opens. `MPM_MQ_KagrDoorScript` answers the player instead of the game, and takes the lock off when somebody with the lexicon comes near. (With the lock still on, the game adds "This lock cannot be picked" to our message.) Once opened, it stays open.
 - **Going in** the player stands 110 units inside, looking north; **coming out** a step in front of the door, looking down the creek to the bridge.
 - **The book and the note** lie on the dry gravel at the door's foot, not beside the body: in the stream the book was washed away and the note fell through the ground. Both have the game's `defaultDisableHavokOnLoad`, so they stay put until somebody takes them.
@@ -75,7 +75,7 @@ The large rooms are 1,341 high and their openings 1,024, so the Centurion fits. 
 
 ## Kota-Wasseek's room and the loot room, as built (H2, 22 Dec)
 
-- **The bones** are the game's static bones, laid out on `DweFurnitureBedSingle01STATIC`: skull and ribs turned 270 round X (lying down), arms, feet, and `PeltFloor02` at scale 0.55 as the blanket. The feet stick out at the end.
+- **The bones** are the game's static bones, laid out on `DweFurnitureBedSingle01STATIC`: ribs turned 270 round X (lying down), arms and feet. The skull, legs, hands and tail are from 31 Dec, and the blanket is gone (*Put right after the play-through*).
 - **The journal** `MPM_MQ_KotaJournalRef` has the game's `defaultDisableHavokOnLoad`, so nothing pushes it off the desk. The book sets stage 93 by the game's `DefaultOnReadSetQuestStageNotAlias`. That fires when the book opens, so the stage's fragment starts with `Utility.Wait(0.1)`, which only goes on once the book is closed: then the objectives change.
 - **Stage 91** is set by the box `MPM_MQ_KotaRoomTrigger` just inside the doorway (a copy of the falls' trigger). Stage 93 sets 91 itself if it is missing, and 91 then shows no objective.
 - **The marker** of objectives 91 and 93 is the Main Quest's alias `Waterfall`, moved by `MPM_MQ_KagrBtharScript` (`AtHerRoom`, `ToTheScroll`), as in H1. `MPM_MQ_KagrDeepMarker` stands where the deepest room will be.
@@ -163,6 +163,23 @@ From the two ramps down to the way out: 50 wall pieces, 6 doors, the bar and abo
 - **Stage 95** comes from `MPM_MQ_CenturionAliasScript` on the new alias `Centurion` of `MPM_MQ_KagrBthar`. It has two journal texts: one when he is dead, one when he lives (the casing touched, H6).
 - **Followers and calm spells** need nothing from us. *Harmony* does nothing to them without the perk *Master of the Mind*, and calms them with it.
 - The navmesh goes round the frame, the ports and the chests. The Centurion climbs both stairs of the stage; coming down again he may take his time.
+
+## Put right after the play-through (31 Dec)
+
+The notes from Wasarion's play-through (his pictures 4293 to 4302), and what the kit's `mpm measure` found besides.
+
+- **The door at the falls (4293)** is a gate built into the cliff now. Two thick Dwarven walls (`DweWall01`, `MPM_MQ_KagrGateWallN` and `S`) stand on either side of the frame and run back into the rock, with the same wall once more below them down into the ground (`MPM_MQ_KagrGateFootN` and `S`). `DwePtnWall01` closes the arch over the door from behind, and two platform pieces with fallen stones are the roof. The door, its frame and the trigger stand where they stood. The book and the note lie on the level strip at the sill now: they had hung a little above the gravel, and the south wall would have covered the note. (The gravel is part of the creek piece `FXCreekFlatLong01`, 5 to 14 units above the ground under it.) The game's big gatehouse `DweFacadeFreeExBg01` fits the door too, but the ground falls 200 units in front of it here: its porch would hang in the air and close the way along the bank.
+- Three of these pieces (wall and foot in the north, the rear roof) stand north of y -106496, in the next cell. They are persistent, like the door, so that we don't have to change that cell. The front ends of the walls stand on a little of the game's outside navmesh, which we leave as it is: a follower may brush against them.
+- **Her bones (4294).** The game has no Argonian skeleton, so this one is put together: a dragon's skull at scale 0.2 and eight dragon neck bones, smaller and smaller, as the tail, with a human's ribs, arms, legs, hands and feet. (The two leg bones are exchanged, the right one on the left; one can't see it.) `MPM_MQ_LizardSkull` and `MPM_MQ_LizardTailBone` are our own records with the game's meshes, because the game's records put snow on them.
+- **The bed is higher with the Unofficial Patch.** The patch has its own mesh of this bed, with the fur 7.7 units higher than the game's. The bones lie 6 above the game's own fur: 2 down in the patch's, 6 above the other.
+- **Beside the bed (4295):** a small Dwarven table with a bowl and one of the Argonian Account books. **On the desk (4296):** the quill lies on the top (it was down in the wood), and there are a cup and a candle lantern, with a light of its own. Desk and chair stand 38 further east, the desk 20 and the chair 10 further from the wall, so that the floor lamp is clear of the desk and the pillar.
+- **The shelf (4297)** stands on the floor, 6.7 lower, and its books with it.
+- **Her fire (4298),** right of the basket: a Dwarven bowl with the game's small campfire in it, a spit with a cooking pot (one can cook there), fishing rods, a basket with fish, slaughterfish eggs, a swamp fungal pod and a mounted slaughterfish on the wall. Her journal says she fished the pool at night.
+- **The lamps in one's face (4299, 4300):** `dn_06` and `dn_34`, one over each ramp, hung a floor (256) too low, and so did their lights. **The floating rock (4302)** was the floor slab `ou_15`, which stuck out 130 over the top of the ramp; it lies 140 further back.
+- **The hole left of the Scroll (4301):** the stage's floor ended 200 before the north wall. `MPM_MQ_KagrStageFloor`, another piece of the same floor, closes it. It is half a unit lower, so that the two don't flicker where they overlap.
+- **The hidden treasure room's chest** stood inside a pillar, where nobody could open it. It stands at the west wall now.
+- **The navmesh** has eight corners moved, round the new furniture in her room. Nothing else in it is changed. The treasure room's chest and the fish basket stand partly on it.
+- Left as they are, because the rooms we copied have them so: the bowls and burners sunk in the pedestals of the corridor, the ports in the walls and the scrap on the tilted cart.
 
 ## Test saves
 
