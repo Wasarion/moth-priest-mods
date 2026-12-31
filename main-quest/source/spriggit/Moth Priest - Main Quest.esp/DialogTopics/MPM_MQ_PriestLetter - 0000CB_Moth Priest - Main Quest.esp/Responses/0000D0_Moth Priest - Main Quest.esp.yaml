@@ -1,6 +1,6 @@
 FormKey: 0000D0:Moth Priest - Main Quest.esp
 Flags: {}
-PreviousDialog: 000F4E:Moth Priest - Main Quest.esp
+PreviousDialog: Null
 FavorLevel: None
 LinkTo:
 - 0000CC:Moth Priest - Main Quest.esp
@@ -43,21 +43,9 @@ Responses:
   Edits: ''
 Conditions:
 - MutagenObjectType: ConditionFloat
-  Flags:
-  - OR
   Data:
     MutagenObjectType: GetIsIDConditionData
     Object: 0000B8:Moth Priest - Main Quest.esp
-  ComparisonValue: 1
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetIsIDConditionData
-    Object: 0058B0:Dawnguard.esm
-  ComparisonValue: 1
-- MutagenObjectType: ConditionFloat
-  Data:
-    MutagenObjectType: GetIsAliasRefConditionData
-    ReferenceAliasIndex: 11
   ComparisonValue: 1
 - MutagenObjectType: ConditionFloat
   Data:

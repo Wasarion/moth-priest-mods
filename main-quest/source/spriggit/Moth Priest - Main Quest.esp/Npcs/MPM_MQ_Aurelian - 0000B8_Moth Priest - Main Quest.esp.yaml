@@ -9,9 +9,9 @@ ObjectBounds:
   Second: 22, 14, 128
 Configuration:
   Flags:
+  - Essential
   - AutoCalcStats
   - Unique
-  - Protected
   Level:
     MutagenObjectType: PcLevelMult
     LevelMult: 1

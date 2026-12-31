@@ -42,11 +42,6 @@ ReferenceAlias Property Alias_ScoutsManyMarshes Auto
 ReferenceAlias Property Alias_Jodanya Auto
 ;END ALIAS PROPERTY
 
-;BEGIN ALIAS PROPERTY Dexion
-;ALIAS PROPERTY TYPE ReferenceAlias
-ReferenceAlias Property Alias_Dexion Auto
-;END ALIAS PROPERTY
-
 ;BEGIN ALIAS PROPERTY SolitudeMarker
 ;ALIAS PROPERTY TYPE ReferenceAlias
 ReferenceAlias Property Alias_SolitudeMarker Auto
@@ -650,14 +645,6 @@ SetObjectiveCompleted(72)
 SetObjectiveDisplayed(73)
 MPM_MQ_Waking.Start()
 MPM_MQ_Waking.WaitForPlayer()
-;END CODE
-EndFunction
-;END FRAGMENT
-
-;BEGIN FRAGMENT Fragment_13
-Function Fragment_13()
-;BEGIN CODE
-(Alias_Luna as MPM_MQ_LunaAliasScript).ShowNextObjective()
 ;END CODE
 EndFunction
 ;END FRAGMENT

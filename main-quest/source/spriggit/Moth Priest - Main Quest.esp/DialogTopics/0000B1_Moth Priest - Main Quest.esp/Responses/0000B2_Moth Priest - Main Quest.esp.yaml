@@ -10,7 +10,7 @@ VirtualMachineAdapter:
       ScriptName: TIF__060000B2
       FragmentName: Fragment_0
 Flags: {}
-PreviousDialog: 0000B0:Moth Priest - Main Quest.esp
+PreviousDialog: Null
 FavorLevel: None
 Responses:
 - EmotionValue: 50

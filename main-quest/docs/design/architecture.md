@@ -7,7 +7,7 @@ Draft, 4 Dec 2026. The story decides; this file follows it. Open points are mark
 - **One plugin**, light (ESL-flagged `.esp`): up to 2,048 new records (0x800 to 0xFFF). A quest mod of this size fits; if it ever grows past that, it becomes a full plugin before release.
 - **Working name:** `Moth Priest - Main Quest.esp` (**Open**: the real name).
 - **Masters:** start with `Skyrim.esm`. The Creation Kit adds a master by itself when we use a record from another file:
-  - `Update.esm`, `Dawnguard.esm` (the Ancestor Glade, Dexion Evicus, the Moth Priest outfit);
+  - `Update.esm`, `Dawnguard.esm` (the Ancestor Glade, the Moth Priest outfit);
   - `Dragonborn.esm` (Apocrypha, for the Hall).
 - **Never change vanilla records** for places many mods touch (Morthal, the Arcanaeum, Solitude, Old Hroldan): add new references, markers and notes instead.
 
