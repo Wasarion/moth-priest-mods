@@ -771,7 +771,7 @@
     {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetItemCount", "self": {"form": "0x14"}, "args": [{"form": "MPM_MQ_LunaLetter"}]}, "expect": {"returned": 1}}
    ]},
   {"name": "Aurelian at his camp: greeting, the marker, asleep at night (C2)",
-   "note": "plan t44, C2. The save was made before the MothPriest, Dexion and Aurelian aliases existed, so the quest is started again and run to stage 35 (Prophet not done): MothPriest must hold Aurelian (the alias makes him Essential) and objective 36 must show. The night is passed in Morthal: on this PC the game hangs when time passes 20:00 at the Glade (9 Dec), even with the whole camp disabled, so it isn't the camp",
+   "note": "plan t44, C2. The save was made before the MothPriest and Aurelian aliases existed, so the quest is started again and run to stage 35: objective 36 must show and Aurelian must be Essential (his own record says so since 31 Dec). That MothPriest holds him is tested by the next test: his greeting about the sealed letter needs it. The night is passed in Morthal: on this PC the game hangs when time passes 20:00 at the Glade (9 Dec), even with the whole camp disabled, so it isn't the camp",
    "save": "MPM_C-Glade",
    "steps": [
     {"where": "MPM_MQ_AurelianRef", "near": "MPM_MQ_AurelianFire", "within": 700, "wait": 60},

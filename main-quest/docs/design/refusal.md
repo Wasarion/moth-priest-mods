@@ -24,7 +24,7 @@ The starting topic also needs the letter: **GetItemCount MPM_MQ_LunaLetter >= 1,
 
 The three answers loop back to each other and to the last one, so the player can try all three; *That's all I came to say* ends it. A response holds at most 150 characters, so the story's reply to the letter is three responses here (the "/" marks).
 
-**Dexion Evicus** has no part in this any more (31 Dec). Until then he was the Moth Priest of this piece for players who had finished *Prophet*, with lines and a sealed letter of his own; `aurelian.md`, "Always Aurelian", says why that changed. Luna doesn't name him, and he isn't offered the letter. We tried a line of the game's own for him (*I'm sorry, my friend. I can no longer be of use in this matter.*), but the game doesn't accept it: of his lines, it took only those that don't fit.
+**Dexion Evicus** has no part in this any more (31 Dec). Until then he was the Moth Priest of this piece for players who had finished *Prophet*, with lines and a sealed letter of his own; `aurelian.md`, "Always Aurelian", says why that changed. Luna doesn't name him, and he isn't offered the letter. We tried a line of the game's own for him (*I'm sorry, my friend. I can no longer be of use in this matter.*), but the game doesn't let us borrow it: the question is then not offered at all, and we don't know why. We tried ten of his lines. The game took two, and neither fits here (one is about the two missing Scrolls, the other about where the Glades are).
 
 *That's all I came to say* ends with the fragment `GetOwningQuest().SetStage(40)`, and it is a *Goodbye*.
 

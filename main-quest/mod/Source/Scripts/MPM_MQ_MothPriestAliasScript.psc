@@ -31,6 +31,9 @@ Function Refused()
 	Actor priest = Aurelian.GetActorReference()
 	Actor player = Game.GetPlayer()
 
+	; In a save from before 31 Dec this alias can still hold Dexion. Aurelian's later greetings need it to be him.
+	ForceRefTo(priest)
+
 	; He keeps the letter. The player can't refuse.
 	ObjectReference letter = LunaLetter.GetReference()
 	If letter

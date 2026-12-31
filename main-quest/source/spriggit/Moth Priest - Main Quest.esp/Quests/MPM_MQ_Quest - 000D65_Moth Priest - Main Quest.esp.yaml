@@ -204,11 +204,6 @@ VirtualMachineAdapter:
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
     FragmentName: Fragment_11
-  - Stage: 35
-    StageIndex: 1
-    Unknown2: 1
-    ScriptName: QF_MPM_MQ_Quest_00000D65
-    FragmentName: Fragment_13
   - Stage: 40
     Unknown2: 1
     ScriptName: QF_MPM_MQ_Quest_00000D65
