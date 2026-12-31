@@ -35,7 +35,7 @@ The middle of the road is x 135020, at height −12565. Two guards walk on the g
 
 **G4 makes:**
 - **Ulpius's face files.** They have been missing since C5, so his face is dark in the game.
-- **Severan:** Imperial, older, grey hair, the same grey robes and mace as Ulpius. Voice type `MaleCondescending`.
+- **Severan:** Imperial, older, grey hair, the same grey robes and mace as Ulpius. A voice type of his own, `MPM_SeveranVoice` (0xF7E, 31 Dec; `MaleCondescending` until then), so he never shouts in a game actor's voice while he fights.
 - **The Cult men:** lay brothers in grey robes with maces, weaker than Morthal's hired swords, a little different from each other.
 - **The letter** `MPM_MQ_EldersReply`, *The Elders' Reply*: made as the writ was, the story's text.
 
@@ -45,7 +45,7 @@ All are created by the quest at markers and switched on, never placed by hand.
 
 | Record | ID | What it is |
 |---|---|---|
-| `MPM_MQ_Severan` "Brother Severan" | 0x2F2 | a copy of Ulpius: Imperial, `MaleCondescending`, hair `HairMaleElder2` in `HairColor13BrightGrey`, beard `HumanBeard13`, complexion `SkinHeadMaleImperialComplexion_Age50`, lighter skin (`HumanSkinBaseWhite02`); Ulpius's outfit and mace; Unique, Protected. Face files 0x2F2 |
+| `MPM_MQ_Severan` "Brother Severan" | 0x2F2 | a copy of Ulpius: Imperial, `MPM_SeveranVoice`, hair `HairMaleElder2` in `HairColor13BrightGrey`, beard `HumanBeard13`, complexion `SkinHeadMaleImperialComplexion_Age50`, lighter skin (`HumanSkinBaseWhite02`); Ulpius's outfit and mace; Unique, Protected. Face files 0x2F2 |
 | `MPM_MQ_CultMan` "Lay Brother" | 0x2F3 | a copy of Ulpius without Unique and Protected. Template `MPM_MQ_CultManList` for Traits, Stats, Spell List, Attack Data and Keywords; his own inventory (mace), outfit (grey robes), faction and AI data. One record for all three men |
 | `MPM_MQ_CultManList` | 0x2F4 | a copy of the game's `LCharBanditMeleeAny`, with the game's `LCharBanditMeleeCommonerM` (Imperial), `LCharBanditMeleeEvenTonedM` (Redguard) and `LCharBanditMeleeNordM` (Nord), all at level 1, "from all levels <= the player's". So the men differ and grow with the player |
 | `MPM_MQ_EldersReply` "The Elders' Reply" | 0x2F1 | a copy of the writ with the story's text, its stage-55 script taken off |
@@ -86,7 +86,7 @@ The main quest has a new alias 29 `SeveranBody` (objective 85 points at it too),
 
 How it runs, in states of the script: **Setup** (waits while the civil war's siege `CWSiege` runs; picks the speaker; puts the letter in Severan's pack), **Arriving** (waits until the court is out of sight, then moves the four to the marker and switches them on), **Waiting** (calm; a fight started by the player, or the player within 700 of the marker on the same level, close enough to hear the priest, goes on), **Meeting** (the first line), **Fighting**, then for Ulpius **Turning** (the fight stops, his three lines, the letter, 87; objective 53 is completed if it still shows) and **Leaving** (his men, if alive, are switched off once the court is out of sight); for Severan **Letter** (87 when the player has the letter).
 
-Instead of a trigger box across the court, the script measures the player's distance from the marker: the same in any place Part H puts the marker. Severan's line has a stand-in voice, on the PC only; Ulpius's lines have real voices since 30 Dec.
+Instead of a trigger box across the court, the script measures the player's distance from the marker: the same in any place Part H puts the marker. Ulpius's lines have real voices since 30 Dec, Severan's since 31 Dec.
 
 ## He gives up, and the player decides (29 Dec)
 

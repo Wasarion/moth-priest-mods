@@ -239,3 +239,5 @@ Not released yet.
 - **The dockworkers in Windhelm really sing** (31 Dec): a recorded song instead of the PC's own speech. One man sings the verses, the others answer "Ho!" and join in the choruses. `windhelm.md`, "The song (G1)".
   - The "Ho!" now falls on the beat right before the next line, instead of in a pause of its own.
   - One word more on the song sheet: "a bundle all wrapped in reeds".
+- **Voices for Brother Severan and the three strangers' moths** in the Hall of Pinned Moths (31 Dec), AI voices like the others. Now every line that can be heard in the game has a voice.
+  - Severan has a voice type of his own, `MPM_SeveranVoice` (0xF7E), so he no longer shouts in a game actor's voice while he fights.
