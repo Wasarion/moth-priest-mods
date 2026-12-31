@@ -56,11 +56,13 @@ Built 20 Dec. What is in the plugin:
 
 - The files are in `mod/Sound/Voice/`: 14 for the leader (`MaleArgonian`) and 28 for the "Ho!"s (`MaleArgonian` and `FemaleArgonian`, so Shahvee can answer too).
 - **"Ho!" and the leader's next line play at the same time**, in the same phase of the scene. In the recording the "Ho!" falls on the beat right before the line, so the leader's file starts with a silence of that length. If you change one of the two, change the other.
-- **The game waits about 0.65 seconds between two lines** (measured 31 Dec). So up to that much of the silence at the end of each line is cut away, and the song keeps its beat.
+- **The game waits about 0.65 seconds between two lines** (measured 31 Dec). So up to that much of the silence at the end of each line is cut away, and each verse keeps its beat. Between two verses the men rest for about 5 seconds, because the script looks at the docks every 4 seconds (`LookEvery`) before it starts the next one.
 - The singer sings "a bundle **all** wrapped in reeds", so the subtitle and the song sheet say it too.
 - The leader's lines for a woman's voice are never used, because only the three men lead. They have no recording.
 
 **Tested in the game** (`mod.json`, from `MPM_G-Docks`): the song by day with stage 80, no song at night, walking off and back, another leader when Neetrenaza is dead, no song when all three men are dead. By hand also: a talk with Scouts pauses the song; nothing more after the whole song (the rest); nothing at the gate. Stage 85 stopping the song is tested in G3's tests. Known: a "Ho!" from far away may show no subtitle.
+
+With the recording (31 Dec) two of these tests were run again: the whole song by day, and walking off and coming back. The others were not.
 
 ## Shahvee tells the story (G2)
 
