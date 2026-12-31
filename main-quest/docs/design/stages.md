@@ -95,4 +95,4 @@ How each piece is made is in its build sheet in this folder: [refusal](refusal.m
 
 ## Where Shelur fits
 
-**Open.** She is part of this mod and can travel with the player when Luna is not. How the player meets her, and her role in the story, are open questions in the writing workspace.
+**Not built.** She is not in the plugin (31 Dec 2026). The idea from 4 Dec: she is part of this mod and can travel with the player when Luna is not. How the player meets her, and her role in the story, are open questions in the writing workspace.

@@ -2,6 +2,8 @@
 
 Draft, 4 Dec 2026. The story decides; this file follows it. Open points are marked **Open**.
 
+**Read this as the plan from the first week.** Parts with a later date were added when they were built. The rest can be out of date: some quests and scripts got other names, Mani and Shelur gra-Bagrakh were never built, and the ruin is a new one. What is in the plugin now: [stages.md](stages.md).
+
 ## The plugin
 
 - **One plugin**, light (ESL-flagged `.esp`): up to 2,048 new records (0x800 to 0xFFF). A quest mod of this size fits; if it ever grows past that, it becomes a full plugin before release.
