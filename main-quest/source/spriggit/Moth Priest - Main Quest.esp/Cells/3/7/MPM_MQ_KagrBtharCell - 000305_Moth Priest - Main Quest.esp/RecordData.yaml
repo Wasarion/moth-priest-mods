@@ -268,7 +268,7 @@ NavigationMeshes:
     - -1192, 688, 6.59827
     - -1161, 690, 6.59827
     - -1150, 650, 6.59827
-    - -935, 684, 6.59827
+    - -935, 674, 6.59827
     - -816, 680, 6.59827
     - -576, 664, 6.59827
     - -560, 648, 6.59827
@@ -19780,7 +19780,10 @@ Temporary:
     Position: -1080, 552, 150
 - MutagenObjectType: PlacedObject
   FormKey: 000F9C:Moth Priest - Main Quest.esp
+  MajorRecordFlagsRaw: 536870912
   EditorID: MPM_MQ_KotaCatch
+  SkyrimMajorRecordFlags:
+  - 0x20000000
   Base: 09BAF8:Skyrim.esm
   Placement:
     Position: -905, 676, 0

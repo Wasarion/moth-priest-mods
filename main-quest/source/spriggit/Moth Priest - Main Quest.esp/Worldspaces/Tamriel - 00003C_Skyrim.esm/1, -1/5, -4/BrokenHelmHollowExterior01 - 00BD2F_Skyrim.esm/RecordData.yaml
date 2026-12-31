@@ -461,8 +461,8 @@ Temporary:
     - Name: defaultDisableHavokOnLoad
   Base: 000F3D:Moth Priest - Main Quest.esp
   Placement:
-    Position: 192060, -106734, 8227
-    Rotation: 0, 0, 0.34906584
+    Position: 192048.4, -106697.9, 8216.5
+    Rotation: 0.18, 0.115, 0.34906584
 - MutagenObjectType: PlacedObject
   FormKey: 000316:Moth Priest - Main Quest.esp
   MajorRecordFlagsRaw: 536870912
@@ -474,8 +474,8 @@ Temporary:
     - Name: defaultDisableHavokOnLoad
   Base: 00030B:Moth Priest - Main Quest.esp
   Placement:
-    Position: 192034, -106768, 8219.447
-    Rotation: 0, 0, 5.7595863
+    Position: 192070, -106657.2, 8210.2
+    Rotation: 0.2, 0.1, 5.7595863
 - MutagenObjectType: PlacedObject
   FormKey: 000318:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_KagrDoorTrigger
