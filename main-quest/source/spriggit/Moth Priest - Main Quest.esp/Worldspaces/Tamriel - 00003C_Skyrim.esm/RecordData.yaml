@@ -150,7 +150,7 @@ TopCell:
       TeleportMarkerTriangle: 49
     Owner: 0000F8:Moth Priest - Main Quest.esp
     Placement:
-      Position: -47826, 128402, -13534
+      Position: -47824, 128363, -13534
       Rotation: 0, 0, 3.1415927
   - MutagenObjectType: PlacedObject
     FormKey: 00010A:Moth Priest - Main Quest.esp
@@ -171,7 +171,7 @@ TopCell:
     Base: 0008EF:Moth Priest - Main Quest.esp
     Scale: 1.2
     Placement:
-      Position: -47830, 128480, -13382
+      Position: -47830, 128480, -13371
   - MutagenObjectType: PlacedObject
     FormKey: 0002F5:Moth Priest - Main Quest.esp
     MajorRecordFlagsRaw: 1024

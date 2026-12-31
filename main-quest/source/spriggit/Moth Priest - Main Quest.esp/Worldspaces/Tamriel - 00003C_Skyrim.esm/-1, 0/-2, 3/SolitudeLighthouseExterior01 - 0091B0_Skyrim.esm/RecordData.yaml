@@ -2033,7 +2033,7 @@ Temporary:
   FormKey: 000113:Moth Priest - Main Quest.esp
   Base: 0B735D:Skyrim.esm
   Placement:
-    Position: -47830, 128480, -13392
+    Position: -47830, 128480, -13381
 - MutagenObjectType: PlacedObject
   FormKey: 000114:Moth Priest - Main Quest.esp
   EditorID: MPM_MQ_LampTrigger

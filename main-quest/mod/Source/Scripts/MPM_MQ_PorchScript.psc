@@ -19,15 +19,15 @@ EndEvent
 
 ; The numbers are the places in the plugin (library.md, "The new entrance").
 Function PutRight()
-	Place(MPM_MQ_LibraryDoorOutside, -47826.0, 128402.0, -13534.0, 180.0)
-	Place(MPM_MQ_Lamp, -47830.0, 128480.0, -13382.0, 0.0)
+	Place(MPM_MQ_LibraryDoorOutside, -47824.0, 128363.0, -13534.0, 180.0)
+	Place(MPM_MQ_Lamp, -47830.0, 128480.0, -13371.0, 0.0)
 	Place(MPM_MQ_JodanyaDoorMarker, -47775.0, 128515.0, -13533.0, 300.0)
 EndFunction
 
 ; Not named x, y and z: every ObjectReference has properties X, Y and Z (its own place), and the
 ; compiler takes those instead of an input with the same name.
 Function Place(ObjectReference thing, Float toX, Float toY, Float toZ, Float turn)
-	If Math.abs(thing.GetPositionX() - toX) + Math.abs(thing.GetPositionY() - toY) > 10.0
+	If Math.abs(thing.GetPositionX() - toX) + Math.abs(thing.GetPositionY() - toY) + Math.abs(thing.GetPositionZ() - toZ) > 10.0
 		thing.SetPosition(toX, toY, toZ)
 	EndIf
 	; Just after the place loads a SetAngle does nothing, so turn it until it has turned (10 seconds at most).
