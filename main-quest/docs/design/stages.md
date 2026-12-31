@@ -1,6 +1,6 @@
 # Main quest: stages
 
-The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 24 Dec 2026 (Parts A to I). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. All stages are built.
+The quest `MPM_MQ_Quest` (*The Last Dusk*), as it is in the plugin on 31 Dec 2026 (Parts A to I). The journal lines and objectives are the story's own (`quest.md` in the writing workspace); their full text is in the plugin's text, `source/spriggit/`. All stages are built.
 
 Stage numbers leave gaps, so new stages can go in between later, as vanilla quests do. A **quiet** stage has no journal entry: it only marks that something has happened.
 
@@ -95,4 +95,4 @@ How each piece is made is in its build sheet in this folder: [refusal](refusal.m
 
 ## Where Shelur fits
 
-**Open.** She is part of this mod and can travel with the player when Luna is not. How the player meets her, and her role in the story, are open questions in the writing workspace.
+**Not built.** She is not in the plugin (31 Dec 2026). The idea from 4 Dec: she is part of this mod and can travel with the player when Luna is not. How the player meets her, and her role in the story, are open questions in the writing workspace.
