@@ -2,18 +2,7 @@ FormKey: 000015:Moth Priest - Main Quest.esp
 Flags: {}
 PreviousDialog: Null
 FavorLevel: None
-Responses:
-- EmotionValue: 50
-  ResponseNumber: 1
-  Unknown2: 0x000000
-  Flags:
-  - UseEmotionAnimation
-  Unknown3: 0x000000
-  Text:
-    TargetLanguage: English
-    Value: Solvig's Luna? She sits at the mill every evening. She has done ever since her father died.
-  ScriptNotes: ''
-  Edits: ''
+ResponseData: 0DBA22:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:
