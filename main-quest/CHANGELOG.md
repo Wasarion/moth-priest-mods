@@ -236,3 +236,6 @@ Not released yet.
 - **The quest always sends the player to Aurelian Sevo** (31 Dec), also after the Dawnguard quest *Prophet*. Before, it was Dexion Evicus then, and his lines had stand-in voices.
   - Objective 35, Dexion's lines about the letter and his sealed letter are gone.
   - Nobody can kill Aurelian any more, not even the player before the quest starts. `aurelian.md`, "Always Aurelian".
+- **The dockworkers in Windhelm really sing** (31 Dec): a recorded song instead of the PC's own speech. One man sings the verses, the others answer "Ho!" and join in the choruses. `windhelm.md`, "The song (G1)".
+  - The "Ho!" now falls on the beat right before the next line, instead of in a pause of its own.
+  - One word more on the song sheet: "a bundle all wrapped in reeds".
