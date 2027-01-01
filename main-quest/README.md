@@ -4,9 +4,9 @@ A quest mod for Skyrim Special Edition about the Dusk Wing, a small order of Mot
 
 You find an old book, *What the Lamp Saw*. The night after you read it, a pale moth comes to you and a voice whispers: "Who reads the Lamp?" The trail leads to Morthal, to a blind girl called Luna who hears what her moths tell her, and to a Scroll that Hermaeus Mora wants as well.
 
-**Status (1 Jan 2027):** the whole quest is built, from the book to three endings, and every line you can hear has a voice. It is **not released yet**. What is left: one more play-through by hand, Artlist's written OK for the voices and the song, a try of the finished zip in a clean game, and putting up the Nexus page (its text and pictures are ready in `docs/nexus/`).
+**Status:** version 1.0.0, the first release. What's new in each version is in [`CHANGELOG.md`](CHANGELOG.md); the text and pictures for the Nexus page are in [`docs/nexus/`](docs/nexus).
 
-The mod got its name on 1 January 2027; until then the plugin was called `Moth Priest - Main Quest.esp`. Saves remember a plugin by its file name, so after the first release that name can't change any more.
+The mod got its name on 1 January 2027; until then the plugin was called `Moth Priest - Main Quest.esp`. Saves remember a plugin by its file name, so since the first release that name can't change any more.
 
 ## What you need
 
@@ -72,7 +72,7 @@ py mpm.py release <this repo>/main-quest --check
 py mpm.py test <this repo>/main-quest --list
 ```
 
-- **The first one** checks the mod's files and changes nothing. Right now it should end with `0 error(s), 5 warning(s).` The warnings are known: the changelog says "Not released yet", and four face textures have no mipmaps (smaller copies of a picture for looking at it from far away).
+- **The first one** checks the mod's files and changes nothing. Right now it should end with `0 error(s), 4 warning(s).` The warnings are known: four face textures have no mipmaps (smaller copies of a picture for looking at it from far away).
 - **The second one** only lists the tests. Running them needs the game and our test saves: saved games at certain points of the quest. They are on the author's PC and not in this repository; `mod.json` says how each one is made (`test_saves`).
 
 ## Voices
