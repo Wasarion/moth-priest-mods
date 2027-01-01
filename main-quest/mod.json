@@ -48,7 +48,9 @@
      {"activate": "MPM_MQ_SolvigRef"},
      {"stage": "MPM_MQ_Quest", "done": 39, "wait": 30},
      {"bye": true},
+     {"tool": "wait", "args": {"ms": 8000}},
      {"greet": "MPM_MQ_SolvigRef", "says": "I wrote it down for her. I never said I agreed with it.", "said": false},
+     {"time": "12:00"},
      {"tool": "console", "args": {"command": "player.moveto 020048D7", "capture": true}},
      {"tool": "wait", "args": {"ms": 8000}},
      {"time": "12:00"},
@@ -1101,7 +1103,7 @@
     {"where": "MPM_MQ_LunaRef", "asleep": false, "wait": 5}
    ]},
   {"name": "Supper at Solvig's: the soup and Luna's letter (B6)",
-   "note": "after stage 35 the talk with Solvig gives the player a Vegetable Soup and A Letter for the Moth Priest: its end fragment calls GiveSupper on her alias script, which sets stage 37, so the talk doesn't come again. With the letter, Luna says her line (sets 38), at the mill in the evening (her house by day is private). She often says it as a hello while the player walks up, before a greet step listens, so the test checks stage 38 (only her line sets it) instead of her words; the same for Solvig's answer and stage 39, then Solvig her dry answer (sets 39), by day the next day. The wait steps let each line end (with a voice file it lasts several seconds) and its end fragment run",
+   "note": "after stage 35 the talk with Solvig gives the player a Vegetable Soup and A Letter for the Moth Priest: its end fragment calls GiveSupper on her alias script, which sets stage 37, so the talk doesn't come again. With the letter, Luna says her line (sets 38), at the mill in the evening (her house by day is private). She often says it as a hello while the player walks up, before a greet step listens, so the test checks stage 38 (only her line sets it) instead of her words; the same for Solvig's answer and stage 39, then Solvig her dry answer (sets 39), the same evening. Not at noon the next day, as before 1 Jan 2027: she leaves for the marsh then, and was out of the door before the test talked to her. The stage steps wait for the end of each line, which sets the stage",
    "steps": [
     {"tool": "console", "args": {"command": "resetquest MPM_MQ_Quest", "capture": true}},
     {"tool": "console", "args": {"command": "startquest MPM_MQ_Quest", "capture": true}},
@@ -1127,6 +1129,7 @@
     {"activate": "MPM_MQ_SolvigRef"},
     {"stage": "MPM_MQ_Quest", "done": 39, "wait": 30},
     {"bye": true},
+    {"tool": "wait", "args": {"ms": 8000}},
     {"greet": "MPM_MQ_SolvigRef", "says": "I wrote it down for her. I never said I agreed with it.", "said": false}
    ]},
   {"name": "MPM_E-Lamp loads clean: Luna by the player, stage 58 done, and the keys answer (E0)", "note": "plan t46 E0. The test save for Part E (made 16 Dec): outside the lighthouse's location, by day, Luna following. The dead-keys check: the game's own Wait menu (T, the kit's time step) opens and passes time; old saves made after a resetquest ignored every key (C9)", "save": "MPM_E-Lamp", "steps": [{"tool": "menu", "args": {"action": "autoDismiss", "names": ["Tutorial Menu"]}}, {"where": "MPM_MQ_LunaRef", "near": "0x14", "within": 600, "wait": 60}, {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStageDone", "self": {"form": "MPM_MQ_Quest"}, "args": [58]}, "expect": {"returned": true}}, {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "GetStage", "self": {"form": "MPM_MQ_Quest"}}, "expect": {"returned": "<60"}}, {"tool": "papyrus", "args": {"action": "call", "script": "Quest", "function": "IsObjectiveDisplayed", "self": {"form": "MPM_MQ_Quest"}, "args": [59]}, "expect": {"returned": true}}, {"tool": "papyrus", "args": {"action": "call", "script": "ObjectReference", "function": "GetDistance", "self": {"form": "0x14"}, "args": [{"form": "SolitudeLighthouseMapmarkerRef"}]}, "expect": {"returned": ">=1500"}}, {"tool": "wait", "args": {"ms": 10000}}, {"time": "13:00"}, {"tool": "wait", "args": {"ms": 5000}}, {"where": "MPM_MQ_LunaRef", "near": "0x14", "within": 600, "wait": 60}, {"screenshot": "e0-lamp-save"}]},
