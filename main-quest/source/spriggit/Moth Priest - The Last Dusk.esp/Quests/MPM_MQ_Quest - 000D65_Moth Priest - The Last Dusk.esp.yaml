@@ -952,7 +952,7 @@ Stages:
       ComparisonValue: 1
     Entry:
       TargetLanguage: English
-      Value: "The great Dwarven guardian is down. Behind it, on a plinth by the east wall, is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye. The last words in Kota-Wasseek's journal must tell in which order to turn them."
+      Value: "The great Dwarven guardian is down. Behind it, on a plinth by the east wall, is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye. The words in Jel near the end of Kota-Wasseek's journal must tell in which order to turn them."
   - Flags: []
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -962,7 +962,7 @@ Stages:
         Reference: 00083C:Moth Priest - The Last Dusk.esp
     Entry:
       TargetLanguage: English
-      Value: "On a plinth by the east wall is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye. The last words in Kota-Wasseek's journal must tell in which order to turn them."
+      Value: "On a plinth by the east wall is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye. The words in Jel near the end of Kota-Wasseek's journal must tell in which order to turn them."
 - Index: 97
   LogEntries:
   - Flags: []
