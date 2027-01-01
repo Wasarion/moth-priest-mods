@@ -1,12 +1,12 @@
-# Moth Priest - Main Quest (working name)
+# The Last Dusk - A Moth Priest Quest
 
-A quest mod for Skyrim Special Edition about the Dusk Wing, a small order of Moth Priests. The quest is called *The Last Dusk*.
+A quest mod for Skyrim Special Edition about the Dusk Wing, a small order of Moth Priests. The plugin is `Moth Priest - The Last Dusk.esp`.
 
 You find an old book, *What the Lamp Saw*. The night after you read it, a pale moth comes to you and a voice whispers: "Who reads the Lamp?" The trail leads to Morthal, to a blind girl called Luna who sees through her moths, and to a Scroll that Hermaeus Mora wants as well.
 
-**Status (31 Dec 2026):** the whole quest is built, from the book to three endings, and every line you can hear has a voice. It is **not released yet**. What is left: one more play-through by hand, Artlist's written OK for the voices and the song, the mod's real name, the Nexus page, and a try of the finished zip in a clean game.
+**Status (1 Jan 2027):** the whole quest is built, from the book to three endings, and every line you can hear has a voice. It is **not released yet**. What is left: one more play-through by hand, Artlist's written OK for the voices and the song, the Nexus page, and a try of the finished zip in a clean game.
 
-The name is a working name. The real one must be chosen before the first release: saves remember a plugin by its file name, so that name can't change afterwards.
+The mod got its name on 1 January 2027; until then the plugin was called `Moth Priest - Main Quest.esp`. Saves remember a plugin by its file name, so after the first release that name can't change any more.
 
 ## What you need
 

@@ -1,0 +1,11 @@
+FormKey: 0001F4:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_NamePinnedMoth
+Description:
+  TargetLanguage: English
+  Value: ''
+Name:
+  TargetLanguage: English
+  Value: Pinned Moth
+INAM: 0x00000000
+Flags:
+- MessageBox

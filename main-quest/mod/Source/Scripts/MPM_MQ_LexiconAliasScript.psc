@@ -44,7 +44,7 @@ Int Property HasItStage = 85 Auto
 ; the men have none, so they give it together with the sheet.
 Function TellStory(Actor akTeller)
 	Actor player = Game.GetPlayer()
-	Book sheet = Game.GetFormFromFile(0x0000029D, "Moth Priest - Main Quest.esp") as Book
+	Book sheet = Game.GetFormFromFile(0x0000029D, "Moth Priest - The Last Dusk.esp") as Book
 	If player.GetItemCount(sheet) == 0
 		player.AddItem(sheet)
 	EndIf

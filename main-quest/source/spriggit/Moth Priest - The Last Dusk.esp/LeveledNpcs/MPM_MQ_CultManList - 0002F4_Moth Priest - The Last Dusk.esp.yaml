@@ -1,0 +1,18 @@
+FormKey: 0002F4:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_CultManList
+Flags:
+- CalculateFromAllLevelsLessThanOrEqualPlayer
+- CalculateForEachItemInCount
+Entries:
+- Data:
+    Level: 1
+    Reference: 01A319:Skyrim.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 01A323:Skyrim.esm
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 01A320:Skyrim.esm
+    Count: 1

@@ -1,0 +1,57 @@
+FormKey: 0000D5:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__050000D5
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__050000D5
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__050000D5
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - Goodbye
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: May I keep this letter? For the records.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Tell the girl I'm sorry. I do mean it. Good day to you.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000B8:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 35
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetStageConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 40

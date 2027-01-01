@@ -1,0 +1,41 @@
+FormKey: 00000F:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__0500000F
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_SolvigNote
+      Object: 000F74:Moth Priest - The Last Dusk.esp
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__0500000F
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__0500000F
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - SayOnce
+  - InvisibleContinue
+PreviousDialog: 00000E:Moth Priest - The Last Dusk.esp
+FavorLevel: None
+LinkTo:
+- 000F72:Moth Priest - The Last Dusk.esp
+ResponseData: 03F520:Skyrim.esm
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 30
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 10
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 013BBB:Skyrim.esm
+  ComparisonValue: 1

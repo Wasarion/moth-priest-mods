@@ -1,0 +1,71 @@
+FormKey: 0048D6:Dawnguard.esm
+EditorID: DLC1AncestorGladeOrigin
+Flags:
+- HasWater
+Grid:
+  Flags: 327680
+WaterHeight: 3.4028235E+38
+Regions:
+- 092C8E:Skyrim.esm
+Temporary:
+- MutagenObjectType: PlacedObject
+  FormKey: 000F08:Moth Priest - The Last Dusk.esp
+  Base: 000EF8:Moth Priest - The Last Dusk.esp
+  Placement:
+    Position: 2060, 2020, -60
+- MutagenObjectType: PlacedObject
+  FormKey: 000F09:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 2710.9, 2182.4, -202.9
+- MutagenObjectType: PlacedObject
+  FormKey: 000F0A:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 2262.1, 2327.3, -160.4
+- MutagenObjectType: PlacedObject
+  FormKey: 000F0B:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 2272.6, 2733.6, -124.2
+- MutagenObjectType: PlacedObject
+  FormKey: 000F0C:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 1858.5, 2448.4, -141.3
+- MutagenObjectType: PlacedObject
+  FormKey: 000F0D:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 1718.4, 2133.6, -185
+- MutagenObjectType: PlacedObject
+  FormKey: 000F0E:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 1547, 1836.8, -196.2
+- MutagenObjectType: PlacedObject
+  FormKey: 000F0F:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 1425.1, 1532.1, -213.1
+- MutagenObjectType: PlacedObject
+  FormKey: 000F10:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 2030.9, 1724.2, -220
+- MutagenObjectType: PlacedObject
+  FormKey: 000F11:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 2481.3, 1442.5, -206.7
+- MutagenObjectType: PlacedObject
+  FormKey: 000F12:Moth Priest - The Last Dusk.esp
+  Base: 022201:Skyrim.esm
+  Placement:
+    Position: 2665.6, 1799.4, -196
+- MutagenObjectType: PlacedObject
+  FormKey: 000F3E:Moth Priest - The Last Dusk.esp
+  Base: 000F3D:Moth Priest - The Last Dusk.esp
+  Placement:
+    Position: 2091.5447, 2046.6661, -135.13991
+    Rotation: -3.120256, -0.02433719, 2.642799

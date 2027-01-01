@@ -1,0 +1,37 @@
+FormKey: 0000EF:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0000EC:Moth Priest - The Last Dusk.esp
+- 0000ED:Moth Priest - The Last Dusk.esp
+- 0000EE:Moth Priest - The Last Dusk.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Nobody. The Elders would have talked it over for a year. I read the priest's report, I hired three men, and I came.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000D9:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 53
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 54

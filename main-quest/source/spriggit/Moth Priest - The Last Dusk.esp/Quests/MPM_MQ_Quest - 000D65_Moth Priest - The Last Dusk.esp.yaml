@@ -1,0 +1,1497 @@
+FormKey: 000D65:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_Quest
+VirtualMachineAdapter:
+  Scripts:
+  - Name: QF_MPM_MQ_Quest_00000D65
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_AmbushMarker
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 13
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Aurelian
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 10
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_CultSword1
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 15
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_CultSword2
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 16
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_CultSword3
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 17
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_CultWrit
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 18
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_IndexBook
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 24
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Jodanya
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 21
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_LampMarker
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 22
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Lexicon
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 27
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Luna
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_LunaLetter
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 12
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_MillMarker
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 6
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_MorthalLoc
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 1
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_MorthalMarker
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_MothPriest
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 11
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Nelacar
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 23
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Player
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_ScoutsManyMarshes
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 25
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_SeveranBody
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 29
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_SolitudeMarker
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 20
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Solvig
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 7
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_SolvigLetter
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 5
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Teller
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 26
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Ulpius
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 14
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_UlpiusGuard
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 19
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_Waterfall
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 28
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Alias_WhisperMarker
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 4
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_AmbushScene
+      Object: 0000E3:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Bridge
+      Object: 0002F6:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CultAmbushFaction
+      Object: 0000D6:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_DoorScene
+      Object: 000D7F:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_IndexDeskRef
+      Object: 0001CB:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_IndexOfLostThings
+      Object: 0001CA:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_JodanyaDoorMarker
+      Object: 00010A:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_JodanyaRef
+      Object: 0001B1:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Lamp
+      Object: 00010C:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryCell
+      Object: 000118:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LibraryDoorOutside
+      Object: 000109:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_LunaHintScene
+      Object: 000D7C:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Waking
+      Object: 000299:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WingDustScene
+      Object: 0000E4:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: NelacarREF
+      Object: 01E7D6:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PlayerFaction
+      Object: 000DB1:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SolitudeMapmarkerRef
+      Object: 04D0F4:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: WinterholdNelacarRoomMarker
+      Object: 024B7F:Skyrim.esm
+  FileName: QF_MPM_MQ_Quest_00000D65
+  Fragments:
+  - Stage: 10
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_0
+  - Stage: 20
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_1
+  - Stage: 22
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_7
+  - Stage: 25
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_2
+  - Stage: 27
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_3
+  - Stage: 30
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_4
+  - Stage: 32
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_9
+  - Stage: 35
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_11
+  - Stage: 40
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_15
+  - Stage: 45
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_17
+  - Stage: 50
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_20
+  - Stage: 51
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_25
+  - Stage: 52
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_27
+  - Stage: 53
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_29
+  - Stage: 54
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_31
+  - Stage: 55
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_33
+  - Stage: 58
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_35
+  - Stage: 59
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_37
+  - Stage: 60
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_40
+  - Stage: 61
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_42
+  - Stage: 62
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_44
+  - Stage: 65
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_46
+  - Stage: 70
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_48
+  - Stage: 72
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_50
+  - Stage: 73
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_52
+  - Stage: 75
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_55
+  - Stage: 80
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_58
+  - Stage: 82
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_60
+  - Stage: 85
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_62
+  - Stage: 90
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_64
+  - Stage: 91
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_66
+  - Stage: 93
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_68
+  - Stage: 95
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_70
+  - Stage: 95
+    StageIndex: 1
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_72
+  - Stage: 97
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_74
+  - Stage: 100
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_75
+  - Stage: 110
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_76
+  - Stage: 115
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_77
+  - Stage: 130
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_78
+  - Stage: 135
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_79
+  - Stage: 200
+    Unknown2: 1
+    ScriptName: QF_MPM_MQ_Quest_00000D65
+    FragmentName: Fragment_6
+  Aliases:
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 0
+    Scripts:
+    - Name: MPM_MQ_LunaNightComingScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_NightComingScene
+        Object: 000EAB:Moth Priest - The Last Dusk.esp
+    - Name: MPM_MQ_LunaNightScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: GameHour
+        Object: 000038:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_CritterMothDuskwing
+        Object: 000EF6:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_NightScene
+        Object: 000106:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Solvig
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 7
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WhisperMarker
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 4
+    - Name: MPM_MQ_GetUpScript
+    - Name: MPM_MQ_LunaAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Aurelian
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 10
+      - MutagenObjectType: ScriptObjectProperty
+        Name: GameHour
+        Object: 000038:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MillMarker
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 6
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MothPriest
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 11
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_CritterMothDuskwing
+        Object: 000EF6:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_DuskScene
+        Object: 0000AB:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WhisperMarker
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 4
+    - Name: MPM_MQ_LunaWingDustScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword1
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 15
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword2
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 16
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword3
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 17
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_WingDust
+        Object: 0000DD:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Ulpius
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 14
+    - Name: mpm_mq_lunalibraryscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Jodanya
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 21
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LibraryCell
+        Object: 000118:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LibraryScene
+        Object: 0001B8:Moth Priest - The Last Dusk.esp
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 21
+    Scripts:
+    - Name: MPM_MQ_GetUpScript
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 3
+    Scripts:
+    - Name: MPM_MQ_PlayerAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: AudioCategoryMUS
+        Object: 071E64:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: AudioCategorySFXFadeDuringDialogue
+        Object: 000E9E:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: AudioCategoryVOCGeneral
+        Object: 0876BD:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: FadeToBlackBackImod
+        Object: 0F756F:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: FadeToBlackHoldImod
+        Object: 0F756E:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: GameHour
+        Object: 000038:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MarriageRested
+        Object: 0CDA1D:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MorthalLoc
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 1
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_CritterMothDuskwing
+        Object: 000EF6:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_DuskwingMothWing
+        Object: 000EF5:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_DreamNoRestMessage
+        Object: 00000B:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_DreamScene
+        Object: 000006:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_TalkCheck
+        Object: 000011:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_WhisperScene
+        Object: 000001:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Rested
+        Object: 0FB981:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WellRested
+        Object: 0FB984:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WhisperMarker
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 4
+    - Name: MPM_MQ_PlayerChoiceScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_CasingRef
+        Object: 000862:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_KagrBtharLocation
+        Object: 000311:Moth Priest - The Last Dusk.esp
+    - Name: MPM_MQ_PlayerSolitudeScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: LighthouseLocation
+        Object: 10FE44:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Luna
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 0
+      - MutagenObjectType: ScriptObjectProperty
+        Name: SolitudeLocation
+        Object: 018A5A:Skyrim.esm
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 5
+    Scripts:
+    - Name: MPM_MQ_SolvigLetterScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SolvigLetter
+        Object: 000013:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: WICourier
+        Object: 039F82:Skyrim.esm
+    - Name: defaultsetstageonplayeracquire
+      Properties:
+      - MutagenObjectType: ScriptIntProperty
+        Name: preReqStage
+        Data: 10
+      - MutagenObjectType: ScriptIntProperty
+        Name: StageToSet
+        Data: 27
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 7
+    Scripts:
+    - Name: MPM_MQ_SolvigNightScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: ClothesArmBandages
+        Object: 04F006:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: ClothesHeadBandages
+        Object: 04F000:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: IronDagger
+        Object: 01397E:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SolvigHouseFaction
+        Object: 000018:Moth Priest - The Last Dusk.esp
+    - Name: MPM_MQ_SolvigAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: LunaLetter
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 12
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LunaLetter
+        Object: 0000B3:Moth Priest - The Last Dusk.esp
+    - Name: mpm_mq_solvigfightscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: IronDagger
+        Object: 01397E:Skyrim.esm
+    - Name: mpm_mq_solvigupscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SolvigRest
+        Object: 000103:Moth Priest - The Last Dusk.esp
+    - Name: MPM_MQ_SolvigAsleepScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_SolvigAsleepMessage
+        Object: 000F55:Moth Priest - The Last Dusk.esp
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 11
+    Scripts:
+    - Name: MPM_MQ_MothPriestAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Aurelian
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 10
+      - MutagenObjectType: ScriptObjectProperty
+        Name: LunaLetter
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 12
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_AurelianSealedLetterRef
+        Object: 0000C9:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LunaLetter
+        Object: 0000B3:Moth Priest - The Last Dusk.esp
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 14
+    Scripts:
+    - Name: mpm_mq_ulpiusyieldscript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword1
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 15
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword2
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 16
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultSword3
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 17
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CultWrit
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 18
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_CultAmbushFaction
+        Object: 0000D6:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: PlayerFaction
+        Object: 000DB1:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Solvig
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 7
+      - MutagenObjectType: ScriptObjectProperty
+        Name: UlpiusGuard
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+        Alias: 19
+  - Property:
+      Name: ''
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 27
+    Scripts:
+    - Name: MPM_MQ_LexiconAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Calixto
+        Object: 01414A:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: DialogueFavorGeneric
+        Object: 05A6DC:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: Gold001
+        Object: 00000F:Skyrim.esm
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_DockSong
+        Object: 0002CE:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Lexicon
+        Object: 0002DF:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LexiconCardRef
+        Object: 0002E2:Moth Priest - The Last Dusk.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_LexiconDisplayRef
+        Object: 0002E1:Moth Priest - The Last Dusk.esp
+Name:
+  TargetLanguage: English
+  Value: The Last Dusk
+Flags:
+- RunOnce
+Priority: 60
+Type: MainQuest
+Stages:
+- LogEntries:
+  - Flags: []
+- Index: 10
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: I read a little book about a blind priestess, a sealed scroll and a lamp that never went out. When I closed it, I could have sworn a pale moth was sitting on the cover. When I looked again, it was gone. I would like to know more about Velenne the Unlit and her followers.
+- Index: 20
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'A pale moth found me in the night and whispered a question: "Who reads the Lamp?" It knew about the book. Perhaps sleep will bring an answer.'
+- Index: 22
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: I dreamed of reeds and cold water, a mill saw that stops at dusk, and two moons in still black water. A girl's voice asked me to find her. Another voice, older, asked me to be her lamp. When I woke, a pale moth's wing lay beside me.
+- Index: 25
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: A herb-woman from Morthal named Solvig has been asking scholars about Velenne's followers, "the blind heretics", for years. She may know more.
+- Index: 26
+- Index: 27
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: A courier brought me a letter from Solvig, a herb-woman in Morthal. Her blind daughter knows that I read the book, and they ask me to come.
+- Index: 30
+  LogEntries:
+  - Flags: []
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - The Last Dusk.esp
+        Stage: 22
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: 'This is Morthal, the place from the dream: reeds, cold water and a lumber mill. They say the blind girl, Luna, waits at the mill every evening, where her father used to work.'
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - The Last Dusk.esp
+        Stage: 22
+    Entry:
+      TargetLanguage: English
+      Value: This is Morthal, where Solvig lives. They say the blind girl, Luna, waits at the mill every evening, where her father used to work.
+- Index: 32
+  LogEntries:
+  - Flags: []
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - The Last Dusk.esp
+        Stage: 22
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: Luna was waiting at the mill, as the dream promised. She asked me what Velenne said when the lamp was still burning. Then she told me to stand very still.
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - The Last Dusk.esp
+        Stage: 22
+    Entry:
+      TargetLanguage: English
+      Value: Luna was waiting at the mill. She asked me what Velenne said when the lamp was still burning. Then she told me to stand very still.
+- Index: 35
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "The moths covered Luna until she looked like a statue made of dust and wings, and another voice spoke through her: Velenne's. She asked me to find the Scroll of the Last Dusk before \"the eye in the dark\" does. Velenne's followers call themselves the Dusk Wing, and Luna is one of them. Luna thinks Aurelian Sevo, a Moth Priest of the Cult camped at the Ancestor Glade, may know where it is."
+- Index: 37
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Solvig gave me soup, and a letter for the Moth Priest. Luna told her what to write. She has a question for him that only somebody who listens to the moths can answer.
+- Index: 38
+- Index: 39
+- Index: 40
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: The Moth Priest took in every word of Luna's letter and kept it, "for the records". The Cult's records say Velenne the Unlit never existed, he told me, so there is no Scroll to find. He said he was sorry, and I think he meant it.
+- Index: 45
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'The Moth Priest has already written to the Cult about Luna: her name, her town, the voice she hears, and that she is easy to find. I have to warn her before someone reads that letter.'
+- Index: 50
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: When I came back to Morthal, armed strangers were at Luna's door, and a man in grey was giving the orders. The Moth Priest's letter had reached the Cult before I could reach her.
+- Index: 51
+  LogEntries:
+  - Flags: []
+- Index: 52
+  LogEntries:
+  - Flags: []
+- Index: 53
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: The man in grey yielded. His name is Brother Ulpius Cato. He carries the Cult's letters in Skyrim, and he reads them. He called Velenne's teaching a sickness.
+- Index: 54
+  LogEntries:
+  - Flags: []
+- Index: 55
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "The Cult has a standing writ against anyone who follows \"the one whose name has been struck\": five hundred septims, alive and quietly. Someone had written Luna's name at the bottom."
+- Index: 58
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'That night a moth came to Luna from Solitude, with a riddle: "Little moth of the marsh, come where the lamps never sleep. Find the one lit at noon." Solvig is hurt, but she sent Luna away with me.'
+- Index: 59
+  LogEntries:
+  - Flags: []
+- Index: 60
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: The lamp lit at noon hung in the porch of Solitude's lighthouse, by a door across from the keeper's. The lamplighter, Jodanya, an old High Elf and blind, opened it before I knocked. Down in the rock there is a library, and Luna is safe in it.
+- Index: 61
+  LogEntries:
+  - Flags: []
+- Index: 62
+  LogEntries:
+  - Flags: []
+- Index: 63
+- Index: 65
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Jodanya would not trust this to the moths, because something listens to them now. A black book has appeared at the College in Winterhold, and no one remembers it arriving. Urag gro-Shub has sent it down to the inn, the Frozen Hearth, to a mage named Nelacar. Jodanya told me not to open it until I know who is on the other side.
+- Index: 70
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Nelacar was glad to be rid of the black book. Urag gro-Shub had thrown it into the sea three times, and every morning it was back on his shelf, dry. It is called Index of Lost Things.
+- Index: 72
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "The book pulled me into Apocrypha, into a hall of moths pinned under glass. Each one still whispers the message it carried. I heard Luna's among them: \"Who reads the Lamp?\""
+- Index: 73
+  LogEntries:
+  - Flags: []
+- Index: 75
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "Hermaeus Mora has listened to the moths all along. He let Luna's call reach me, and wanted me to know it. He wants the Scroll of the Last Dusk to complete his index. His merchant stole it once and was lost with it in Black Marsh. For the Scroll, he offers to make the Cult forget Luna, as it forgot Velenne. When I woke, a moth brought me Luna's whisper: \"Swamp-folk sing in the cold city.\""
+- Index: 80
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "The Argonians on Windhelm's docks sing a work song while they haul: a blind girl came off a boat from the south, long ago, carrying something wrapped in reeds."
+- Index: 82
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: The girl in the song was Kota-Wasseek, blind from birth. She went south to a Dwarven door where the water falls, and later sent the Argonians a "speaking-thing", by a trader of her people, to keep until a reader came. They sold it, long ago, and it ended up with Calixto Corrium.
+- Index: 83
+- Index: 85
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "I have the speaking-thing: a Dwemer lexicon. The song says Kota-Wasseek went south from Windhelm, to the stone-folk's door where the water falls."
+- Index: 87
+  LogEntries:
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetDeadCountConditionData
+        Npc: 0000D9:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000319:Moth Priest - The Last Dusk.esp
+        Stage: 20
+    Entry:
+      TargetLanguage: English
+      Value: "Brother Ulpius was waiting on the bridge with new men. In the middle of the fight he stopped, and gave me the Elders' answer to the Moth Priest's report: the girl is not to be brought to the Tower, and the house by the mill is to burn, with what is in it. He said he believed in \"quietly\". He is going to Morthal, to stand at Solvig's door."
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThanOrEqualTo
+      Data:
+        MutagenObjectType: GetDeadCountConditionData
+        Npc: 0000D9:Moth Priest - The Last Dusk.esp
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: "The Cult sent someone who does not yield, as Ulpius promised. On Brother Severan's body was the Elders' answer: the girl is not to be brought to the Tower, and the house by the mill is to burn, with what is in it."
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetDeadCountConditionData
+        Npc: 0000D9:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000319:Moth Priest - The Last Dusk.esp
+        Stage: 20
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: "Brother Ulpius was waiting below the waterfall with new men. In the middle of the fight he stopped, and gave me the Elders' answer to the Moth Priest's report: the girl is not to be brought to the Tower, and the house by the mill is to burn, with what is in it. He said he believed in \"quietly\". He is going to Morthal, to stand at Solvig's door."
+- Index: 88
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: I killed Brother Ulpius. He had given me the letter and thrown down his mace, and he wanted to go to Morthal. Nobody will stand at Solvig's door now.
+- Index: 90
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Below the waterfall there is a Dwarven door, and beside it a dead Khajiit with a copy of What the Lamp Saw. His note says one of his family once carried lamps in a tower in the Imperial City, as Sha'veni did, and that he waited here for a key that never came. I have the key.
+- Index: 91
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Just inside the door is a small room with a bed, a few books and a desk. Kota-Wasseek is still here. She lay down on her bed a long time ago and did not get up.
+- Index: 93
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: "Kota-Wasseek shut herself in here with the Scroll, as its last watcher, and sent the key away. Part of her journal is in Jel: Velenne's instructions for opening the casing. I think I can read enough of it."
+- Index: 95
+  LogEntries:
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetDeadConditionData
+        RunOnType: Reference
+        Reference: 00083C:Moth Priest - The Last Dusk.esp
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: 'The great Dwarven guardian is down. Behind it, on a plinth by the east wall, is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye.'
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetDeadConditionData
+        RunOnType: Reference
+        Reference: 00083C:Moth Priest - The Last Dusk.esp
+    Entry:
+      TargetLanguage: English
+      Value: 'On a plinth by the east wall is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye.'
+- Index: 97
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: First the moth, then the water, never the eye. The casing opened, and I am holding the Scroll of the Last Dusk.
+- Index: 100
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Hermaeus Mora wants the Scroll, and has promised that the Cult will forget Luna. Luna and Jodanya are waiting in Solitude. The casing is in my pack too, and I know how it closes.
+- Index: 110
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'I gave Hermaeus Mora the Scroll of the Last Dusk, and he kept his word. No one hunts Luna now, because no one remembers her: not the Cult, not Jodanya, not even Solvig. Only I do. Her name is in the Index of Lost Things now. "Not lost. Held here."'
+- Index: 115
+  LogEntries:
+  - Flags: []
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetGlobalValueConditionData
+        Global: 00083E:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThanOrEqualTo
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 5
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 20
+    Entry:
+      TargetLanguage: English
+      Value: Luna and Jodanya have the Scroll. Jodanya thinks he will come for it at night.
+- Index: 120
+  LogEntries:
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetGlobalValueConditionData
+        Global: 00083E:Moth Priest - The Last Dusk.esp
+      ComparisonValue: 1
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThanOrEqualTo
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 5
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 20
+    Entry:
+      TargetLanguage: English
+      Value: I brought the Scroll to Luna and Jodanya under the lighthouse. At once the books in the library opened by themselves, and things from Apocrypha came out of them.
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetGlobalValueConditionData
+        Global: 00083E:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: LessThan
+      Flags:
+      - OR
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 5
+    - MutagenObjectType: ConditionFloat
+      CompareOperator: GreaterThanOrEqualTo
+      Data:
+        MutagenObjectType: GetCurrentTimeConditionData
+      ComparisonValue: 20
+    Entry:
+      TargetLanguage: English
+      Value: I brought the Scroll to Luna and Jodanya under the lighthouse. That night the books in the library opened by themselves, and things from Apocrypha came out of them.
+- Index: 125
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: When it was over, the moths covered Luna one last time, and Velenne thanked me. Then she was quiet, and I think she will stay quiet now. Luna and Jodanya have hidden the Scroll in the rock under the lighthouse. Luna keeps Skyrim's watch.
+- Index: 130
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: 'I gave Hermaeus Mora the Scroll, sealed in its Dwarven casing. Brass is blind to him, and he cannot turn the moth. But he kept his word: the Cult has forgotten Luna. No one else has.'
+- Index: 135
+  LogEntries:
+  - Flags: []
+    Entry:
+      TargetLanguage: English
+      Value: Luna already knew. The moths told her that the Cult has stopped looking, "as if they've forgotten what they were looking for".
+- Index: 200
+  LogEntries:
+  - Flags:
+    - CompleteQuest
+Objectives:
+- Index: 10
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Learn more about Velenne the Unlit and her followers
+- Index: 20
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find a bed and sleep
+- Index: 22
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the place from the dream
+  Targets:
+  - AliasID: 2
+- Index: 25
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Speak to Solvig in Morthal
+  Targets:
+  - AliasID: 2
+- Index: 30
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Meet Luna at the lumber mill at dusk
+  Targets:
+  - AliasID: 6
+- Index: 32
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Wait with Luna until dark
+  Targets:
+  - {}
+- Index: 36
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask Aurelian Sevo at the Ancestor Glade
+  Targets:
+  - AliasID: 11
+- Index: 37
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Have supper at Solvig's house
+  Targets:
+  - AliasID: 7
+- Index: 40
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Return to Luna in Morthal
+  Targets:
+  - {}
+- Index: 45
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Warn Luna in Morthal
+  Targets:
+  - {}
+- Index: 50
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Defend Luna and Solvig
+  Targets:
+  - AliasID: 7
+- Index: 53
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Decide what to do with Brother Ulpius
+  Targets:
+  - AliasID: 14
+- Index: 55
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Wait in Solvig's house until dark
+  Targets:
+  - AliasID: 7
+- Index: 58
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Bring Luna to Solitude
+  Targets:
+  - AliasID: 20
+- Index: 59
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the lamp lit at noon
+  Targets:
+  - AliasID: 22
+- Index: 60
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Speak with Jodanya
+  Targets:
+  - AliasID: 21
+- Index: 65
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask Nelacar about the black book
+  Targets:
+  - AliasID: 23
+- Index: 70
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read Index of Lost Things
+- Index: 72
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the keeper of the index
+- Index: 73
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read the book again to leave Apocrypha
+- Index: 75
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask the Argonians of Windhelm about Black Marsh
+  Targets:
+  - AliasID: 25
+- Index: 80
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Ask Shahvee about the song
+  Targets:
+  - AliasID: 25
+  - AliasID: 26
+- Index: 82
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Get the Dwemer lexicon from Calixto's House of Curiosities
+  Targets:
+  - AliasID: 27
+- Index: 85
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the Dwarven door where the water falls, south of Windhelm
+  Targets:
+  - AliasID: 28
+  - AliasID: 29
+- Index: 90
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Open the door with the lexicon
+  Targets:
+  - AliasID: 28
+- Index: 91
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read Kota-Wasseek's journal
+  Targets:
+  - AliasID: 28
+- Index: 93
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Find the Scroll in the deepest room
+  Targets:
+  - AliasID: 28
+- Index: 95
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Open the casing
+  Targets:
+  - AliasID: 28
+- Index: 97
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Leave the ruin with the Scroll
+  Targets:
+  - AliasID: 28
+- Index: 100
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read Index of Lost Things to bring the Scroll to Hermaeus Mora
+- Index: 101
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Bring the Scroll to Luna in Solitude
+  Targets:
+  - {}
+- Index: 120
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Defend the library
+  Targets:
+  - {}
+- Index: 130
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Tell Luna in Solitude
+  Targets:
+  - {}
+NextAliasID: 30
+Aliases:
+- Name: Luna
+  Flags:
+  - Essential
+  ForcedReference: 000D64:Moth Priest - The Last Dusk.esp
+  PackageData:
+  - 000107:Moth Priest - The Last Dusk.esp
+  - 0000AA:Moth Priest - The Last Dusk.esp
+  - 000EAA:Moth Priest - The Last Dusk.esp
+  - 0001B7:Moth Priest - The Last Dusk.esp
+  - 000D7A:Moth Priest - The Last Dusk.esp
+  - 0000E0:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 1
+  Type: Location
+  Name: MorthalLoc
+  Flags: []
+  SpecificLocation: 018A53:Skyrim.esm
+- ID: 2
+  Name: MorthalMarker
+  Flags: []
+  Location:
+    AliasID: 1
+    RefType: 10F63C:Skyrim.esm
+  VoiceTypes: Null
+- ID: 3
+  Name: Player
+  Flags: []
+  ForcedReference: 000014:Skyrim.esm
+  VoiceTypes: Null
+- ID: 4
+  Name: WhisperMarker
+  Flags: []
+  CreateReferenceToObject:
+    Object: 00003B:Skyrim.esm
+    AliasID: 3
+  VoiceTypes: Null
+- ID: 5
+  Name: SolvigLetter
+  Flags:
+  - Optional
+  VoiceTypes: Null
+- ID: 6
+  Name: MillMarker
+  Flags: []
+  ForcedReference: 000016:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 7
+  Name: Solvig
+  Flags:
+  - Essential
+  ForcedReference: 000092:Moth Priest - The Last Dusk.esp
+  PackageData:
+  - 000103:Moth Priest - The Last Dusk.esp
+  - 0000E1:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 10
+  Name: Aurelian
+  Flags:
+  - Optional
+  - Essential
+  ForcedReference: 0000BE:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 11
+  Name: MothPriest
+  Flags:
+  - Optional
+  - Essential
+  VoiceTypes: Null
+- ID: 12
+  Name: LunaLetter
+  Flags:
+  - Optional
+  - QuestObject
+  VoiceTypes: Null
+- ID: 13
+  Name: AmbushMarker
+  Flags: []
+  ForcedReference: 0000DA:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 14
+  Name: Ulpius
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0000D9:Moth Priest - The Last Dusk.esp
+    AliasID: 13
+  PackageData:
+  - 000F56:Moth Priest - The Last Dusk.esp
+  - 0000F6:Moth Priest - The Last Dusk.esp
+  - 0000F7:Moth Priest - The Last Dusk.esp
+  - 0000DB:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 15
+  Name: CultSword1
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0000D8:Moth Priest - The Last Dusk.esp
+    AliasID: 13
+  PackageData:
+  - 0000DB:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 16
+  Name: CultSword2
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0000D8:Moth Priest - The Last Dusk.esp
+    AliasID: 13
+  PackageData:
+  - 0000DB:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 17
+  Name: CultSword3
+  Flags:
+  - InitiallyDisabled
+  CreateReferenceToObject:
+    Object: 0000D8:Moth Priest - The Last Dusk.esp
+    AliasID: 13
+  PackageData:
+  - 0000DB:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 18
+  Name: CultWrit
+  Flags:
+  - Optional
+  - QuestObject
+  CreateReferenceToObject:
+    Object: 0000D7:Moth Priest - The Last Dusk.esp
+    AliasID: 14
+    Create: In
+  VoiceTypes: Null
+- ID: 19
+  Name: UlpiusGuard
+  Flags:
+  - Optional
+  - Essential
+  VoiceTypes: Null
+- ID: 20
+  Name: SolitudeMarker
+  Flags:
+  - Optional
+  ForcedReference: 04D0F4:Skyrim.esm
+  VoiceTypes: Null
+- ID: 21
+  Name: Jodanya
+  Flags:
+  - Optional
+  - Essential
+  ForcedReference: 0001B1:Moth Priest - The Last Dusk.esp
+  PackageData:
+  - 000D79:Moth Priest - The Last Dusk.esp
+  - 000EAA:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 22
+  Name: LampMarker
+  Flags:
+  - Optional
+  VoiceTypes: Null
+- ID: 23
+  Name: Nelacar
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 01E7D5:Skyrim.esm
+  VoiceTypes: Null
+- ID: 24
+  Name: IndexBook
+  Flags:
+  - Optional
+  - QuestObject
+  VoiceTypes: Null
+- ID: 25
+  Name: ScoutsManyMarshes
+  Flags:
+  - Optional
+  - AllowReserved
+  UniqueActor: 01411A:Skyrim.esm
+  VoiceTypes: Null
+- ID: 26
+  Name: Teller
+  Flags:
+  - Optional
+  - Protected
+  VoiceTypes: Null
+- ID: 27
+  Name: Lexicon
+  Flags:
+  - Optional
+  - QuestObject
+  VoiceTypes: Null
+- ID: 28
+  Name: Waterfall
+  Flags:
+  - Optional
+  VoiceTypes: Null
+- ID: 29
+  Name: SeveranBody
+  Flags:
+  - Optional
+  VoiceTypes: Null

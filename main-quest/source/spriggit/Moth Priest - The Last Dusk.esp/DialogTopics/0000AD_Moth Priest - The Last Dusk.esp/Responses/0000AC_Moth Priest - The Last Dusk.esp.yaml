@@ -1,0 +1,62 @@
+FormKey: 0000AC:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060000AC
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060000AC
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060000AC
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - ForceSubtitle
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: So you are the reader. You held the lamp steady to the very last page. Good.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Long ago I read a scroll that should have stayed sealed. It has travelled far since then, and now it lies hidden in this land.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Something patient has turned its eye to this land. It is looking for the scroll, too, and it must never learn what I read that night.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 4
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Find the Scroll of the Last Dusk before the eye in the dark does. I do not know the roads here, and the girl cannot see them. But you can.
+  ScriptNotes: ''
+  Edits: ''
+Speaker: 000005:Moth Priest - The Last Dusk.esp

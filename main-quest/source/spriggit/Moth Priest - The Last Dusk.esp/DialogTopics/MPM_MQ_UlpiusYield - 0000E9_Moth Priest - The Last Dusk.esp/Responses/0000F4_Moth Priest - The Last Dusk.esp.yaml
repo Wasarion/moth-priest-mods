@@ -1,0 +1,50 @@
+FormKey: 0000F4:Moth Priest - The Last Dusk.esp
+Flags: {}
+Topic: 0000EA:Moth Priest - The Last Dusk.esp
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0000EB:Moth Priest - The Last Dusk.esp
+- 0000EC:Moth Priest - The Last Dusk.esp
+- 0000ED:Moth Priest - The Last Dusk.esp
+- 0000EE:Moth Priest - The Last Dusk.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Do what you want with me. But if I don't come back, they'll send someone who doesn't yield.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: IsInDialogueWithPlayerConditionData
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThanOrEqualTo
+  Data:
+    MutagenObjectType: GetItemCountConditionData
+    RunOnType: Target
+    ItemOrList: 0000D7:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000D9:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 53
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 54

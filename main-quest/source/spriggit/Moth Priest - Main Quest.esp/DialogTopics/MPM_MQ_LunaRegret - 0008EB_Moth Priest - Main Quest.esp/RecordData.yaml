@@ -1,8 +1,0 @@
-FormKey: 0008EB:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_LunaRegret
-Name:
-  TargetLanguage: English
-  Value: Do you ever regret writing that letter?
-Branch: 0008EA:Moth Priest - Main Quest.esp
-Quest: 000D65:Moth Priest - Main Quest.esp
-SubtypeName: CUST

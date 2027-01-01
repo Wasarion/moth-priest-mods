@@ -1,0 +1,22 @@
+FormKey: 000F7B:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_MoraPaidMessage
+Description:
+  TargetLanguage: English
+  Value: >-
+    The black book opens in your hands. The ink is still wet.
+
+
+    The Scroll of the Last Dusk. Acquired. Entry complete.
+
+
+    And now, my side of the bargain. The Cult will forget the girl, as I promised. I never said that only the Cult would.
+
+
+    Everyone will forget her: her own mother, the lamplighter, the brother who carries the letters. Everyone except you. You hold my index, and my index now holds her. It is the only place she is.
+INAM: 0x00000000
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Close the book

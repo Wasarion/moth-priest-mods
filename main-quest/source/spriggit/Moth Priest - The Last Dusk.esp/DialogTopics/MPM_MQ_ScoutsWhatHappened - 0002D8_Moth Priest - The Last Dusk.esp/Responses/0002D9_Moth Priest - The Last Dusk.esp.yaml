@@ -1,0 +1,33 @@
+FormKey: 0002D9:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060002D9
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060002D9
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060002D9
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0002DB:Moth Priest - The Last Dusk.esp
+ResponseData: 0DBA22:Skyrim.esm
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 01411A:Skyrim.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsAliasRefConditionData
+    ReferenceAliasIndex: 26
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: GreaterThan
+  Data:
+    MutagenObjectType: GetDeadCountConditionData
+    Npc: 01414A:Skyrim.esm

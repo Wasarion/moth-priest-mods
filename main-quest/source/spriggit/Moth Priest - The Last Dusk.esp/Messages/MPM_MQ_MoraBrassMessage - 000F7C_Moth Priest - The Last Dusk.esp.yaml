@@ -1,0 +1,25 @@
+FormKey: 000F7C:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_MoraBrassMessage
+Description:
+  TargetLanguage: English
+  Value: >-
+    The black book opens in your hands. The ink is still wet.
+
+
+    The Scroll of the Last Dusk. Acquired.
+
+
+    Brass. Dwarven brass. You have brought me a box I cannot see into, locked by a moth I cannot turn.
+
+
+    Well read, reader. I keep my bargains to the letter. The Cult will forget the girl. The Cult, and no one else.
+
+
+    I will remember you.
+INAM: 0x00000000
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Close the book

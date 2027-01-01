@@ -1,0 +1,8 @@
+FormKey: 000F50:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_ScrollHidden
+Name:
+  TargetLanguage: English
+  Value: Where is the Scroll now?
+Branch: 000F4F:Moth Priest - The Last Dusk.esp
+Quest: 000D65:Moth Priest - The Last Dusk.esp
+SubtypeName: CUST

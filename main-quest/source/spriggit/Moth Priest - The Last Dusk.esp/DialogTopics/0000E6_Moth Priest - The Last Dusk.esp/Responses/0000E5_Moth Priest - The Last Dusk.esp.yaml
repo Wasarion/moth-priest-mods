@@ -1,0 +1,16 @@
+FormKey: 0000E5:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Please, mother, step aside. We only want the girl. Nobody has to get hurt. We can do this quietly.
+  ScriptNotes: ''
+  Edits: ''

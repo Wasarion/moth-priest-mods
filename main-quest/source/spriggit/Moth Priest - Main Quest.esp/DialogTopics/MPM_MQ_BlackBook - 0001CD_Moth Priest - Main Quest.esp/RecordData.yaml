@@ -1,8 +1,0 @@
-FormKey: 0001CD:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_BlackBook
-Name:
-  TargetLanguage: English
-  Value: I've heard a black book turned up here.
-Branch: 0001CC:Moth Priest - Main Quest.esp
-Quest: 000D65:Moth Priest - Main Quest.esp
-SubtypeName: CUST

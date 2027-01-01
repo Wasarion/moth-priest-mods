@@ -1,0 +1,16 @@
+FormKey: 000011:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_TalkCheck
+NextAliasID: 1
+Aliases:
+- Name: Talker
+  Flags:
+  - Optional
+  - MatchingRefInLoadedArea
+  - AllowReserved
+  - MatchingRefClosest
+  Conditions:
+  - MutagenObjectType: ConditionFloat
+    Data:
+      MutagenObjectType: IsInDialogueWithPlayerConditionData
+    ComparisonValue: 1
+  VoiceTypes: Null

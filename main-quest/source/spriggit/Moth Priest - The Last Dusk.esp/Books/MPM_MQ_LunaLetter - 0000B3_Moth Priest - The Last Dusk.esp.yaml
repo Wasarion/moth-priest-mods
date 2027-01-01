@@ -1,0 +1,43 @@
+FormKey: 0000B3:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_LunaLetter
+Name:
+  TargetLanguage: English
+  Value: A Letter for the Moth Priest
+Model:
+  File: Clutter\Books\Note01.nif
+  Data: 0x020000000000000000000000
+BookText:
+  TargetLanguage: English
+  Value: >-
+    <font face='$HandwrittenFont'>
+
+    To the Moth Priest of the Cult,
+
+
+    My name is Luna. I live in Morthal. My mother is writing this, because I cannot see the page. She says I should begin politely, so I hope you are well, and I hope your eyes are well.
+
+
+    I lost mine in one night, when I was seven. In the morning I could hear the moths. For years they only whispered. Now there is a voice among them, and she says her name is Velenne. She says the Cult knew her once, before it decided not to.
+
+
+    She read an Elder Scroll a long time ago, the Scroll of the Last Dusk. It is lost, and something with one great eye is looking for it. You know more about the Scrolls than anyone here. If you know where it might be, please tell the one who brings this letter. They have read Sha'veni's book, and I trust them.
+
+
+    I also have a question, and there is nobody else I can ask. You have moths around you every day. Do they talk to you, too? If they do, what do you do when you want to sleep? And if they don't, does it make you sad?
+
+
+    Luna, of Morthal
+
+
+    I am Solvig, her mother. I wrote down every word as she said it, though I do not like any of this. Please give your answer to the one who brought the letter, and to nobody else. We live alone here. I do not want strangers to know about her.
+
+    </font>
+PickUpSound: 0C7A54:Skyrim.esm
+Keywords:
+- 0937A2:Skyrim.esm
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+InventoryArt: 097788:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''

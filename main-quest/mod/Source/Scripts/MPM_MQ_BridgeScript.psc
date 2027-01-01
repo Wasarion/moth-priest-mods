@@ -441,7 +441,7 @@ EndFunction
 ; by a property, so that saves in which this quest already runs (MPM_G-Bridge, stage 85) get it too.
 ; A save already past stage 87 from before G6 doesn't: none was ever released.
 Function StartMorthal()
-	Quest home = Game.GetFormFromFile(0x300, "Moth Priest - Main Quest.esp") as Quest
+	Quest home = Game.GetFormFromFile(0x300, "Moth Priest - The Last Dusk.esp") as Quest
 	If home && !home.IsRunning() && home.Start()
 		(home as MPM_MQ_UlpiusMorthalScript).Begin()
 	EndIf

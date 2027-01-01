@@ -230,7 +230,7 @@ Function PutRight()
 	Utility.Wait(1.5)
 	FadeToBlackImod.PopTo(FadeToBlackHoldImod)
 	; The middle of the hall: near enough to the player at either end of it.
-	ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
+	ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - The Last Dusk.esp") as ObjectReference
 	If !spot
 		spot = BookMarkers[0]
 	EndIf
@@ -295,7 +295,7 @@ Function FetchOne(Actor who, Float side)
 	If !Here(who) || who.IsInDialogueWithPlayer() || who.GetDistance(player) <= Near || player.HasLOS(who)
 		Return
 	EndIf
-	ObjectReference hall = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
+	ObjectReference hall = Game.GetFormFromFile(0x00000D82, "Moth Priest - The Last Dusk.esp") as ObjectReference
 	; In the hall already: then the way to the player is short, and they walk it.
 	If hall && who.GetDistance(hall) > 400.0
 		who.MoveTo(hall, side, 0.0, 0.0, False)
@@ -324,7 +324,7 @@ Function BringJodanya()
 	If !Here(keeper) && Here(Game.GetPlayer())
 		; A marker on the open floor of the hall, found by form ID, because a save keeps the properties this
 		; script had when the quest began. On the bed itself she would stand on top of it.
-		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
+		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - The Last Dusk.esp") as ObjectReference
 		If !spot
 			spot = MPM_MQ_JodanyaBed
 		EndIf

@@ -1,0 +1,30 @@
+FormKey: 0008E1:Moth Priest - The Last Dusk.esp
+Flags:
+  Flags:
+  - Random
+PreviousDialog: 0008E0:Moth Priest - The Last Dusk.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Velenne says I'm getting better. She also says I'm impatient. She's had nine hundred years to learn how to wait.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000D63:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000873:Moth Priest - The Last Dusk.esp
+    Stage: 20
+  ComparisonValue: 1

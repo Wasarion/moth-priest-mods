@@ -1,0 +1,74 @@
+FormKey: 0000F5:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__050000F5
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__050000F5
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__050000F5
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - InvisibleContinue
+Topic: 0000EA:Moth Priest - The Last Dusk.esp
+PreviousDialog: 0000F4:Moth Priest - The Last Dusk.esp
+FavorLevel: None
+LinkTo:
+- 0000EA:Moth Priest - The Last Dusk.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Enough! Please, enough. I yield.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: You don't know what she is. What the unlit woman taught is a sickness, and the moths carry it.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Every child who hears it goes on hearing it. I wanted to stop it before it spread. That's all I wanted.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: IsInDialogueWithPlayerConditionData
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000D9:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 53
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 54

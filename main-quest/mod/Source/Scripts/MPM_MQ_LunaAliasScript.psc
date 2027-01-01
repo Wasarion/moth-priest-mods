@@ -191,7 +191,7 @@ Function ShowNextObjective()
 	Quest q = GetOwningQuest()
 	; It is dark now and the supper waits (stage 37): the player is a guest in Solvig's house from here on, not a
 	; trespasser. Her house's faction is found by its form ID, because a save keeps the properties of this script.
-	Game.GetPlayer().AddToFaction(Game.GetFormFromFile(0x00000018, "Moth Priest - Main Quest.esp") as Faction)
+	Game.GetPlayer().AddToFaction(Game.GetFormFromFile(0x00000018, "Moth Priest - The Last Dusk.esp") as Faction)
 	; Solvig sleeps from 22:00: no supper from her bed.
 	(q.GetAlias(7) as MPM_MQ_SolvigAsleepScript).Guard()
 	If q.IsObjectiveDisplayed(32)

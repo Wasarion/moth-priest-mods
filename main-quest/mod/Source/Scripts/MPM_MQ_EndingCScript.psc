@@ -70,8 +70,8 @@ EndFunction
 ; leads the player out of the Hall. Found by form ID, because a save keeps the properties this script had when
 ; the quest began.
 Function NewPage()
-	Book old = Game.GetFormFromFile(0x000001CA, "Moth Priest - Main Quest.esp") as Book
-	Book brass = Game.GetFormFromFile(0x00000F78, "Moth Priest - Main Quest.esp") as Book
+	Book old = Game.GetFormFromFile(0x000001CA, "Moth Priest - The Last Dusk.esp") as Book
+	Book brass = Game.GetFormFromFile(0x00000F78, "Moth Priest - The Last Dusk.esp") as Book
 	If !old || !brass
 		Return
 	EndIf
@@ -94,10 +94,10 @@ EndFunction
 Function ShowPage()
 	Utility.Wait(0.5)
 	Int page = 0x00000F7C
-	If (Game.GetFormFromFile(0x0000083E, "Moth Priest - Main Quest.esp") as GlobalVariable).GetValueInt() == 1
+	If (Game.GetFormFromFile(0x0000083E, "Moth Priest - The Last Dusk.esp") as GlobalVariable).GetValueInt() == 1
 		page = 0x00000F7D
 	EndIf
-	(Game.GetFormFromFile(page, "Moth Priest - Main Quest.esp") as Message).Show()
+	(Game.GetFormFromFile(page, "Moth Priest - The Last Dusk.esp") as Message).Show()
 EndFunction
 
 
@@ -120,7 +120,7 @@ Function BringJodanya()
 	If keeper && keeper.GetParentCell() != MPM_MQ_LibraryCell && Game.GetPlayer().GetParentCell() == MPM_MQ_LibraryCell
 		; A marker on the open floor of the hall, found by form ID, because a save keeps the properties this
 		; script had when the quest began. On the bed itself she would stand on top of it.
-		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
+		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - The Last Dusk.esp") as ObjectReference
 		If !spot
 			spot = MPM_MQ_JodanyaBed
 		EndIf

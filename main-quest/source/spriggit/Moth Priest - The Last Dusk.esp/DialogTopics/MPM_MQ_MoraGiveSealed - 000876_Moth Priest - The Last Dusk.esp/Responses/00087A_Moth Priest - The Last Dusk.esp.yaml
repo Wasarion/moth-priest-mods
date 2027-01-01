@@ -1,0 +1,56 @@
+FormKey: 00087A:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__0600087A
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_EndingC
+      Object: 000873:Moth Priest - The Last Dusk.esp
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__0600087A
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__0600087A
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - Goodbye
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+ResponseData: 038A71:Dragonborn.esm
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0001F7:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 100
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 110
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 115
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 130
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000319:Moth Priest - The Last Dusk.esp
+    Stage: 30
+  ComparisonValue: 1
+AudioOutputOverride: 0B5183:Skyrim.esm

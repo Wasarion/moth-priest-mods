@@ -1,0 +1,8 @@
+FormKey: 0008EF:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_LampLantern
+ObjectBounds:
+  First: -9, -8, -1
+  Second: 9, 8, 41
+Model:
+  File: Clutter\Common\CandleLanternwithCandle01.nif
+  Data: 0x020000000000000000000000

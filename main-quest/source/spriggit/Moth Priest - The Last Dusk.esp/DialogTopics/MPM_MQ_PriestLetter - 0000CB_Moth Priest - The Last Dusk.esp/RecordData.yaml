@@ -1,0 +1,8 @@
+FormKey: 0000CB:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_PriestLetter
+Name:
+  TargetLanguage: English
+  Value: I have a letter for you, from Morthal.
+Branch: 0000CA:Moth Priest - The Last Dusk.esp
+Quest: 000D65:Moth Priest - The Last Dusk.esp
+SubtypeName: CUST

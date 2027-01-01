@@ -1,0 +1,16 @@
+FormKey: 000EAF:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Please stay. The moths are restless, and I think something is coming tonight.
+  ScriptNotes: ''
+  Edits: ''

@@ -1,8 +1,0 @@
-FormKey: 0002D6:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_ScoutsMarsh
-Name:
-  TargetLanguage: English
-  Value: Do your people know of a blind girl from Black Marsh?
-Branch: 0002DE:Moth Priest - Main Quest.esp
-Quest: 000D65:Moth Priest - Main Quest.esp
-SubtypeName: CUST
