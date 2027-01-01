@@ -21,19 +21,13 @@ Bool Function NoteTheStage(Quest which, Int stage)
 EndFunction
 
 
-; The whisper plays already: who whispers (an alias) can't be made in a test.
-; #[mock(Scene.IsPlaying)]
-Bool Function TheWhisperPlays(Scene which)
-	Return True
-EndFunction
-
-
 Function Ready()
 	MPM_MQ_Quest = NewObject("Quest") as Quest
 	MPM_MQ_EyeTurned_Bool = NewObject("GlobalVariable") as GlobalVariable
 	MPM_MQ_DialsBackMessage = NewObject("Message") as Message
 	MPM_MQ_CasingLocksMessage = NewObject("Message") as Message
 	MPM_MQ_EyeScene = NewObject("Scene") as Scene
+	EyeVoice = NewAlias("ReferenceAlias") as ReferenceAlias
 EndFunction
 
 
@@ -76,6 +70,7 @@ Function TheEyeLocksItUntilTheTimerEnds()
 	DialTurned(2)
 	AssertIntEq(lastStage, 0, "locked: the dials do nothing")
 	AssertCalled("Message.Show", 1)
+	AssertCalled("Scene.Start", 1)
 	AssertCalled("GlobalVariable.SetValue", 1)
 	OnUpdate()
 	DialTurned(1)
