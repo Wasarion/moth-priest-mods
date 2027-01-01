@@ -49,7 +49,7 @@ In text the figure is always the **Moth Priest** (neutral, one word for everyone
 
 ## License
 
-- Meshes, textures, pictures, music and book texts: [CC BY 4.0](LICENSES/CC-BY-4.0.md). Use them in your own mods, also changed, with credit to SilentSilo45 (Wasarion on GitHub).
+- Meshes, textures, pictures, music and book texts: [CC BY 4.0](LICENSES/CC-BY-4.0.md). Use them in your own mods, also changed, with credit to SilentSilo45 (Wasarion on GitHub). Not covered: the voices and the dock song in `main-quest/mod/Sound/`, which were made with Artlist.
 - Scripts and code: [MIT](LICENSES/MIT.txt).
 
 The meshes are built on Bethesda's original logo meshes: only our own geometry, textures and settings are covered by this license.
