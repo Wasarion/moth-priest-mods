@@ -30,7 +30,7 @@ They can be 3,500 units apart. The game drops subtitles beyond about 1,200 units
 
 **Calixto's house** (cell 0x016787): a shelf at (1616, −1504) holds his Dwarven bowls and cups. The board under them, at height 62, is empty but for a lantern at its right end. The lexicon belongs there. His door (0x016961) was open at 11 and locked at 21.
 
-**His door without USSEP** (1 Jan 2027): the game's own schedule for him, `CalixtoRunsHisShop10x7` (035EA8), doesn't unlock the door. It is open at first, is locked from the first evening on, and then stays locked, so a player would have to pick the lock to get the lexicon. USSEP repairs it with the package flag *Unlock doors at package start*. Our plugin holds the same package with the same flag, and nothing else in it is changed. With USSEP it makes no difference.
+**His door without USSEP** (1 Jan 2027): the game's own schedule for him, `CalixtoRunsHisShop10x7` (035EA8), doesn't unlock the door. It is open at first, is locked from the first evening on, and then stays locked, so a player would have to pick the lock to get the lexicon. USSEP repairs it with the package flag *Unlock doors at package start*. Our plugin holds the same package with the same flag, and nothing else in it is changed. USSEP's own copy has the same flag; it also clears one package flag (0x100) that the Creation Kit gives no name to, as far as we know. With both mods on, ours is used if it loads last, and his door opens either way.
 
 **The crates on the pier**, at (140750, 33600): Scouts passes them on every round. The song sheet goes there.
 
