@@ -679,7 +679,7 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: I read a little book about a blind priestess, a sealed scroll and a lamp that never went out. When I closed it, I could have sworn a pale moth was sitting on the cover. When I looked again, it was gone. I would like to know more about Velenne the Unlit and her followers.
+      Value: I read a little book about a blind Moth Priest, a sealed scroll and a lamp that never went out. When I closed it, I could have sworn a pale moth was sitting on the cover. When I looked again, it was gone. I would like to know more about Velenne the Unlit and her followers.
 - Index: 20
   LogEntries:
   - Flags: []
@@ -1051,6 +1051,23 @@ Stages:
 - Index: 125
   LogEntries:
   - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - The Last Dusk.esp
+        Stage: 87
+      ComparisonValue: 1
+    Entry:
+      TargetLanguage: English
+      Value: When it was over, the moths covered Luna one last time, and Velenne thanked me. Then she was quiet, and I think she will stay quiet now. Luna and Jodanya have hidden the Scroll in the rock under the lighthouse. Luna keeps Skyrim's watch. Jodanya's moths brought news from the Ancestor Glade, too. Aurelian has told the Elders that the girl is gone from Morthal, and the voice with her. They have no reason left to burn the house by the mill.
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - The Last Dusk.esp
+        Stage: 87
     Entry:
       TargetLanguage: English
       Value: When it was over, the moths covered Luna one last time, and Velenne thanked me. Then she was quiet, and I think she will stay quiet now. Luna and Jodanya have hidden the Scroll in the rock under the lighthouse. Luna keeps Skyrim's watch.

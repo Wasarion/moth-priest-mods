@@ -20,7 +20,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 38 | Quiet: Luna's line about the letter is said | the end of her line | | | B6 |
 | 39 | Quiet: Solvig's answer is said | the end of her line | | | B6 |
 | 40 | The Moth Priest keeps Luna's letter and says no | the end of his talk | yes | 40 *Return to Luna in Morthal* | C3 |
-| 45 | Optional: the player reads his sealed letter to the Cult | the letter's script (as the book's) | yes | 45 *Warn Luna in Morthal* (in place of 40) | C4 |
+| 45 | Optional: the player reads his copy of the letter to the Cult | the letter's script (as the book's) | yes | 45 *Warn Luna in Morthal* (in place of 40) | C4 |
 | 50 | The player comes in sight of the house: Brother Ulpius and his hired swords are at the door | the trigger `MPM_MQ_AmbushTrigger` | yes | 50 *Defend Luna and Solvig* | C5, C6 |
 | 51 | Quiet: the two lines are said, the fight starts | the end of `MPM_MQ_AmbushScene`; at once if Ulpius was attacked from afar first | | | C6 |
 | 52 | Quiet: Solvig goes down (she lives), and Luna throws Wing Dust | `MPM_MQ_SolvigFightScript` | | | C6 |
@@ -53,7 +53,7 @@ Stage numbers leave gaps, so new stages can go in between later, as vanilla ques
 | 110 | Ending A: Hermaeus Mora has the open Scroll | the end of his last line | yes | 100 completed, 101 hidden | I1, I3 |
 | 115 | Ending B: the Scroll is handed over in the library | the end of that talk | only by day (5:00 to 20:00) with the eye never turned: then the attack waits for the night, and the text says so | 101 completed, 100 hidden, 120 *Defend the library* | I1, I4 |
 | 120 | Ending B: the attack begins | the first night in the library after 115 | yes, two versions: "That night", or "At once" by day with the eye turned | 120 stays | I1, I4 |
-| 125 | Ending B: Velenne's farewell is over | the end of the scene | yes | | I1, I4 |
+| 125 | Ending B: Velenne's farewell is over. Two journal texts: with 87 done, also why nobody burns Solvig's house | the end of the scene | yes | | I1, I4 |
 | 130 | Ending C: Hermaeus Mora has the Scroll in its closed casing | the end of his last line | yes | 100 completed, 101 hidden, 130 *Tell Luna in Solitude* | I1, I2 |
 | 135 | Ending C: Luna and Jodanya know | the end of the scene | yes | 130 completed | I1, I2 |
 | 200 | The quest is complete, and keeps running | the end of each ending | the log entry *Complete Quest*, no text | all that show are completed | I2 to I5 |

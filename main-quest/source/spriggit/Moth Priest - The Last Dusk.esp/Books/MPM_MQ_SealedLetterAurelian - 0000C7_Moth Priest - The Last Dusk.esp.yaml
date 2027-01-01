@@ -15,7 +15,7 @@ ObjectBounds:
   Second: 8, 5, 0
 Name:
   TargetLanguage: English
-  Value: Sealed Letter to the Cult
+  Value: Copy of a Letter to the Cult
 Model:
   File: Clutter\Books\Note01.nif
   Data: 0x020000000000000000000000
@@ -23,6 +23,9 @@ BookText:
   TargetLanguage: English
   Value: >-
     <font face='$HandwrittenFont'>
+
+    Copy, for my records. The letter itself is already with the Cult's courier.
+
 
     To the Elder Priests of the Cult of the Ancestor Moth,
 
@@ -35,7 +38,7 @@ BookText:
     I write to report a matter that is, I am confident, nothing.
 
 
-    A traveller came to me today with a letter from Morthal, in Hjaalmarch. It was written for a blind girl of sixteen named Luna, who claims that a voice speaks to her through moths and calls itself Velenne the Unlit. She asks the Cult's help in finding a lost Elder Scroll. I enclose her letter.
+    A traveller came to me today with a letter from Morthal, in Hjaalmarch. It was written for a blind girl of sixteen named Luna, who claims that a voice speaks to her through moths and calls itself by a name that I leave out of this copy. She asks the Cult's help in finding a lost Elder Scroll. I have kept her letter here.
 
 
     I told the traveller what our records say.

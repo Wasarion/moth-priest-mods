@@ -49,6 +49,6 @@ Function Refused()
 	EndIf
 	q.SetObjectiveDisplayed(ReturnObjective)
 
-	; His report to the Cult, waiting for the courier.
+	; His own copy of his report to the Cult. The report itself is with the courier.
 	MPM_MQ_AurelianSealedLetterRef.Enable()
 EndFunction

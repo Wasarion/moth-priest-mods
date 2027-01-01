@@ -41,9 +41,11 @@ The three answers loop back to each other and to the last one, so the player can
 
 ## The sealed letter (C4)
 
-A Book record, copied from `MPM_MQ_LunaLetter` (renamed alone and saved first), named **Sealed Letter to the Cult**, text from `books/dexion-letter.md`: **MPM_MQ_SealedLetterAurelian**, signed *Aurelian Sevo / Moth Priest, Keeper of the Glade*. One reference, **MPM_MQ_AurelianSealedLetterRef**, on his camp table, *Initially Disabled*: `Refused()` enables it.
+A Book record, copied from `MPM_MQ_LunaLetter` (renamed alone and saved first), named **Sealed Letter to the Cult** until 1 Jan 2027 (see below), its first text from `books/dexion-letter.md`: **MPM_MQ_SealedLetterAurelian**, signed *Aurelian Sevo / Moth Priest, Keeper of the Glade*. One reference, **MPM_MQ_AurelianSealedLetterRef**, on his camp table, *Initially Disabled*: `Refused()` enables it.
 
 It carries the game's **DefaultOnReadSetQuestStageNotAlias** (myQuest MPM_MQ_Quest, myStage 45), as *What the Lamp Saw* does for stage 10. The letter only exists after stage 40, so reading it can't set 45 early; stage 45's fragment shows the objective only if the ambush (stage 50) hasn't come. It asks `GetStage() < 50`, not `GetStageDone(50)`: stage 50 doesn't exist yet, and mpm lint refuses a check of a missing stage.
+
+**His own copy, since 1 Jan 2027.** The Cult's men stand at Solvig's door from stage 40, because they have read the letter. So the one on his table can't be the letter itself. It is called **Copy of a Letter to the Cult** now, and its first line says that the letter itself is with the Cult's courier. Velenne's name is left out of the copy, because further down he tells the Elders "I have written it once, so that you may strike it out", and he has kept Luna's letter instead of enclosing it. The record keeps its old editor ID, and this page still calls it the sealed letter.
 
 ## Tests (mod.json)
 
