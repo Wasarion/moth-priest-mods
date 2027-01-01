@@ -4,11 +4,13 @@ ScriptName CasingTests extends MPM_MQ_CasingScript
 Import PapyrusAnalyzer
 
 Int lastStage = 0
+; Stage 95 is done already: the Centurion is dead.
+Bool centurionDead = True
 
 
 ; #[mock(Quest.IsStageDone)]
 Bool Function TheCenturionIsDead(Quest which, Int stage)
-	Return stage == TouchStage
+	Return stage == 95 && centurionDead
 EndFunction
 
 
@@ -88,6 +90,29 @@ Function ALockWhoseTimerWasLostEndsWhenTheRoomLoads()
 	DialTurned(3)
 	OnLoad()
 	AssertCalled("Form.RegisterForSingleUpdate", 2)
+	OnUpdate()
+	DialTurned(1)
+	DialTurned(2)
+	AssertIntEq(lastStage, 97, "it can be opened again")
+EndFunction
+
+
+; #[test]
+Function AnUnlockedCasingStartsNoTimerWhenTheRoomLoads()
+	Ready()
+	OnLoad()
+	AssertNotCalled("Form.RegisterForSingleUpdate")
+EndFunction
+
+
+; #[test]
+Function TheEyeAfterTheMothMeansBeginningAgain()
+	Ready()
+	DialTurned(1)
+	DialTurned(3)
+	OnUpdate()
+	DialTurned(2)
+	AssertIntEq(lastStage, 0, "the moth from before the eye doesn't count")
 EndFunction
 
 
@@ -107,7 +132,15 @@ EndFunction
 ; #[test]
 Function PassingTheCenturionUnseenStillSetsStage95()
 	Ready()
-	TouchStage = 95
+	centurionDead = False
 	Touched()
-	AssertIntEq(lastStage, 0, "the Centurion set it")
+	AssertIntEq(lastStage, 95, "the casing sets it")
+EndFunction
+
+
+; #[test]
+Function WithTheCenturionDeadStage95IsntSetAgain()
+	Ready()
+	Touched()
+	AssertIntEq(lastStage, 0, "his death set it")
 EndFunction

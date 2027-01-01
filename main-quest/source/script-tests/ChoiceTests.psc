@@ -3,15 +3,24 @@ ScriptName ChoiceTests extends MPM_MQ_ChoiceScript
 Run it with py mpm.py script-test main-quest. It is never in a release.}
 Import PapyrusAnalyzer
 
-; The stage that is done. -1: none.
+; The stage that is done, and another one.
 Int done = 100
+Int alsoDone = -1
+Int lastStage = 0
 ; 0: "Moth, then water". 1: "Leave it open".
 Int button = 0
 
 
 ; #[mock(Quest.IsStageDone)]
-Bool Function OnlyThatStage(Quest which, Int stage)
-	Return stage == done
+Bool Function OnlyThoseStages(Quest which, Int stage)
+	Return stage == done || stage == alsoDone
+EndFunction
+
+
+; #[mock(Quest.SetCurrentStageID)]
+Bool Function NoteTheStage(Quest which, Int stage)
+	lastStage = stage
+	Return True
 EndFunction
 
 
@@ -60,6 +69,16 @@ EndFunction
 
 
 ; #[test]
+Function OnceAnEndingHasBegunTheCasingAsksNothing()
+	Ready()
+	alsoDone = 110
+	AssertFalse(MayChoose(), "the choice is made")
+	UseCasing()
+	AssertNotCalled("Message.Show")
+EndFunction
+
+
+; #[test]
 Function LeaveItOpenChangesNothing()
 	Ready()
 	button = 1
@@ -82,6 +101,7 @@ Function MothThenWaterClosesTheCasingOnTheScroll()
 	UseCasing()
 	AssertTrue(taken, "the Scroll is out of the pack")
 	AssertCalled("Quest.SetCurrentStageID", 1)
+	AssertIntEq(lastStage, 30, "the ruin's quest: closed")
 	; The question, and "The casing locks."
 	AssertCalled("Message.Show", 2)
 EndFunction
@@ -90,7 +110,10 @@ EndFunction
 ; #[test]
 Function AClosedCasingIsntClosedAgain()
 	Ready()
-	SealedStage = 100
+	; Of this quest's own stages (the test gives both quests the same ones).
+	alsoDone = 30
+	UseCasing()
+	AssertNotCalled("Message.Show")
 	CloseCasing()
 	AssertFalse(taken, "nothing is taken a second time")
 	AssertNotCalled("Quest.SetCurrentStageID")

@@ -5,6 +5,14 @@ Import PapyrusAnalyzer
 ; The last stage that is done, of 97 (the Scroll) and 100 (outside).
 Int upTo = 97
 Bool inside = False
+Int lastStage = 0
+
+
+; #[mock(Quest.SetCurrentStageID)]
+Bool Function NoteTheStage(Quest which, Int stage)
+	lastStage = stage
+	Return True
+EndFunction
 
 
 ; #[mock(Alias.GetOwningQuest)]
@@ -38,6 +46,7 @@ EndFunction
 Function OutsideWithTheScroll()
 	LookOutside()
 	AssertCalled("Quest.SetCurrentStageID", 1)
+	AssertIntEq(lastStage, 100, "the choice")
 EndFunction
 
 
@@ -52,7 +61,7 @@ EndFunction
 
 ; #[test]
 Function NotWithoutTheScroll()
-	upTo = 95
+	upTo = 96
 	LookOutside()
 	AssertNotCalled("Quest.SetCurrentStageID")
 EndFunction
