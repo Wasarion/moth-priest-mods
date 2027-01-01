@@ -1,15 +1,28 @@
 # The Nexus Mods page (The Last Dusk - A Moth Priest Quest)
 
-- `description.bbcode`: the full description, in BBCode. **Not before the release:** what must be done first stands under "Status" in the [mod's README](../../README.md). Then paste it into the Nexus editor's BBCode view `[ ]`.
+- `description.bbcode`: the full description, in BBCode. Paste it into the Nexus editor's BBCode view `[ ]`.
 - `tagline.png` and `heading-*.png`: tagline and headings in the family burgundy (`templates/nexus/make_pictures.py`). They load from this folder on GitHub, so keep the names. They only show once the pull request with them is merged into `main`.
 - `header-1300x372.jpg`: the page header: Luna at the lumber mill, faded into the burgundy. `make_pictures.py` makes only the plain burgundy header and writes over this file, so keep a copy before you run it again.
 - `gallery/`: six pictures taken in the game, in the order they should have on the page. None of them shows an ending.
 
-Nexus settings:
+## Publishing 1.0.0, step by step
+
+1. Merge the pull request that sets version 1.0.0.
+2. Build the zip, in the folder of the [MPM dev kit](https://github.com/Wasarion/mpm-devkit): `py mpm.py release <this repo>/main-quest`. It lands in `<this repo>/out/` as `Moth-Priest-The-Last-Dusk-1.0.0.zip`.
+3. Try that zip in a clean game: a new game with only this mod, and once with the Unofficial Skyrim Special Edition Patch too.
+4. Make the page on Nexus with the settings, text and pictures below, and upload the same zip.
+5. Publish the page.
+6. On GitHub, publish a release with the tag `main-quest-v1.0.0`. GitHub then builds the zip itself and attaches it.
+7. Put the page's link in the [root README](../../../README.md), and change "In work" to "Published" for The Last Dusk in the website (`docs/index.html`, the list `mods`).
+
+## Nexus settings
 
 | Setting | What |
 |---|---|
 | Name | The Last Dusk - A Moth Priest Quest |
+| Version | 1.0.0 |
+| Main file | `Moth-Priest-The-Last-Dusk-1.0.0.zip` (step 2) |
+| Changelog | the points under 1.0.0 in [`CHANGELOG.md`](../../CHANGELOG.md) |
 | Category | **Quests and Adventures** |
 | Short description | "Read an old book, and a pale moth comes to you in the night. A voiced quest about a blind girl, a lost Elder Scroll and a hidden order of Moth Priests, with new places and three endings. No SKSE." |
 | Tags | Quests, Lore-Friendly, Dungeons, Voice Acting (pick the nearest ones Nexus offers) |

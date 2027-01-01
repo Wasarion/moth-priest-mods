@@ -1,7 +1,22 @@
 # Changelog: The Last Dusk - A Moth Priest Quest
 
+## 1.0.0
+First release.
+- **One long quest with voices.** Find the old book *What the Lamp Saw*, read it, and sleep in a bed that night. The trail leads through Morthal, Solitude, Winterhold and Windhelm to a lost Elder Scroll.
+- **Three endings.** The choice at the end is yours.
+- **New people:** Luna and her mother Solvig in Morthal, Jodanya the lamplighter in Solitude, the Moth Priest Aurelian Sevo, and Brother Ulpius and Brother Severan of the Cult of the Ancestor Moth.
+- **New places:** a house in Morthal, a hidden library, a Dwarven ruin behind a waterfall, and a hall in Apocrypha.
+- **A new song**, sung by the Argonians on Windhelm's docks.
+- **Duskwing Moths** that fly at night. Catch one for a wing to use in alchemy.
+- *What the Lamp Saw* and *Duskwing Moths* are inside this mod. If you have them as mods of their own, switch them off and start a new game: with both on, two books lie in the same place, and only one of them starts the quest.
+- Needs no SKSE and no other mods.
+
+Known, and planned for the next version:
+- Luna's blindfold doesn't quite cover her eyes.
+- When Jodanya tells her story in the hidden library, you only listen and can't answer. The quest goes on by itself.
+
 ## 0.1.0
-Not released yet.
+Never released. This is the log of how the quest was built, from the first day to 1.0.0.
 - Foundation: the design (how the mod is built, the draft stages), the empty starting plugin, and the first script (reading *What the Lamp Saw* starts the quest).
 - Luna placed (plan step 11): her NPC (`MPM_MQ_Luna`, Nord, FemaleYoungEager, unique, protected) by the houses in Morthal (`MPM_MQ_LunaRef`), her face, the `MPM_MQ_ActiveCompanion` global, the quest `MPM_MQ_Quest` with its stages, and her first lines as text (`dialogue/`, a draft). Her lines have placeholder voices on the PC only.
 - The quest starts in the game (plan step 15): reading *What the Lamp Saw* sets stage 10, through the book's copy in our plugin with the dev kit's `MPM_MQ_Quest_SetStageOnRead` (it replaces the hand-written `MPM_MQ_BookReadScript`). The quest runs once, shows in the journal's main tab, and makes Luna essential while it runs (alias `Luna`). All written in `dialogue/stages.md`. The plugin now has the lamp-book plugin as a master.
