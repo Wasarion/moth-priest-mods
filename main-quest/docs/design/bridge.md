@@ -35,7 +35,7 @@ The middle of the road is x 135020, at height −12565. Two guards walk on the g
 
 **G4 makes:**
 - **Ulpius's face files.** They have been missing since C5, so his face is dark in the game.
-- **Severan:** Imperial, older, grey hair, the same grey robes and mace as Ulpius. A voice type of his own, `MPM_SeveranVoice` (0xF7E, 31 Dec; `MaleCondescending` until then), so he never shouts in a game actor's voice while he fights.
+- **Severan:** Imperial, older, grey hair, the same mace as Ulpius, and since 1 Jan a brown robe (`MonkOutfitNoHood`, 0C2A5B) instead of Ulpius's grey one, so that players can tell the two apart. A voice type of his own, `MPM_SeveranVoice` (0xF7E, 31 Dec; `MaleCondescending` until then), so he never shouts in a game actor's voice while he fights.
 - **The Cult men:** lay brothers in grey robes with maces, weaker than Morthal's hired swords, a little different from each other.
 - **The letter** `MPM_MQ_EldersReply`, *The Elders' Reply*: made as the writ was, the story's text.
 
@@ -45,7 +45,7 @@ All are created by the quest at markers and switched on, never placed by hand.
 
 | Record | ID | What it is |
 |---|---|---|
-| `MPM_MQ_Severan` "Brother Severan" | 0x2F2 | a copy of Ulpius: Imperial, `MPM_SeveranVoice`, hair `HairMaleElder2` in `HairColor13BrightGrey`, beard `HumanBeard13`, complexion `SkinHeadMaleImperialComplexion_Age50`, lighter skin (`HumanSkinBaseWhite02`); Ulpius's outfit and mace; Unique, Protected. Face files 0x2F2 |
+| `MPM_MQ_Severan` "Brother Severan" | 0x2F2 | a copy of Ulpius: Imperial, `MPM_SeveranVoice`, hair `HairMaleElder2` in `HairColor13BrightGrey`, beard `HumanBeard13`, complexion `SkinHeadMaleImperialComplexion_Age50`, lighter skin (`HumanSkinBaseWhite02`); the outfit `MonkOutfitNoHood` (Ulpius's until 1 Jan) and Ulpius's mace; Unique, Protected. Face files 0x2F2 |
 | `MPM_MQ_CultMan` "Lay Brother" | 0x2F3 | a copy of Ulpius without Unique and Protected. Template `MPM_MQ_CultManList` for Traits, Stats, Spell List, Attack Data and Keywords; his own inventory (mace), outfit (grey robes), faction and AI data. One record for all three men |
 | `MPM_MQ_CultManList` | 0x2F4 | a copy of the game's `LCharBanditMeleeAny`, with the game's `LCharBanditMeleeCommonerM` (Imperial), `LCharBanditMeleeEvenTonedM` (Redguard) and `LCharBanditMeleeNordM` (Nord), all at level 1, "from all levels <= the player's". So the men differ and grow with the player |
 | `MPM_MQ_EldersReply` "The Elders' Reply" | 0x2F1 | a copy of the writ with the story's text, its stage-55 script taken off |

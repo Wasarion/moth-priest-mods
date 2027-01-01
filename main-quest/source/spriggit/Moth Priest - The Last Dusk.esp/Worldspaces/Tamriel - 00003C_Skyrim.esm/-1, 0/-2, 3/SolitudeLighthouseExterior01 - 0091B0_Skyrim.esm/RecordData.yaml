@@ -2153,5 +2153,37 @@ Temporary:
   Base: 022201:Skyrim.esm
   Placement:
     Position: -48058, 128156, -13596
+- MutagenObjectType: PlacedObject
+  FormKey: 000FCC:Moth Priest - The Last Dusk.esp
+  EditorID: MPM_MQ_LibraryDoorDark1
+  Base: 0F13C4:Skyrim.esm
+  Scale: 0.168
+  Placement:
+    Position: -47824, 128390, -13491
+    Rotation: 1.5707964, 0, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000FCD:Moth Priest - The Last Dusk.esp
+  EditorID: MPM_MQ_LibraryDoorDark2
+  Base: 0F13C4:Skyrim.esm
+  Scale: 0.168
+  Placement:
+    Position: -47824, 128390, -13439
+    Rotation: 1.5707964, 0, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000FCE:Moth Priest - The Last Dusk.esp
+  EditorID: MPM_MQ_LibraryDoorDark3
+  Base: 0F13C4:Skyrim.esm
+  Scale: 0.14
+  Placement:
+    Position: -47824, 128390, -13422
+    Rotation: 1.5707964, 0, 0
+- MutagenObjectType: PlacedObject
+  FormKey: 000FCF:Moth Priest - The Last Dusk.esp
+  EditorID: MPM_MQ_LibraryDoorDark4
+  Base: 0F13C4:Skyrim.esm
+  Scale: 0.1
+  Placement:
+    Position: -47824, 128390, -13393
+    Rotation: 1.5707964, 0, 0
 MajorFlags:
 - 0x40000

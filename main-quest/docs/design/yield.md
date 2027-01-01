@@ -25,8 +25,8 @@ On the bridge at Windhelm he is as he was: [bridge](bridge.md).
 |---|---|---|
 | 40 (already there) | the Moth Priest's refusal | new last line: `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Guard()` |
 | 53 | the swords are dead or gone (until 30 Dec he had to be down too) | objective 50 done, 53 shown; `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).Yield()` |
-| 54 (quiet) | the player lets him go | `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).LetGo()` |
-| 55 | reading the writ: the game's `DefaultOnReadSetQuestStageNotAlias` on the book (myQuest `MPM_MQ_Quest`, myStage 55) | none |
+| 54 (quiet) | the player lets him go | `(Alias_Ulpius as MPM_MQ_UlpiusYieldScript).LetGo()`; since 1 Jan it also shows objective 54 *Read the Writ of the Elder Priests*, if 55 isn't done |
+| 55 | reading the writ: the game's `DefaultOnReadSetQuestStageNotAlias` on the book (myQuest `MPM_MQ_Quest`, myStage 55) | objective 54 done, if it was shown (1 Jan) |
 
 - **Journal 53:** "The man in grey yielded. His name is Brother Ulpius Cato. He carries the Cult's letters in Skyrim, and he reads them. He called Velenne's teaching a sickness."
 - **Journal 55:** "The Cult has a standing writ against anyone who follows "the one whose name has been struck": five hundred septims, alive and quietly. Someone had written Luna's name at the bottom."

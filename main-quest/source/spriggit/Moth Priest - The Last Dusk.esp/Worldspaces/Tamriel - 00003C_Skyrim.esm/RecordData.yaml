@@ -118,7 +118,7 @@ TopCell:
     - InitiallyDisabled
     Base: 0000C7:Moth Priest - The Last Dusk.esp
     Placement:
-      Position: -12650, -95185, 9538
+      Position: -12713, -95187, 9538
       Rotation: 0, 0, 0.34906584
   - MutagenObjectType: PlacedObject
     FormKey: 0000DA:Moth Priest - The Last Dusk.esp

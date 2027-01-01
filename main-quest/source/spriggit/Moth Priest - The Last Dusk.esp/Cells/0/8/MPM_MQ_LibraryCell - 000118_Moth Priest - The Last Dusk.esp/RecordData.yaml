@@ -9392,7 +9392,7 @@ Temporary:
   - 0x20000000
   Base: 0319E3:Skyrim.esm
   Placement:
-    Position: 1274, 1600, 62.01
+    Position: 1286, 1592, 62.01
 - MutagenObjectType: PlacedObject
   FormKey: 000E7B:Moth Priest - The Last Dusk.esp
   MajorRecordFlagsRaw: 536870912

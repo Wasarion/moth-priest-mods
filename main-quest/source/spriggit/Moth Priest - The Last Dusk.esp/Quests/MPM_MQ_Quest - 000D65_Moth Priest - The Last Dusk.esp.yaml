@@ -679,7 +679,7 @@ Stages:
   - Flags: []
     Entry:
       TargetLanguage: English
-      Value: I read a little book about a blind Moth Priest, a sealed scroll and a lamp that never went out. When I closed it, I could have sworn a pale moth was sitting on the cover. When I looked again, it was gone. I would like to know more about Velenne the Unlit and her followers.
+      Value: I read a little book about a blind Moth Priest, a sealed scroll and a lamp that never went out. When I closed it, I could have sworn a pale moth was sitting on the cover. When I looked again, it was gone. I would like to know more about Velenne the Unlit and her followers. Perhaps I should find a bed tonight and sleep on it.
 - Index: 20
   LogEntries:
   - Flags: []
@@ -952,7 +952,7 @@ Stages:
       ComparisonValue: 1
     Entry:
       TargetLanguage: English
-      Value: 'The great Dwarven guardian is down. Behind it, on a plinth by the east wall, is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye.'
+      Value: "The great Dwarven guardian is down. Behind it, on a plinth by the east wall, is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye. The last words in Kota-Wasseek's journal must tell in which order to turn them."
   - Flags: []
     Conditions:
     - MutagenObjectType: ConditionFloat
@@ -962,7 +962,7 @@ Stages:
         Reference: 00083C:Moth Priest - The Last Dusk.esp
     Entry:
       TargetLanguage: English
-      Value: 'On a plinth by the east wall is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye.'
+      Value: "On a plinth by the east wall is a Dwarven casing with three dials: a winged shape, wavy lines like water, and an eye. The last words in Kota-Wasseek's journal must tell in which order to turn them."
 - Index: 97
   LogEntries:
   - Flags: []
@@ -1168,6 +1168,11 @@ Objectives:
     Value: Decide what to do with Brother Ulpius
   Targets:
   - AliasID: 14
+- Index: 54
+  Flags: []
+  DisplayText:
+    TargetLanguage: English
+    Value: Read the Writ of the Elder Priests
 - Index: 55
   Flags: []
   DisplayText:

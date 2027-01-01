@@ -254,3 +254,12 @@ Not released yet.
   - Nelacar's question about the black book was missing, so the quest stopped in Winterhold. He answers with another line of the game's now: "It would seem so." `index.md`, "The talk (F1)".
   - Calixto's shop locked on the first evening and never opened again. It's a fault in the game itself, which USSEP repairs too. Our plugin now holds his shop schedule (035EA8) with one switch more: his door is unlocked when he opens at 10. `windhelm.md`.
   - The long tests walk down into the library now; Luna and Jodanya wait to talk until the player is there (since 30 Dec).
+- **Eight notes from the last play-through** (1 Jan 2027):
+  - The journal hints at sleep as soon as the book is read.
+  - Solvig goes to bed at midnight instead of 22:00, so she leaves fewer evening talks. `night.md`.
+  - Aurelian's copy of the letter lies on the near side of the table, clear of the tree's branches. `aurelian.md`.
+  - Once Ulpius is let go or dead, there is a new objective, *Read the Writ of the Elder Priests* (54), until the writ is read. `yield.md`.
+  - It's black behind the door at the lighthouse when it opens; the tower's stones showed there. New records 0xFCC to 0xFCF. `library.md`.
+  - On the library's table a cheese no longer stands in a cup.
+  - At the Dwarven casing the journal says where the clue is: the last words in Kota-Wasseek's journal. `casing.md`.
+  - Jodanya and Brother Severan have clothes of their own. Before, she wore the same as Luna, and he the same as Ulpius.
