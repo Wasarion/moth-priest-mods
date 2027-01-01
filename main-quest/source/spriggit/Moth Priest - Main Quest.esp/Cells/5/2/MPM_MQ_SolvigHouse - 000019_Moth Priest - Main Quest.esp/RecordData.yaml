@@ -504,7 +504,7 @@ Persistent:
   SkyrimMajorRecordFlags:
   - 0x400
   Base: 03B6E8:Skyrim.esm
-  Owner: 000018:Moth Priest - Main Quest.esp
+  Owner: 000091:Moth Priest - Main Quest.esp
   Placement:
     Position: 525.022, -132.75098, 272
     Rotation: 0, 0, 1.5707964
@@ -1093,7 +1093,7 @@ Temporary:
 - MutagenObjectType: PlacedObject
   FormKey: 00007F:Moth Priest - Main Quest.esp
   Base: 030091:Skyrim.esm
-  Owner: 000018:Moth Priest - Main Quest.esp
+  Owner: 000D63:Moth Priest - Main Quest.esp
   Placement:
     Position: 1097, -188, 272
     Rotation: 0, 0, 4.712389
