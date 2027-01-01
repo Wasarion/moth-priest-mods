@@ -2,9 +2,9 @@
 
 A quest mod for Skyrim Special Edition about the Dusk Wing, a small order of Moth Priests. The plugin is `Moth Priest - The Last Dusk.esp`.
 
-You find an old book, *What the Lamp Saw*. The night after you read it, a pale moth comes to you and a voice whispers: "Who reads the Lamp?" The trail leads to Morthal, to a blind girl called Luna who sees through her moths, and to a Scroll that Hermaeus Mora wants as well.
+You find an old book, *What the Lamp Saw*. The night after you read it, a pale moth comes to you and a voice whispers: "Who reads the Lamp?" The trail leads to Morthal, to a blind girl called Luna who hears what her moths tell her, and to a Scroll that Hermaeus Mora wants as well.
 
-**Status (1 Jan 2027):** the whole quest is built, from the book to three endings, and every line you can hear has a voice. It is **not released yet**. What is left: one more play-through by hand, Artlist's written OK for the voices and the song, the Nexus page, and a try of the finished zip in a clean game.
+**Status (1 Jan 2027):** the whole quest is built, from the book to three endings, and every line you can hear has a voice. It is **not released yet**. What is left: one more play-through by hand, Artlist's written OK for the voices and the song, and a try of the finished zip in a clean game.
 
 The mod got its name on 1 January 2027; until then the plugin was called `Moth Priest - Main Quest.esp`. Saves remember a plugin by its file name, so after the first release that name can't change any more.
 
@@ -46,6 +46,7 @@ Every step, with what sets it off, is in [`stages.md`](docs/design/stages.md).
 | `source/make_plugin.py` | Made the empty plugin on the first day. Not needed any more. |
 | `docs/design/` | How it is built. Begin with [`stages.md`](docs/design/stages.md). Most other pages are about one piece of the quest, for example [`night.md`](docs/design/night.md) or [`library.md`](docs/design/library.md). [`architecture.md`](docs/design/architecture.md) has the plan from the first week, with newer notes added. |
 | `dialogue/` | The first lines and stages as text, begun before the plugin was edited in the Creation Kit; some of it was kept up to date later. Only for reading and checking: don't build the plugin from it. |
+| `docs/nexus/` | The mod's page on Nexus Mods: its text and its pictures. |
 | `mod.json` | What the MPM dev kit needs to know: how the mod is checked, and its tests in the game. |
 | `CHANGELOG.md` | What changed, and when. |
 
