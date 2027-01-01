@@ -66,7 +66,7 @@ Function HelpDown(Actor who, Actor player, Float side)
 		Return
 	EndIf
 	; The marker in the middle of the hall, by its form ID: a save keeps the properties this script had.
-	ObjectReference hall = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
+	ObjectReference hall = Game.GetFormFromFile(0x00000D82, "Moth Priest - The Last Dusk.esp") as ObjectReference
 	If hall
 		who.MoveTo(hall, side, 0.0, 0.0, False)
 	EndIf

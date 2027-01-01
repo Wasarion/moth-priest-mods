@@ -1,0 +1,33 @@
+FormKey: 000F61:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: 000F60:Moth Priest - The Last Dusk.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Stay with her until it's dark, would you? I don't like the marsh at that hour.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000091:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 32
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 35

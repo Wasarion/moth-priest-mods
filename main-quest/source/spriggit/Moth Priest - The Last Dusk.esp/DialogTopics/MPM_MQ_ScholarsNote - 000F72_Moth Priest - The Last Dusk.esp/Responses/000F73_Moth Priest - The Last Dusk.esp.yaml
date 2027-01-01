@@ -1,0 +1,25 @@
+FormKey: 000F73:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+ResponseData: 0DBA27:Skyrim.esm
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Flags:
+  - OR
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 01C193:Skyrim.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Flags:
+  - OR
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 013BBB:Skyrim.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0135EF:Skyrim.esm
+  ComparisonValue: 1

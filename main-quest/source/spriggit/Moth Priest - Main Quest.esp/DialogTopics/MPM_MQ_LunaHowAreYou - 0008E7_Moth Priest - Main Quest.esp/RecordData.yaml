@@ -1,8 +1,0 @@
-FormKey: 0008E7:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_LunaHowAreYou
-Name:
-  TargetLanguage: English
-  Value: How are you getting on, Luna?
-Branch: 0008E6:Moth Priest - Main Quest.esp
-Quest: 000D65:Moth Priest - Main Quest.esp
-SubtypeName: CUST

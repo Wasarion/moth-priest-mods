@@ -63,7 +63,7 @@ EndEvent
 ; Points the bridge quest at the falls and brings the men. False if they are busy (the scene or the fight
 ; has begun), or if that quest doesn't run.
 Bool Function Move()
-	Quest q = Game.GetFormFromFile(0x000002F6, "Moth Priest - Main Quest.esp") as Quest
+	Quest q = Game.GetFormFromFile(0x000002F6, "Moth Priest - The Last Dusk.esp") as Quest
 	If !q || !q.IsRunning()
 		Return False
 	EndIf

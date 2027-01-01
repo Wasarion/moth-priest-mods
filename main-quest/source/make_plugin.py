@@ -7,7 +7,7 @@ After the first Creation Kit save, the plugin in mod/ is the Creation Kit's file
 """
 import os, struct, sys
 
-PLUGIN = 'Moth Priest - Main Quest.esp'          # working name: choose the real one before the first release
+PLUGIN = 'Moth Priest - The Last Dusk.esp'          # fixed from the first release on: saves remember it
 FORM_VERSION = 44                                # Skyrim SE
 
 

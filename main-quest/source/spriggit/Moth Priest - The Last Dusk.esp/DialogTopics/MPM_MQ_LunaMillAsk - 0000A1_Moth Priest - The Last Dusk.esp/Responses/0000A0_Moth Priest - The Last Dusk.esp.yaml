@@ -1,0 +1,32 @@
+FormKey: 0000A0:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0000A2:Moth Priest - The Last Dusk.esp
+- 0000A4:Moth Priest - The Last Dusk.esp
+- 0000A6:Moth Priest - The Last Dusk.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Mother says I should invite you to supper first, but I have to ask. What did Velenne say in the book, while the lamp was still burning?
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000D63:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: LessThan
+  Data:
+    MutagenObjectType: GetStageConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 32

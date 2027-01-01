@@ -1,0 +1,12 @@
+FormKey: 000FB0:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_LizardTailBone
+ObjectBounds:
+  First: -28, -34, -29
+  Second: 28, 34, 29
+Model:
+  File: Clutter\DeadAnimals\DragonBonesNeck02.nif
+  Data: 0x020000000000000000000000
+MaxAngle: 90
+Unused: '[]'
+DNAMDataTypeState:
+- Break0

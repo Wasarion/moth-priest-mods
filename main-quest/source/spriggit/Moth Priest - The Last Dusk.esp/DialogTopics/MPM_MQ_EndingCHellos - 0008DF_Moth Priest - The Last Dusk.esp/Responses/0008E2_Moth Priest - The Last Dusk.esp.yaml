@@ -1,0 +1,31 @@
+FormKey: 0008E2:Moth Priest - The Last Dusk.esp
+Flags:
+  Flags:
+  - Random
+  - RandomEnd
+PreviousDialog: 0008E1:Moth Priest - The Last Dusk.esp
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I'm going home to see Mother soon. Only for supper, I told her. She'll try to keep me until spring.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 000D63:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000873:Moth Priest - The Last Dusk.esp
+    Stage: 20
+  ComparisonValue: 1

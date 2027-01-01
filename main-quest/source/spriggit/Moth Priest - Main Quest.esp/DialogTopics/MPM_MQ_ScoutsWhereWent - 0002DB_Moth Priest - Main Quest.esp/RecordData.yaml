@@ -1,8 +1,0 @@
-FormKey: 0002DB:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_ScoutsWhereWent
-Name:
-  TargetLanguage: English
-  Value: I'm going south, to the stone-folk's door.
-Branch: 0002DD:Moth Priest - Main Quest.esp
-Quest: 000D65:Moth Priest - Main Quest.esp
-SubtypeName: CUST

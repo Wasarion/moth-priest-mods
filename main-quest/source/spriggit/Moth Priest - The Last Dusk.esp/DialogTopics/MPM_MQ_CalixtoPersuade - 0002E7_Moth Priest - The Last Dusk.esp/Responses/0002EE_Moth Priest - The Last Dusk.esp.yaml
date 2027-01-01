@@ -1,0 +1,37 @@
+FormKey: 0002EE:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060002EE
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060002EE
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060002EE
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0002E6:Moth Priest - The Last Dusk.esp
+- 0002E8:Moth Priest - The Last Dusk.esp
+ResponseData: 053324:Skyrim.esm
+Conditions:
+- MutagenObjectType: ConditionGlobal
+  CompareOperator: GreaterThanOrEqualTo
+  Data:
+    MutagenObjectType: GetActorValueConditionData
+    RunOnType: Reference
+    Reference: 000014:Skyrim.esm
+    ActorValue: Speech
+  ComparisonValue: 0D16A5:Skyrim.esm
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 01414A:Skyrim.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 83

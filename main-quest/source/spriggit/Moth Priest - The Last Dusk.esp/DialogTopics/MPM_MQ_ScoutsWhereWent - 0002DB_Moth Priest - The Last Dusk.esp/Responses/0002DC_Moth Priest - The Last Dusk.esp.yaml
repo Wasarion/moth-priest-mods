@@ -1,0 +1,18 @@
+FormKey: 0002DC:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0002D8:Moth Priest - The Last Dusk.esp
+ResponseData: 06CB2C:Skyrim.esm
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 01411A:Skyrim.esm
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsAliasRefConditionData
+    ReferenceAliasIndex: 26
+  ComparisonValue: 1

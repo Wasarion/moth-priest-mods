@@ -34,12 +34,12 @@ EndEvent
 Event OnPlayerLoadGame()
 	PutCasingRight()
 	; A save made right beside Luna, from before she wore a blindfold: she doesn't come into view there.
-	MPM_MQ_LunaBlindfoldScript luna = Game.GetFormFromFile(0x00000D64, "Moth Priest - Main Quest.esp") as MPM_MQ_LunaBlindfoldScript
+	MPM_MQ_LunaBlindfoldScript luna = Game.GetFormFromFile(0x00000D64, "Moth Priest - The Last Dusk.esp") as MPM_MQ_LunaBlindfoldScript
 	If luna
 		luna.PutOn()
 	EndIf
 	; Found by its form ID: a save keeps the properties this script had when the quest began.
-	Quest mora = Game.GetFormFromFile(0x00000285, "Moth Priest - Main Quest.esp") as Quest
+	Quest mora = Game.GetFormFromFile(0x00000285, "Moth Priest - The Last Dusk.esp") as Quest
 	If mora && mora.IsRunning()
 		(mora as MPM_MQ_MoraScript).PutRight()
 	EndIf

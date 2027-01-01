@@ -350,9 +350,9 @@ If !GetStageDone(95)
 	SetStage(95)
 EndIf
 SetObjectiveCompleted(95)
-(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_ScrollQuestScript).GiveBoth()
+(Game.GetFormFromFile(0x00000319, "Moth Priest - The Last Dusk.esp") as MPM_MQ_ScrollQuestScript).GiveBoth()
 If !GetStageDone(100)
-	(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheWayOut()
+	(Game.GetFormFromFile(0x00000319, "Moth Priest - The Last Dusk.esp") as MPM_MQ_KagrBtharScript).ToTheWayOut()
 	SetObjectiveDisplayed(97)
 EndIf
 ;END CODE
@@ -374,7 +374,7 @@ EndIf
 If IsObjectiveDisplayed(93)
 	SetObjectiveCompleted(93)
 EndIf
-(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
+(Game.GetFormFromFile(0x00000319, "Moth Priest - The Last Dusk.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
 SetObjectiveDisplayed(95)
 ;END CODE
 EndFunction
@@ -395,7 +395,7 @@ EndIf
 If IsObjectiveDisplayed(93)
 	SetObjectiveCompleted(93)
 EndIf
-(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
+(Game.GetFormFromFile(0x00000319, "Moth Priest - The Last Dusk.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
 SetObjectiveDisplayed(95)
 ;END CODE
 EndFunction
@@ -414,7 +414,7 @@ If IsObjectiveDisplayed(91) && !IsObjectiveCompleted(91)
 EndIf
 If !GetStageDone(95)
 	SetObjectiveDisplayed(93)
-	(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
+	(Game.GetFormFromFile(0x00000319, "Moth Priest - The Last Dusk.esp") as MPM_MQ_KagrBtharScript).ToTheScroll()
 EndIf
 ;END CODE
 EndFunction
@@ -513,7 +513,7 @@ EndIf
 SetObjectiveCompleted(90)
 If !GetStageDone(93) && !GetStageDone(95)
 	SetObjectiveDisplayed(91)
-	(Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as MPM_MQ_KagrBtharScript).AtHerRoom()
+	(Game.GetFormFromFile(0x00000319, "Moth Priest - The Last Dusk.esp") as MPM_MQ_KagrBtharScript).AtHerRoom()
 EndIf
 ;END CODE
 EndFunction

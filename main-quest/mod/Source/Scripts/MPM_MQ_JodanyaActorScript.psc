@@ -48,7 +48,7 @@ EndEvent
 
 ; The player has come to the lamp with Luna, and Jodanya hasn't had her answer yet.
 Bool Function ShouldGreet()
-	Quest q = Game.GetFormFromFile(0x00000D65, "Moth Priest - Main Quest.esp") as Quest
+	Quest q = Game.GetFormFromFile(0x00000D65, "Moth Priest - The Last Dusk.esp") as Quest
 	Return q && q.GetStageDone(60) && !q.GetStageDone(61)
 EndFunction
 
@@ -56,7 +56,7 @@ EndFunction
 ; The third time she is seen near the player and silent (about 6 seconds), she opens it herself, as if the player had pressed E on her.
 Function SpeakIfQuiet()
 	Actor player = Game.GetPlayer()
-	Actor luna = Game.GetFormFromFile(0x00000D64, "Moth Priest - Main Quest.esp") as Actor
+	Actor luna = Game.GetFormFromFile(0x00000D64, "Moth Priest - The Last Dusk.esp") as Actor
 	If IsInDialogueWithPlayer() || GetDistance(player) > 500.0 || player.IsInCombat() || IsInCombat() || (luna && luna.IsInDialogueWithPlayer())
 		quietLooks = 0
 		Return

@@ -1,0 +1,8 @@
+FormKey: 0000CC:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_PriestVoices
+Name:
+  TargetLanguage: English
+  Value: Luna hears Velenne's voice.
+Branch: 0000CA:Moth Priest - The Last Dusk.esp
+Quest: 000D65:Moth Priest - The Last Dusk.esp
+SubtypeName: CUST

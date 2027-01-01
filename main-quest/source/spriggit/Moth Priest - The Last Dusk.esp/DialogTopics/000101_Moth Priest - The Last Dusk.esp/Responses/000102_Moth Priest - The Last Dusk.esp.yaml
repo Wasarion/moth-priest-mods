@@ -1,0 +1,16 @@
+FormKey: 000102:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Take your cloak, it's cold by the sea. And go with our friend here. They know the roads, and they've already fought for you once.
+  ScriptNotes: ''
+  Edits: ''

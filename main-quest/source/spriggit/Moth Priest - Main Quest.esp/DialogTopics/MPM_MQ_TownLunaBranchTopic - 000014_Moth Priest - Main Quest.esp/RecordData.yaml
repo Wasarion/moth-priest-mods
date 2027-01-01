@@ -1,8 +1,0 @@
-FormKey: 000014:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_TownLunaBranchTopic
-Name:
-  TargetLanguage: English
-  Value: The blind girl, Luna. Will I find her at the mill in the evening?
-Branch: 000012:Moth Priest - Main Quest.esp
-Quest: 000D65:Moth Priest - Main Quest.esp
-SubtypeName: CUST

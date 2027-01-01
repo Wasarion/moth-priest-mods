@@ -166,9 +166,9 @@ Function Offer()
 	MPM_MQ_MoraTalkRef.Disable()
 	; Until the talk's menu is closed.
 	Utility.Wait(0.5)
-	Message offer = Game.GetFormFromFile(0x00000F79, "Moth Priest - Main Quest.esp") as Message
+	Message offer = Game.GetFormFromFile(0x00000F79, "Moth Priest - The Last Dusk.esp") as Message
 	If offer.Show() == 1
-		(Game.GetFormFromFile(0x00000F7A, "Moth Priest - Main Quest.esp") as Message).Show()
+		(Game.GetFormFromFile(0x00000F7A, "Moth Priest - The Last Dusk.esp") as Message).Show()
 	EndIf
 	TalkOver()
 	bOffering = False

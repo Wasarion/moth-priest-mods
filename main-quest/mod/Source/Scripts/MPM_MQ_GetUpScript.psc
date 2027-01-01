@@ -38,8 +38,8 @@ Event OnLoad()
 	Int i = 0
 	While who && InAWrongPlace(who) && i < 3
 		; Two places in the middle of the hall, so that the two never stand in each other.
-		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - Main Quest.esp") as ObjectReference
-		If who.GetActorBase() == Game.GetFormFromFile(0x000000F8, "Moth Priest - Main Quest.esp")
+		ObjectReference spot = Game.GetFormFromFile(0x00000D82, "Moth Priest - The Last Dusk.esp") as ObjectReference
+		If who.GetActorBase() == Game.GetFormFromFile(0x000000F8, "Moth Priest - The Last Dusk.esp")
 			who.MoveTo(spot, -60.0, 0.0, 0.0, False)
 		Else
 			who.MoveTo(spot, 60.0, 0.0, 0.0, False)
@@ -54,7 +54,7 @@ EndEvent
 ; between two of them is on a stair, or on top of a bed if they aren't asleep. (Found by form ID, not by
 ; properties, because a save keeps the properties this script had when the quest began.)
 Bool Function InAWrongPlace(Actor who)
-	If who.GetParentCell() != Game.GetFormFromFile(0x00000118, "Moth Priest - Main Quest.esp")
+	If who.GetParentCell() != Game.GetFormFromFile(0x00000118, "Moth Priest - The Last Dusk.esp")
 		Return False
 	EndIf
 	Float high = who.GetPositionZ()

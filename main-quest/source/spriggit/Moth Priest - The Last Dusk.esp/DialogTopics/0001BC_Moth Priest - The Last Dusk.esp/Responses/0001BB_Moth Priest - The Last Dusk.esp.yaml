@@ -1,0 +1,16 @@
+FormKey: 0001BB:Moth Priest - The Last Dusk.esp
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: I have been talking to them since before your grandmother was born, child. One picks up the accent.
+  ScriptNotes: ''
+  Edits: ''

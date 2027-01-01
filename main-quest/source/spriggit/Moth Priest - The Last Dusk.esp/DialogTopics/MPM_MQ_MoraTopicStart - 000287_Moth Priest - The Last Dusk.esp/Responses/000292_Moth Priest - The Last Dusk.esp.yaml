@@ -1,0 +1,21 @@
+FormKey: 000292:Moth Priest - The Last Dusk.esp
+Flags:
+  Flags:
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 000288:Moth Priest - The Last Dusk.esp
+ResponseData: 03277E:Skyrim.esm
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0001F7:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 73
+AudioOutputOverride: 0B5183:Skyrim.esm

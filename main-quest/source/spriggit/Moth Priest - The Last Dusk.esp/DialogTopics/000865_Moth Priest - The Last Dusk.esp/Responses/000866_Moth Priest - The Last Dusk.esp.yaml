@@ -1,0 +1,10 @@
+FormKey: 000866:Moth Priest - The Last Dusk.esp
+Flags:
+  Flags:
+  - ForceSubtitle
+  - AudioOutputOverride
+PreviousDialog: Null
+FavorLevel: None
+ResponseData: 03277E:Skyrim.esm
+Speaker: 01FF3A:Dragonborn.esm
+AudioOutputOverride: 10F216:Skyrim.esm

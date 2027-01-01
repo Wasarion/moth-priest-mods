@@ -1,0 +1,60 @@
+FormKey: 0000F3:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__050000F3
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__050000F3
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__050000F3
+      FragmentName: Fragment_0
+Flags: {}
+Topic: 0000EC:Moth Priest - The Last Dusk.esp
+PreviousDialog: Null
+FavorLevel: None
+LinkTo:
+- 0000EB:Moth Priest - The Last Dusk.esp
+- 0000EC:Moth Priest - The Last Dusk.esp
+- 0000ED:Moth Priest - The Last Dusk.esp
+- 0000EE:Moth Priest - The Last Dusk.esp
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Here. Read it yourself. It's older than the two of us put together.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Do what you want with me. But if I don't come back, they'll send someone who doesn't yield.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetIsIDConditionData
+    Object: 0000D9:Moth Priest - The Last Dusk.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 53
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetStageDoneConditionData
+    Quest: 000D65:Moth Priest - The Last Dusk.esp
+    Stage: 54

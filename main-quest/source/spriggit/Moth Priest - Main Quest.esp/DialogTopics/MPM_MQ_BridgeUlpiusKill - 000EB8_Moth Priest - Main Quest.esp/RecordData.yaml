@@ -1,8 +1,0 @@
-FormKey: 000EB8:Moth Priest - Main Quest.esp
-EditorID: MPM_MQ_BridgeUlpiusKill
-Name:
-  TargetLanguage: English
-  Value: No. You came to kill me. You don't walk away twice.
-Branch: 000EB3:Moth Priest - Main Quest.esp
-Quest: 0002F6:Moth Priest - Main Quest.esp
-SubtypeName: CUST

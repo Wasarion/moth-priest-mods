@@ -1,7 +1,7 @@
 # Kagr-Bthar, the ruin of stages 90 to 97, from Wasarion's sketch of 5 Dec 2026 (north = +y).
 # Halls and large rooms stand on a grid of 768 units, small rooms on one of 512. The kit is vanilla's Dwarven one.
 # Check it: py mpm.py layout check <this file>. Look at it: py mpm.py layout picture <this file>.
-plugin Moth Priest - Main Quest.esp
+plugin Moth Priest - The Last Dusk.esp
 cell MPM_MQ_KagrBtharCell
 prefix MPM_KB_
 budget 1200

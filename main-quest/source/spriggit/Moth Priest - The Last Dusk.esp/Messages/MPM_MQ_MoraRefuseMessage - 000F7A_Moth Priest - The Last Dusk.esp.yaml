@@ -1,0 +1,16 @@
+FormKey: 000F7A:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_MoraRefuseMessage
+Description:
+  TargetLanguage: English
+  Value: >-
+    Then you will look for it anyway. Everyone does.
+
+
+    Go now. Read, and the book will let you out.
+INAM: 0x00000000
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Close the book

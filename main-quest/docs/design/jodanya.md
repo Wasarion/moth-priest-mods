@@ -56,7 +56,7 @@ Questions the player can ask:
 
 **She doesn't start the quest.** Only reading the book does.
 
-The lines are in a quest of their own, `MPM_MQ_JodanyaEarly` (0xEE4), because `MPM_MQ_Quest` isn't running before the book is read, and a quest that isn't running has no dialogue. It is *Start Game Enabled*, so it needs the file `mod/Seq/Moth Priest - Main Quest.seq`: without it the game may not offer the lines in a new game until the player has saved and loaded once. The file is the list of such quests, one number each. Make it again when another quest gets *Start Game Enabled* or when a master is added or removed, because the number holds the count of the masters.
+The lines are in a quest of their own, `MPM_MQ_JodanyaEarly` (0xEE4), because `MPM_MQ_Quest` isn't running before the book is read, and a quest that isn't running has no dialogue. It is *Start Game Enabled*, so it needs the file `mod/Seq/Moth Priest - The Last Dusk.seq`: without it the game may not offer the lines in a new game until the player has saved and loaded once. The file is the list of such quests, one number each. Make it again when another quest gets *Start Game Enabled* or when a master is added or removed, because the number holds the count of the masters.
 
 ## Test (E3)
 

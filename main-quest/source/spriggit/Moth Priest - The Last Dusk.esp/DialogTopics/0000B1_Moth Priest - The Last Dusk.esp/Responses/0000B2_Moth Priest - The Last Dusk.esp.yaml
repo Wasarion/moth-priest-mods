@@ -1,0 +1,48 @@
+FormKey: 0000B2:Moth Priest - The Last Dusk.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: TIF__060000B2
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: TIF__060000B2
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: TIF__060000B2
+      FragmentName: Fragment_0
+Flags: {}
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: The Cult sent a Moth Priest called Aurelian Sevo to the Ancestor Glade. The moths have watched him for weeks. He reads a lot and sleeps badly.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 2
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: If anyone knows where to look for a lost Elder Scroll, he does.
+  ScriptNotes: ''
+  Edits: ''
+- EmotionValue: 50
+  ResponseNumber: 3
+  Unknown2: 0x000000
+  Flags:
+  - UseEmotionAnimation
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Mother says we should never trust the Cult. But then, Mother says a lot of things.
+  ScriptNotes: ''
+  Edits: ''

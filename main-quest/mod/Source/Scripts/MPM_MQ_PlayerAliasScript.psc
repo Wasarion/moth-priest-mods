@@ -367,7 +367,7 @@ Function StartKagrBthar()
 	If !GetOwningQuest().GetStageDone(85)
 		Return
 	EndIf
-	Quest ruin = Game.GetFormFromFile(0x00000319, "Moth Priest - Main Quest.esp") as Quest
+	Quest ruin = Game.GetFormFromFile(0x00000319, "Moth Priest - The Last Dusk.esp") as Quest
 	If ruin && !ruin.IsRunning() && !ruin.IsCompleted() && ruin.Start()
 		(ruin as MPM_MQ_KagrBtharScript).Begin()
 	EndIf

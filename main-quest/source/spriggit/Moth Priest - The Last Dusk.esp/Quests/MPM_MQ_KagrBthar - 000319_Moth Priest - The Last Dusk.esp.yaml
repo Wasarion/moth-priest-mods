@@ -1,0 +1,182 @@
+FormKey: 000319:Moth Priest - The Last Dusk.esp
+EditorID: MPM_MQ_KagrBthar
+VirtualMachineAdapter:
+  Scripts:
+  - Name: MPM_MQ_ChoiceScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CultWrit
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 18
+    - MutagenObjectType: ScriptObjectProperty
+      Name: LockSound
+      Object: 108D45:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CasingBook
+      Object: 00085D:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CasingLocksMessage
+      Object: 000857:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CloseCasingMessage
+      Object: 00086D:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CultWrit
+      Object: 0000D7:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CultWritBlank
+      Object: 00086E:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Scroll
+      Object: 00085C:Moth Priest - The Last Dusk.esp
+  - Name: MPM_MQ_KagrBtharScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: DeepRoom
+      Object: 000319:Moth Priest - The Last Dusk.esp
+      Alias: 3
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Journal
+      Object: 000319:Moth Priest - The Last Dusk.esp
+      Alias: 2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: OutsideDoor
+      Object: 000319:Moth Priest - The Last Dusk.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Waterfall
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+      Alias: 28
+  - Name: MPM_MQ_ScrollQuestScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CasingItem
+      Object: 000319:Moth Priest - The Last Dusk.esp
+      Alias: 6
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ElderScrollHandAttachArmor
+      Object: 0F71DF:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FXReadElderScrollEffect
+      Object: 044F20:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FXReadScrollsBlindImod
+      Object: 044F3F:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IdleReadElderScroll
+      Object: 0EC9D0:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IdleStop
+      Object: 0E4242:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CasingBook
+      Object: 00085D:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_CasingRef
+      Object: 000862:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Scroll
+      Object: 00085C:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_VisionMessage1
+      Object: 000858:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_VisionMessage2
+      Object: 000859:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_VisionMessage3
+      Object: 00085A:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: OBJElderScrollBlindIn2D
+      Object: 10A95A:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: OBJElderScrollBlindOut2D
+      Object: 10A95B:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ScrollItem
+      Object: 000319:Moth Priest - The Last Dusk.esp
+      Alias: 5
+  - Name: MPM_MQ_WaterfallCultScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_KagrBtharLocation
+      Object: 000311:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_Quest
+      Object: 000D65:Moth Priest - The Last Dusk.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MPM_MQ_WaterfallMarker
+      Object: 00086C:Moth Priest - The Last Dusk.esp
+  FileName: ''
+  Aliases:
+  - Property:
+      Name: ''
+      Object: 000319:Moth Priest - The Last Dusk.esp
+      Alias: 4
+    Scripts:
+    - Name: MPM_MQ_CenturionAliasScript
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: MPM_MQ_Quest
+        Object: 000D65:Moth Priest - The Last Dusk.esp
+Priority: 75
+Stages:
+- Index: 10
+- Index: 20
+- Index: 30
+NextAliasID: 8
+Aliases:
+- Name: OutsideDoor
+  Flags: []
+  ForcedReference: 00030F:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 1
+  Name: Raveni
+  Flags:
+  - Optional
+  - AllowDead
+  - AllowDisabled
+  - AllowReserved
+  - UsesStoredText
+  ForcedReference: 0C28B3:Skyrim.esm
+  DisplayName: 000312:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 2
+  Name: Journal
+  Flags: []
+  ForcedReference: 000343:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 3
+  Name: DeepRoom
+  Flags: []
+  ForcedReference: 000347:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 4
+  Name: Centurion
+  Flags:
+  - Optional
+  - AllowDead
+  ForcedReference: 00083C:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
+- ID: 5
+  Name: ScrollItem
+  Flags:
+  - Optional
+  - QuestObject
+  VoiceTypes: Null
+- ID: 6
+  Name: CasingItem
+  Flags:
+  - Optional
+  - QuestObject
+  VoiceTypes: Null
+- ID: 7
+  Name: EyeVoice
+  Flags:
+  - Optional
+  - AllowDisabled
+  ForcedReference: 000863:Moth Priest - The Last Dusk.esp
+  VoiceTypes: Null
