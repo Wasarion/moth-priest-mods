@@ -4,9 +4,9 @@ A quest mod for Skyrim Special Edition about the Dusk Wing, a small order of Mot
 
 You find an old book, *What the Lamp Saw*. The night after you read it, a pale moth comes to you and a voice whispers: "Who reads the Lamp?" The trail leads to Morthal, to a blind girl called Luna who hears what her moths tell her, and to a Scroll that Hermaeus Mora wants as well.
 
-**Status:** version 1.0.0, the first release. What's new in each version is in [`CHANGELOG.md`](CHANGELOG.md); the text and pictures for the Nexus page are in [`docs/nexus/`](docs/nexus).
+**Status:** version 1.0.0, the first version for players. Until its page is up on Nexus it isn't published yet; what is left to do is the list in [`docs/nexus/README.md`](docs/nexus/README.md). What's new in each version is in [`CHANGELOG.md`](CHANGELOG.md); the text and pictures for the Nexus page are in [`docs/nexus/`](docs/nexus).
 
-The mod got its name on 1 January 2027; until then the plugin was called `Moth Priest - Main Quest.esp`. Saves remember a plugin by its file name, so since the first release that name can't change any more.
+The mod got its name on 1 January 2027; until then the plugin was called `Moth Priest - Main Quest.esp`. Saves remember a plugin by its file name, so once 1.0.0 is out, that name can't change any more.
 
 ## What you need
 

@@ -8,12 +8,12 @@ First release.
 - **New places:** a house in Morthal, a hidden library, a Dwarven ruin behind a waterfall, and a hall in Apocrypha.
 - **A new song**, sung by the Argonians on Windhelm's docks.
 - **Duskwing Moths** that fly at night. Catch one for a wing to use in alchemy.
-- *What the Lamp Saw* and *Duskwing Moths* are inside this mod. If you have them as mods of their own, switch them off and start a new game.
+- *What the Lamp Saw* and *Duskwing Moths* are inside this mod. If you have them as mods of their own, switch them off and start a new game: with both on, two books lie in the same place, and only one of them starts the quest.
 - Needs no SKSE and no other mods.
 
 Known, and planned for the next version:
-- The blindfolds don't quite cover the eyes.
-- In one talk in the hidden library you only listen, and can't answer.
+- Luna's blindfold doesn't quite cover her eyes.
+- When Jodanya tells her story in the hidden library, you only listen and can't answer. The quest goes on by itself.
 
 ## 0.1.0
 Never released. This is the log of how the quest was built, from the first day to 1.0.0.
