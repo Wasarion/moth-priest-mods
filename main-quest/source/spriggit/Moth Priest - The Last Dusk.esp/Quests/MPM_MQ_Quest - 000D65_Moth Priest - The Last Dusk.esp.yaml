@@ -1051,9 +1051,26 @@ Stages:
 - Index: 125
   LogEntries:
   - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - The Last Dusk.esp
+        Stage: 87
+      ComparisonValue: 1
     Entry:
       TargetLanguage: English
-      Value: When it was over, the moths covered Luna one last time, and Velenne thanked me. Then she was quiet, and I think she will stay quiet now. Luna and Jodanya have hidden the Scroll in the rock under the lighthouse. Luna keeps Skyrim's watch. Jodanya's moths brought news from the Ancestor Glade, too. Aurelian has told the Elders that there is nothing to write about, so nobody will come to burn Solvig's house.
+      Value: When it was over, the moths covered Luna one last time, and Velenne thanked me. Then she was quiet, and I think she will stay quiet now. Luna and Jodanya have hidden the Scroll in the rock under the lighthouse. Luna keeps Skyrim's watch. Jodanya's moths brought news from the Ancestor Glade, too. Aurelian has told the Elders that the girl is gone from Morthal, and the voice with her. They have no reason left to burn the house by the mill.
+  - Flags: []
+    Conditions:
+    - MutagenObjectType: ConditionFloat
+      Data:
+        MutagenObjectType: GetStageDoneConditionData
+        Quest: 000D65:Moth Priest - The Last Dusk.esp
+        Stage: 87
+    Entry:
+      TargetLanguage: English
+      Value: When it was over, the moths covered Luna one last time, and Velenne thanked me. Then she was quiet, and I think she will stay quiet now. Luna and Jodanya have hidden the Scroll in the rock under the lighthouse. Luna keeps Skyrim's watch.
 - Index: 130
   LogEntries:
   - Flags: []
