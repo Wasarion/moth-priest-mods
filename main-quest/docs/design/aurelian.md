@@ -38,7 +38,7 @@ What we add, all vanilla:
 | `MPM_MQ_AurelianTable` | `CommonTableSquare01` | 0C0 | −12680, −95160, 9473 | |
 | (book) | `Book2CommonPensionOfAncestorMoth` | 0BD | on the table | his |
 | (book) | `Book4RareEffectsOfTheElderScrolls` | 0BC | on the table | his |
-| `MPM_MQ_AurelianSealedLetterRef` | `MPM_MQ_SealedLetterAurelian` (0C7) | 0C9 | on the table | his own copy of the letter to the Cult; off until stage 40; persistent |
+| `MPM_MQ_AurelianSealedLetterRef` | `MPM_MQ_SealedLetterAurelian` (0C7) | 0C9 | on the table, in its south-west corner, by the bedroll where he sleeps (since 1 Jan; before, in the south-east corner under the tree's branches, where it was easy to miss) | his own copy of the letter to the Cult; off until stage 40; persistent |
 | `MPM_MQ_AurelianRef` | `MPM_MQ_Aurelian` (0B8) | 0BE | −12700, −95260, 9476 | persistent |
 
 Our old camp stood around −13300, −95900. Its tent (0C2) and its chest (0BF) are gone.

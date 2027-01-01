@@ -13,7 +13,7 @@ Until E3 she existed only as the **Speaker** of the moth's whisper (Part C, stag
 | Voice type | `MPM_JodanyaVoice` (105), kept | the whisper's voice (C8); voices are decided at the end (t46) |
 | Age | the oldest Altmer face: complexion `SkinHeadFemaleHighElfComplexion_Age50`, hair `HairFemaleElf05`, colour `HairColor14Grey` | 236 years; the High Elf race has no "Elder" race as humans do |
 | Eyes | the vanilla blind eyes for elves, `FemaleEyesElfBlind` | blind, like all Dusk Wing priests |
-| Outfit | `FarmClothesOutfit03` (farm clothes and boots), shown to Wasarion in a picture | a lamplighter, the city priests' cover (t46 E3) |
+| Outfit | `FarmClothesOutfit04Variant` (0DAB78, an olive dress and boots) since 1 Jan; before, `FarmClothesOutfit03`, which is Luna's too | a lamplighter, the city priests' cover (t46 E3) |
 | Staff | `StaffTemplateAlteration`, a vanilla staff without an enchantment, in her inventory: her lamplighter's pole for now | t46 question 3: the real pole comes later as its own piece |
 | Flags | Unique; **Protected** (as Luna) | only the player can kill her; the quest makes her Essential through its alias |
 | AI Data | Unaggressive, Cautious, Helps Nobody, Morality No Crime | an old scholar, not a fighter |

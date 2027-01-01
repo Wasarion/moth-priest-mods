@@ -171,6 +171,7 @@ E2's table above shows the old places. These are the new ones, with the same ref
 | `MPM_MQ_LampPost` (0x10B) | | gone: the lantern doesn't need it |
 
 - **Where the player comes out:** -47830, 128490, facing north, on triangle 49 of the game's own navmesh 10588F. It reaches into the niche already, so no navmesh was drawn. Only the link moved, from triangle 27 to 49: in the navmesh's door list, in the door itself, and the *Door* flag of the two triangles (the CK's Finalize sets these three).
+- **Black behind the door** (1 Jan): the tower's own flat wall stands right behind it, so its stones showed while the door swung open. Four of the game's black planes (`BlackPlane01`, 0F13C4), `MPM_MQ_LibraryDoorDark1` to `4` (0xFCC to 0xFCF), now stand just in front of that wall (y 128390), turned 90° on X; the other way round they can't be seen. They fill the doorway and its arch, and the closed door hides them.
 - **Older saves:** a save keeps the place of a persistent object the player has been near. In saves made after a visit to the lighthouse the door, the lamp and Jodanya's marker still stood at the old rock (seen in `MPM_E-Library`: an empty niche). `MPM_MQ_PorchScript`, on the lamp's trigger, puts the three right when the place loads. New games don't need it, so it can go before the release. **The larger library will meet the same thing:** its beds and markers are persistent too.
 - **The inside door** 0x167 has a name now, `MPM_MQ_LibraryDoorInside`, for the test.
 - **The keeper's door, the house behind it and the tower's own stairs are untouched.**

@@ -558,6 +558,9 @@ Function Fragment_33()
 (Alias_Luna as MPM_MQ_LunaNightScript).StartNightWait()
 ; The writ is still open: Wait only goes on once it's closed, so the new objective doesn't cover the page.
 Utility.Wait(0.1)
+If IsObjectiveDisplayed(54)
+	SetObjectiveCompleted(54)
+EndIf
 If GetStageDone(53) && !GetStageDone(58)
 	SetObjectiveDisplayed(55)
 EndIf

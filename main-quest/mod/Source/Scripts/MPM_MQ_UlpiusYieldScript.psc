@@ -204,6 +204,7 @@ EndFunction
 ; Let go: stage 54's fragment calls this. The package MPM_MQ_UlpiusLeave walks him out of town.
 Function LetGo()
 	GetOwningQuest().SetObjectiveCompleted(DecideObjective)
+	ShowWritObjective()
 	GetActorReference().EvaluatePackage()
 	RegisterForSingleUpdate(5.0)
 EndFunction
@@ -228,7 +229,17 @@ Function CloseWhenDead()
 	ObjectReference writ = CultWrit.GetReference()
 	If !writ || Game.GetPlayer().GetItemCount(writ.GetBaseObject()) > 0
 		GetOwningQuest().SetObjectiveCompleted(DecideObjective)
+		ShowWritObjective()
 	Else
 		RegisterForSingleUpdate(2.0)
+	EndIf
+EndFunction
+
+; Ulpius is dealt with: the journal says to read his writ, unless the player has read it already (stage 55).
+; 54 is the objective's number. Not a property: a save made before 2 Jan 2027 would hold it as 0.
+Function ShowWritObjective()
+	Quest q = GetOwningQuest()
+	If !q.GetStageDone(55)
+		q.SetObjectiveDisplayed(54)
 	EndIf
 EndFunction
