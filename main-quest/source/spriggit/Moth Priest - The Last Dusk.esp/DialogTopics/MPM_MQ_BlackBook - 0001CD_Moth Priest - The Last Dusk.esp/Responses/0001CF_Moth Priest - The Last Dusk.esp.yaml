@@ -16,7 +16,7 @@ PreviousDialog: 0008ED:Moth Priest - The Last Dusk.esp
 FavorLevel: None
 LinkTo:
 - 000F76:Moth Priest - The Last Dusk.esp
-ResponseData: 03DD2D:Skyrim.esm
+ResponseData: 0DBA26:Skyrim.esm
 Conditions:
 - MutagenObjectType: ConditionFloat
   Data:
