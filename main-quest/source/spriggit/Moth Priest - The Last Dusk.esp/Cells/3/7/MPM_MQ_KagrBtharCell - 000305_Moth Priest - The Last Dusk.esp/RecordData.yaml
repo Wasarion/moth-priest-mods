@@ -12556,6 +12556,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -84, 1286, 150
@@ -12572,6 +12573,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -1434, 918, 150
@@ -12588,6 +12590,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -1434, 2168, 150
@@ -12604,6 +12607,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: 0, 4224, 150
@@ -12620,6 +12624,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: 116, 6144, 150
@@ -12636,6 +12641,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -1536, 6144, 150
@@ -12652,6 +12658,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -1727, 7506, 150
@@ -12668,6 +12675,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -1727, 4763, 150
@@ -12684,6 +12692,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -3452, 6140, 150
@@ -12700,6 +12709,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -3075, 8448, 150
@@ -12716,6 +12726,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -3075, 9984, 150
@@ -12732,6 +12743,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -3075, 11520, 150
@@ -12748,6 +12760,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -3068, 13794, 150
@@ -12764,6 +12777,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: -18, 13794, 150
@@ -12780,6 +12794,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: 0, 11520, 150
@@ -12796,6 +12811,7 @@ Persistent:
     Color: '#000080FF'
     Unknown: 0.2
     Type: Box
+  Unknown: 0
   LightingTemplate: 0C684A:Skyrim.esm
   Placement:
     Position: 0, 8832, 150

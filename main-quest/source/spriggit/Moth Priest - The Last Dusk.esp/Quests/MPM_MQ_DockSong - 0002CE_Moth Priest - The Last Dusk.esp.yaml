@@ -49,7 +49,6 @@ VirtualMachineAdapter:
       Alias: 3
   Versioning:
   - Break0
-  ExtraBindDataVersion: 0
   FileName: ''
 Priority: 60
 NextAliasID: 8

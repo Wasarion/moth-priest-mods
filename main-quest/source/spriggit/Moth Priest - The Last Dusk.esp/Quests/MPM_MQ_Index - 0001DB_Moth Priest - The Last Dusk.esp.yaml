@@ -54,7 +54,6 @@ VirtualMachineAdapter:
       Object: 03C343:Dragonborn.esm
   Versioning:
   - Break0
-  ExtraBindDataVersion: 0
   FileName: ''
 Flags:
 - RunOnce

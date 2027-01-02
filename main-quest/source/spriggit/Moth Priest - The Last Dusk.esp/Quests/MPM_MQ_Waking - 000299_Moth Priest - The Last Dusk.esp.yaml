@@ -29,7 +29,6 @@ VirtualMachineAdapter:
       Alias: 4
   Versioning:
   - Break0
-  ExtraBindDataVersion: 0
   FileName: ''
 Flags:
 - RunOnce

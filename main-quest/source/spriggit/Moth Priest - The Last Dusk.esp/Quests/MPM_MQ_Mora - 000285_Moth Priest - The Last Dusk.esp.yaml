@@ -39,7 +39,6 @@ VirtualMachineAdapter:
       Object: 0001EC:Moth Priest - The Last Dusk.esp
   Versioning:
   - Break0
-  ExtraBindDataVersion: 0
   FileName: ''
 Flags:
 - RunOnce
