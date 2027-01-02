@@ -2,6 +2,8 @@
 
 A quest mod for Skyrim Special Edition about the Dusk Wing, a small order of Moth Priests. The plugin is `Moth Priest - The Last Dusk.esp`.
 
+**Watch the trailer (1½ minutes):** [The Last Dusk - A Skyrim SE Quest Mod](https://www.youtube.com/watch?v=NY1AevKDLRA) on YouTube.
+
 You find an old book, *What the Lamp Saw*. The night after you read it, a pale moth comes to you and a voice whispers: "Who reads the Lamp?" The trail leads to Morthal, to a blind girl called Luna who hears what her moths tell her, and to a Scroll that Hermaeus Mora wants as well.
 
 **Status:** version 1.0.0, the first version for players, published on 2 January 2027: [Nexus Mods, mod 207328](https://www.nexusmods.com/skyrimspecialedition/mods/207328), where it is called just "The Last Dusk". The steps for a release are in [`docs/nexus/README.md`](docs/nexus/README.md). What's new in each version is in [`CHANGELOG.md`](CHANGELOG.md); the text and pictures for the Nexus page are in [`docs/nexus/`](docs/nexus).
