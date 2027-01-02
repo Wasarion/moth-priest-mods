@@ -2,7 +2,7 @@
 
 - `description.bbcode`: the full description, in BBCode. Paste it into the Nexus editor's BBCode view `[ ]`.
 - `tagline.png` and `heading-*.png`: tagline and headings in the family burgundy (`templates/nexus/make_pictures.py`). They load from this folder on GitHub, so keep the names. They only show once the pull request with them is merged into `main`.
-- `header-1300x372.jpg`: the page header: Luna at the lumber mill, faded into the burgundy. `make_pictures.py` makes only the plain burgundy header and writes over this file, so keep a copy before you run it again.
+- `header-1300x372.jpg`: the page header: Luna at the lumber mill, faded into the burgundy. It says "The Last Dusk" and, under the line, "A Moth Priest adventure" (the other mods say "Moth Priest" and then their name). `make_pictures.py` makes only the plain burgundy header and writes over this file, so keep a copy before you run it again.
 - `gallery/`: six pictures taken in the game, in the order they should have on the page. None of them shows an ending.
 
 ## Publishing 1.0.0, step by step
