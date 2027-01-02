@@ -13,6 +13,8 @@ The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth
 | [`duskwing-moth`](duskwing-moth) | Moth Priest - Duskwing Moths (the Dusk Wing's own moth) | 1.0.0 | [mods/201596](https://www.nexusmods.com/skyrimspecialedition/mods/201596) |
 | [`main-quest`](main-quest) | The Last Dusk (the Moth Priest quest, with voices and three endings) | 1.0.0 | [mods/207328](https://www.nexusmods.com/skyrimspecialedition/mods/207328) |
 
+The trailer for The Last Dusk is on YouTube: [The Last Dusk - A Skyrim SE Quest Mod](https://www.youtube.com/watch?v=NY1AevKDLRA).
+
 Planned later: a robe and accessories, a home, and a Moth Priest start for Alternate Start - Live Another Life.
 
 ## Lore
