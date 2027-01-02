@@ -11,7 +11,7 @@ The Moth Priest plugin for Mod Organizer 2 lives in its own repo: [Wasarion/moth
 | [`main-menu`](main-menu) | Moth Priest - Main Menu Logo | 1.1.1 (with optional music) | [mods/201050](https://www.nexusmods.com/skyrimspecialedition/mods/201050) |
 | [`lamp-book`](lamp-book) | Moth Priest - What the Lamp Saw (a lore book) | 1.0.0 | [mods/201106](https://www.nexusmods.com/skyrimspecialedition/mods/201106) |
 | [`duskwing-moth`](duskwing-moth) | Moth Priest - Duskwing Moths (the Dusk Wing's own moth) | 1.0.0 | [mods/201596](https://www.nexusmods.com/skyrimspecialedition/mods/201596) |
-| [`main-quest`](main-quest) | The Last Dusk - A Moth Priest Quest (the quest, with voices and three endings) | 1.0.0 | the link follows when the page is up |
+| [`main-quest`](main-quest) | The Last Dusk (the Moth Priest quest, with voices and three endings) | 1.0.0 | [mods/207328](https://www.nexusmods.com/skyrimspecialedition/mods/207328) |
 
 Planned later: a robe and accessories, a home, and a Moth Priest start for Alternate Start - Live Another Life.
 
