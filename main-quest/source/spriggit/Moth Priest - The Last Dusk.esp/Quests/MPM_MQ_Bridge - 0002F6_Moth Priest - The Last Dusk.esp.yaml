@@ -63,7 +63,6 @@ VirtualMachineAdapter:
       Alias: 1
   Versioning:
   - Break0
-  ExtraBindDataVersion: 0
   FileName: ''
 Priority: 70
 Stages:

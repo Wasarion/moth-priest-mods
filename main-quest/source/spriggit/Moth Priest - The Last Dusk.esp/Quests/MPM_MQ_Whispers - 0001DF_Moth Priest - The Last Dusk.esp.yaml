@@ -25,7 +25,6 @@ VirtualMachineAdapter:
       Object: 000034:Skyrim.esm
   Versioning:
   - Break0
-  ExtraBindDataVersion: 0
   FileName: ''
 Flags:
 - RunOnce
