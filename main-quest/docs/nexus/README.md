@@ -1,5 +1,7 @@
 # The Nexus Mods page (The Last Dusk - A Moth Priest Quest)
 
+Published on 2 January 2027: <https://www.nexusmods.com/skyrimspecialedition/mods/207328>. On Nexus it is called just "The Last Dusk".
+
 - `description.bbcode`: the full description, in BBCode. Paste it into the Nexus editor's BBCode view `[ ]`.
 - `tagline.png` and `heading-*.png`: tagline and headings in the family burgundy (`templates/nexus/make_pictures.py`). They load from this folder on GitHub, so keep the names. They only show once the pull request with them is merged into `main`.
 - `header-1300x372.jpg`: the page header: Luna at the lumber mill, faded into the burgundy. It says "The Last Dusk" and, under the line, "A Moth Priest adventure" (the other mods say "Moth Priest" and then their name). `make_pictures.py` makes only the plain burgundy header and writes over this file, so keep a copy before you run it again.
@@ -19,13 +21,13 @@
 
 | Setting | What |
 |---|---|
-| Name | The Last Dusk - A Moth Priest Quest |
+| Name | The Last Dusk |
 | Version | 1.0.0 |
 | Main file | `Moth-Priest-The-Last-Dusk-1.0.0.zip` (step 2) |
 | Changelog | the points under 1.0.0 in [`CHANGELOG.md`](../../CHANGELOG.md) |
 | Category | **Quests and Adventures** |
-| Short description | "Read an old book, and a pale moth comes to you in the night. A voiced quest about a blind girl, a lost Elder Scroll and a hidden order of Moth Priests, with new places and three endings. No SKSE." |
-| Tags | Quests, Lore-Friendly, Dungeons, Voice Acting (pick the nearest ones Nexus offers) |
+| Short description | "You read an old book, and a pale moth comes to you in the night when you are asleep. A fully voiced quest about a blind girl, a lost Elder Scroll and a hidden order of Moth Priests, with new places and three alternative endings." |
+| Tags | Quests, Lore-Friendly, AI-Generated Content, AI Media |
 | Requirements | none (Dawnguard and Dragonborn are part of Skyrim SE) |
 | AI labels | yes: voices, music, texts, scripts, places, and pictures (the drawing in the book, the moth in the headings) |
 
